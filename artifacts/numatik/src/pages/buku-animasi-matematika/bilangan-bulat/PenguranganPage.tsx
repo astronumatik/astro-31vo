@@ -1802,7 +1802,7 @@ const PenguranganBilanganBulatPage = () => {
 
                       <figure className="flex flex-col items-center gap-2">
                         <img
-                          src="/images/lumba-lumba-pengurangan.png"
+                          src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795828431/lumba-lumba-pengurangan_cbzwqc.png"
                           alt={c.ex3ImgAlt}
                           className="w-full max-w-xl rounded-lg shadow-lg border border-white/10"
                         />

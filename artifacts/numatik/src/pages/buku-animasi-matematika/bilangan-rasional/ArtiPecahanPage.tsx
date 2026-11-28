@@ -451,7 +451,7 @@ const ArtiPecahanPage = () => {
                     <strong className="text-primary">{t.sec1SummaryBold}</strong> {t.sec1SummaryBody}
                   </p>
                   <div className="flex flex-col items-center gap-2">
-                    <img src="/pizza_pecahan.jpg" alt={t.imgAlt} className="w-full rounded-lg object-cover" />
+                    <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795829029/pizza_pecahan_fghpeq.jpg" alt={t.imgAlt} className="w-full rounded-lg object-cover" />
                     <p className="font-body text-xs text-white/60 text-center leading-relaxed">{t.imgCaption}</p>
                   </div>
                 </div>
