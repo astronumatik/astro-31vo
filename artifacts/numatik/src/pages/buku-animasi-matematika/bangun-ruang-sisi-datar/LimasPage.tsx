@@ -2125,12 +2125,12 @@ const LimasPage = () => {
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {[
-                { src:"/images/image_1776844211789.png", caption: lang === "en" ? "Rubik Pyramid (Triangular)" : lang === "ja" ? "ルービックピラミッド（三角錐）" : "Rubik Pyramid (Limas Segitiga)" },
-                { src:"/images/image_1776844253335.png", caption: lang === "en" ? "Coconut Milk Packaging"     : lang === "ja" ? "ココナッツミルクパッケージ"      : "Kemasan Santan (Limas Segitiga)" },
-                { src:"/images/image_1776844303292.png", caption: lang === "en" ? "Sticky Rice Dumpling"       : lang === "ja" ? "おこわちまき"                    : "Bakcang Ketan (Limas Segitiga)" },
-                { src:"/images/image_1776844334711.png", caption: lang === "en" ? "Louvre Pyramid (Square)"    : lang === "ja" ? "ルーブルのピラミッド（四角錐）"  : "Piramida Louvre (Limas Segiempat)" },
-                { src:"/images/image_1776844359975.png", caption: lang === "en" ? "Egyptian Pyramid (Square)"  : lang === "ja" ? "エジプトのピラミッド（四角錐）"  : "Piramida Mesir (Limas Segiempat)" },
-                { src:"/images/image_1776844428389.png", caption: lang === "en" ? "Scout Tent (Square)"        : lang === "ja" ? "スカウトテント（四角錐）"        : "Tenda Pramuka (Limas Segiempat)" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795906151/image_1776844211789_crovmr.png", caption: lang === "en" ? "Rubik Pyramid (Triangular)" : lang === "ja" ? "ルービックピラミッド（三角錐）" : "Rubik Pyramid (Limas Segitiga)" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795906165/image_1776844253335_g9pcd5.png", caption: lang === "en" ? "Coconut Milk Packaging"     : lang === "ja" ? "ココナッツミルクパッケージ"      : "Kemasan Santan (Limas Segitiga)" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795906155/image_1776844303292_t0gqgl.png", caption: lang === "en" ? "Sticky Rice Dumpling"       : lang === "ja" ? "おこわちまき"                    : "Bakcang Ketan (Limas Segitiga)" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795906151/image_1776844334711_ak5fii.png", caption: lang === "en" ? "Louvre Pyramid (Square)"    : lang === "ja" ? "ルーブルのピラミッド（四角錐）"  : "Piramida Louvre (Limas Segiempat)" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795906151/image_1776844359975_fdswtf.png", caption: lang === "en" ? "Egyptian Pyramid (Square)"  : lang === "ja" ? "エジプトのピラミッド（四角錐）"  : "Piramida Mesir (Limas Segiempat)" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795906150/image_1776844428389_pm1zv6.png", caption: lang === "en" ? "Scout Tent (Square)"        : lang === "ja" ? "スカウトテント（四角錐）"        : "Tenda Pramuka (Limas Segiempat)" },
               ].map((item,i)=>(
                 <div key={i} className="bg-white rounded-lg p-2 flex flex-col items-center">
                   <div className="w-full h-24 flex items-center justify-center overflow-hidden">

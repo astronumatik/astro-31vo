@@ -37,10 +37,14 @@ const getObjectExamples = (lang: string) => {
     ja: ["レンガ","ノート","冷蔵庫","マットレス","段ボール","スマートフォン","タンス","水槽"],
   };
   const srcs = [
-    "/images/image_1776495090791.png","/images/image_1776495176110.png",
-    "/images/image_1776495260274.png","/images/image_1776495365955.png",
-    "/images/image_1776495417623.png","/images/image_1776495514155.png",
-    "/images/image_1776495591763.png","/images/image_1776495641319.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795904564/image_1776495090791_phetci.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795904566/image_1776495176110_fxzemq.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795904580/image_1776495260274_sx7eef.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795904565/image_1776495365955_s6tta8.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795904565/image_1776495417623_vakelq.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795904564/image_1776495514155_qhfg4v.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795904564/image_1776495591763_o4aqfd.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795904564/image_1776495641319_tvrq6s.png",
   ];
   const l = labels[lang] ?? labels.id;
   return srcs.map((src, i) => ({ src, label: l[i] }));

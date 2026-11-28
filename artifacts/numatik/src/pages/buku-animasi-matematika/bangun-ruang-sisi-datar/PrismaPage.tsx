@@ -2045,12 +2045,12 @@ const PrismaPage = () => {
     : ["Box Stool (Prisma Trapesium)", "Tenda (Prisma Segitiga)", "Lemari (Prisma Segiempat)", "Kotak Tisu (Prisma Segiempat)", "Toblerone (Prisma Segitiga)", "Hello Panda (Prisma Segienam)"];
 
   const objectImages = [
-    "/images/image_1776843419238.png",
-    "/images/image_1776843450997.png",
-    "/images/image_1776843468055.png",
-    "/images/image_1776843489367.png",
-    "/images/image_1776843581521.png",
-    "/images/image_1776843677763.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795905533/image_1776843581521_tq1hrg.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795905534/image_1776843450997_xr5p6s.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795905533/image_1776843677763_x3vsxr.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795905534/image_1776843468055_qkfqio.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795905533/image_1776843489367_c79g3g.png",
+    "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795905535/image_1776843419238_lsh3fn.png",
   ];
 
   const galTitle = lang === "en" ? "📷 Examples of Prism-shaped Objects"

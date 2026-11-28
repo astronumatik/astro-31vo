@@ -2814,15 +2814,15 @@ const KubusPage = () => {
             </p>
             <div className="grid grid-cols-3 gap-2">
               {[
-                { src:"/images/image_1776472007597.png", label:lang==="en"?"Rubik's Cube":lang==="ja"?"ルービックキューブ":"Rubik's Cube" },
-                { src:"/images/image_1776472028361.png", label:lang==="en"?"Die":lang==="ja"?"サイコロ":"Dadu" },
-                { src:"/images/image_1776472052129.png", label:lang==="en"?"Cube Aquarium":lang==="ja"?"立方体水槽":"Akuarium Kubus" },
-                { src:"/images/image_1776472077288.png", label:lang==="en"?"Safe":lang==="ja"?"金庫":"Brankas" },
-                { src:"/images/image_1776472112355.png", label:lang==="en"?"Gift Box":lang==="ja"?"プレゼント箱":"Kotak Hadiah" },
-                { src:"/images/image_1776472132317.png", label:lang==="en"?"Ice Cube":lang==="ja"?"氷の塊":"Es Batu" },
-                { src:"/images/image_1776472148527.png", label:lang==="en"?"Digital Clock":lang==="ja"?"デジタル時計":"Jam Digital" },
-                { src:"/images/image_1776472171497.png", label:lang==="en"?"Bluetooth Speaker":lang==="ja"?"Bluetoothスピーカー":"Speaker Bluetooth" },
-                { src:"/images/image_1776472196508.png", label:lang==="en"?"Bathtub":lang==="ja"?"浴槽":"Bak Mandi" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795904234/image_1776472007597_1_deodap.png", label:lang==="en"?"Rubik's Cube":lang==="ja"?"ルービックキューブ":"Rubik's Cube" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795903298/image_1776472028361_yqamk4.png", label:lang==="en"?"Die":lang==="ja"?"サイコロ":"Dadu" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795903297/image_1776472052129_pstpu1.png", label:lang==="en"?"Cube Aquarium":lang==="ja"?"立方体水槽":"Akuarium Kubus" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795903297/image_1776472077288_qnlwep.png", label:lang==="en"?"Safe":lang==="ja"?"金庫":"Brankas" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795903298/image_1776472112355_mw7udf.png", label:lang==="en"?"Gift Box":lang==="ja"?"プレゼント箱":"Kotak Hadiah" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795903297/image_1776472132317_y8dntc.png", label:lang==="en"?"Ice Cube":lang==="ja"?"氷の塊":"Es Batu" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795903298/image_1776472148527_d9uv1g.png", label:lang==="en"?"Digital Clock":lang==="ja"?"デジタル時計":"Jam Digital" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795903298/image_1776472171497_kpctms.png", label:lang==="en"?"Bluetooth Speaker":lang==="ja"?"Bluetoothスピーカー":"Speaker Bluetooth" },
+                { src:"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795903297/image_1776472196508_wujsib.png", label:lang==="en"?"Bathtub":lang==="ja"?"浴槽":"Bak Mandi" },
               ].map(({ src, label }) => (
                 <div key={label} className="flex flex-col items-center gap-1">
                   <div className={`w-full aspect-square rounded-lg overflow-hidden ${isDark ? "border border-slate-600/50 bg-slate-900/40" : "border border-gray-200 bg-gray-100"}`}>

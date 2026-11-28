@@ -1264,7 +1264,7 @@ const MenghitungRusukPage = () => {
                 </div>
                 <div className="bg-slate-800/60 border border-slate-600/40 rounded-lg p-4">
                   <p className="font-body text-xs font-semibold text-slate-300 mb-2">{t.shadowIllustrationTitle}</p>
-                  <img src="/bayangan-orang-pohon.png" alt={t.shadowPeopleAlt} className="w-full max-w-lg mx-auto rounded-lg block" />
+                  <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795906992/bayangan-orang-pohon_qcttow.png" alt={t.shadowPeopleAlt} className="w-full max-w-lg mx-auto rounded-lg block" />
                   <p className="font-body text-xs text-white/40 text-center mt-2">gemini.google.com/app</p>
                   <div className="bg-slate-900/60 rounded-lg p-3 mt-3">
                     <p className="font-body text-xs font-semibold text-green-300 mb-1">{t.shadowCaseTitle}</p>
@@ -1381,7 +1381,7 @@ const MenghitungRusukPage = () => {
                     <div className="space-y-3 font-body text-sm text-white/80">
                       <p>{t.exampleThreeConcept}</p>
                       <div className="bg-slate-800/60 border border-slate-600/40 rounded-lg p-2 my-2">
-                        <img src="/bayangan-tiang-pohon.png" alt={t.exampleThreeAlt} className="w-full max-w-sm mx-auto rounded-lg block" />
+                        <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795906994/bayangan-tiang-pohon_wfgdfd.png" alt={t.exampleThreeAlt} className="w-full max-w-sm mx-auto rounded-lg block" />
                       </div>
                       <div className="bg-slate-900/50 rounded p-3">
                         <p className="font-body text-xs text-white/70">{t.exampleThreeVariableLegend}</p>

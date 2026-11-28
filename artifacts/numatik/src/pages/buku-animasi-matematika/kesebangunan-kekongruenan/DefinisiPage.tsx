@@ -1599,7 +1599,7 @@ const DefinisiPage = () => {
                 </p>
                 <div className="rounded-xl overflow-hidden border border-cyan-500/20 shadow-lg shadow-cyan-900/20">
                   <img
-                    src="/arsitektur-maket.png"
+                    src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795906844/arsitektur-maket_nyuvxa.png"
                     alt={t.modelAlt}
                     className="w-full object-cover max-h-64"
                   />
@@ -1608,7 +1608,6 @@ const DefinisiPage = () => {
                       <span className="text-cyan-400 text-xs">📐</span>
                       <p className="font-body text-xs text-white/50 italic">{t.modelCaption}</p>
                     </div>
-                    <p className="font-body text-xs text-white/30 shrink-0">bing.com/images/create</p>
                   </div>
                 </div>
                 <div className="bg-cyan-500/10 border border-cyan-500/30 rounded-lg p-4">

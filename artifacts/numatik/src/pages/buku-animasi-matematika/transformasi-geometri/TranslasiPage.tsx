@@ -1442,8 +1442,7 @@ const TranslasiPage = () => {
               <p className={`text-sm font-body leading-relaxed ${isDark ? "text-white/80" : "text-slate-700"}`}>{t.defText}</p>
             </div>
             <div className="px-5 mb-4">
-              <img src="/transformasi-geometri-space.png" alt={t.imgAlt} className="w-full rounded-xl object-cover" />
-              <p className={`text-[10px] text-right mt-1 font-body ${isDark ? "text-white/30" : "text-slate-500"}`}>bing.com/images/create</p>
+              <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795907242/transformasi-geometri-space_d0pwjc.png" alt={t.imgAlt} className="w-full rounded-xl object-cover" />
             </div>
             <div className="px-5 mb-5">
               <p className={`text-[11px] font-body text-center mb-3 uppercase tracking-widest ${isDark ? "text-white/40" : "text-slate-500"}`}>{t.jenis4}</p>
@@ -1488,8 +1487,7 @@ const TranslasiPage = () => {
                 <p className="text-white/80 text-sm font-body mt-1">{t.keyBody}</p>
               </div>
               <div>
-                <img src="/translasi-claw-machine.png" alt="Ilustrasi Translasi" className="w-full rounded-xl object-cover" />
-                <p className="text-[10px] text-white/30 text-right mt-1 font-body">bing.com/images/create</p>
+                <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795907240/translasi-claw-machine_ajkc69.png" alt="Ilustrasi Translasi" className="w-full rounded-xl object-cover" />
               </div>
               <div className="bg-slate-800/60 border border-cyan-500/20 rounded-xl p-4 space-y-3">
                 <p className="text-cyan-300 font-body text-sm font-bold">{t.clawTitle}</p>
