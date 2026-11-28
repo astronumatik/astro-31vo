@@ -173,6 +173,16 @@
     "about": { "label": "TENTANG APLIKASI", "desc": "Maklumat tentang aplikasi" },
     "kritikSaran": { "label": "MAKLUM BALAS DAN CADANGAN", "desc": "Kongsikan maklum balas untuk NUMATIK" }
   },
+  "biografi": {
+    "aldi": {
+      "alt": "Aldi Muhammad Lukman, S.Pd., guru sains (fizik)",
+      "badge": "Guru Muda · Rakan Kreatif",
+      "role": "Guru Sains (Fizik)",
+      "paragraf1": "Setinggi-tinggi penghargaan kepada Aldi Muhammad Lukman, S.Pd., guru muda sains (fizik), atas idea-idea kreatif dan tidak terduga yang turut membantu menambah baik aplikasi NUMATIK.",
+      "paragraf2": "Idea beliau membawa perspektif baharu dan memperkayakan pengalaman pembelajaran. Kerjasama ini mengingatkan kita bahawa inovasi sering bermula dengan keberanian membayangkan pelbagai kemungkinan.",
+      "footer": "TERIMA KASIH, CIKGU ALDI"
+    }
+  },
   "themeNames": {
     "dark": "Ruang Angkasa",
     "sunset": "Langit Cerah",

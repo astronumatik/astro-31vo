@@ -54,7 +54,7 @@ const AcknowledgementsPage = () => {
                 <div className="mb-6 flex flex-col items-center text-center">
                   <div className="mb-5 w-full overflow-hidden rounded-2xl border border-orange-300/40 shadow-xl shadow-orange-950/30">
                     <img
-                      src="/kelompok-a2-foto.png"
+                      src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795826719/Gemini_Generated_Image_ki1lqdki1lqdki1l_l4nyqe.jpg"
                       alt="Kelompok A2 Guru Penggerak Angkatan 10"
                       className="max-h-[520px] w-full object-contain"
                     />
@@ -153,7 +153,7 @@ const AcknowledgementsPage = () => {
                 <div className="flex flex-col items-center text-center">
                   <div className="mb-5 w-full max-w-md overflow-hidden rounded-2xl border border-cyan-300/40 shadow-xl shadow-violet-950/30">
                     <img
-                      src="/wandri-1778563724307.png"
+                      src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795826676/Gemini_Generated_Image_b89fwmb89fwmb89f_qcxugn.jpg"
                       alt="Bapak Wandri, S.Pd., Gr."
                       className="aspect-[4/3] max-h-[340px] w-full object-cover"
                     />
@@ -205,6 +205,45 @@ const AcknowledgementsPage = () => {
                   </div>
                   <p className="pt-1 text-center font-display text-[10px] font-bold tracking-[0.16em] text-amber-200/85">
                     ✦ &nbsp; {t("biografi.wandri.footer")} &nbsp; ✦
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article className="relative overflow-hidden rounded-3xl p-[2px] bg-gradient-to-br from-emerald-300 via-cyan-400 to-violet-400 shadow-[0_18px_60px_rgba(34,211,238,0.18)]">
+            <div className="relative overflow-hidden rounded-[calc(1.5rem-2px)] bg-[#0d0d2b] p-5 text-left sm:p-8">
+              <div className="pointer-events-none absolute -right-12 -top-12 h-56 w-56 rounded-full bg-emerald-400/15 blur-3xl" />
+              <div className="pointer-events-none absolute -bottom-16 -left-12 h-56 w-56 rounded-full bg-cyan-400/10 blur-3xl" />
+
+              <div className="relative z-10">
+                <div className="flex flex-col items-center text-center">
+                  <div className="mb-5 w-full max-w-md overflow-hidden rounded-2xl border border-emerald-300/40 shadow-xl shadow-cyan-950/30">
+                    <img
+                      src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795827465/Gemini_Generated_Image_f3ddlaf3ddlaf3dd_wmi5kd.jpg"
+                      alt={t("biografi.aldi.alt")}
+                      className="aspect-[4/3] max-h-[340px] w-full object-cover"
+                    />
+                  </div>
+                  <span className="rounded-full border border-emerald-300/35 bg-emerald-400/10 px-4 py-1 font-body text-[10px] font-bold uppercase tracking-[0.18em] text-emerald-200">
+                    {t("biografi.aldi.badge")}
+                  </span>
+                  <h2 className="mt-3 font-display text-xl font-black text-white sm:text-2xl">
+                    Aldi Muhammad Lukman, S.Pd.
+                  </h2>
+                  <p className="mt-1 font-body text-xs text-white/70">{t("biografi.aldi.role")}</p>
+                </div>
+
+                <div className="my-6 h-px bg-gradient-to-r from-transparent via-emerald-300/50 to-transparent" />
+                <div className="space-y-4">
+                  <p className="font-body text-sm leading-relaxed text-white/90">
+                    {t("biografi.aldi.paragraf1")}
+                  </p>
+                  <p className="font-body text-sm leading-relaxed text-white/85">
+                    {t("biografi.aldi.paragraf2")}
+                  </p>
+                  <p className="pt-1 text-center font-display text-[10px] font-bold tracking-[0.16em] text-emerald-200/85">
+                    ✦ &nbsp; {t("biografi.aldi.footer")} &nbsp; ✦
                   </p>
                 </div>
               </div>

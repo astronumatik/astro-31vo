@@ -6575,6 +6575,31 @@ html.light-mode .division-zero-calculator-copy {
 :is([data-theme="light"], [data-theme="pastel"]) .brsd-olympiad-route .text-rose-300,
 [data-theme="forest"] .brsd-olympiad-route .text-rose-300,
 [data-theme="sunset"] .brsd-olympiad-route .text-rose-300 { color: #9f1239 !important; }
+
+/* Keep pale Olympiad captions readable across the index and every topic page. */
+.light-mode .olympiad-content-route [class*="text-white/"],
+.light-mode .olympiad-content-route .text-amber-50\/90,
+.light-mode .olympiad-content-route .text-cyan-50,
+.light-mode .olympiad-content-route .text-cyan-50\/90,
+.light-mode .olympiad-content-route .text-emerald-50,
+.light-mode .olympiad-content-route .text-emerald-300,
+.light-mode .olympiad-content-route .text-rose-50\/90,
+.light-mode .olympiad-content-route .text-violet-50\/90,
+.light-mode .olympiad-content-route .text-amber-200\/80,
+.light-mode .olympiad-content-route .text-cyan-300\/80,
+.light-mode .olympiad-content-route .text-cyan-400\/70,
+.light-mode .olympiad-content-route .text-pink-300\/70,
+.light-mode .olympiad-content-route .text-violet-300\/70,
+.light-mode .olympiad-content-route .text-yellow-100\/80,
+.light-mode .olympiad-content-route .text-yellow-200\/90,
+.light-mode .olympiad-content-route .text-yellow-300\/70 {
+  color: #334155 !important;
+}
+
+.light-mode .olympiad-content-route svg text {
+  fill: #1e293b !important;
+}
+
 /* Input text in guru tables */
 /* bg-card/85 sections in guru pages → light blue */
 /* Section heading text in guru tables */
@@ -7139,6 +7164,29 @@ html.light-mode .bg-slate-900\/90 .bg-yellow-500\/10 {
 .light-mode .tugas-latihan-mandiri-route .text-rose-300\/30,
 .light-mode .tugas-latihan-mandiri-route .text-rose-300\/50,
 .light-mode .tugas-latihan-mandiri-route .text-teal-400\/40,
+.light-mode .tugas-latihan-mandiri-route .text-cyan-400\/80,
+.light-mode .tugas-latihan-mandiri-route .text-teal-400\/80,
+.light-mode .tugas-latihan-mandiri-route .text-blue-400\/80,
+.light-mode .tugas-latihan-mandiri-route .text-amber-400\/30,
+.light-mode .tugas-latihan-mandiri-route .text-teal-300\/50,
+.light-mode .tugas-latihan-mandiri-route .text-yellow-300\/70,
+.light-mode .tugas-latihan-mandiri-route .text-indigo-400\/30,
+.light-mode .tugas-latihan-mandiri-route .text-amber-300\/40,
+.light-mode .tugas-latihan-mandiri-route .text-sky-300\/30,
+.light-mode .tugas-latihan-mandiri-route .text-amber-400\/70,
+.light-mode .tugas-latihan-mandiri-route .text-emerald-300\/70,
+.light-mode .tugas-latihan-mandiri-route .text-rose-300\/70,
+.light-mode .tugas-latihan-mandiri-route .text-amber-300\/70,
+.light-mode .tugas-latihan-mandiri-route .text-indigo-300\/70,
+.light-mode .tugas-latihan-mandiri-route .text-cyan-300\/70,
+.light-mode .tugas-latihan-mandiri-route .text-cyan-400\/70,
+.light-mode .tugas-latihan-mandiri-route .text-amber-400\/40,
+.light-mode .tugas-latihan-mandiri-route .text-green-600\/80,
+.light-mode .tugas-latihan-mandiri-route .text-violet-200\/70,
+.light-mode .tugas-latihan-mandiri-route .text-violet-600\/80,
+.light-mode .tugas-latihan-mandiri-route .text-orange-600\/80,
+.light-mode .tugas-latihan-mandiri-route .text-blue-200\/70,
+.light-mode .tugas-latihan-mandiri-route .text-blue-500\/80,
 .light-mode .tugas-latihan-mandiri-route .text-white\/20 {
   color: #475569 !important;
 }
@@ -8033,6 +8081,27 @@ html[data-theme="pastel"] .theme-venn-box [fill="#0f172a"] {
   opacity: 1 !important;
 }
 
+/* Textbook lessons use pale -100 colors and -200 opacity variants that are
+   not covered by the general light-theme mappings. Keep them dark on bright
+   surfaces, but preserve light text on intentionally dark -800 badges. */
+:is([data-theme="light"], [data-theme="forest"], [data-theme="sunset"], [data-theme="pastel"])
+  .book-animation-route
+  :is(
+    [class*="text-amber-100"], [class*="text-amber-200/"],
+    [class*="text-blue-100"], [class*="text-cyan-100"],
+    [class*="text-cyan-200/"], [class*="text-emerald-100"],
+    [class*="text-emerald-200/"], [class*="text-green-100"],
+    [class*="text-green-200/"], [class*="text-orange-100"],
+    [class*="text-orange-200/"], [class*="text-pink-100"],
+    [class*="text-purple-100"], [class*="text-purple-200/"],
+    [class*="text-red-100"], [class*="text-red-200/"],
+    [class*="text-rose-100"], [class*="text-teal-100"],
+    [class*="text-teal-200/"], [class*="text-violet-100"],
+    [class*="text-yellow-100"], [class*="text-yellow-200/"]
+  ):not([class*="bg-"][class*="-800"]) {
+  color: var(--text-primary) !important;
+}
+
 :is([data-theme="light"], [data-theme="forest"], [data-theme="sunset"], [data-theme="pastel"])
   .numatik-game-submaterial-chooser > .fixed > button {
   color: #334155 !important;
@@ -8044,4 +8113,174 @@ html[data-theme="pastel"] .theme-venn-box [fill="#0f172a"] {
   .numatik-game-submaterial-chooser > .fixed > button:hover {
   background-color: #ecfeff !important;
   border-color: #67e8f9 !important;
+}
+
+/* Make translucent utility and semantic text colors fully readable on light
+   themes; preserve text on intentionally dark quiz and welcome overlays. */
+html.light-mode :is(
+  [class*="text-white/"], [class*="text-black/"],
+  [class*="text-foreground/"], [class*="text-muted-foreground/"],
+  [class*="text-primary/"], [class*="text-accent/"],
+  [class*="text-"][class*="-50/"], [class*="text-"][class*="-100/"],
+  [class*="text-"][class*="-200/"], [class*="text-"][class*="-300/"],
+  [class*="text-"][class*="-400/"], [class*="text-"][class*="-500/"],
+  [class*="text-"][class*="-600/"], [class*="text-"][class*="-700/"],
+  [class*="text-"][class*="-800/"], [class*="text-"][class*="-900/"],
+  [class*="text-"][class*="-950/"]
+):not(.game-quiz-panel *):not(.nmw *) {
+  color: #334155 !important;
+}
+
+html.light-mode :is([class~="text-sky-50"], [class~="text-teal-50"]):not(.game-quiz-panel *):not(.nmw *) {
+  color: #334155 !important;
+}
+
+/* Brighten near-black surfaces throughout the app's light themes while
+   preserving intentionally dark quiz and welcome overlays. */
+html.light-mode :is(
+    [class*="bg-black"],
+    [class*="bg-[#011509]"], [class*="bg-[#021018]"],
+    [class*="bg-[#040b18]"], [class*="bg-[#041822]"],
+    [class*="bg-[#070b23]"], [class*="bg-[#071326]"],
+    [class*="bg-[#071526]"], [class*="bg-[#07152b]"],
+    [class*="bg-[#07172a]"], [class*="bg-[#080d22]"],
+    [class*="bg-[#080f1e]"], [class*="bg-[#080f22]"],
+    [class*="bg-[#08112b]"], [class*="bg-[#081321]"],
+    [class*="bg-[#081426]"], [class*="bg-[#090f20]"],
+    [class*="bg-[#09122d]"], [class*="bg-[#091426]"],
+    [class*="bg-[#091528]"], [class*="bg-[#0a0118]"],
+    [class*="bg-[#0a1424]"], [class*="bg-[#0a1428]"],
+    [class*="bg-[#0a1628]"], [class*="bg-[#0a1f2e]"],
+    [class*="bg-[#0b1424]"], [class*="bg-[#0b1628]"],
+    [class*="bg-[#0b192c]"], [class*="bg-[#0d0818]"],
+    [class*="bg-[#0d0d1a]"], [class*="bg-[#0d0d2b]"],
+    [class*="bg-[#0d1627]"], [class*="bg-[#0d1728]"],
+    [class*="bg-[#0d1a35]"], [class*="bg-[#0e192c]"],
+    [class*="bg-[#101a2c]"], [class*="bg-[#101a38]"],
+    [class*="bg-[#101b2c]"], [class*="bg-[#101b2d]"],
+    [class*="bg-[#101b30]"], [class*="bg-[#102337]"],
+    [class*="bg-[#111a31]"], [class*="bg-[#111a36]"],
+    [class*="bg-[#111c31]"], [class*="bg-[#121a37]"],
+    [class*="bg-[#130a00]"], [class*="bg-[#131a38]"],
+    [class*="bg-slate-8"], [class*="bg-gray-8"], [class*="bg-zinc-8"],
+    [class*="bg-neutral-8"], [class*="bg-stone-8"],
+    [class*="bg-red-8"], [class*="bg-orange-8"], [class*="bg-amber-8"],
+    [class*="bg-yellow-8"], [class*="bg-lime-8"], [class*="bg-green-8"],
+    [class*="bg-emerald-8"], [class*="bg-teal-8"], [class*="bg-cyan-8"],
+    [class*="bg-sky-8"], [class*="bg-blue-8"], [class*="bg-indigo-8"],
+    [class*="bg-violet-8"], [class*="bg-purple-8"], [class*="bg-fuchsia-8"],
+    [class*="bg-pink-8"], [class*="bg-rose-8"],
+    [class*="bg-slate-9"], [class*="bg-gray-9"], [class*="bg-zinc-9"],
+    [class*="bg-neutral-9"], [class*="bg-stone-9"],
+    [class*="bg-red-9"], [class*="bg-orange-9"], [class*="bg-amber-9"],
+    [class*="bg-yellow-9"], [class*="bg-lime-9"], [class*="bg-green-9"],
+    [class*="bg-emerald-9"], [class*="bg-teal-9"], [class*="bg-cyan-9"],
+    [class*="bg-sky-9"], [class*="bg-blue-9"], [class*="bg-indigo-9"],
+    [class*="bg-violet-9"], [class*="bg-purple-9"], [class*="bg-fuchsia-9"],
+    [class*="bg-pink-9"], [class*="bg-rose-9"]
+):not(.game-quiz-panel *):not(.game-quiz-panel):not(.nmw *) {
+  background: var(--bg-card) !important;
+  color: var(--text-primary) !important;
+}
+
+html.light-mode [class*="bg-gradient-to-"]:is(
+    [class*="from-black"], [class*="via-black"], [class*="to-black"],
+    [class*="from-slate-8"], [class*="from-slate-9"],
+    [class*="via-slate-8"], [class*="via-slate-9"],
+    [class*="to-slate-8"], [class*="to-slate-9"],
+    [class*="from-gray-8"], [class*="from-gray-9"],
+    [class*="via-gray-8"], [class*="via-gray-9"],
+    [class*="to-gray-8"], [class*="to-gray-9"],
+    [class*="from-zinc-8"], [class*="from-zinc-9"],
+    [class*="via-zinc-8"], [class*="via-zinc-9"],
+    [class*="to-zinc-8"], [class*="to-zinc-9"],
+    [class*="from-neutral-8"], [class*="from-neutral-9"],
+    [class*="via-neutral-8"], [class*="via-neutral-9"],
+    [class*="to-neutral-8"], [class*="to-neutral-9"],
+    [class*="from-stone-8"], [class*="from-stone-9"],
+    [class*="via-stone-8"], [class*="via-stone-9"],
+    [class*="to-stone-8"], [class*="to-stone-9"],
+    [class*="from-red-8"], [class*="from-red-9"],
+    [class*="via-red-8"], [class*="via-red-9"],
+    [class*="to-red-8"], [class*="to-red-9"],
+    [class*="from-orange-8"], [class*="from-orange-9"],
+    [class*="via-orange-8"], [class*="via-orange-9"],
+    [class*="to-orange-8"], [class*="to-orange-9"],
+    [class*="from-amber-8"], [class*="from-amber-9"],
+    [class*="via-amber-8"], [class*="via-amber-9"],
+    [class*="to-amber-8"], [class*="to-amber-9"],
+    [class*="from-yellow-8"], [class*="from-yellow-9"],
+    [class*="via-yellow-8"], [class*="via-yellow-9"],
+    [class*="to-yellow-8"], [class*="to-yellow-9"],
+    [class*="from-lime-8"], [class*="from-lime-9"],
+    [class*="via-lime-8"], [class*="via-lime-9"],
+    [class*="to-lime-8"], [class*="to-lime-9"],
+    [class*="from-green-8"], [class*="from-green-9"],
+    [class*="via-green-8"], [class*="via-green-9"],
+    [class*="to-green-8"], [class*="to-green-9"],
+    [class*="from-emerald-8"], [class*="from-emerald-9"],
+    [class*="via-emerald-8"], [class*="via-emerald-9"],
+    [class*="to-emerald-8"], [class*="to-emerald-9"],
+    [class*="from-teal-8"], [class*="from-teal-9"],
+    [class*="via-teal-8"], [class*="via-teal-9"],
+    [class*="to-teal-8"], [class*="to-teal-9"],
+    [class*="from-cyan-8"], [class*="from-cyan-9"],
+    [class*="via-cyan-8"], [class*="via-cyan-9"],
+    [class*="to-cyan-8"], [class*="to-cyan-9"],
+    [class*="from-sky-8"], [class*="from-sky-9"],
+    [class*="via-sky-8"], [class*="via-sky-9"],
+    [class*="to-sky-8"], [class*="to-sky-9"],
+    [class*="from-blue-8"], [class*="from-blue-9"],
+    [class*="via-blue-8"], [class*="via-blue-9"],
+    [class*="to-blue-8"], [class*="to-blue-9"],
+    [class*="from-indigo-8"], [class*="from-indigo-9"],
+    [class*="via-indigo-8"], [class*="via-indigo-9"],
+    [class*="to-indigo-8"], [class*="to-indigo-9"],
+    [class*="from-violet-8"], [class*="from-violet-9"],
+    [class*="via-violet-8"], [class*="via-violet-9"],
+    [class*="to-violet-8"], [class*="to-violet-9"],
+    [class*="from-purple-8"], [class*="from-purple-9"],
+    [class*="via-purple-8"], [class*="via-purple-9"],
+    [class*="to-purple-8"], [class*="to-purple-9"],
+    [class*="from-fuchsia-8"], [class*="from-fuchsia-9"],
+    [class*="via-fuchsia-8"], [class*="via-fuchsia-9"],
+    [class*="to-fuchsia-8"], [class*="to-fuchsia-9"],
+    [class*="from-pink-8"], [class*="from-pink-9"],
+    [class*="via-pink-8"], [class*="via-pink-9"],
+    [class*="to-pink-8"], [class*="to-pink-9"],
+    [class*="from-rose-8"], [class*="from-rose-9"],
+    [class*="via-rose-8"], [class*="via-rose-9"],
+    [class*="to-rose-8"], [class*="to-rose-9"]
+):not(.game-quiz-panel *):not(.game-quiz-panel):not(.nmw *) {
+  background: var(--bg-card) !important;
+  color: var(--text-primary) !important;
+}
+
+html.light-mode [style*="background"]:is(
+    [style*="rgba(15,23,42"], [style*="rgba(15, 23, 42"],
+    [style*="rgba(6,12,30"], [style*="rgba(6, 12, 30"],
+    [style*="rgba(2,6,23"], [style*="rgba(2, 6, 23"],
+    [style*="rgba(30,41,59"], [style*="rgba(30, 41, 59"],
+    [style*="rgb(15,23,42"], [style*="rgb(15, 23, 42"],
+    [style*="rgb(6,12,30"], [style*="rgb(6, 12, 30"],
+    [style*="rgb(2,6,23"], [style*="rgb(2, 6, 23"],
+    [style*="rgb(30,41,59"], [style*="rgb(30, 41, 59"],
+    [style*="rgb(0,0,0"], [style*="rgb(0, 0, 0"],
+    [style*="background: black"], [style*="background-color: black"],
+    [style*="background: #000"], [style*="background-color: #000"],
+    [style*="#020617"], [style*="#020d1a"], [style*="#0b1733"],
+    [style*="#0f172a"], [style*="#111827"], [style*="#1e293b"]
+):not(.game-quiz-panel *):not(.game-quiz-panel):not(.nmw *) {
+  background: var(--bg-card) !important;
+  color: var(--text-primary) !important;
+}
+
+html.light-mode svg > rect:first-of-type:is(
+    [fill="#000"], [fill="#000000"], [fill="black"],
+    [fill="#020617"], [fill="#020d1a"], [fill="#0b1733"],
+    [fill="#0f172a"], [fill="#111827"], [fill="#1e293b"]
+  ):not(.game-quiz-panel *):not(.nmw *) {
+  fill: var(--bg-card) !important;
+  fill-opacity: 1 !important;
+  opacity: 1 !important;
 }

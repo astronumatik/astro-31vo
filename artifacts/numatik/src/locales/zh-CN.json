@@ -173,6 +173,16 @@
     "about": { "label": "关于应用", "desc": "应用相关信息" },
     "kritikSaran": { "label": "意见与建议", "desc": "分享建议，帮助改进 NUMATIK" }
   },
+  "biografi": {
+    "aldi": {
+      "alt": "理科（物理）教师 Aldi Muhammad Lukman, S.Pd.",
+      "badge": "青年教师 · 创意伙伴",
+      "role": "理科（物理）教师",
+      "paragraf1": "衷心感谢青年理科（物理）教师 Aldi Muhammad Lukman, S.Pd.，他以富有创意且出人意料的想法，帮助完善了 NUMATIK 应用。",
+      "paragraf2": "他的想法带来了新的视角，也丰富了学习体验。这次合作让我们看到，创新往往始于敢于想象不同的可能性。",
+      "footer": "感谢您，Aldi 老师"
+    }
+  },
   "themeNames": {
     "dark": "星空",
     "sunset": "晴空",

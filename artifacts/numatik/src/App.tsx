@@ -1081,8 +1081,12 @@ const AppInner = () => {
       <ScrollToTop />
       <Suspense fallback={<PageLoader />}>
         <div className={[
+          pathname === "/buku-animasi-matematika" || pathname.startsWith("/buku-animasi-matematika/")
+            ? "book-animation-route"
+            : "",
           /^\/buku-animasi-matematika\/kelas-[789](?:\/.*)?$/.test(pathname) ? "animation-submaterial-route" : "",
           pathname.startsWith("/tugas-latihan-mandiri") ? "tugas-latihan-mandiri-route" : "",
+          pathname.startsWith("/olimpiade") ? "olympiad-content-route" : "",
           activeMenuItem ? "menu-route-layout" : "",
           activeMenuItem && isSidebarVisible ? "menu-sidebar-visible" : "",
         ].filter(Boolean).join(" ") || undefined}>
