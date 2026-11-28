@@ -991,17 +991,23 @@ const exampleAngleLabelPosition = (center: { x: number; y: number }, angleNumber
   };
 };
 
-const ContohSoalSVG = ({ labelA, labelB, angleA, angleB, type, showAllAngles = false }: {
+const ContohSoalSVG = ({ labelA, labelB, angleA, angleB, type, showAllAngles = false, labelAOffset }: {
   labelA: string;
   labelB: string;
   angleA: 1 | 2 | 3 | 4;
   angleB: 1 | 2 | 3 | 4;
   type: "sehadap" | "berseberangan" | "sepihak";
   showAllAngles?: boolean;
+  labelAOffset?: { x: number; y: number };
 }) => {
   const colorA = type === "sepihak" ? "#fb923c" : "#facc15";
   const colorB = type === "sepihak" ? "#fb923c" : "#facc15";
-  const labelPositionA = exampleAngleLabelPosition(EXAMPLE_POINT_A, angleA);
+  const defaultLabelPositionA = exampleAngleLabelPosition(EXAMPLE_POINT_A, angleA);
+  const labelPositionA = {
+    ...defaultLabelPositionA,
+    x: defaultLabelPositionA.x + (labelAOffset?.x ?? 0),
+    y: defaultLabelPositionA.y + (labelAOffset?.y ?? 0),
+  };
   const labelPositionB = exampleAngleLabelPosition(EXAMPLE_POINT_B, angleB);
   const angleNumbers = [1, 2, 3, 4] as const;
   return (
@@ -1104,7 +1110,7 @@ const getExamples = (ui: UI): Example[] => [
           {ui.ex2qc} <InlineMath math="\angle A3 = (4x - 10)°" /> {ui.ex2qd} <InlineMath math="\angle B1 = (2x + 30)°" />.
         </p>
         <p>{ui.ex2qe} <InlineMath math="\angle A3" /> {ui.ex2qf} <InlineMath math="\angle B1" /> {ui.ex2qg} <InlineMath math="x" /> {ui.ex2qh}</p>
-        <ContohSoalSVG labelA="∠A3=(4x-10)°" labelB="∠B1=(2x+30)°" angleA={3} angleB={1} type="berseberangan" />
+        <ContohSoalSVG labelA="∠A3=(4x-10)°" labelB="∠B1=(2x+30)°" angleA={3} angleB={1} type="berseberangan" labelAOffset={{ x: 8, y: -10 }} />
       </div>
     ),
     answer: (
@@ -1135,34 +1141,34 @@ const getExamples = (ui: UI): Example[] => [
       <div className="space-y-2 text-sm text-white/85 font-body">
         <p>
           {ui.ex3q} <InlineMath math="g_1 \parallel g_2" /> {ui.ex3qmid} <InlineMath math="h" />.
-          {ui.ex3qc} <InlineMath math="\angle A3 = (5x + 15)°" /> {ui.ex3qd} <InlineMath math="\angle B2 = (3x + 25)°" />.
+          {ui.ex3qc} <InlineMath math="\angle A3 = (5x + 10)°" /> {ui.ex3qd} <InlineMath math="\angle B2 = (3x + 10)°" />.
         </p>
         <p><strong className="text-red-300"><InlineMath math="\angle A3" /> {ui.ex3qe}</strong></p>
         <p>{ui.ex3qf} <InlineMath math="x" /> {ui.ex3qg}</p>
-        <ContohSoalSVG labelA="∠A3=(5x+15)°" labelB="∠B2=(3x+25)°" angleA={3} angleB={2} type="sepihak" />
+        <ContohSoalSVG labelA="∠A3=(5x+10)°" labelB="∠B2=(3x+10)°" angleA={3} angleB={2} type="sepihak" labelAOffset={{ x: 6, y: 0 }} />
       </div>
     ),
     answer: (
       <div className="space-y-3 text-sm font-body">
         <div className="bg-slate-800/60 border border-slate-600 rounded p-3">
           <p className="text-white/60 text-xs mb-1">{ui.ex3cond}</p>
-          <BlockMath math="(5x + 15) + (3x + 25) = 180" />
-          <BlockMath math="8x + 40 = 180" />
-          <BlockMath math="8x = 140 \implies x = 17{,}5" />
+          <BlockMath math="(5x + 10) + (3x + 10) = 180" />
+          <BlockMath math="8x + 20 = 180" />
+          <BlockMath math="8x = 160 \implies x = 20" />
         </div>
         <div className="bg-slate-800/60 border border-slate-600 rounded p-3">
           <p className="text-white/60 text-xs mb-1">{ui.ex3calc}</p>
-          <BlockMath math="\angle A3 = 5(17{,}5) + 15 = 87{,}5 + 15 = 102{,}5°" />
-          <BlockMath math="\angle B2 = 3(17{,}5) + 25 = 52{,}5 + 25 = 77{,}5°" />
-          <p className="text-white/60 text-xs mt-1">{ui.ex3check} <InlineMath math="102{,}5° + 77{,}5° = 180°" /> ✓</p>
+          <BlockMath math="\angle A3 = 5(20) + 10 = 110°" />
+          <BlockMath math="\angle B2 = 3(20) + 10 = 70°" />
+          <p className="text-white/60 text-xs mt-1">{ui.ex3check} <InlineMath math="110° + 70° = 180°" /> ✓</p>
         </div>
         <div className="bg-slate-800/60 border border-slate-600 rounded p-3">
           <p className="text-white/60 text-xs mb-1">{ui.ex3calc2}</p>
-          <BlockMath math="\angle A4 = \angle A2 \text{ (berpelurus dengan } \angle A3\text{)} = 180° - 102{,}5° = 77{,}5°" />
-          <BlockMath math="\angle B1 = 180° - 77{,}5° = 102{,}5°" />
+          <BlockMath math="\angle A4 = \angle A2 \text{ (berpelurus dengan } \angle A3\text{)} = 180° - 110° = 70°" />
+          <BlockMath math="\angle B1 = 180° - 70° = 110°" />
         </div>
         <div className="bg-red-950/60 border border-red-700/40 rounded p-3">
-          <p className="text-red-300 font-semibold">{ui.ex3ans} <InlineMath math="x = 17{,}5" />, <InlineMath math="\angle A3 = 102{,}5°" />, <InlineMath math="\angle B2 = 77{,}5°" /></p>
+          <p className="text-red-300 font-semibold">{ui.ex3ans} <InlineMath math="x = 20" />, <InlineMath math="\angle A3 = 110°" />, <InlineMath math="\angle B2 = 70°" /></p>
         </div>
       </div>
     ),

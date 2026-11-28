@@ -8284,3 +8284,9 @@ html.light-mode svg > rect:first-of-type:is(
   fill-opacity: 1 !important;
   opacity: 1 !important;
 }
+
+@media (hover: hover) and (pointer: fine) and (min-width: 1024px) {
+  html {
+    font-size: 110%;
+  }
+}

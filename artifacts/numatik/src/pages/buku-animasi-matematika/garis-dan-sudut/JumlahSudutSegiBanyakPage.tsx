@@ -388,6 +388,25 @@ type UI = typeof uiMap.id;
    SVG DIAGRAMS
 ────────────────────────────────────────── */
 
+type Point = { x: number; y: number };
+
+const interiorAngleArc = (vertex: Point, previous: Point, next: Point, radius: number) => {
+  const previousVector = { x: previous.x - vertex.x, y: previous.y - vertex.y };
+  const nextVector = { x: next.x - vertex.x, y: next.y - vertex.y };
+  const previousLength = Math.hypot(previousVector.x, previousVector.y);
+  const nextLength = Math.hypot(nextVector.x, nextVector.y);
+  const start = {
+    x: vertex.x + previousVector.x / previousLength * radius,
+    y: vertex.y + previousVector.y / previousLength * radius,
+  };
+  const end = {
+    x: vertex.x + nextVector.x / nextLength * radius,
+    y: vertex.y + nextVector.y / nextLength * radius,
+  };
+  const sweep = previousVector.x * nextVector.y - previousVector.y * nextVector.x > 0 ? 1 : 0;
+  return `M ${vertex.x} ${vertex.y} L ${start.x} ${start.y} A ${radius} ${radius} 0 0 ${sweep} ${end.x} ${end.y} Z`;
+};
+
 const SegitigaSVG = () => (
   <svg viewBox="0 0 280 200" className="w-full max-w-xs mx-auto my-3">
     <polygon points="140,25 30,170 250,170" fill="rgba(34,211,238,0.1)" stroke="#22d3ee" strokeWidth="2.5" />
@@ -397,11 +416,11 @@ const SegitigaSVG = () => (
     <text x="132" y="16" fill="#facc15" fontSize="12" fontFamily="monospace" fontWeight="bold">C</text>
     <text x="10" y="178" fill="#facc15" fontSize="12" fontFamily="monospace" fontWeight="bold">A</text>
     <text x="254" y="178" fill="#facc15" fontSize="12" fontFamily="monospace" fontWeight="bold">B</text>
-    <path d="M55,170 A28,28 0 0,1 47,146" fill="rgba(167,139,250,0.3)" stroke="#a78bfa" strokeWidth="1.5" />
+    <path d={interiorAngleArc({ x: 30, y: 170 }, { x: 140, y: 25 }, { x: 250, y: 170 }, 24)} fill="rgba(167,139,250,0.3)" stroke="#a78bfa" strokeWidth="1.5" />
     <text x="50" y="160" fill="#a78bfa" fontSize="11" fontFamily="monospace">α</text>
-    <path d="M225,170 A28,28 0 0,0 228,144" fill="rgba(74,222,128,0.3)" stroke="#4ade80" strokeWidth="1.5" />
+    <path d={interiorAngleArc({ x: 250, y: 170 }, { x: 30, y: 170 }, { x: 140, y: 25 }, 24)} fill="rgba(74,222,128,0.3)" stroke="#4ade80" strokeWidth="1.5" />
     <text x="217" y="158" fill="#4ade80" fontSize="11" fontFamily="monospace">β</text>
-    <path d="M124,40 A22,22 0 0,1 156,40" fill="rgba(251,146,60,0.3)" stroke="#fb923c" strokeWidth="1.5" />
+    <path d={interiorAngleArc({ x: 140, y: 25 }, { x: 250, y: 170 }, { x: 30, y: 170 }, 24)} fill="rgba(251,146,60,0.3)" stroke="#fb923c" strokeWidth="1.5" />
     <text x="132" y="52" fill="#fb923c" fontSize="11" fontFamily="monospace">γ</text>
     <text x="60" y="195" fill="#e2e8f0" fontSize="10" fontFamily="monospace">α + β + γ = 180°</text>
   </svg>
@@ -419,13 +438,13 @@ const SegiEmpatSVG = ({ triLabel }: { triLabel: string }) => (
     <text x="232" y="22" fill="#facc15" fontSize="11" fontFamily="monospace" fontWeight="bold">B</text>
     <text x="254" y="178" fill="#facc15" fontSize="11" fontFamily="monospace" fontWeight="bold">C</text>
     <text x="10" y="178" fill="#facc15" fontSize="11" fontFamily="monospace" fontWeight="bold">D</text>
-    <path d="M72,30 A25,25 0 0,1 64,52" fill="rgba(167,139,250,0.3)" stroke="#a78bfa" strokeWidth="1.5" />
+    <path d={interiorAngleArc({ x: 50, y: 30 }, { x: 30, y: 170 }, { x: 230, y: 30 }, 22)} fill="rgba(167,139,250,0.3)" stroke="#a78bfa" strokeWidth="1.5" />
     <text x="65" y="46" fill="#a78bfa" fontSize="10" fontFamily="monospace">∠A</text>
-    <path d="M207,30 A25,25 0 0,0 214,52" fill="rgba(74,222,128,0.3)" stroke="#4ade80" strokeWidth="1.5" />
+    <path d={interiorAngleArc({ x: 230, y: 30 }, { x: 50, y: 30 }, { x: 250, y: 170 }, 22)} fill="rgba(74,222,128,0.3)" stroke="#4ade80" strokeWidth="1.5" />
     <text x="197" y="46" fill="#4ade80" fontSize="10" fontFamily="monospace">∠B</text>
-    <path d="M230,157 A25,25 0 0,0 226,145" fill="rgba(251,146,60,0.3)" stroke="#fb923c" strokeWidth="1.5" />
+    <path d={interiorAngleArc({ x: 250, y: 170 }, { x: 230, y: 30 }, { x: 30, y: 170 }, 22)} fill="rgba(251,146,60,0.3)" stroke="#fb923c" strokeWidth="1.5" />
     <text x="222" y="153" fill="#fb923c" fontSize="10" fontFamily="monospace">∠C</text>
-    <path d="M50,157 A25,25 0 0,1 54,145" fill="rgba(244,114,182,0.3)" stroke="#f472b6" strokeWidth="1.5" />
+    <path d={interiorAngleArc({ x: 30, y: 170 }, { x: 250, y: 170 }, { x: 50, y: 30 }, 22)} fill="rgba(244,114,182,0.3)" stroke="#f472b6" strokeWidth="1.5" />
     <text x="46" y="150" fill="#f472b6" fontSize="10" fontFamily="monospace">∠D</text>
     <text x="35" y="195" fill="#e2e8f0" fontSize="10" fontFamily="monospace">∠A + ∠B + ∠C + ∠D = 360°</text>
     <text x="40" y="208" fill="#94a3b8" fontSize="9" fontFamily="monospace">{triLabel}</text>
