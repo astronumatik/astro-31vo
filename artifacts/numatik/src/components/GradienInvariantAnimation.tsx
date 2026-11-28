@@ -1,5 +1,6 @@
 import React, { useState, useRef } from "react";
 import { InlineMath } from "react-katex";
+import { useTheme } from "@/contexts/ThemeContext";
 
 const CELL = 22;
 const COLS = 11;
@@ -45,11 +46,23 @@ interface PanelProps {
   initP1: [number, number];
   initP2: [number, number];
   lineColor: string;
+  runColor: string;
+  riseColor: string;
   accentClass: string;
   labelText: string;
+  isDark: boolean;
 }
 
-function DraggableGrid({ initP1, initP2, lineColor, accentClass, labelText }: PanelProps) {
+function DraggableGrid({
+  initP1,
+  initP2,
+  lineColor,
+  runColor,
+  riseColor,
+  accentClass,
+  labelText,
+  isDark,
+}: PanelProps) {
   const [p1, setP1] = useState<[number, number]>(initP1);
   const [p2, setP2] = useState<[number, number]>(initP2);
   const svgRef = useRef<SVGSVGElement>(null);
@@ -99,7 +112,7 @@ function DraggableGrid({ initP1, initP2, lineColor, accentClass, labelText }: Pa
         viewBox={`0 0 ${W} ${H}`}
         width="100%"
         style={{
-          background: "rgba(10,18,35,0.88)",
+          background: isDark ? "rgba(10,18,35,0.88)" : "#f8fafc",
           borderRadius: 10,
           userSelect: "none",
           touchAction: "none",
@@ -118,14 +131,14 @@ function DraggableGrid({ initP1, initP2, lineColor, accentClass, labelText }: Pa
           <line key={`vc${i}`}
             x1={PAD + i * CELL} y1={PAD}
             x2={PAD + i * CELL} y2={H - PAD}
-            stroke="#1a2744" strokeWidth="1" />
+            stroke={isDark ? "#1a2744" : "#cbd5e1"} strokeWidth="1" />
         ))}
         {/* Grid rows */}
         {Array.from({ length: ROWS + 1 }, (_, i) => (
           <line key={`hr${i}`}
             x1={PAD} y1={PAD + i * CELL}
             x2={W - PAD} y2={PAD + i * CELL}
-            stroke="#1a2744" strokeWidth="1" />
+            stroke={isDark ? "#1a2744" : "#cbd5e1"} strokeWidth="1" />
         ))}
 
         {/* Extended faint line */}
@@ -146,23 +159,23 @@ function DraggableGrid({ initP1, initP2, lineColor, accentClass, labelText }: Pa
         {!samePoint && Math.abs(dx) > 0.01 && Math.abs(dy) > 0.01 && (
           <>
             <line x1={sx1} y1={sy1} x2={csx} y2={csy}
-              stroke="#4ade80" strokeWidth="1.8" strokeDasharray="4,2" opacity="0.9" />
+              stroke={runColor} strokeWidth="1.8" strokeDasharray="4,2" opacity="0.95" />
             <line x1={csx} y1={csy} x2={sx2} y2={sy2}
-              stroke="#f472b6" strokeWidth="1.8" strokeDasharray="4,2" opacity="0.9" />
+              stroke={riseColor} strokeWidth="1.8" strokeDasharray="4,2" opacity="0.95" />
             {/* right-angle mark */}
             <polyline
               points={`${csx+(dx>0?-5:5)},${csy} ${csx+(dx>0?-5:5)},${csy+(dy>0?5:-5)} ${csx},${csy+(dy>0?5:-5)}`}
-              fill="none" stroke="#ffffff" strokeWidth="0.8" opacity="0.3"
+              fill="none" stroke={isDark ? "#ffffff" : "#475569"} strokeWidth="0.8" opacity="0.75"
             />
             {/* datar label */}
             <text x={(sx1+csx)/2} y={csy+(dy>=0?12:-4)}
-              fill="#4ade80" fontSize="9.5" fontWeight="bold" textAnchor="middle">
+              fill={runColor} fontSize="9.5" fontWeight="bold" textAnchor="middle">
               {showDx}
             </text>
             {/* tegak label */}
             <text
               x={csx+(dx>=0?9:-9)} y={(csy+sy2)/2+4}
-              fill="#f472b6" fontSize="9.5" fontWeight="bold"
+              fill={riseColor} fontSize="9.5" fontWeight="bold"
               textAnchor={dx>=0?"start":"end"}>
               {showDy}
             </text>
@@ -192,7 +205,7 @@ function DraggableGrid({ initP1, initP2, lineColor, accentClass, labelText }: Pa
         </g>
 
         {samePoint && (
-          <text x={W/2} y={H/2} fill="#475569" fontSize="9" textAnchor="middle">
+          <text x={W/2} y={H/2} fill={isDark ? "#94a3b8" : "#475569"} fontSize="9" textAnchor="middle">
             Seret titik ke posisi berbeda
           </text>
         )}
@@ -204,7 +217,7 @@ function DraggableGrid({ initP1, initP2, lineColor, accentClass, labelText }: Pa
         style={{ background: `${lineColor}14`, border: `1px solid ${lineColor}38` }}
       >
         {samePoint || Math.abs(dx) < 0.01 ? (
-          <span className="text-white/40 text-xs">Geser titik untuk melihat gradien</span>
+          <span className={`${isDark ? "text-white/60" : "text-slate-600"} text-xs`}>Geser titik untuk melihat gradien</span>
         ) : (
           <span className="flex items-center gap-1.5">
             <InlineMath math={`m = ${latexM}`} />
@@ -216,19 +229,31 @@ function DraggableGrid({ initP1, initP2, lineColor, accentClass, labelText }: Pa
 }
 
 export default function GradienInvariantAnimation() {
+  const { isDark } = useTheme();
+  const positiveLine = isDark ? "#4ade80" : "#00a86b";
+  const negativeLine = isDark ? "#f87171" : "#f43f5e";
+  const runColor = isDark ? "#4ade80" : "#059669";
+  const riseColor = isDark ? "#f472b6" : "#db2777";
+
   return (
     <div className="space-y-5">
       <DraggableGrid
         initP1={[1, 1]} initP2={[7, 5]}
-        lineColor="#4ade80"
-        accentClass="text-green-300"
+        lineColor={positiveLine}
+        runColor={runColor}
+        riseColor={riseColor}
+        accentClass={isDark ? "text-green-300" : "text-emerald-800"}
         labelText="↗ Gradien Positif — seret titik untuk mengukur di bagian mana pun"
+        isDark={isDark}
       />
       <DraggableGrid
         initP1={[1, 7]} initP2={[7, 3]}
-        lineColor="#f87171"
-        accentClass="text-red-300"
+        lineColor={negativeLine}
+        runColor={runColor}
+        riseColor={riseColor}
+        accentClass={isDark ? "text-red-300" : "text-rose-800"}
         labelText="↘ Gradien Negatif — seret titik untuk mengukur di bagian mana pun"
+        isDark={isDark}
       />
     </div>
   );

@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from "react";
+import { lazy, Suspense, useEffect, useLayoutEffect } from "react";
 import MenuPage from "./pages/MenuPage";
 import { Analytics } from '@vercel/analytics/react';
 import { Capacitor } from '@capacitor/core';
@@ -7,7 +7,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, Navigate, useLocation, useNavigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate, useLocation, useNavigate, useNavigationType } from "react-router-dom";
 import { Menu } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { startGlobalAmbient } from "@/hooks/useAudio";
@@ -1007,20 +1007,96 @@ const queryClient = new QueryClient({
   },
 });
 
-const scrollPositionsByPath = new Map<string, number>();
+const scrollPositionsByEntry = new Map<string, number>();
 
 const ScrollToTop = () => {
-  const { pathname } = useLocation();
+  const location = useLocation();
+  const navigationType = useNavigationType();
+
   useEffect(() => {
-    window.scrollTo(0, scrollPositionsByPath.get(pathname) ?? 0);
+    const previousScrollRestoration = window.history.scrollRestoration;
+    window.history.scrollRestoration = "manual";
+
+    return () => {
+      window.history.scrollRestoration = previousScrollRestoration;
+    };
+  }, []);
+
+  useLayoutEffect(() => {
+    const entryKey = location.key;
+    let restoring = false;
+    let retryCount = 0;
+    let retryTimer: number | undefined;
+    let retryFrame: number | undefined;
 
     const saveScrollPosition = () => {
-      scrollPositionsByPath.set(pathname, window.scrollY);
+      if (!restoring) scrollPositionsByEntry.set(entryKey, window.scrollY);
     };
 
+    const stopRestoring = () => {
+      restoring = false;
+      if (retryTimer !== undefined) window.clearTimeout(retryTimer);
+      if (retryFrame !== undefined) window.cancelAnimationFrame(retryFrame);
+      window.removeEventListener("wheel", cancelOnInteraction);
+      window.removeEventListener("touchstart", cancelOnInteraction);
+      window.removeEventListener("pointerdown", cancelOnInteraction);
+      window.removeEventListener("keydown", cancelOnInteraction);
+    };
+
+    const cancelOnInteraction = () => stopRestoring();
+
+    const savedPosition = navigationType === "POP"
+      ? scrollPositionsByEntry.get(entryKey)
+      : undefined;
+
+    if (savedPosition === undefined) {
+      window.scrollTo(0, 0);
+      if (navigationType !== "POP") scrollPositionsByEntry.set(entryKey, 0);
+    } else if (savedPosition === 0) {
+      window.scrollTo(0, 0);
+    } else {
+      restoring = true;
+      window.addEventListener("wheel", cancelOnInteraction, { passive: true });
+      window.addEventListener("touchstart", cancelOnInteraction, { passive: true });
+      window.addEventListener("pointerdown", cancelOnInteraction, { passive: true });
+      window.addEventListener("keydown", cancelOnInteraction);
+
+      const restorePosition = () => {
+        if (!restoring) return;
+        window.scrollTo(0, savedPosition);
+
+        if (Math.abs(window.scrollY - savedPosition) < 2) {
+          stopRestoring();
+          return;
+        }
+
+        retryCount += 1;
+        if (retryCount >= 40) {
+          const maximumScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+          window.scrollTo(0, Math.min(savedPosition, maximumScroll));
+          stopRestoring();
+          return;
+        }
+
+        retryTimer = window.setTimeout(() => {
+          retryFrame = window.requestAnimationFrame(restorePosition);
+        }, 50);
+      };
+
+      retryTimer = window.setTimeout(() => {
+        retryFrame = window.requestAnimationFrame(restorePosition);
+      }, 50);
+    }
+
     window.addEventListener("scroll", saveScrollPosition, { passive: true });
-    return () => window.removeEventListener("scroll", saveScrollPosition);
-  }, [pathname]);
+    return () => {
+      const restorationWasPending = restoring;
+      stopRestoring();
+      window.removeEventListener("scroll", saveScrollPosition);
+      if (!restorationWasPending) saveScrollPosition();
+    };
+  }, [location.key, navigationType]);
+
   return null;
 };
 

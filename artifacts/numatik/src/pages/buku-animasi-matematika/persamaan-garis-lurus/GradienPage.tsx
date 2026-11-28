@@ -384,12 +384,12 @@ const GradienPage = () => {
                 {/* Foto ilustrasi jalan tanjakan */}
                 <figure className={`rounded-xl overflow-hidden border ${isDark ? "border-white/10" : "border-slate-200"}`}>
                   <img
-                    src="/jalan-tanjakan.png"
+                    src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795863974/jalan-tanjakan_pouqat.png"
                     alt={t.intro_img_alt}
                     className="w-full object-cover"
                   />
                   <figcaption className={`text-center text-[10px] font-body py-1.5 ${isDark ? "text-white/40 bg-slate-900/60" : "text-slate-500 bg-gray-100"}`}>
-                    bing.com/images/create
+                    Cloudinary
                   </figcaption>
                 </figure>
                 {/* Analogi kemiringan */}
@@ -438,13 +438,13 @@ const GradienPage = () => {
                       {[30,50,70,90,110].map(v => (
                         <line key={`gv${v}`} x1={v} y1="10" x2={v} y2="90" stroke={isDark ? "#1e293b" : "#cbd5e1"} strokeWidth="1" />
                       ))}
-                      <line x1="20" y1="80" x2="110" y2="20" stroke="#4ade80" strokeWidth="3" strokeLinecap="round" />
-                      <line x1="20" y1="80" x2="110" y2="80" stroke="#4ade80" strokeWidth="1.5" strokeDasharray="4,2" opacity="0.7" />
-                      <line x1="110" y1="80" x2="110" y2="20" stroke="#f472b6" strokeWidth="1.5" strokeDasharray="4,2" opacity="0.7" />
-                      <text x="55" y="93" fill="#4ade80" fontSize="8.5" fontWeight="bold" textAnchor="middle">{t.svgDatar}</text>
-                      <text x="123" y="53" fill="#f472b6" fontSize="8.5" fontWeight="bold" textAnchor="start" transform="rotate(-90,123,53)">{t.svgTegak}</text>
+                      <line x1="20" y1="80" x2="110" y2="20" stroke={isDark ? "#4ade80" : "#00a86b"} strokeWidth="3" strokeLinecap="round" />
+                      <line x1="20" y1="80" x2="110" y2="80" stroke={isDark ? "#4ade80" : "#059669"} strokeWidth="1.8" strokeDasharray="4,2" opacity="0.95" />
+                      <line x1="110" y1="80" x2="110" y2="20" stroke={isDark ? "#f472b6" : "#db2777"} strokeWidth="1.8" strokeDasharray="4,2" opacity="0.95" />
+                      <text x="55" y="93" fill={isDark ? "#4ade80" : "#047857"} fontSize="8.5" fontWeight="bold" textAnchor="middle">{t.svgDatar}</text>
+                      <text x="123" y="53" fill={isDark ? "#f472b6" : "#be185d"} fontSize="8.5" fontWeight="bold" textAnchor="start" transform="rotate(-90,123,53)">{t.svgTegak}</text>
                     </svg>
-                    <p className="text-xs font-bold text-green-300 font-body text-center">{t.posLabel} <span className="text-green-400">{t.posVal}</span></p>
+                    <p className={`text-xs font-bold font-body text-center ${isDark ? "text-green-300" : "text-emerald-800"}`}>{t.posLabel} <span className={isDark ? "text-green-400" : "text-emerald-700"}>{t.posVal}</span></p>
                     <p className={`text-[10px] font-body text-center ${isDark ? "text-white/50" : "text-slate-500"}`}>{t.posDesc}</p>
                   </div>
 
@@ -457,13 +457,13 @@ const GradienPage = () => {
                       {[30,50,70,90,110].map(v => (
                         <line key={`rv${v}`} x1={v} y1="10" x2={v} y2="90" stroke={isDark ? "#1e293b" : "#cbd5e1"} strokeWidth="1" />
                       ))}
-                      <line x1="20" y1="20" x2="110" y2="80" stroke="#f87171" strokeWidth="3" strokeLinecap="round" />
-                      <line x1="20" y1="20" x2="110" y2="20" stroke="#4ade80" strokeWidth="1.5" strokeDasharray="4,2" opacity="0.7" />
-                      <line x1="110" y1="20" x2="110" y2="80" stroke="#f472b6" strokeWidth="1.5" strokeDasharray="4,2" opacity="0.7" />
-                      <text x="55" y="14" fill="#4ade80" fontSize="8.5" fontWeight="bold" textAnchor="middle">{t.svgDatar}</text>
-                      <text x="123" y="53" fill="#f472b6" fontSize="8.5" fontWeight="bold" textAnchor="start" transform="rotate(-90,123,53)">{t.svgTegak}</text>
+                      <line x1="20" y1="20" x2="110" y2="80" stroke={isDark ? "#f87171" : "#f43f5e"} strokeWidth="3" strokeLinecap="round" />
+                      <line x1="20" y1="20" x2="110" y2="20" stroke={isDark ? "#4ade80" : "#059669"} strokeWidth="1.8" strokeDasharray="4,2" opacity="0.95" />
+                      <line x1="110" y1="20" x2="110" y2="80" stroke={isDark ? "#f472b6" : "#db2777"} strokeWidth="1.8" strokeDasharray="4,2" opacity="0.95" />
+                      <text x="55" y="14" fill={isDark ? "#4ade80" : "#047857"} fontSize="8.5" fontWeight="bold" textAnchor="middle">{t.svgDatar}</text>
+                      <text x="123" y="53" fill={isDark ? "#f472b6" : "#be185d"} fontSize="8.5" fontWeight="bold" textAnchor="start" transform="rotate(-90,123,53)">{t.svgTegak}</text>
                     </svg>
-                    <p className="text-xs font-bold text-red-300 font-body text-center">{t.posLabel} <span className="text-red-400">{t.negVal}</span></p>
+                    <p className={`text-xs font-bold font-body text-center ${isDark ? "text-red-300" : "text-rose-800"}`}>{t.posLabel} <span className={isDark ? "text-red-400" : "text-rose-700"}>{t.negVal}</span></p>
                     <p className={`text-[10px] font-body text-center ${isDark ? "text-white/50" : "text-slate-500"}`}>{t.negDesc}</p>
                   </div>
                 </div>
@@ -538,7 +538,7 @@ const GradienPage = () => {
             {true && (
               <div className="px-5 pb-5 space-y-3">
                 <p className={`font-body text-sm ${isDark ? "text-white/70" : "text-slate-600"} leading-relaxed`}>
-                  {t.animP} <strong className="text-green-300">{t.animKW1}</strong> {t.animKW2} <strong className="text-pink-300">{t.animP2}</strong>
+                  {t.animP} <strong className={isDark ? "text-green-300" : "text-emerald-700"}>{t.animKW1}</strong> {t.animKW2} <strong className={isDark ? "text-pink-300" : "text-pink-700"}>{t.animP2}</strong>
                 </p>
                 <GradienInvariantAnimation />
               </div>

@@ -151,6 +151,9 @@ const PythagorasRearrangementAnimation: React.FC = () => {
   const { isDark } = useTheme();
   const STEPS = STEPS_TRANSLATIONS[language as keyof typeof STEPS_TRANSLATIONS] ?? STEPS_TRANSLATIONS.id;
   const rui = RA_UI_TRANSLATIONS[language as keyof typeof RA_UI_TRANSLATIONS] ?? RA_UI_TRANSLATIONS.id;
+  const labelA = isDark ? "#93c5fd" : "#1d4ed8";
+  const labelB = isDark ? "#86efac" : "#166534";
+  const labelC = isDark ? "#fca5a5" : "#b91c1c";
 
   // Discrete step (0–3) controls what's shown
   const [step, setStep]         = useState(0);
@@ -310,15 +313,15 @@ const PythagorasRearrangementAnimation: React.FC = () => {
           <line x1={OX}     y1={OY-15} x2={OX}     y2={OY-7} stroke="rgba(100,116,139,0.65)" strokeWidth="1.5"/>
           <line x1={OX+B_S} y1={OY-15} x2={OX+B_S} y2={OY-7} stroke="rgba(100,116,139,0.65)" strokeWidth="1.5"/>
           <line x1={OX+S}   y1={OY-15} x2={OX+S}   y2={OY-7} stroke="rgba(100,116,139,0.65)" strokeWidth="1.5"/>
-          <text x={(OX*2+B_S)/2}    y={OY-17} textAnchor="middle" fill="#86efac" fontSize="10" fontWeight="bold" fontFamily="monospace">b</text>
-          <text x={(OX+B_S+OX+S)/2} y={OY-17} textAnchor="middle" fill="#93c5fd" fontSize="10" fontWeight="bold" fontFamily="monospace">a</text>
+          <text x={(OX*2+B_S)/2}    y={OY-17} textAnchor="middle" fill={labelB} fontSize="10" fontWeight="bold" fontFamily="monospace">b</text>
+          <text x={(OX+B_S+OX+S)/2} y={OY-17} textAnchor="middle" fill={labelA} fontSize="10" fontWeight="bold" fontFamily="monospace">a</text>
           {/* Left dimension guide — a | b breakdown */}
           <line x1={OX-13} y1={OY} x2={OX-13} y2={OY+S} stroke="rgba(100,116,139,0.65)" strokeWidth="1"/>
           <line x1={OX-17} y1={OY}      x2={OX-9} y2={OY}      stroke="rgba(100,116,139,0.65)" strokeWidth="1.5"/>
           <line x1={OX-17} y1={OY+A_S}  x2={OX-9} y2={OY+A_S}  stroke="rgba(100,116,139,0.65)" strokeWidth="1.5"/>
           <line x1={OX-17} y1={OY+S}    x2={OX-9} y2={OY+S}    stroke="rgba(100,116,139,0.65)" strokeWidth="1.5"/>
-          <text x={OX-24} y={(OY*2+A_S)/2+4}    textAnchor="middle" fill="#93c5fd" fontSize="10" fontWeight="bold" fontFamily="monospace">a</text>
-          <text x={OX-24} y={(OY+A_S+OY+S)/2+4} textAnchor="middle" fill="#86efac" fontSize="10" fontWeight="bold" fontFamily="monospace">b</text>
+          <text x={OX-24} y={(OY*2+A_S)/2+4}    textAnchor="middle" fill={labelA} fontSize="10" fontWeight="bold" fontFamily="monospace">a</text>
+          <text x={OX-24} y={(OY+A_S+OY+S)/2+4} textAnchor="middle" fill={labelB} fontSize="10" fontWeight="bold" fontFamily="monospace">b</text>
 
           {/* ── 2. Step 1+: glow HYPOTENUSES of all 4 triangles ──
                   These are the 4 edges of the inner tilted square.
@@ -356,7 +359,7 @@ const PythagorasRearrangementAnimation: React.FC = () => {
               {c2Opacity > 0.05 && (
                 <>
                   <text x={C2_CX} y={C2_CY+2} textAnchor="middle"
-                    fill={`rgba(252,165,165,${c2Opacity})`}
+                    fill={isDark ? `rgba(252,165,165,${c2Opacity})` : `rgba(185,28,28,${c2Opacity})`}
                     fontSize="20" fontWeight="bold" fontFamily="monospace"
                     filter="url(#ra-glow-sq)"
                   >c²</text>
@@ -364,7 +367,7 @@ const PythagorasRearrangementAnimation: React.FC = () => {
                   {step === 2 && HYPO_MIDS.map((m,i) => (
                     <text key={i}
                       x={m.mx+m.ox} y={m.my+m.oy}
-                      textAnchor="middle" fill="#fca5a5" fontSize="12" fontWeight="bold"
+                      textAnchor="middle" fill={labelC} fontSize="12" fontWeight="bold"
                       fontFamily="monospace"
                     >c</text>
                   ))}
@@ -383,12 +386,16 @@ const PythagorasRearrangementAnimation: React.FC = () => {
           {abOpacity > 0.08 && (
             <>
               <text x={OX+A_S/2} y={OY+A_S/2+4} textAnchor="middle"
-                fill={`rgba(${animDone ? '252,165,165' : '147,197,253'},${abOpacity})`}
+                fill={isDark
+                  ? `rgba(${animDone ? "252,165,165" : "147,197,253"},${abOpacity})`
+                  : `rgba(${animDone ? "185,28,28" : "29,78,216"},${abOpacity})`}
                 fontSize="20" fontWeight="bold" fontFamily="monospace"
                 filter="url(#ra-glow-sq)"
               >a²</text>
               <text x={OX+A_S/2} y={OY+A_S/2+20} textAnchor="middle"
-                fill={`rgba(${animDone ? '252,165,165' : '147,197,253'},${abOpacity*0.8})`}
+                fill={isDark
+                  ? `rgba(${animDone ? "252,165,165" : "147,197,253"},${abOpacity*0.8})`
+                  : `rgba(${animDone ? "185,28,28" : "29,78,216"},${abOpacity*0.8})`}
                 fontSize="11" fontFamily="monospace"
               >= 9</text>
             </>
@@ -404,12 +411,16 @@ const PythagorasRearrangementAnimation: React.FC = () => {
           {abOpacity > 0.08 && (
             <>
               <text x={OX+A_S+B_S/2} y={OY+A_S+B_S/2+4} textAnchor="middle"
-                fill={`rgba(${animDone ? '252,165,165' : '134,239,172'},${abOpacity})`}
+                fill={isDark
+                  ? `rgba(${animDone ? "252,165,165" : "134,239,172"},${abOpacity})`
+                  : `rgba(${animDone ? "185,28,28" : "22,101,52"},${abOpacity})`}
                 fontSize="20" fontWeight="bold" fontFamily="monospace"
                 filter="url(#ra-glow-sq)"
               >b²</text>
               <text x={OX+A_S+B_S/2} y={OY+A_S+B_S/2+20} textAnchor="middle"
-                fill={`rgba(${animDone ? '252,165,165' : '134,239,172'},${abOpacity*0.8})`}
+                fill={isDark
+                  ? `rgba(${animDone ? "252,165,165" : "134,239,172"},${abOpacity*0.8})`
+                  : `rgba(${animDone ? "185,28,28" : "22,101,52"},${abOpacity*0.8})`}
                 fontSize="11" fontFamily="monospace"
               >= 16</text>
             </>
@@ -439,7 +450,7 @@ const PythagorasRearrangementAnimation: React.FC = () => {
             <g>
               {/* 'c' on hypotenuse: red throughout */}
               <text x={MID_C[0]} y={MID_C[1]} textAnchor="middle"
-                fill={step >= 1 ? "#ef4444" : "#fca5a5"}
+                fill={step >= 1 ? "#ef4444" : labelC}
                 fontSize={step >= 1 ? "15" : "13"}
                 fontWeight="bold" fontFamily="monospace"
                 filter={step >= 1 ? "url(#ra-glow-hy)" : undefined}
@@ -451,17 +462,17 @@ const PythagorasRearrangementAnimation: React.FC = () => {
           {step < 3 && (
             <g fontFamily="monospace" fontSize="11" fontWeight="bold">
               {/* T1: right-angle top-left — a=down, b=right */}
-              <text x={78}  y={88}  fill="#93c5fd" textAnchor="middle">a</text>
-              <text x={137} y={46}  fill="#86efac" textAnchor="middle">b</text>
+              <text x={78}  y={88}  fill={labelA} textAnchor="middle">a</text>
+              <text x={137} y={46}  fill={labelB} textAnchor="middle">b</text>
               {/* T2: right-angle top-right — a=left, b=down */}
-              <text x={261} y={46}  fill="#93c5fd" textAnchor="middle">a</text>
-              <text x={305} y={106} fill="#86efac" textAnchor="middle">b</text>
+              <text x={261} y={46}  fill={labelA} textAnchor="middle">a</text>
+              <text x={305} y={106} fill={labelB} textAnchor="middle">b</text>
               {/* T3: right-angle bot-right — a=up, b=left */}
-              <text x={305} y={226} fill="#93c5fd" textAnchor="middle">a</text>
-              <text x={243} y={272} fill="#86efac" textAnchor="middle">b</text>
+              <text x={305} y={226} fill={labelA} textAnchor="middle">a</text>
+              <text x={243} y={272} fill={labelB} textAnchor="middle">b</text>
               {/* T4: right-angle bot-left — a=right, b=up */}
-              <text x={119} y={272} fill="#93c5fd" textAnchor="middle">a</text>
-              <text x={78}  y={208} fill="#86efac" textAnchor="middle">b</text>
+              <text x={119} y={272} fill={labelA} textAnchor="middle">a</text>
+              <text x={78}  y={208} fill={labelB} textAnchor="middle">b</text>
             </g>
           )}
 
@@ -469,14 +480,14 @@ const PythagorasRearrangementAnimation: React.FC = () => {
           {isLastDone && (
             <g>
               <rect x={58} y={295} width={262} height={36} rx="9"
-                fill="rgba(15,23,42,0.93)" stroke="rgba(234,179,8,0.9)" strokeWidth="1.8"
+                fill={isDark ? "rgba(15,23,42,0.93)" : "#fef3c7"} stroke={isDark ? "rgba(234,179,8,0.9)" : "#d97706"} strokeWidth="1.8"
                 filter="url(#ra-glow-sq)"
               />
               <text x={189} y={311} textAnchor="middle"
-                fill="#fde68a" fontSize="12" fontWeight="bold" fontFamily="monospace"
+                fill={isDark ? "#fde68a" : "#0f172a"} fontSize="12" fontWeight="bold" fontFamily="monospace"
               >a² + b² = c²</text>
               <text x={189} y={325} textAnchor="middle"
-                fill="#fbbf24" fontSize="10.5" fontFamily="monospace"
+                fill={isDark ? "#fbbf24" : "#92400e"} fontSize="10.5" fontFamily="monospace"
               >9 + 16 = 25  ✓  Teorema Pythagoras Terbukti!</text>
             </g>
           )}
@@ -498,7 +509,7 @@ const PythagorasRearrangementAnimation: React.FC = () => {
         }}
       >
         <p className="text-xs font-bold uppercase tracking-wider mb-1"
-          style={{ color: step >= 3 && animDone ? "#86efac" : step >= 2 ? "#fbbf24" : "#d8b4fe" }}>
+          style={{ color: step >= 3 && animDone ? (isDark ? "#86efac" : "#166534") : step >= 2 ? (isDark ? "#fbbf24" : "#92400e") : (isDark ? "#d8b4fe" : "#5b21b6") }}>
           {info.title}
         </p>
         <p className={isDark ? "text-xs text-white/75 font-body leading-relaxed" : "text-xs text-gray-700 font-body leading-relaxed"}>{info.desc}</p>
@@ -514,7 +525,7 @@ const PythagorasRearrangementAnimation: React.FC = () => {
           style={{
             background: "rgba(100,116,139,0.18)",
             border: "1.5px solid rgba(100,116,139,0.6)",
-            color: "#cbd5e1",
+            color: isDark ? "#cbd5e1" : "#334155",
           }}
         >
           {rui.back}
@@ -528,7 +539,13 @@ const PythagorasRearrangementAnimation: React.FC = () => {
           style={{
             background: `${info.btnColor}0.18)`,
             border: `1.5px solid ${info.btnColor}0.7)`,
-            color: step === 1 ? "#fde68a" : step === 2 ? "#fbbf24" : step === 3 && animDone ? "#86efac" : "#d8b4fe",
+            color: step === 1
+              ? (isDark ? "#fde68a" : "#92400e")
+              : step === 2
+                ? (isDark ? "#fbbf24" : "#92400e")
+                : step === 3 && animDone
+                  ? (isDark ? "#86efac" : "#166534")
+                  : (isDark ? "#d8b4fe" : "#5b21b6"),
           }}
         >
           {isAnimating ? rui.sliding : info.btn}
@@ -545,15 +562,15 @@ const PythagorasRearrangementAnimation: React.FC = () => {
         ))}
         <div className="flex items-center gap-1">
           <div className="w-3 h-3 rounded-sm border" style={{ background:"rgba(251,191,36,0.3)", borderColor:"#fbbf24" }}/>
-          <span className="text-yellow-300">c²</span>
+          <span className={isDark ? "text-yellow-300" : "text-amber-800"}>c²</span>
         </div>
         <div className="flex items-center gap-1">
           <div className="w-3 h-3 rounded-sm border" style={{ background:"rgba(59,130,246,0.25)", borderColor:"#60a5fa" }}/>
-          <span className="text-blue-300">a²</span>
+          <span className={isDark ? "text-blue-300" : "text-blue-800"}>a²</span>
         </div>
         <div className="flex items-center gap-1">
           <div className="w-3 h-3 rounded-sm border" style={{ background:"rgba(34,197,94,0.25)", borderColor:"#4ade80" }}/>
-          <span className="text-green-300">b²</span>
+          <span className={isDark ? "text-green-300" : "text-green-800"}>b²</span>
         </div>
       </div>
     </div>

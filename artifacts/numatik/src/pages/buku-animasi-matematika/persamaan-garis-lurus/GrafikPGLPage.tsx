@@ -29,7 +29,7 @@ const T_GRAFIK = {
     soal: "📝 Soal", pem: "💡 Pembahasan",
     intro_hook: "Rel kereta api, pinggir buku, garis horizon pantai — semuanya membentuk garis lurus. Dalam matematika, persamaan garis lurus mendeskripsikan semua garis tersebut dengan sebuah persamaan sederhana yang melibatkan variabel",
     intro_fig_cap: "Garis horizon di lautan — contoh nyata garis lurus yang dapat dideskripsikan dengan persamaan matematika.",
-    intro_img_alt: "Garis horizon laut sebagai contoh nyata garis lurus",
+    intro_img_alt: "Ilustrasi persamaan garis lurus pada bidang koordinat",
     intro_img_src: "Sumber gambar",
     intro_vis_title: "📈 Visual dari Grafik Persamaan Garis",
     intro_panel_descs: ["Naik ke kanan", "Turun ke kanan", "Horizontal", "Vertikal"],
@@ -269,7 +269,7 @@ const T_GRAFIK = {
     soal: "📝 Problem", pem: "💡 Solution",
     intro_hook: "Train tracks, book edges, the sea horizon line — they all form straight lines. In mathematics, linear equations describe all these lines with a simple equation involving variables",
     intro_fig_cap: "The sea horizon line — a real-world example of a straight line that can be described by a mathematical equation.",
-    intro_img_alt: "The sea horizon line — a real-world example of a straight line",
+    intro_img_alt: "Illustration of a linear equation on a coordinate plane",
     intro_img_src: "Image source",
     intro_vis_title: "📈 Visual Graphs of Linear Equations",
     intro_panel_descs: ["Rising right", "Falling right", "Horizontal", "Vertical"],
@@ -509,7 +509,7 @@ const T_GRAFIK = {
     soal: "📝 問題", pem: "💡 解答",
     intro_hook: "線路、本の端、海の地平線 — これらはすべて直線を形成している。数学では、一次方程式は変数を含む単純な式でこれらの直線をすべて表す",
     intro_fig_cap: "海の地平線 — 数学的な方程式で表せる直線の実例。",
-    intro_img_alt: "海の地平線 — 直線の実例",
+    intro_img_alt: "座標平面上の一次方程式の図",
     intro_img_src: "画像出典",
     intro_vis_title: "📈 一次方程式のグラフ　ビジュアル",
     intro_panel_descs: ["右上がり", "右下がり", "水平", "垂直"],
@@ -1144,7 +1144,7 @@ const GrafikPGLPage = () => {
                 </p>
                 <figure className="flex flex-col items-center gap-2">
                   <img
-                    src="/image_1781556662891.png"
+                    src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795863699/image_1781556662891_qm02fc.png"
                     alt={t.intro_img_alt}
                     className="w-full rounded-xl object-cover max-h-80 border border-cyan-500/20"
                   />

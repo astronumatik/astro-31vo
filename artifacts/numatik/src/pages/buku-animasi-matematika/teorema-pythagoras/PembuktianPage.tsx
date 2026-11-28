@@ -401,10 +401,10 @@ const PembuktianPage = () => {
       <PageNavigation />
       <div className="relative z-10 max-w-3xl w-full px-4 pt-20 pb-12">
         <BookOpen className="w-10 h-10 text-primary mx-auto mb-3" />
-        <h1 className="font-display text-lg md:text-xl font-bold text-primary text-glow-cyan mb-2 text-center leading-snug">
+        <h1 className={`font-display text-lg md:text-xl font-bold mb-2 text-center leading-snug ${isDark ? "text-primary text-glow-cyan" : "text-slate-950"}`}>
           {ppt.pageTitle}
         </h1>
-        <p className="text-white/50 text-xs text-center mb-6 font-body">{ppt.pageSubtitle}</p>
+        <p className={`text-xs text-center mb-6 font-body ${isDark ? "text-white/50" : "text-slate-700"}`}>{ppt.pageSubtitle}</p>
 
         <div className="flex flex-col gap-4 animate-slide-up">
 
@@ -446,12 +446,12 @@ const PembuktianPage = () => {
 
                 <figure className="rounded-xl overflow-hidden border border-yellow-500/30 bg-slate-900/60">
                   <img
-                    src="/pythagoras-construction.png"
+                    src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795864390/pythagoras-construction_ulh9hi.png"
                     alt="Pekerja konstruksi menggunakan Teorema Pythagoras di lapangan"
                     className="w-full object-contain"
                   />
                   <figcaption className="text-center text-white/40 text-xs py-2 px-3 font-body italic">
-                    bing.com/images/create
+                    Cloudinary
                   </figcaption>
                 </figure>
 
@@ -516,35 +516,6 @@ const PembuktianPage = () => {
             </div>
           </div>
 
-          {/* VIDEO YOUTUBE — Pembuktian 1 */}
-          <div className="w-full">
-            <p className="text-center font-display font-bold text-white text-base md:text-lg mb-3 tracking-wide">
-              📽️ Pembuktian Teorema Pythagoras 1 (Video Animasi)
-            </p>
-            <div className="rounded-2xl overflow-hidden border border-cyan-500/40 shadow-lg shadow-cyan-900/30 bg-black">
-              <div className="relative w-full" style={{ paddingBottom: "56.25%" }}>
-                <iframe
-                  className="absolute inset-0 w-full h-full"
-                  src="https://www.youtube.com/embed/COkhrDbNcuA?rel=0&modestbranding=1"
-                  title="Pembuktian Teorema Pythagoras"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                />
-              </div>
-            </div>
-            <p className="text-center text-white/50 text-xs mt-2 font-body">
-              oleh{" "}
-              <a
-                href="https://www.youtube.com/watch?v=COkhrDbNcuA"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-cyan-400 hover:text-cyan-300 underline underline-offset-2 transition-colors"
-              >
-                Beau Janzen
-              </a>
-            </p>
-          </div>
-
           {/* DISCOVERY ANIMATION — Pembuktian 1 */}
           <div className="bg-card/80 backdrop-blur border border-teal-500/40 rounded-2xl overflow-hidden">
             <SectionHeader id="discovery" icon={<Lightbulb className="w-5 h-5"/>} iconColor="text-teal-400" title={ppt.secProof1}/>
@@ -567,9 +538,9 @@ const PembuktianPage = () => {
           <div className="bg-card/80 backdrop-blur border border-violet-500/40 rounded-xl overflow-hidden">
             <SectionHeader id="rearrangement" icon={<Target className="w-5 h-5"/>} iconColor="text-violet-400" title="🔀 Pembuktian Teorema Pythagoras 4 Animasi : Metode Penyusunan Ulang (Rearrangement)"/>
             <div className="px-4 pb-5 space-y-3">
-              <div className="bg-violet-900/30 border border-violet-500/20 rounded-lg p-3">
-                <p className="font-body text-sm text-violet-200 leading-relaxed">
-                  🔬 Bukti paling elegan! Empat segitiga siku-siku yang sama disusun di dalam persegi besar <InlineMath math="(a+b)^2"/>. Dengan <strong className="text-yellow-300">menggeser posisi keempat segitiga</strong>, terlihat bahwa ruang kosong berubah dari <strong className="text-yellow-300">c²</strong> menjadi <strong className="text-cyan-300">a² + b²</strong> — membuktikan teorema secara visual!
+              <div className={`${isDark ? "bg-violet-900/30 border-violet-500/20" : "bg-violet-50 border-violet-200"} border rounded-lg p-3`}>
+                <p className={`font-body text-sm leading-relaxed ${isDark ? "text-violet-200" : "text-violet-950"}`}>
+                  🔬 Bukti paling elegan! Empat segitiga siku-siku yang sama disusun di dalam persegi besar <InlineMath math="(a+b)^2"/>. Dengan <strong className={isDark ? "text-yellow-300" : "text-amber-800"}>menggeser posisi keempat segitiga</strong>, terlihat bahwa ruang kosong berubah dari <strong className={isDark ? "text-yellow-300" : "text-amber-800"}>c²</strong> menjadi <strong className={isDark ? "text-cyan-300" : "text-cyan-800"}>a² + b²</strong> — membuktikan teorema secara visual!
                 </p>
               </div>
               <PythagorasRearrangementAnimation />
@@ -1044,24 +1015,24 @@ const PembuktianPage = () => {
 
               {/* Diagram kapal */}
               <div className={`${isDark ? "bg-slate-900/60 border-slate-700/50" : "bg-gray-50 border-gray-200"} border rounded-xl p-3`}>
-                <p className="font-body text-xs text-slate-400 text-center mb-2">📍 Diagram Rute Kapal</p>
+                <p className={`font-body text-xs text-center mb-2 ${isDark ? "text-slate-400" : "text-slate-700"}`}>📍 Diagram Rute Kapal</p>
                 <svg viewBox="0 0 340 240" className="w-full max-w-md mx-auto">
                   {/* Background ocean */}
-                  <rect x="0" y="0" width="340" height="240" rx="10" fill="rgba(3,7,18,0.5)"/>
+                  <rect x="0" y="0" width="340" height="240" rx="10" fill={isDark ? "rgba(3,7,18,0.5)" : "#e0f2fe"}/>
                   {/* Ocean grid */}
                   {[0,1,2,3].map(i => (
-                    <line key={`h${i}`} x1="20" y1={60+i*45} x2="320" y2={60+i*45} stroke="rgba(59,130,246,0.08)" strokeWidth="1"/>
+                    <line key={`h${i}`} x1="20" y1={60+i*45} x2="320" y2={60+i*45} stroke={isDark ? "rgba(59,130,246,0.08)" : "rgba(2,132,199,0.16)"} strokeWidth="1"/>
                   ))}
                   {[0,1,2,3,4].map(i => (
-                    <line key={`v${i}`} x1={20+i*75} y1="20" x2={20+i*75} y2="210" stroke="rgba(59,130,246,0.08)" strokeWidth="1"/>
+                    <line key={`v${i}`} x1={20+i*75} y1="20" x2={20+i*75} y2="210" stroke={isDark ? "rgba(59,130,246,0.08)" : "rgba(2,132,199,0.16)"} strokeWidth="1"/>
                   ))}
 
                   {/* North arrow */}
-                  <line x1="305" y1="40" x2="305" y2="20" stroke="#4ade80" strokeWidth="1.5" markerEnd="url(#arr)"/>
-                  <text x="299" y="52" fill="#4ade80" fontSize="9" fontFamily="sans-serif" fontWeight="bold">U</text>
+                  <line x1="305" y1="40" x2="305" y2="20" stroke={isDark ? "#4ade80" : "#15803d"} strokeWidth="1.5" markerEnd="url(#arr)"/>
+                  <text x="299" y="52" fill={isDark ? "#4ade80" : "#15803d"} fontSize="9" fontFamily="sans-serif" fontWeight="bold">U</text>
                   <defs>
                     <marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
-                      <path d="M0,0 L6,3 L0,6 Z" fill="#4ade80"/>
+                      <path d="M0,0 L6,3 L0,6 Z" fill={isDark ? "#4ade80" : "#15803d"}/>
                     </marker>
                     <marker id="arr2" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
                       <path d="M0,0 L6,3 L0,6 Z" fill="#94a3b8"/>
@@ -1069,7 +1040,7 @@ const PembuktianPage = () => {
                   </defs>
 
                   {/* Triangle area fill */}
-                  <polygon points="70,190 70,55 250,190" fill="rgba(99,102,241,0.08)" stroke="rgba(99,102,241,0.2)" strokeWidth="1"/>
+                  <polygon points="70,190 70,55 250,190" fill={isDark ? "rgba(99,102,241,0.08)" : "rgba(37,99,235,0.08)"} stroke={isDark ? "rgba(99,102,241,0.2)" : "rgba(37,99,235,0.22)"} strokeWidth="1"/>
 
                   {/* AB — North leg (blue, 8 km) */}
                   <line x1="70" y1="190" x2="70" y2="55" stroke="#3b82f6" strokeWidth="3" strokeLinecap="round"/>
@@ -1079,37 +1050,37 @@ const PembuktianPage = () => {
                   <line x1="70" y1="190" x2="250" y2="55" stroke="#f97316" strokeWidth="2.5" strokeLinecap="round" strokeDasharray="8 4"/>
 
                   {/* Right angle at B */}
-                  <polyline points="70,70 85,70 85,55" fill="none" stroke="rgba(148,163,184,0.8)" strokeWidth="1.5"/>
+                  <polyline points="70,70 85,70 85,55" fill="none" stroke={isDark ? "rgba(148,163,184,0.8)" : "rgba(71,85,105,0.8)"} strokeWidth="1.5"/>
 
                   {/* Port markers */}
                   {/* A */}
                   <circle cx="70" cy="190" r="7" fill="#06b6d4" opacity="0.9"/>
                   <text x="70" cy="190" textAnchor="middle" fill="white" fontSize="8" fontWeight="bold" y="193">A</text>
-                  <text x="48" y="200" fill="#06b6d4" fontSize="10" fontWeight="bold" fontFamily="sans-serif">Pelabuhan A</text>
-                  <text x="48" y="212" fill="#94a3b8" fontSize="8" fontFamily="monospace">(start)</text>
+                  <text x="48" y="200" fill={isDark ? "#06b6d4" : "#0e7490"} fontSize="10" fontWeight="bold" fontFamily="sans-serif">Pelabuhan A</text>
+                  <text x="48" y="212" fill={isDark ? "#94a3b8" : "#475569"} fontSize="8" fontFamily="monospace">(start)</text>
 
                   {/* B */}
                   <circle cx="70" cy="55" r="7" fill="#3b82f6" opacity="0.9"/>
                   <text x="70" cy="55" textAnchor="middle" fill="white" fontSize="8" fontWeight="bold" y="58">B</text>
-                  <text x="48" y="45" fill="#3b82f6" fontSize="10" fontWeight="bold" fontFamily="sans-serif">Pelabuhan B</text>
+                  <text x="48" y="45" fill={isDark ? "#3b82f6" : "#1d4ed8"} fontSize="10" fontWeight="bold" fontFamily="sans-serif">Pelabuhan B</text>
 
                   {/* C */}
                   <circle cx="250" cy="55" r="7" fill="#a855f7" opacity="0.9"/>
                   <text x="250" cy="55" textAnchor="middle" fill="white" fontSize="8" fontWeight="bold" y="58">C</text>
-                  <text x="256" y="45" fill="#a855f7" fontSize="10" fontWeight="bold" fontFamily="sans-serif">Pelabuhan C</text>
+                  <text x="256" y="45" fill={isDark ? "#a855f7" : "#7e22ce"} fontSize="10" fontWeight="bold" fontFamily="sans-serif">Pelabuhan C</text>
 
                   {/* Side labels */}
                   {/* AB = 8 km */}
-                  <rect x="20" y="112" width="43" height="18" rx="4" fill="rgba(59,130,246,0.3)" stroke="#3b82f6" strokeWidth="1"/>
-                  <text x="41" y="124" textAnchor="middle" fill="#93c5fd" fontSize="10" fontWeight="bold" fontFamily="monospace">8 km ↑</text>
+                  <rect x="20" y="112" width="43" height="18" rx="4" fill={isDark ? "rgba(59,130,246,0.3)" : "#dbeafe"} stroke={isDark ? "#3b82f6" : "#2563eb"} strokeWidth="1"/>
+                  <text x="41" y="124" textAnchor="middle" fill={isDark ? "#93c5fd" : "#1d4ed8"} fontSize="10" fontWeight="bold" fontFamily="monospace">8 km ↑</text>
 
                   {/* BC = 15 km */}
-                  <rect x="130" y="32" width="56" height="18" rx="4" fill="rgba(34,197,94,0.3)" stroke="#22c55e" strokeWidth="1"/>
-                  <text x="158" y="44" textAnchor="middle" fill="#86efac" fontSize="10" fontWeight="bold" fontFamily="monospace">15 km →</text>
+                  <rect x="130" y="32" width="56" height="18" rx="4" fill={isDark ? "rgba(34,197,94,0.3)" : "#dcfce7"} stroke={isDark ? "#22c55e" : "#16a34a"} strokeWidth="1"/>
+                  <text x="158" y="44" textAnchor="middle" fill={isDark ? "#86efac" : "#166534"} fontSize="10" fontWeight="bold" fontFamily="monospace">15 km →</text>
 
                   {/* AC = ? (diagonal) */}
-                  <rect x="148" y="128" width="46" height="18" rx="4" fill="rgba(249,115,22,0.3)" stroke="#f97316" strokeWidth="1"/>
-                  <text x="171" y="140" textAnchor="middle" fill="#fdba74" fontSize="11" fontWeight="bold" fontFamily="monospace">AC = ?</text>
+                  <rect x="148" y="128" width="46" height="18" rx="4" fill={isDark ? "rgba(249,115,22,0.3)" : "#ffedd5"} stroke={isDark ? "#f97316" : "#ea580c"} strokeWidth="1"/>
+                  <text x="171" y="140" textAnchor="middle" fill={isDark ? "#fdba74" : "#c2410c"} fontSize="11" fontWeight="bold" fontFamily="monospace">AC = ?</text>
                 </svg>
               </div>
 

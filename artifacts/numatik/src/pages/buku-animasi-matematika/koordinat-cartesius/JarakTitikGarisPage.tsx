@@ -25,7 +25,7 @@ const translations = {
     introEmph2: "Teorema Pythagoras",
     introBody3: ". Konsep ini juga fundamental untuk menghitung jarak terdekat sebuah titik ke sebuah garis — dipakai dalam grafis komputer, engineering, dan GPS!",
     imgCaption: "Garis hitam menunjukkan jarak lurus antara dua titik di peta — konsep yang sama dengan rumus jarak koordinat Kartesius.",
-    imgSrc: "Sumber: terralogiq.com",
+    imgSrc: "Sumber gambar: Cloudinary",
     pt1Header: "📏 Bagian 1 — Jarak Antar Dua Titik",
     pt1Intisari: "🎯 Ringkasan Intisari",
     pt1Body: "Jarak antara dua titik di bidang Kartesius dihitung menggunakan",
@@ -120,7 +120,7 @@ const translations = {
     introEmph2: "Pythagorean Theorem",
     introBody3: ". This concept is also fundamental for calculating the shortest distance from a point to a line — used in computer graphics, engineering, and GPS!",
     imgCaption: "The black line shows the straight-line distance between two points on the map — the same concept as the Cartesian distance formula.",
-    imgSrc: "Source: terralogiq.com",
+    imgSrc: "Image source: Cloudinary",
     pt1Header: "📏 Part 1 — Distance Between Two Points",
     pt1Intisari: "🎯 Key Summary",
     pt1Body: "The distance between two points on a Cartesian plane is calculated using the",
@@ -215,7 +215,7 @@ const translations = {
     introEmph2: "ピタゴラスの定理",
     introBody3: "の組み合わせです。この概念は点から直線までの最短距離の計算にも重要で、コンピュータグラフィックス、工学、GPSで使われています！",
     imgCaption: "黒い線は地図上の2点間の直線距離を示す — 直交座標の距離公式と同じ概念。",
-    imgSrc: "ソース：terralogiq.com",
+    imgSrc: "画像ソース：Cloudinary",
     pt1Header: "📏 パート1 — 2点間の距離",
     pt1Intisari: "🎯 要点まとめ",
     pt1Body: "直交座標上の2点間の距離は、ピタゴラスの定理を直接適用した",
@@ -396,11 +396,11 @@ const JarakTitikGarisPage = () => {
                   {t.introBody} <strong className="text-cyan-300">{t.introEmph}</strong> {t.introBody2} <strong className="text-cyan-300">{t.introEmph2}</strong>{t.introBody3}
                 </p>
                 <div className="flex flex-col items-center gap-2">
-                  <img src="/images/peta-jarak-dua-titik.png" alt="Contoh jarak dua titik pada peta"
+                  <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795862738/peta-jarak-dua-titik_ufpkgj.png" alt={t.imgCaption}
                     className="rounded-xl border border-white/10 shadow-lg w-full max-w-sm object-cover" />
                   <p className="text-white/40 text-xs font-body italic text-center">
                     {t.imgCaption}{" "}
-                    <a href="https://terralogiq.com/cara-menghitung-jarak-antar-titik-dengan-maps-javascript-api/" target="_blank" rel="noopener noreferrer"
+                    <a href="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795862738/peta-jarak-dua-titik_ufpkgj.png" target="_blank" rel="noopener noreferrer"
                       className="text-cyan-400/70 hover:text-cyan-300 underline underline-offset-2 transition-colors">
                       {t.imgSrc}
                     </a>
@@ -459,7 +459,7 @@ const JarakTitikGarisPage = () => {
                     ))}
                   </div>
                   <div className="flex flex-col items-center gap-2 pt-1">
-                    <img src="/images/penerapan-jarak-titik-garis.png" alt="Infografis penerapan jarak titik ke garis"
+                    <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795862740/penerapan-jarak-titik-garis_bvuxk8.png" alt={t.infografisCaption}
                       className="rounded-xl border border-emerald-500/20 shadow-lg w-full object-cover" />
                     <p className="text-white/35 text-xs font-body italic text-center">{t.infografisCaption}</p>
                   </div>

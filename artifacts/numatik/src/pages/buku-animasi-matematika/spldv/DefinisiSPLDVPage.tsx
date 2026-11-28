@@ -537,15 +537,15 @@ const DefinisiSPLDVPage = () => {
             {expandedSections.includes("intro") && (
               <div className="px-5 pb-5 space-y-4">
                 <p className="font-body text-sm text-white/80 leading-relaxed">{t.introDesc}</p>
-                <div className="rounded-xl overflow-hidden border border-white/10">
-                  <img src="/images/spldv-konteks-warung.png" alt="Context illustration" className="w-full object-contain" />
+                <div className="w-full md:w-1/2 mx-auto rounded-xl overflow-hidden border border-white/10">
+                  <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795863125/spldv-konteks-warung_zdkum7.png" alt="Context illustration" className="w-full object-contain" />
                   <div className="bg-black/40 px-3 py-1.5 flex items-center gap-1.5">
                     <span className="text-white/40 text-[10px]">🖼️</span>
-                    <a href="https://www.bing.com/images/create" target="_blank" rel="noopener noreferrer" className="font-body text-[10px] text-cyan-400/60 hover:text-cyan-400 transition-colors underline underline-offset-2">bing.com/images/create</a>
+                    <a href="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795863125/spldv-konteks-warung_zdkum7.png" target="_blank" rel="noopener noreferrer" className="font-body text-[10px] text-cyan-400/60 hover:text-cyan-400 transition-colors underline underline-offset-2">Cloudinary</a>
                   </div>
                 </div>
-                <div className="rounded-xl overflow-hidden border border-white/10">
-                  <img src="/image_1781493810310.png" alt="Context illustration 2" className="w-full object-contain" />
+                <div className="w-full md:w-1/2 mx-auto rounded-xl overflow-hidden border border-white/10">
+                  <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795863119/image_1781493810310_d9lfja.png" alt="Context illustration 2" className="w-full object-contain" />
                 </div>
                 <div className="bg-cyan-900/30 border border-cyan-500/30 rounded-xl p-4 text-sm font-body space-y-2">
                   <p className="text-cyan-300 font-semibold">{t.conceptMapTitle}</p>
@@ -739,8 +739,8 @@ const DefinisiSPLDVPage = () => {
                       <div className={`${isDark ? "bg-slate-800/60 border-amber-500/30" : "bg-amber-50 border-amber-300"} border rounded-2xl overflow-hidden`}>
                         <div className={`px-4 pt-4 pb-3 border-b ${isDark ? "border-white/10 bg-amber-900/20" : "border-amber-200 bg-amber-100"}`}>
                           <p className={`font-body text-xs font-bold ${isDark ? "text-amber-300" : "text-amber-700"} uppercase tracking-widest mb-2`}>{t.quiz2Label}</p>
-                          <div className="rounded-xl overflow-hidden border border-white/10 mb-3">
-                            <img src="/images/spldv-konteks-warung.png" alt="Food context" className="w-full max-h-36 object-cover" />
+                          <div className="w-full md:w-1/2 mx-auto rounded-xl overflow-hidden border border-white/10 mb-3">
+                            <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795863133/spldv-konteks-warung_1_muvowt.png" alt="Food context" className="w-full h-auto object-contain" />
                           </div>
                           <p className={`font-body text-sm ${isDark ? "text-white/85" : "text-gray-800"} leading-relaxed mb-2`}>{t.quiz2Story(t.name1, t.name2)}</p>
                           <div className={`${isDark ? "bg-black/30 text-white/60" : "bg-white border border-amber-200 text-gray-600"} rounded-xl p-3 text-xs font-body space-y-1`}>

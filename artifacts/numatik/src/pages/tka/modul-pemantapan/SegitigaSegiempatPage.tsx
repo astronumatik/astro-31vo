@@ -103,6 +103,7 @@ const latihanDiagram = ({
     role="img"
     aria-label={label}
     className={`mx-auto my-0 block h-auto ${widthClassName} ${maxWidth} text-slate-900 ${desktopClassName}`}
+    style={{ backgroundColor: "#ffffff" }}
   >
     {children}
   </svg>
@@ -412,7 +413,7 @@ const latihanSvgMap: Record<string, React.ReactNode> = {
     ),
   }),
   "latihan-dasar-7": latihanDiagram({
-    label: "Persegi ABCD dan persegi panjang BEFG yang saling bertumpang tindih; daerah perpotongannya diarsir hitam",
+    label: "Persegi ABCD dan persegi panjang BEFG yang saling bertumpang tindih; daerah perpotongannya diarsir biru muda",
     viewBox: "0 0 540 400",
     maxWidth: "max-w-[12rem]",
     widthClassName: "w-1/2",
@@ -421,7 +422,7 @@ const latihanSvgMap: Record<string, React.ReactNode> = {
         <rect width="540" height="400" fill="white" />
         <rect x="55" y="45" width="240" height="240" fill="white" />
         <rect x="175" y="165" width="300" height="180" fill="white" />
-        <rect x="175" y="165" width="120" height="120" fill="#111827" />
+        <rect x="175" y="165" width="120" height="120" fill="#bfdbfe" />
         <g fill="none" stroke="#111827" strokeWidth="4">
           <rect x="55" y="45" width="240" height="240" />
           <rect x="175" y="165" width="300" height="180" />
