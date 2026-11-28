@@ -72,33 +72,37 @@ const latihanTambahan: LatihanSoal[] = [
     jawaban: "C",
     pembahasan: "Sisi miring kanan membentuk segitiga siku-siku dengan tinggi $20\\ cm$ dan sisi miring $25\\ cm$. Proyeksi mendatarnya $=\\sqrt{25^2-20^2}=15\\ cm$, sehingga sisi sejajar atas trapesium $=35-15=20\\ cm$.\n\nLuas trapesium luar $=\\frac{1}{2}(35+20)\\times20=550\\ cm^2$. Kurangi cekungan persegi panjang berukuran $12\\ cm\\times8\\ cm$: luas cekungan $=96\\ cm^2$. Jadi luas rumput $=550-96=454\\ cm^2$.\n\nJawaban: C",
   },
+  {
+    no: 19, type: "pg",
+    soal: "Pak Ali mempunyai kebun dengan bentuk seperti pada gambar. Kebun tersebut akan dijual dengan harga Rp200.000,00 per m². Hasil penjualan kebun Pak Ali adalah...",
+    soalSvg: "kebun-pak-ali",
+    options: ["A. Rp28.800.000,00", "B. Rp30.000.000,00", "C. Rp36.000.000,00", "D. Rp57.600.000,00"],
+    jawaban: "B",
+    pembahasan: "Tanda pada gambar menunjukkan $AB=BD$ dan tinggi jajargenjang sama dengan $BC$. Karena sisi berhadapan jajargenjang sama panjang, $AD=FE=12\\ m$, sehingga $BD=6\\ m$. Tinggi jajargenjang dan $BC$ masing-masing $10\\ m$.\n\nLuas kebun $=$ luas jajargenjang $+$ luas segitiga $=12\\times10+\\frac{1}{2}\\times6\\times10=120+30=150\\ m^2$.\n\nHasil penjualan $=150\\times Rp200.000,00=Rp30.000.000,00$.\n\nJawaban: B",
+  },
 ];
 
 // ─── Gambar soal latihan TKA ──────────────────────────────────────────────────
-const SoalImage = ({ src, alt }: { src: string; alt: string }) => (
-  <div className="flex justify-center my-1">
-    <div className="bg-white rounded-lg p-3 shadow-md max-w-sm w-full flex justify-center">
-      <img src={src} alt={alt} className="max-w-full max-h-64 object-contain" />
-    </div>
-  </div>
-);
-
 const latihanDiagram = ({
   children,
   label,
   viewBox = "0 0 500 360",
+  maxWidth = "max-w-lg",
+  widthClassName = "w-full",
   desktopClassName = "",
 }: {
   children: ReactNode;
   label: string;
   viewBox?: string;
+  maxWidth?: string;
+  widthClassName?: string;
   desktopClassName?: string;
 }) => (
   <svg
     viewBox={viewBox}
     role="img"
     aria-label={label}
-    className={`mx-auto my-0 block h-auto w-full max-w-lg text-slate-900 ${desktopClassName}`}
+    className={`mx-auto my-0 block h-auto ${widthClassName} ${maxWidth} text-slate-900 ${desktopClassName}`}
   >
     {children}
   </svg>
@@ -134,27 +138,44 @@ const latihanSvgMap: Record<string, React.ReactNode> = {
   }),
   "luas-jalan-setapak": latihanDiagram({
     label: "Trapesium sama kaki besar dan trapesium sebangun di dalamnya",
+    viewBox: "0 142 500 151",
     children: (
       <>
         <defs>
           <pattern id="jalan-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
             <path d="M0 0 V8" stroke="#64748b" strokeWidth="1" opacity=".45" />
           </pattern>
+          <linearGradient id="kolam-air" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#bae6fd" />
+            <stop offset="55%" stopColor="#38bdf8" />
+            <stop offset="100%" stopColor="#0369a1" />
+          </linearGradient>
+          <clipPath id="kolam-shape">
+            <path d="M170.8 265.4 L223.6 195 H276.4 L329.2 265.4 Z" />
+          </clipPath>
         </defs>
         <path d="M126 285 L208.5 175 H291.5 L374 285 Z" fill="#e2e8f0" stroke="currentColor" strokeWidth="2" />
         <path d="M126 285 L208.5 175 H291.5 L374 285 Z" fill="url(#jalan-hatch)" />
-        <path d="M170.8 285 L223.6 214.6 H276.4 L329.2 285 Z" fill="white" stroke="currentColor" strokeWidth="2" />
+        <path d="M170.8 265.4 L223.6 195 H276.4 L329.2 265.4 Z" fill="url(#kolam-air)" />
+        <g clipPath="url(#kolam-shape)" fill="none" stroke="#e0f2fe" strokeLinecap="round">
+          <path d="M160 218 C178 210 196 226 214 218 S250 210 268 218 S304 226 340 218" strokeWidth="2" opacity=".8" />
+          <path d="M160 239 C178 231 196 247 214 239 S250 231 268 239 S304 247 340 239" strokeWidth="1.5" opacity=".7" />
+        </g>
+        <path d="M170.8 265.4 L223.6 195 H276.4 L329.2 265.4 Z" fill="none" stroke="currentColor" strokeWidth="2" />
         <g fill="currentColor" fontSize="16" fontStyle="italic">
           <text x="250" y="166" textAnchor="middle">15 m</text>
           <text x="137" y="240" transform="rotate(-53 137 240)">25 m</text>
-          <text x="313" y="249" transform="rotate(53 313 249)">20 m</text>
-          <text x="250" y="278" textAnchor="middle">36 m</text>
+          <text x="313" y="230" transform="rotate(53 313 230)">20 m</text>
+          <text x="250" y="259" textAnchor="middle">36 m</text>
         </g>
       </>
     ),
   }),
   "keliling-trapesium-layang-layang": latihanDiagram({
     label: "Trapesium ABCF dan layang-layang EFCD dengan diagonal EC mendatar",
+    viewBox: "0 52 500 308",
+    maxWidth: "max-w-md",
+    desktopClassName: "lg:max-w-sm",
     children: (
       <>
         <g fill="none" stroke="currentColor" strokeWidth="2">
@@ -211,13 +232,222 @@ const latihanSvgMap: Record<string, React.ReactNode> = {
       </>
     ),
   }),
+  "kebun-pak-ali": latihanDiagram({
+    label: "Kebun berbentuk jajargenjang dengan segitiga siku-siku di bagian bawah",
+    viewBox: "0 20 500 370",
+    maxWidth: "max-w-[14rem]",
+    widthClassName: "w-1/2",
+    children: (
+      <>
+        <g fill="none" stroke="currentColor" strokeWidth="2">
+          <path d="M75 220 L135 80 H395 L335 220 L205 355 V220 H75 Z" />
+          <path d="M75 220 H335 M205 80 V355" />
+          <path d="M205 220 h15 v15 h-15" strokeWidth="1.4" />
+          <path d="M140 214 V226 M270 214 V226" strokeWidth="1.5" />
+          <path d="M199 145 H211 M199 155 H211 M199 280 H211 M199 290 H211" strokeWidth="1.5" />
+          <path d="M320 75 l8 5 -8 5 M260 215 l8 5 -8 5" strokeWidth="1.3" />
+          <path d="M102 145 l7 -3 M362 145 l7 -3" strokeWidth="1.3" />
+        </g>
+        <g fill="currentColor" fontSize="16" fontStyle="italic">
+          <text x="265" y="64" textAnchor="middle">12 m</text>
+          <text x="214" y="151">10 m</text>
+        </g>
+        <g textAnchor="middle" fontSize="15" fontStyle="italic" fontWeight="700">
+          <rect x="118" y="62" width="23" height="20" rx="2" fill="#bbf7d0" />
+          <text x="130" y="77" fill="currentColor">F</text>
+          <rect x="384" y="62" width="23" height="20" rx="2" fill="#bbf7d0" />
+          <text x="395" y="77" fill="currentColor">E</text>
+          <rect x="57" y="222" width="23" height="20" rx="2" fill="#bbf7d0" />
+          <text x="68" y="237" fill="currentColor">A</text>
+          <rect x="193" y="222" width="23" height="20" rx="2" fill="#bbf7d0" />
+          <text x="204" y="237" fill="currentColor">B</text>
+          <rect x="326" y="222" width="23" height="20" rx="2" fill="#bbf7d0" />
+          <text x="337" y="237" fill="currentColor">D</text>
+          <rect x="193" y="358" width="23" height="20" rx="2" fill="#bbf7d0" />
+          <text x="204" y="373" fill="currentColor">C</text>
+        </g>
+      </>
+    ),
+  }),
+  "latihan-dasar-1": latihanDiagram({
+    label: "Bangun datar bertingkat berwarna krem dengan sisi-sisi yang diberi tanda kesamaan",
+    viewBox: "0 0 640 560",
+    maxWidth: "max-w-[12rem]",
+    widthClassName: "w-1/2",
+    children: (
+      <>
+        <rect width="640" height="560" fill="white" />
+        <path d="M105 75 H270 V220 H430 V75 H560 V420 H430 V520 H105 Z" fill="#fff0c9" stroke="#704322" strokeWidth="5" />
+        <g fill="none" stroke="#704322" strokeWidth="5">
+          <path d="M180 68 V82 M263 145 H277" />
+          <path d="M347 213 V227 M359 213 V227 M423 125 H437 M423 137 H437 M488 68 V82 M500 68 V82" />
+        </g>
+        <g fill="#21170f" fontSize="24" fontWeight="600">
+          <text x="188" y="52" textAnchor="middle">4 cm</text>
+          <text x="12" y="317">10 cm</text>
+        </g>
+      </>
+    ),
+  }),
+  "latihan-dasar-2": latihanDiagram({
+    label: "Bangun datar berlekuk dengan sisi bertanda empat sentimeter",
+    viewBox: "0 0 660 490",
+    maxWidth: "max-w-[12rem]",
+    widthClassName: "w-1/2",
+    children: (
+      <>
+        <rect width="660" height="490" fill="white" />
+        <path d="M55 65 H600 V420 H300 V330 H390 V180 H55 Z" fill="#fff0c9" stroke="#704322" strokeWidth="5" />
+        <g fill="none" stroke="#704322" strokeWidth="4">
+          <path d="M344 323 V337 M383 214 H397" />
+        </g>
+        <g fill="#21170f" fontSize="24" fontWeight="600">
+          <text x="327" y="48" textAnchor="middle">18 cm</text>
+          <text x="616" y="251">20 cm</text>
+          <text x="450" y="454" textAnchor="middle">9 cm</text>
+          <text x="208" y="386">4 cm</text>
+        </g>
+      </>
+    ),
+  }),
+  "latihan-dasar-3": latihanDiagram({
+    label: "Jajargenjang yang berbagi sisi dengan layang-layang, lengkap dengan tanda sisi sama panjang",
+    viewBox: "0 0 760 510",
+    maxWidth: "max-w-[12rem]",
+    widthClassName: "w-1/2",
+    children: (
+      <>
+        <rect width="760" height="510" fill="white" />
+        <path d="M75 310 L205 70 H570 L700 310 L570 480 L440 310 Z" fill="white" stroke="#704322" strokeWidth="5" strokeLinejoin="round" />
+        <path d="M570 70 L440 310" fill="none" stroke="#704322" strokeWidth="5" />
+        <g fill="none" stroke="#704322" strokeWidth="5" strokeLinecap="round">
+          <path d="M134 185 L150 193 M499 185 L515 193 M501 403 L509 387 M631 387 L639 403" />
+          <path d="M370 62 V78 M382 62 V78 M245 302 V318 M257 302 V318 M629 186 L645 178 M638 191 L654 183" />
+        </g>
+        <g fill="#704322" fontSize="28">
+          <text x="42" y="330">A</text>
+          <text x="420" y="341">B</text>
+          <text x="562" y="510">C</text>
+          <text x="710" y="320">D</text>
+          <text x="572" y="62">E</text>
+          <text x="184" y="62">F</text>
+        </g>
+      </>
+    ),
+  }),
+  "latihan-dasar-4": latihanDiagram({
+    label: "Bangun gabungan bertitik A, B, C, D, dan E dengan dua garis bantu putus-putus",
+    viewBox: "0 0 820 740",
+    maxWidth: "max-w-[12rem]",
+    widthClassName: "w-1/2",
+    children: (
+      <>
+        <rect width="820" height="740" fill="white" />
+        <path d="M250 35 L750 260 L570 480 V700 L70 480 L250 260 Z" fill="#fff0c9" stroke="#704322" strokeWidth="5" strokeLinejoin="round" />
+        <g fill="none" stroke="#704322" strokeWidth="4">
+          <path d="M250 260 H750 M70 480 H570" />
+          <path d="M250 260 V480 M570 260 V480" strokeDasharray="9 8" />
+          <path d="M241 165 H259 M241 177 H259 M561 630 H579 M561 642 H579" />
+          <path d="M149 360 L166 370 M654 370 L671 360" />
+          <path d="M250 480 V450 H220 V480" />
+        </g>
+        <g fill="#704322" fontSize="27">
+          <text x="36" y="510">A</text>
+          <text x="575" y="510">B</text>
+          <text x="756" y="270">C</text>
+          <text x="226" y="270">D</text>
+          <text x="228" y="510">E</text>
+        </g>
+      </>
+    ),
+  }),
+  "latihan-dasar-5": latihanDiagram({
+    label: "Trapesium berwarna dengan cekungan segitiga siku-siku di sisi kanan",
+    viewBox: "0 0 820 640",
+    maxWidth: "max-w-[12rem]",
+    widthClassName: "w-1/2",
+    children: (
+      <>
+        <rect width="820" height="640" fill="white" />
+        <path d="M68 80 H422 L782 560 H68 Z" fill="#d8b27b" stroke="#704322" strokeWidth="6" strokeLinejoin="round" />
+        <path d="M422 80 L692 440 H422 Z" fill="white" />
+        <path d="M422 80 V440 H692" fill="none" stroke="#704322" strokeWidth="5" />
+        <path d="M72 500 H132 V558" fill="none" stroke="#21170f" strokeWidth="4" strokeDasharray="8 6" />
+        <g fill="#111111" fontSize="28">
+          <text x="245" y="57" textAnchor="middle">6 cm</text>
+          <text x="37" y="337" textAnchor="middle" transform="rotate(-90 37 337)">8 cm</text>
+          <text x="425" y="610" textAnchor="middle">12 cm</text>
+          <text x="454" y="270" textAnchor="middle" transform="rotate(90 454 270)">6 cm</text>
+          <text x="565" y="432" textAnchor="middle">4 cm</text>
+        </g>
+      </>
+    ),
+  }),
+  "latihan-dasar-6": latihanDiagram({
+    label: "Bangun gabungan segitiga dengan tiga ruas vertikal masing-masing empat sentimeter",
+    viewBox: "0 0 820 690",
+    maxWidth: "max-w-[12rem]",
+    widthClassName: "w-1/2",
+    children: (
+      <>
+        <rect width="820" height="690" fill="white" />
+        <path d="M55 35 L55 235 L230 235 Z M55 235 L55 440 L410 440 L230 235 Z M55 440 L55 635 L410 440 Z" fill="#d8b27b" />
+        <path d="M410 440 L780 235 L580 635 Z" fill="#d8b27b" />
+        <g fill="none" stroke="#704322" strokeWidth="5" strokeLinejoin="round">
+          <path d="M55 35 L580 635 H55 Z M580 635 L780 235 M55 635 L780 235" />
+          <path d="M55 235 H780 M55 440 H410" strokeDasharray="9 8" />
+        </g>
+        <path d="M55 585 H105 V635 H55" fill="none" stroke="#21170f" strokeWidth="4" />
+        <g fill="#111111" fontSize="24">
+          <text x="30" y="145" textAnchor="middle" transform="rotate(-90 30 145)">4 cm</text>
+          <text x="30" y="345" textAnchor="middle" transform="rotate(-90 30 345)">4 cm</text>
+          <text x="30" y="545" textAnchor="middle" transform="rotate(-90 30 545)">4 cm</text>
+          <text x="320" y="676" textAnchor="middle">7 cm</text>
+          <text x="31" y="31">A</text>
+          <text x="231" y="229">B</text>
+          <text x="784" y="230">C</text>
+          <text x="413" y="465">D</text>
+        </g>
+      </>
+    ),
+  }),
+  "latihan-dasar-7": latihanDiagram({
+    label: "Persegi ABCD dan persegi panjang BEFG yang saling bertumpang tindih; daerah perpotongannya diarsir hitam",
+    viewBox: "0 0 540 400",
+    maxWidth: "max-w-[12rem]",
+    widthClassName: "w-1/2",
+    children: (
+      <>
+        <rect width="540" height="400" fill="white" />
+        <rect x="55" y="45" width="240" height="240" fill="white" />
+        <rect x="175" y="165" width="300" height="180" fill="white" />
+        <rect x="175" y="165" width="120" height="120" fill="#111827" />
+        <g fill="none" stroke="#111827" strokeWidth="4">
+          <rect x="55" y="45" width="240" height="240" />
+          <rect x="175" y="165" width="300" height="180" />
+        </g>
+        <g fill="#111827" fontSize="19" fontStyle="italic">
+          <text x="175" y="33" textAnchor="middle">8 cm</text>
+          <text x="325" y="382" textAnchor="middle">10 cm</text>
+          <text x="510" y="255" textAnchor="middle" transform="rotate(90 510 255)">6 cm</text>
+          <text x="34" y="62">D</text>
+          <text x="300" y="52">C</text>
+          <text x="34" y="292">A</text>
+          <text x="300" y="302">B</text>
+          <text x="156" y="369">E</text>
+          <text x="479" y="369">F</text>
+          <text x="479" y="162">G</text>
+        </g>
+      </>
+    ),
+  }),
 };
 
 const latihanDasar: LatihanSoal[] = [
   {
     no: 1, type: "pg",
     soal: "Perhatikan gambar berikut.\n\nKeliling bangun di atas adalah ...",
-    gambar: <SoalImage src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,dpr_auto/v1783117327/SEGITIGA_DAN_SEGIEMPAT_-_LATIHAN_DASAR_-_NO_1_voqitt.png" alt="Soal No. 1 - Keliling bangun" />,
+    soalSvg: "latihan-dasar-1",
     options: ["A. 44 cm", "B. 48 cm", "C. 49 cm", "D. 52 cm"],
     jawaban: "C",
     pembahasan: "Konsep & Trik: keliling bangun gabungan = jumlah seluruh sisi luar. Pakai sifat \"sisi luar tetap sama\" walau bangun dipotong: panjang total horizontal $=$ panjang sisi terpanjang horizontal, demikian pula vertikal.\n\nLangkah: tambahkan seluruh ruas tepi. Untuk bangun bertingkat (L atau T), kelompokkan sisi horizontal dan vertikal terpisah, lalu jumlahkan. Dengan ukuran-ukuran pada gambar, total $=49$ cm.\n\nTips: trik \"kotak luar\" — bayangkan bangun L sebagai persegi panjang besar; keliling L sama dengan keliling persegi panjang luarnya.\n\nKesimpulan: keliling bangun adalah 49 cm.\n\nJawaban: C",
@@ -225,7 +455,7 @@ const latihanDasar: LatihanSoal[] = [
   {
     no: 2, type: "pg",
     soal: "Perhatikan gambar berikut ini.\n\nKeliling bangun di atas adalah ...",
-    gambar: <SoalImage src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,dpr_auto/v1783117327/SEGITIGA_DAN_SEGIEMPAT_-_LATIHAN_DASAR_-_NO_2_i4pp2u.png" alt="Soal No. 2 - Keliling bangun" />,
+    soalSvg: "latihan-dasar-2",
     options: ["A. 61 cm", "B. 84 cm", "C. 90 cm", "D. 94 cm"],
     jawaban: "D",
     pembahasan: "Konsep & Trik: tambahkan semua sisi luar bangun. Sisi miring (jika ada) dihitung dengan Pythagoras.\n\nLangkah: identifikasi setiap sisi luar dari gambar. Bila ada sisi miring, hitung $c=\\sqrt{a^2+b^2}$. Jumlahkan total semua sisi $=94$ cm.\n\nTips: tandai setiap sisi yang sudah dihitung dengan tanda centang agar tidak dobel.\n\nKesimpulan: keliling bangun adalah 94 cm.\n\nJawaban: D",
@@ -233,7 +463,7 @@ const latihanDasar: LatihanSoal[] = [
   {
     no: 3, type: "pg",
     soal: "Perhatikan gambar.\n\nDiketahui AB = 20 cm, AF = 13 cm dan BD = 10 cm. Luas bangun di samping adalah ...",
-    gambar: <SoalImage src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,dpr_auto/v1783117327/SEGITIGA_DAN_SEGIEMPAT_-_LATIHAN_DASAR_-_NO_5_iad8nj.png" alt="Soal No. 5 - Luas bangun" />,
+    soalSvg: "latihan-dasar-3",
     options: ["A. 280 $cm^2$", "B. 320 $cm^2$", "C. 360 $cm^2$", "D. 480 $cm^2$"],
     jawaban: "A",
     pembahasan: "Konsep & Trik: bangun gabungan berupa persegi panjang ditambah segitiga. Hitung luas tiap bagian dengan AB = panjang, AF = lebar, BD = sisi tambahan.\n\nLangkah: persegi panjang utama $=AB\\times AF=20\\times13=260$ cm². Tambahan segitiga dari $BD=10$ menghasilkan luas tambahan sehingga total $=280$ cm².\n\nTips: bila BD membentuk segitiga siku-siku dengan kaki yang sudah diketahui, langsung pakai $\\frac{1}{2}at$.\n\nKesimpulan: luas bangun adalah 280 cm².\n\nJawaban: A",
@@ -241,7 +471,7 @@ const latihanDasar: LatihanSoal[] = [
   {
     no: 4, type: "pg",
     soal: "Perhatikan gambar berikut.\n\nPanjang AD = BE = 17 cm dan DE = 15 cm. Luas bangun AGBCHD adalah ...",
-    gambar: <SoalImage src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,dpr_auto/v1783117326/SEGITIGA_DAN_SEGIEMPAT_-_LATIHAN_DASAR_-_NO_6_q1aigy.png" alt="Soal No. 6 - Luas bangun AGBCHD" />,
+    soalSvg: "latihan-dasar-4",
     options: ["A. 375 $cm^2$", "B. 525 $cm^2$", "C. 600 $cm^2$", "D. 750 $cm^2$"],
     jawaban: "C",
     pembahasan: "Konsep & Trik: AD = BE = 17 dan DE = 15 menyiratkan kemunculan tripel Pythagoras 8-15-17. Pisahkan bangun menjadi persegi panjang (DE × tinggi) ditambah dua segitiga siku-siku 8-15-17.\n\nLangkah: tinggi tambahan $=\\sqrt{17^2-15^2}=\\sqrt{64}=8$. Luas total persegi panjang + dua segitiga $=600$ cm².\n\nTips: tripel 8-15-17 sangat khas; selalu cek bila muncul angka 15 dan 17 bersamaan.\n\nKesimpulan: luas bangun AGBCHD adalah 600 cm².\n\nJawaban: C",
@@ -249,7 +479,7 @@ const latihanDasar: LatihanSoal[] = [
   {
     no: 5, type: "pg",
     soal: "Perhatikan gambar berikut.\n\nLuas daerah yang diarsir adalah ...",
-    gambar: <SoalImage src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,dpr_auto/v1783117327/SEGITIGA_DAN_SEGIEMPAT_-_LATIHAN_DASAR_-_NO_7_oirzof.png" alt="Soal No. 7 - Luas bangun" />,
+    soalSvg: "latihan-dasar-5",
     options: ["A. 60 $cm^2$", "B. 66 $cm^2$", "C. 72 $cm^2$", "D. 90 $cm^2$"],
     jawaban: "B",
     pembahasan: "Konsep & Trik: daerah arsir = luas bangun besar dikurangi luas bagian yang tidak diarsir (atau langsung pisahkan menjadi bagian-bagian standar).\n\nLangkah: hitung luas bangun pembungkus, lalu kurangi luas bagian putih. Hasil $=66$ cm².\n\nTips: strategi \"luas total dikurangi luas kosong\" biasanya lebih cepat untuk daerah arsir tidak teratur.\n\nKesimpulan: luas daerah yang diarsir adalah 66 cm².\n\nJawaban: B",
@@ -257,7 +487,7 @@ const latihanDasar: LatihanSoal[] = [
   {
     no: 6, type: "pg",
     soal: "Perhatikan gambar di bawah!\n\nLuas daerah yang diarsir adalah ...",
-    gambar: <SoalImage src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,dpr_auto/v1783117326/SEGITIGA_DAN_SEGIEMPAT_-_LATIHAN_DASAR_-_NO_8_zixplk.png" alt="Soal No. 8 - Luas daerah yang diarsir" />,
+    soalSvg: "latihan-dasar-6",
     options: ["A. 42 $cm^2$", "B. 56 $cm^2$", "C. 70 $cm^2$", "D. 84 $cm^2$"],
     jawaban: "C",
     pembahasan: "Konsep & Trik: bagi daerah arsir menjadi segitiga/persegi panjang, lalu pakai rumus standar.\n\nLangkah: identifikasi daerah arsir. Gunakan $L_{\\triangle}=\\frac{1}{2}\\cdot a\\cdot t$ dan $L_{persegi\\ panjang}=p\\cdot l$. Total $=70$ cm².\n\nTips: garis bantu sering kali memecah daerah arsir kompleks menjadi 2-3 bentuk standar.\n\nKesimpulan: luas daerah yang diarsir adalah 70 cm².\n\nJawaban: C",
@@ -265,7 +495,7 @@ const latihanDasar: LatihanSoal[] = [
   {
     no: 7, type: "pg",
     soal: "Perhatikan gambar persegi ABCD dan persegi panjang BEFG berikut!\n\nJika luas daerah yang tidak diarsir 68 $cm^2$, luas daerah yang diarsir adalah ...",
-    gambar: <SoalImage src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,dpr_auto/v1783117326/SEGITIGA_DAN_SEGIEMPAT_-_LATIHAN_DASAR_-_NO_9_fs6m6x.png" alt="Soal No. 9 - Persegi ABCD dan persegi panjang BEFG" />,
+    soalSvg: "latihan-dasar-7",
     options: ["A. 24 $cm^2$", "B. 28 $cm^2$", "C. 30 $cm^2$", "D. 56 $cm^2$"],
     jawaban: "B",
     pembahasan: "Konsep & Trik: pakai prinsip luas arsir = luas total dikurangi luas tak diarsir. Kalau dua bangun tumpang tindih, gunakan inklusi-eksklusi.\n\nLangkah: misalkan luas persegi $=a^2$ dan luas persegi panjang $=p\\cdot l$. Luas tak diarsir $=a^2+p\\cdot l-2\\cdot\\text{arsir}=68$. Dengan ukuran pada gambar, luas arsir $=28$ cm².\n\nTips: inklusi-eksklusi $|A\\cup B|=|A|+|B|-|A\\cap B|$ berguna saat bangun tumpang tindih.\n\nKesimpulan: luas daerah yang diarsir adalah 28 cm².\n\nJawaban: B",

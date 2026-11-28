@@ -142,6 +142,20 @@ const renderQuestionImage = (source: string, soalNo: number, imageScale: ImageSc
   );
 };
 
+const getQuestionDiagram = (
+  soal: LatihanSoal,
+  soalSvgMap: Props["soalSvgMap"],
+  gambarMap: Props["gambarMap"],
+  imageScale: ImageScale,
+) => {
+  const svgDiagram = soal.soalSvg && soalSvgMap?.[soal.soalSvg];
+  return soal.gambar
+    ?? svgDiagram
+    ?? (typeof gambarMap?.[soal.no] === "string"
+      ? renderQuestionImage(gambarMap[soal.no] as string, soal.no, imageScale)
+      : gambarMap?.[soal.no]);
+};
+
 const renderWithLatex = (text: string, imageScale: ImageScale = "default") => {
   const trimmed = text.trim();
   if (isImageUrl(trimmed)) {
@@ -654,11 +668,7 @@ const TKAPemantapanLayout = ({ title, backPath = "/tka/modul-pemantapan", materi
                 const pgkAnswerLabel = type === "pgk" && correctContohPGK.length > 0
                   ? correctContohPGK.map(index => `(${index + 1})`).join(", ")
                   : "";
-                const diagram = soal.gambar
-                  ?? (soal.soalSvg && soalSvgMap?.[soal.soalSvg])
-                  ?? (typeof gambarMap?.[soal.no] === "string"
-                    ? renderQuestionImage(gambarMap[soal.no] as string, soal.no, soalImageScale)
-                    : gambarMap?.[soal.no]);
+                const diagram = getQuestionDiagram(soal, soalSvgMap, gambarMap, soalImageScale);
                 const hasInlineVisual = soal.soal.split('\n').some((line) =>
                   line.trim() === "[DIAGRAM]" || /^\[IMAGE:[^|]+(?:\|\w+)?\]$/.test(line.trim())
                 );
@@ -989,11 +999,7 @@ const TKAPemantapanLayout = ({ title, backPath = "/tka/modul-pemantapan", materi
                 const correctOptionText = soal.jawaban
                   ? soal.options?.[optionLetters.indexOf(soal.jawaban)]?.replace(/^[A-E]\.\s*/, "")
                   : undefined;
-                const diagram = soal.gambar
-                  ?? (soal.soalSvg && soalSvgMap?.[soal.soalSvg])
-                  ?? (typeof gambarMap?.[soal.no] === "string"
-                    ? renderQuestionImage(gambarMap[soal.no] as string, soal.no, soalImageScale)
-                    : gambarMap?.[soal.no]);
+                const diagram = getQuestionDiagram(soal, soalSvgMap, gambarMap, soalImageScale);
                 const questionLines = soal.soal.split('\n');
                 const hasDiagramPlaceholder = questionLines.some((line) => line.trim() === "[DIAGRAM]");
                 const hasInlineVisual = questionLines.some((line) =>
@@ -1050,7 +1056,7 @@ const TKAPemantapanLayout = ({ title, backPath = "/tka/modul-pemantapan", materi
                             const skipTightBreak = soal.diagramTight && (
                               hasDiagramPlaceholder
                                 ? trimmedLine === "[DIAGRAM]" || questionLines[lineIdx - 1]?.trim() === "[DIAGRAM]"
-                                : lineIdx === 1
+                                : lineIdx === 1 || diagramInserted
                             );
                             const imgMatch = trimmedLine.match(/^\[IMAGE:([^|]+)(?:\|(\w+))?\]$/);
                             if (imgMatch) {
