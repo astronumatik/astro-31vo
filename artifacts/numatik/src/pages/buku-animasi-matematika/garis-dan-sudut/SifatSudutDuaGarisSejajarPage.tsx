@@ -134,11 +134,11 @@ const uiMap = {
     ex1qc: ". Jika",
     ex1qd: ", tentukan besar:",
     ex1qa2: "a)",
-    ex1qb2: "(sudut sehadap)",
+    ex1qb2: "",
     ex1qc2: "b)",
-    ex1qd2: "(sudut bertolak belakang dengan ∠A1 di titik A)",
-    ex1aa: "a) Sudut sehadap → sama besar:",
-    ex1ab: "b) ∠A2 adalah sudut lurus dengan ∠A1 (membentuk garis lurus):",
+    ex1qd2: "",
+    ex1aa: "a) ∠B1 dan ∠A1 saling sehadap, sehingga sama besar:",
+    ex1ab: "b) ∠A2 dan ∠A1 saling berpelurus karena membentuk garis lurus:",
     ex1ans: "Jawaban:",
     ex2q: "Garis",
     ex2qmid: "dipotong oleh garis",
@@ -277,11 +277,11 @@ const uiMap = {
     ex1qc: ". If",
     ex1qd: ", find:",
     ex1qa2: "a)",
-    ex1qb2: "(corresponding angle)",
+    ex1qb2: "",
     ex1qc2: "b)",
-    ex1qd2: "(vertical angle with ∠A1 at point A)",
-    ex1aa: "a) Corresponding angles → equal:",
-    ex1ab: "b) ∠A2 and ∠A1 are supplementary (they form a straight line):",
+    ex1qd2: "",
+    ex1aa: "a) ∠B1 and ∠A1 are corresponding angles, so they are equal:",
+    ex1ab: "b) ∠A2 and ∠A1 form a supplementary linear pair:",
     ex1ans: "Answer:",
     ex2q: "Line",
     ex2qmid: "is cut by line",
@@ -420,11 +420,11 @@ const uiMap = {
     ex1qc: "が切る。",
     ex1qd: "のとき、次を求めなさい：",
     ex1qa2: "a)",
-    ex1qb2: "（同位角）",
+    ex1qb2: "",
     ex1qc2: "b)",
-    ex1qd2: "（点Aで∠A1と対頂角）",
-    ex1aa: "a) 同位角 → 等しい：",
-    ex1ab: "b) ∠A2と∠A1は補角（直線を作る）：",
+    ex1qd2: "",
+    ex1aa: "a) ∠B1と∠A1は同位角なので等しい：",
+    ex1ab: "b) ∠A2と∠A1は一直線をつくる補角：",
     ex1ans: "答え：",
     ex2q: "直線",
     ex2qmid: "を直線",
@@ -978,9 +978,32 @@ const getSections = (ui: UI): Section[] => [
 ────────────────────────────────────────── */
 type Example = { level: string; color: string; bg: string; border: string; question: React.ReactNode; answer: React.ReactNode };
 
-const ContohSoalSVG = ({ labelA, labelB, type }: { labelA: string; labelB: string; type: "sehadap" | "berseberangan" | "sepihak" }) => {
+const EXAMPLE_POINT_A = { x: 65 + 52 * 83 / 160, y: 60 };
+const EXAMPLE_POINT_B = { x: 65 + 127 * 83 / 160, y: 135 };
+
+const exampleAngleLabelPosition = (center: { x: number; y: number }, angleNumber: 1 | 2 | 3 | 4) => {
+  const isLeft = angleNumber === 2 || angleNumber === 3;
+  const isAbove = angleNumber === 1 || angleNumber === 2;
+  return {
+    x: center.x + (isLeft ? -14 : 14),
+    y: center.y + (isAbove ? -12 : 20),
+    textAnchor: isLeft ? "end" as const : "start" as const,
+  };
+};
+
+const ContohSoalSVG = ({ labelA, labelB, angleA, angleB, type, showAllAngles = false }: {
+  labelA: string;
+  labelB: string;
+  angleA: 1 | 2 | 3 | 4;
+  angleB: 1 | 2 | 3 | 4;
+  type: "sehadap" | "berseberangan" | "sepihak";
+  showAllAngles?: boolean;
+}) => {
   const colorA = type === "sepihak" ? "#fb923c" : "#facc15";
   const colorB = type === "sepihak" ? "#fb923c" : "#facc15";
+  const labelPositionA = exampleAngleLabelPosition(EXAMPLE_POINT_A, angleA);
+  const labelPositionB = exampleAngleLabelPosition(EXAMPLE_POINT_B, angleB);
+  const angleNumbers = [1, 2, 3, 4] as const;
   return (
     <svg viewBox="0 0 280 175" className="w-full max-w-xs mx-auto my-2">
       <defs>
@@ -998,13 +1021,40 @@ const ContohSoalSVG = ({ labelA, labelB, type }: { labelA: string; labelB: strin
       <text x="268" y="139" fill="#a78bfa" fontSize="11" fontFamily="monospace">g₂</text>
       <line x1="65" y1="8" x2="148" y2="168" stroke="#fb923c" strokeWidth="2"
         markerEnd={"url(#cAr3" + type + ")"} />
-      <circle cx="93" cy="60" r="3" fill="#facc15" />
-      <circle cx="122" cy="135" r="3" fill="#facc15" />
-      <text x="70" y="56" fill="#facc15" fontSize="10" fontFamily="monospace">A</text>
-      <text x="103" y="131" fill="#facc15" fontSize="10" fontFamily="monospace">B</text>
-      <text x="100" y="53" fill={colorA} fontSize="11" fontFamily="monospace" fontWeight="bold">{labelA}</text>
-      {type === "berseberangan" && <text x="74" y="148" fill={colorB} fontSize="11" fontFamily="monospace" fontWeight="bold">{labelB}</text>}
-      {type !== "berseberangan" && <text x="128" y="148" fill={colorB} fontSize="11" fontFamily="monospace" fontWeight="bold">{labelB}</text>}
+      <circle cx={EXAMPLE_POINT_A.x} cy={EXAMPLE_POINT_A.y} r="3" fill="#facc15" />
+      <circle cx={EXAMPLE_POINT_B.x} cy={EXAMPLE_POINT_B.y} r="3" fill="#facc15" />
+      <text
+        x={EXAMPLE_POINT_A.x - (showAllAngles ? 38 : 20)}
+        y={EXAMPLE_POINT_A.y - (showAllAngles ? 32 : 4)}
+        fill="#facc15"
+        fontSize="10"
+        fontFamily="monospace"
+      >
+        A
+      </text>
+      <text x={EXAMPLE_POINT_B.x} y={EXAMPLE_POINT_B.y + (showAllAngles ? 36 : 30)} fill="#facc15" fontSize="10" fontFamily="monospace" textAnchor="middle">B</text>
+      {showAllAngles ? (
+        <>
+          <AngleSector center={EXAMPLE_POINT_A} angleNumber={angleA} color="#facc15" />
+          {angleNumbers.map(angleNumber => {
+            const positionA = exampleAngleLabelPosition(EXAMPLE_POINT_A, angleNumber);
+            const positionB = exampleAngleLabelPosition(EXAMPLE_POINT_B, angleNumber);
+            return (
+              <g key={angleNumber}>
+                <text x={positionA.x} y={positionA.y} textAnchor={positionA.textAnchor} fill="#facc15" fontSize="9" fontFamily="monospace" fontWeight="bold">
+                  {angleNumber === angleA ? labelA : `A${angleNumber}`}
+                </text>
+                <text x={positionB.x} y={positionB.y} textAnchor={positionB.textAnchor} fill="#facc15" fontSize="9" fontFamily="monospace" fontWeight="bold">B{angleNumber}</text>
+              </g>
+            );
+          })}
+        </>
+      ) : (
+        <>
+          <text x={labelPositionA.x} y={labelPositionA.y} textAnchor={labelPositionA.textAnchor} fill={colorA} fontSize="9" fontFamily="monospace" fontWeight="bold">{labelA}</text>
+          <text x={labelPositionB.x} y={labelPositionB.y} textAnchor={labelPositionB.textAnchor} fill={colorB} fontSize="9" fontFamily="monospace" fontWeight="bold">{labelB}</text>
+        </>
+      )}
     </svg>
   );
 };
@@ -1023,7 +1073,7 @@ const getExamples = (ui: UI): Example[] => [
         </p>
         <p>{ui.ex1qa2} <InlineMath math="\angle B1" /> {ui.ex1qb2}</p>
         <p>{ui.ex1qc2} <InlineMath math="\angle A2" /> {ui.ex1qd2}</p>
-        <ContohSoalSVG labelA="65°" labelB="∠B1=?" type="sehadap" />
+        <ContohSoalSVG labelA="65°" labelB="∠B1=?" angleA={1} angleB={1} type="sehadap" showAllAngles />
       </div>
     ),
     answer: (
@@ -1054,7 +1104,7 @@ const getExamples = (ui: UI): Example[] => [
           {ui.ex2qc} <InlineMath math="\angle A3 = (4x - 10)°" /> {ui.ex2qd} <InlineMath math="\angle B1 = (2x + 30)°" />.
         </p>
         <p>{ui.ex2qe} <InlineMath math="\angle A3" /> {ui.ex2qf} <InlineMath math="\angle B1" /> {ui.ex2qg} <InlineMath math="x" /> {ui.ex2qh}</p>
-        <ContohSoalSVG labelA="∠A3=(4x-10)°" labelB="∠B1=(2x+30)°" type="berseberangan" />
+        <ContohSoalSVG labelA="∠A3=(4x-10)°" labelB="∠B1=(2x+30)°" angleA={3} angleB={1} type="berseberangan" />
       </div>
     ),
     answer: (
@@ -1089,7 +1139,7 @@ const getExamples = (ui: UI): Example[] => [
         </p>
         <p><strong className="text-red-300"><InlineMath math="\angle A3" /> {ui.ex3qe}</strong></p>
         <p>{ui.ex3qf} <InlineMath math="x" /> {ui.ex3qg}</p>
-        <ContohSoalSVG labelA="∠A3=(5x+15)°" labelB="∠B2=(3x+25)°" type="sepihak" />
+        <ContohSoalSVG labelA="∠A3=(5x+15)°" labelB="∠B2=(3x+25)°" angleA={3} angleB={2} type="sepihak" />
       </div>
     ),
     answer: (
