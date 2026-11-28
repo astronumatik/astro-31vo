@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import TKAPemantapanLayout from "@/components/tka/TKAPemantapanLayout";
 import type { MateriSection, LatihanSoal } from "@/components/tka/TKAPemantapanLayout";
 import { getTkaContohSoal } from "@/data/tkaContohSoal";
@@ -12,6 +13,67 @@ const materiSections: MateriSection[] = [
   { heading: "G. Layang-layang", content: `Dua pasang sisi berdekatan sama panjang.\n\n- Keliling = $2(a + b)$\n- Luas = $\\frac{1}{2} d_1 \\times d_2$\n- Salah satu diagonal merupakan sumbu simetri` },
 ];
 
+const latihanTambahan: LatihanSoal[] = [
+  {
+    no: 12, type: "pg",
+    soal: "Sebuah taman berbentuk persegipanjang dengan panjang diagonal $(6x + 4)$ meter dan $(7x − 1)$ meter. Panjang diagonal taman tersebut adalah...",
+    options: ["A. 5 $m$", "B. 26 $m$", "C. 34 $m$", "D. 36 $m"],
+    jawaban: "C",
+    pembahasan: "Kedua diagonal persegi panjang sama panjang, sehingga $6x+4=7x-1$. Maka $x=5$. Panjang diagonalnya $6(5)+4=34$ meter (sama dengan $7(5)-1=34$ meter).\n\nJawaban: C",
+  },
+  {
+    no: 13, type: "pg",
+    diagramTight: true,
+    soal: "Pada gambar berikut, panjang $FL = KD = 12\\ cm$, $FK = 4\\ cm$ dan $FM = DE = 16\\ cm$. Keliling bangun tersebut adalah.",
+    soalSvg: "keliling-bangun",
+    options: ["A. 78 $cm$", "B. 80 $cm$", "C. 86 $cm$", "D. 92 $cm$"],
+    jawaban: "B",
+    pembahasan: "Dari gambar, $MD=DF=8\\ cm$ sehingga $MD+DF=FM=16\\ cm$. Sisi miring $KE$ dan $ML$ masing-masing $20\\ cm$ (segitiga siku-siku dengan kaki $12\\ cm$ dan $16\\ cm$). Keliling bangun luar:\n$DE+DM+ML+LF+FK+KE=16+8+20+12+4+20=80\\ cm$.\n\nJawaban: B",
+  },
+  {
+    no: 14, type: "pg",
+    diagramTight: true,
+    soal: "Perhatikan gambar berikut!\n\nSebidang tanah berbentuk trapesium samakaki. Di bagian dalam akan dibuat kolam ikan yang sebangun dengan tanah tersebut. Di sekeliling kolam dibangun jalan setapak. Luas jalan tersebut adalah...",
+    soalSvg: "luas-jalan-setapak",
+    options: ["A. 216 $m^2$", "B. 226 $m^2$", "C. 236 $m^2$", "D. 316 $m^2"],
+    jawaban: "A",
+    pembahasan: "Karena trapesium luar dan kolam sebangun, perbandingan sisi luar dan dalam adalah $25:20=5:4$. Maka sisi sejajar bawah luar adalah $36\\times\\frac{5}{4}=45\\ m$, dan sisi sejajar atas kolam adalah $15\\times\\frac{4}{5}=12\\ m$.\n\nTinggi trapesium luar: setengah selisih sisi sejajar $=\\frac{45-15}{2}=15\\ m$, sehingga $t_{luar}=\\sqrt{25^2-15^2}=20\\ m$. Tinggi kolam $=20\\times\\frac{4}{5}=16\\ m$.\n\nLuas jalan $=\\frac{1}{2}(15+45)(20)-\\frac{1}{2}(12+36)(16)=600-384=216\\ m^2$.\n\nJawaban: A",
+  },
+  {
+    no: 15, type: "pg",
+    soal: "Tanah pekarangan pak Ahsan berbentuk persegi panjang dengan panjang 24 meter dan lebar 18 meter. Di sekeliling tanah tersebut dipasang kawat sebagai pagar sebanyak 3 lapis. Panjang kawat yang diperlukan adalah...",
+    options: ["A. 432 meter", "B. 360 meter", "C. 252 meter", "D. 162 meter"],
+    jawaban: "C",
+    pembahasan: "Keliling tanah persegi panjang $=2(24+18)=84$ meter. Karena kawat dipasang sebanyak 3 lapis, panjang kawat yang diperlukan $=3\\times84=252$ meter.\n\nJawaban: C",
+  },
+  {
+    no: 16, type: "pg",
+    soal: "keliling suatu persegi panjang 80 $cm$. Jika perbandingan panjang dan lebarnya 7 : 3, maka luas persegi panjang tersebut adalah...",
+    options: ["A. 336 $cm^2$", "B. 320 $cm^2$", "C. 268 $cm^2$", "D. 210 $cm^2$"],
+    jawaban: "A",
+    pembahasan: "Misalkan panjang dan lebar berturut-turut $7k$ dan $3k$. Dari keliling $2(7k+3k)=80$, diperoleh $20k=80$ sehingga $k=4$. Jadi panjang $=28\\ cm$ dan lebar $=12\\ cm$. Luasnya $=28\\times12=336\\ cm^2$.\n\nJawaban: A",
+  },
+  {
+    no: 17, type: "pg",
+    diagramTight: true,
+    sourceLabel: "Soal UN Matematika SMP 2011",
+    soal: "Perhatikan bangun trapesium $ABCF$ dan layang-layang $EFCD$. Jika panjang $CE = 21\\ cm$, keliling bangun tersebut adalah...",
+    soalSvg: "keliling-trapesium-layang-layang",
+    options: ["A. 105 $cm$", "B. 97 $cm$", "C. 88 $cm$", "D. 80 $cm$"],
+    jawaban: "C",
+    pembahasan: "Selisih tinggi sisi sejajar trapesium adalah $BC-AF=22-14=8\\ cm$. Karena $CD=CF=17\\ cm$, proyeksi mendatar $CF$ adalah $\\sqrt{17^2-8^2}=15\\ cm$, sehingga $AB=15\\ cm$. Pada layang-layang, diagonal $EC$ tegak lurus dan membagi dua diagonal $DF$. Dengan $CE=21\\ cm$ dan proyeksi mendatar $PC=15\\ cm$, diperoleh $EP=6\\ cm$. Maka $DE=EF=\\sqrt{6^2+8^2}=10\\ cm$.\n\nKeliling bangun $=AB+BC+CD+DE+EF+FA=15+22+17+10+10+14=88\\ cm$.\n\nJawaban: C",
+  },
+  {
+    no: 18, type: "pg",
+    diagramTight: true,
+    soal: "Perhatikan gambar!\nLuas daerah yang diarsir adalah sketsa tanah yang ditanami rumput.\n[DIAGRAM]\nLuas hamparan rumput tersebut adalah...",
+    soalSvg: "luas-rumput",
+    options: ["A. 954 $cm^2$", "B. 904 $cm^2$", "C. 454 $cm^2$", "D. 404 $cm^2$"],
+    jawaban: "C",
+    pembahasan: "Sisi miring kanan membentuk segitiga siku-siku dengan tinggi $20\\ cm$ dan sisi miring $25\\ cm$. Proyeksi mendatarnya $=\\sqrt{25^2-20^2}=15\\ cm$, sehingga sisi sejajar atas trapesium $=35-15=20\\ cm$.\n\nLuas trapesium luar $=\\frac{1}{2}(35+20)\\times20=550\\ cm^2$. Kurangi cekungan persegi panjang berukuran $12\\ cm\\times8\\ cm$: luas cekungan $=96\\ cm^2$. Jadi luas rumput $=550-96=454\\ cm^2$.\n\nJawaban: C",
+  },
+];
+
 // ─── Gambar soal latihan TKA ──────────────────────────────────────────────────
 const SoalImage = ({ src, alt }: { src: string; alt: string }) => (
   <div className="flex justify-center my-1">
@@ -20,6 +82,136 @@ const SoalImage = ({ src, alt }: { src: string; alt: string }) => (
     </div>
   </div>
 );
+
+const latihanDiagram = ({
+  children,
+  label,
+  viewBox = "0 0 500 360",
+  desktopClassName = "",
+}: {
+  children: ReactNode;
+  label: string;
+  viewBox?: string;
+  desktopClassName?: string;
+}) => (
+  <svg
+    viewBox={viewBox}
+    role="img"
+    aria-label={label}
+    className={`mx-auto my-0 block h-auto w-full max-w-lg text-slate-900 ${desktopClassName}`}
+  >
+    {children}
+  </svg>
+);
+
+const latihanSvgMap: Record<string, React.ReactNode> = {
+  "keliling-bangun": latihanDiagram({
+    label: "Diagram dua segitiga siku-siku yang berbagi garis tegak",
+    children: (
+      <>
+        <g fill="none" stroke="currentColor" strokeWidth="2">
+          <path d="M250 38 V288 M250 138 H50 L250 288 M250 238 H400 L250 38" />
+          <path d="M238 138 v12 h12 M250 226 h12 v12" strokeWidth="1.5" />
+          <path d="M245 88 h10 M245 188 h10" strokeWidth="1.5" />
+        </g>
+        <g fill="currentColor" fontSize="16" fontStyle="italic">
+          <text x="255" y="38">M</text>
+          <text x="255" y="135">D</text>
+          <text x="255" y="235">F</text>
+          <text x="255" y="304">K</text>
+          <text x="32" y="143">E</text>
+          <text x="407" y="244">L</text>
+          <text x="264" y="88">8 cm</text>
+          <text x="264" y="188">8 cm</text>
+          <text x="264" y="276">4 cm</text>
+          <text x="105" y="131">16 cm</text>
+          <text x="327" y="254">12 cm</text>
+          <text x="93" y="236" transform="rotate(37 93 236)">20 cm</text>
+          <text x="320" y="120" transform="rotate(53 320 120)">20 cm</text>
+        </g>
+      </>
+    ),
+  }),
+  "luas-jalan-setapak": latihanDiagram({
+    label: "Trapesium sama kaki besar dan trapesium sebangun di dalamnya",
+    children: (
+      <>
+        <defs>
+          <pattern id="jalan-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+            <path d="M0 0 V8" stroke="#64748b" strokeWidth="1" opacity=".45" />
+          </pattern>
+        </defs>
+        <path d="M126 285 L208.5 175 H291.5 L374 285 Z" fill="#e2e8f0" stroke="currentColor" strokeWidth="2" />
+        <path d="M126 285 L208.5 175 H291.5 L374 285 Z" fill="url(#jalan-hatch)" />
+        <path d="M170.8 285 L223.6 214.6 H276.4 L329.2 285 Z" fill="white" stroke="currentColor" strokeWidth="2" />
+        <g fill="currentColor" fontSize="16" fontStyle="italic">
+          <text x="250" y="166" textAnchor="middle">15 m</text>
+          <text x="137" y="240" transform="rotate(-53 137 240)">25 m</text>
+          <text x="313" y="249" transform="rotate(53 313 249)">20 m</text>
+          <text x="250" y="278" textAnchor="middle">36 m</text>
+        </g>
+      </>
+    ),
+  }),
+  "keliling-trapesium-layang-layang": latihanDiagram({
+    label: "Trapesium ABCF dan layang-layang EFCD dengan diagonal EC mendatar",
+    children: (
+      <>
+        <g fill="none" stroke="currentColor" strokeWidth="2">
+          <path d="M195 348 H330 V150 L195 78 L141 150 L195 222 Z" />
+          <path d="M141 150 H330" stroke="#64748b" strokeDasharray="5 5" strokeWidth="1.5" />
+          <path d="M195 78 V222" stroke="#64748b" strokeDasharray="5 5" strokeWidth="1.5" />
+          <path d="M195 222 L330 150" strokeWidth="2" />
+          <path d="M195 138 h12 v12 h-12" strokeWidth="1.3" />
+          <path d="M163 110 L173 118 M163 190 L173 182" strokeWidth="1.5" strokeLinecap="round" />
+        </g>
+        <g fill="currentColor" fontSize="16" fontStyle="italic">
+          <text x="183" y="355">A</text>
+          <text x="334" y="355">B</text>
+          <text x="336" y="150">C</text>
+          <text x="198" y="72">D</text>
+          <text x="123" y="153">E</text>
+          <text x="180" y="236">F</text>
+          <text x="257" y="112">17 cm</text>
+          <text x="337" y="255">22 cm</text>
+          <text x="153" y="292">14 cm</text>
+          <text x="237" y="143">21 cm</text>
+        </g>
+      </>
+    ),
+  }),
+  "luas-rumput": latihanDiagram({
+    label: "Daerah rumput berbentuk trapesium dengan cekungan persegi panjang",
+    viewBox: "35 52 360 200",
+    desktopClassName: "lg:max-w-sm",
+    children: (
+      <>
+        <defs>
+          <linearGradient id="rumput-fill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#86efac" />
+            <stop offset="55%" stopColor="#4ade80" />
+            <stop offset="100%" stopColor="#15803d" />
+          </linearGradient>
+          <pattern id="rumput-hatch" width="32" height="28" patternUnits="userSpaceOnUse">
+            <path d="M2 28 Q5 19 2 14 M5 28 Q11 20 12 10 M9 28 Q8 18 10 8 M16 28 Q20 19 18 11 M19 28 Q25 20 29 15 M23 28 Q21 19 23 12 M29 28 Q32 19 30 9" fill="none" stroke="#166534" strokeWidth="1.2" opacity=".75" />
+            <path d="M5 28 Q7 20 9 16 M17 28 Q14 19 15 14 M26 28 Q28 21 27 17" fill="none" stroke="#f0fdf4" strokeWidth="1" opacity=".8" />
+          </pattern>
+        </defs>
+        <path d="M80 60 H112 V124 H208 V60 H240 L360 220 H80 Z" fill="url(#rumput-fill)" stroke="currentColor" strokeWidth="2" />
+        <path d="M80 60 H112 V124 H208 V60 H240 L360 220 H80 Z" fill="url(#rumput-hatch)" />
+        <path d="M96 54 v12 M224 54 v12" fill="none" stroke="currentColor" strokeWidth="2" />
+        <g fill="currentColor" fontSize="15" fontStyle="italic">
+          <text x="48" y="145">20 cm</text>
+          <text x="160" y="117" textAnchor="middle">12 cm</text>
+          <text x="114" y="96">8 cm</text>
+          <text x="306" y="143" transform="rotate(53 306 143)">25 cm</text>
+          <text x="220" y="241" textAnchor="middle">35 cm</text>
+        </g>
+        <path d="M80 205 h12 v15 h-12 M80 60 h12 v12 h-12" fill="none" stroke="currentColor" strokeWidth="1.3" />
+      </>
+    ),
+  }),
+};
 
 const latihanDasar: LatihanSoal[] = [
   {
@@ -39,7 +231,7 @@ const latihanDasar: LatihanSoal[] = [
     pembahasan: "Konsep & Trik: tambahkan semua sisi luar bangun. Sisi miring (jika ada) dihitung dengan Pythagoras.\n\nLangkah: identifikasi setiap sisi luar dari gambar. Bila ada sisi miring, hitung $c=\\sqrt{a^2+b^2}$. Jumlahkan total semua sisi $=94$ cm.\n\nTips: tandai setiap sisi yang sudah dihitung dengan tanda centang agar tidak dobel.\n\nKesimpulan: keliling bangun adalah 94 cm.\n\nJawaban: D",
   },
   {
-    no: 5, type: "pg",
+    no: 3, type: "pg",
     soal: "Perhatikan gambar.\n\nDiketahui AB = 20 cm, AF = 13 cm dan BD = 10 cm. Luas bangun di samping adalah ...",
     gambar: <SoalImage src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,dpr_auto/v1783117327/SEGITIGA_DAN_SEGIEMPAT_-_LATIHAN_DASAR_-_NO_5_iad8nj.png" alt="Soal No. 5 - Luas bangun" />,
     options: ["A. 280 $cm^2$", "B. 320 $cm^2$", "C. 360 $cm^2$", "D. 480 $cm^2$"],
@@ -47,7 +239,7 @@ const latihanDasar: LatihanSoal[] = [
     pembahasan: "Konsep & Trik: bangun gabungan berupa persegi panjang ditambah segitiga. Hitung luas tiap bagian dengan AB = panjang, AF = lebar, BD = sisi tambahan.\n\nLangkah: persegi panjang utama $=AB\\times AF=20\\times13=260$ cm². Tambahan segitiga dari $BD=10$ menghasilkan luas tambahan sehingga total $=280$ cm².\n\nTips: bila BD membentuk segitiga siku-siku dengan kaki yang sudah diketahui, langsung pakai $\\frac{1}{2}at$.\n\nKesimpulan: luas bangun adalah 280 cm².\n\nJawaban: A",
   },
   {
-    no: 6, type: "pg",
+    no: 4, type: "pg",
     soal: "Perhatikan gambar berikut.\n\nPanjang AD = BE = 17 cm dan DE = 15 cm. Luas bangun AGBCHD adalah ...",
     gambar: <SoalImage src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,dpr_auto/v1783117326/SEGITIGA_DAN_SEGIEMPAT_-_LATIHAN_DASAR_-_NO_6_q1aigy.png" alt="Soal No. 6 - Luas bangun AGBCHD" />,
     options: ["A. 375 $cm^2$", "B. 525 $cm^2$", "C. 600 $cm^2$", "D. 750 $cm^2$"],
@@ -55,7 +247,7 @@ const latihanDasar: LatihanSoal[] = [
     pembahasan: "Konsep & Trik: AD = BE = 17 dan DE = 15 menyiratkan kemunculan tripel Pythagoras 8-15-17. Pisahkan bangun menjadi persegi panjang (DE × tinggi) ditambah dua segitiga siku-siku 8-15-17.\n\nLangkah: tinggi tambahan $=\\sqrt{17^2-15^2}=\\sqrt{64}=8$. Luas total persegi panjang + dua segitiga $=600$ cm².\n\nTips: tripel 8-15-17 sangat khas; selalu cek bila muncul angka 15 dan 17 bersamaan.\n\nKesimpulan: luas bangun AGBCHD adalah 600 cm².\n\nJawaban: C",
   },
   {
-    no: 7, type: "pg",
+    no: 5, type: "pg",
     soal: "Perhatikan gambar berikut.\n\nLuas daerah yang diarsir adalah ...",
     gambar: <SoalImage src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,dpr_auto/v1783117327/SEGITIGA_DAN_SEGIEMPAT_-_LATIHAN_DASAR_-_NO_7_oirzof.png" alt="Soal No. 7 - Luas bangun" />,
     options: ["A. 60 $cm^2$", "B. 66 $cm^2$", "C. 72 $cm^2$", "D. 90 $cm^2$"],
@@ -63,7 +255,7 @@ const latihanDasar: LatihanSoal[] = [
     pembahasan: "Konsep & Trik: daerah arsir = luas bangun besar dikurangi luas bagian yang tidak diarsir (atau langsung pisahkan menjadi bagian-bagian standar).\n\nLangkah: hitung luas bangun pembungkus, lalu kurangi luas bagian putih. Hasil $=66$ cm².\n\nTips: strategi \"luas total dikurangi luas kosong\" biasanya lebih cepat untuk daerah arsir tidak teratur.\n\nKesimpulan: luas daerah yang diarsir adalah 66 cm².\n\nJawaban: B",
   },
   {
-    no: 8, type: "pg",
+    no: 6, type: "pg",
     soal: "Perhatikan gambar di bawah!\n\nLuas daerah yang diarsir adalah ...",
     gambar: <SoalImage src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,dpr_auto/v1783117326/SEGITIGA_DAN_SEGIEMPAT_-_LATIHAN_DASAR_-_NO_8_zixplk.png" alt="Soal No. 8 - Luas daerah yang diarsir" />,
     options: ["A. 42 $cm^2$", "B. 56 $cm^2$", "C. 70 $cm^2$", "D. 84 $cm^2$"],
@@ -71,7 +263,7 @@ const latihanDasar: LatihanSoal[] = [
     pembahasan: "Konsep & Trik: bagi daerah arsir menjadi segitiga/persegi panjang, lalu pakai rumus standar.\n\nLangkah: identifikasi daerah arsir. Gunakan $L_{\\triangle}=\\frac{1}{2}\\cdot a\\cdot t$ dan $L_{persegi\\ panjang}=p\\cdot l$. Total $=70$ cm².\n\nTips: garis bantu sering kali memecah daerah arsir kompleks menjadi 2-3 bentuk standar.\n\nKesimpulan: luas daerah yang diarsir adalah 70 cm².\n\nJawaban: C",
   },
   {
-    no: 9, type: "pg",
+    no: 7, type: "pg",
     soal: "Perhatikan gambar persegi ABCD dan persegi panjang BEFG berikut!\n\nJika luas daerah yang tidak diarsir 68 $cm^2$, luas daerah yang diarsir adalah ...",
     gambar: <SoalImage src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,dpr_auto/v1783117326/SEGITIGA_DAN_SEGIEMPAT_-_LATIHAN_DASAR_-_NO_9_fs6m6x.png" alt="Soal No. 9 - Persegi ABCD dan persegi panjang BEFG" />,
     options: ["A. 24 $cm^2$", "B. 28 $cm^2$", "C. 30 $cm^2$", "D. 56 $cm^2$"],
@@ -79,28 +271,28 @@ const latihanDasar: LatihanSoal[] = [
     pembahasan: "Konsep & Trik: pakai prinsip luas arsir = luas total dikurangi luas tak diarsir. Kalau dua bangun tumpang tindih, gunakan inklusi-eksklusi.\n\nLangkah: misalkan luas persegi $=a^2$ dan luas persegi panjang $=p\\cdot l$. Luas tak diarsir $=a^2+p\\cdot l-2\\cdot\\text{arsir}=68$. Dengan ukuran pada gambar, luas arsir $=28$ cm².\n\nTips: inklusi-eksklusi $|A\\cup B|=|A|+|B|-|A\\cap B|$ berguna saat bangun tumpang tindih.\n\nKesimpulan: luas daerah yang diarsir adalah 28 cm².\n\nJawaban: B",
   },
   {
-    no: 10, type: "pg",
+    no: 8, type: "pg",
     soal: "Sebuah taman berbentuk trapesium sama kaki dengan panjang sisi yang sejajar adalah 40 m dan 16 m, tinggi trapesium 16 m. Taman itu akan diterangi dengan lampu di pinggir taman dengan jarak tiang lampu adalah 4 m, maka banyaknya tiang yang dibutuhkan seluruhnya adalah ...",
     options: ["A. 18 tiang", "B. 20 tiang", "C. 24 tiang", "D. 28 tiang"],
     jawaban: "C",
     pembahasan: "Konsep & Trik: kaki trapesium sama kaki $=\\sqrt{\\left(\\frac{p_1-p_2}{2}\\right)^2+t^2}$. Banyak tiang pada keliling tertutup $=$ keliling $\\div$ jarak.\n\nLangkah: selisih sisi sejajar $=40-16=24$, separuh $=12$ m. Kaki $=\\sqrt{12^2+16^2}=\\sqrt{400}=20$ m. Keliling $=40+16+20+20=96$ m. Banyak tiang $=96/4=24$ tiang.\n\nTips: pada keliling tertutup, banyak tiang $=$ keliling $\\div$ jarak (tanpa $+1$).\n\nKesimpulan: banyak tiang yang dibutuhkan adalah 24 tiang.\n\nJawaban: C",
   },
   {
-    no: 11, type: "pg",
+    no: 9, type: "pg",
     soal: "Taman berbentuk lingkaran dengan panjang diameter 14 m akan dipasangkan tiang lampu dengan jarak antar tiang 4 m. Jika biaya 1 tiang lampu Rp200.000,00, maka biaya seluruhnya untuk memasang tiang lampu tersebut adalah ...",
     options: ["A. Rp 2.200.000,00", "B. Rp 2.800.000,00", "C. Rp 3.300.000,00", "D. Rp 4.400.000,00"],
     jawaban: "A",
     pembahasan: "Konsep & Trik: keliling lingkaran $=\\pi\\cdot d$. Banyak tiang $=$ keliling $\\div$ jarak.\n\nLangkah: keliling $=\\frac{22}{7}\\cdot14=44$ m. Banyak tiang $=44/4=11$ tiang. Biaya $=11\\times200.000=2.200.000$.\n\nTips: pakai $\\pi=\\frac{22}{7}$ saat diameter kelipatan 7.\n\nKesimpulan: total biaya pemasangan tiang lampu adalah Rp2.200.000,00.\n\nJawaban: A",
   },
   {
-    no: 12, type: "pg",
+    no: 10, type: "pg",
     soal: "Lantai ruang tamu berukuran 4,2 m × 3,6 m. Jika akan ditutup dengan keramik persegi berukuran 30 cm, maka banyaknya keramik yang diperlukan adalah ...",
     options: ["A. 150", "B. 168", "C. 180", "D. 200"],
     jawaban: "B",
     pembahasan: "Konsep & Trik: banyak keramik $=$ luas lantai $\\div$ luas keramik. Konversi satuan terlebih dahulu.\n\nLangkah: luas lantai $=4{,}2\\times3{,}6=15{,}12$ m². Luas keramik $=0{,}3\\times0{,}3=0{,}09$ m². Banyak keramik $=15{,}12/0{,}09=168$ keping.\n\nTips: konversikan semua ke satuan yang sama (meter atau cm) sebelum membagi.\n\nKesimpulan: banyaknya keramik yang diperlukan adalah 168 keping.\n\nJawaban: B",
   },
   {
-    no: 13, type: "pg",
+    no: 11, type: "pg",
     soal: "Sebuah kolam renang berbentuk persegi panjang, mempunyai ukuran panjang 20 meter dan lebar 10 meter. Di sekeliling kolam renang bagian luar akan dibuat jalan dengan lebar 1 meter. Jika jalan akan dipasang keramik dengan biaya Rp60.000,00 setiap meter persegi, maka biaya yang diperlukan untuk pemasangan keramik adalah ...",
     options: ["A. Rp1.860.000,00", "B. Rp3.600.000,00", "C. Rp3.840.000,00", "D. Rp12.000.000,00"],
     jawaban: "C",
@@ -113,7 +305,8 @@ const SegitigaSegiempatPage = () => (
     title="SEGITIGA DAN SEGIEMPAT"
     materiSections={materiSections}
     contohSoal={getTkaContohSoal("segitiga-dan-segiempat")}
-  latihanDasar={latihanDasar}
+    latihanDasar={[...latihanDasar, ...latihanTambahan]}
+    soalSvgMap={latihanSvgMap}
   />
 );
 

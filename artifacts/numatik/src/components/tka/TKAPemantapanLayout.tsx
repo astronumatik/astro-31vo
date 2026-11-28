@@ -994,7 +994,9 @@ const TKAPemantapanLayout = ({ title, backPath = "/tka/modul-pemantapan", materi
                   ?? (typeof gambarMap?.[soal.no] === "string"
                     ? renderQuestionImage(gambarMap[soal.no] as string, soal.no, soalImageScale)
                     : gambarMap?.[soal.no]);
-                const hasInlineVisual = soal.soal.split('\n').some((line) =>
+                const questionLines = soal.soal.split('\n');
+                const hasDiagramPlaceholder = questionLines.some((line) => line.trim() === "[DIAGRAM]");
+                const hasInlineVisual = questionLines.some((line) =>
                   line.trim() === "[DIAGRAM]" || /^\[IMAGE:[^|]+(?:\|\w+)?\]$/.test(line.trim())
                 );
                 let diagramInserted = false;
@@ -1018,11 +1020,12 @@ const TKAPemantapanLayout = ({ title, backPath = "/tka/modul-pemantapan", materi
 
                     {/* ── Question header: number + type badge + soal text ── */}
                     <div className="flex items-start gap-3 px-5 pt-4 pb-2">
-                      <span className="flex-shrink-0 w-8 h-8 rounded-lg flex items-center justify-center text-xs font-bold font-display mt-0.5"
+                      <span className="flex-shrink-0 w-9 h-9 rounded-lg flex items-center justify-center text-sm font-bold font-display mt-0.5"
                         style={{
-                          background: "linear-gradient(135deg, rgba(99,102,241,0.4), rgba(139,92,246,0.2))",
-                          border: "1px solid rgba(167,139,250,0.3)",
-                          color: "#a5b4fc",
+                          background: isLightTheme ? "#e0e7ff" : "linear-gradient(135deg, rgba(99,102,241,0.4), rgba(139,92,246,0.2))",
+                          border: isLightTheme ? "2px solid #4338ca" : "1px solid rgba(167,139,250,0.3)",
+                          color: isLightTheme ? "#1e1b4b" : "#a5b4fc",
+                          boxShadow: isLightTheme ? "0 1px 3px rgba(15,23,42,0.35)" : undefined,
                         }}>
                         {soal.displayNo ?? soal.no}
                       </span>
@@ -1042,8 +1045,13 @@ const TKAPemantapanLayout = ({ title, backPath = "/tka/modul-pemantapan", materi
                           className="font-body text-sm leading-relaxed"
                           style={{ color: isLightTheme ? "var(--text-primary)" : "rgba(255,255,255,0.9)" }}
                         >
-                          {soal.soal.split('\n').map((line, lineIdx) => {
+                          {questionLines.map((line, lineIdx) => {
                             const trimmedLine = line.trim();
+                            const skipTightBreak = soal.diagramTight && (
+                              hasDiagramPlaceholder
+                                ? trimmedLine === "[DIAGRAM]" || questionLines[lineIdx - 1]?.trim() === "[DIAGRAM]"
+                                : lineIdx === 1
+                            );
                             const imgMatch = trimmedLine.match(/^\[IMAGE:([^|]+)(?:\|(\w+))?\]$/);
                             if (imgMatch) {
                               // An explicit visual in the question takes precedence over
@@ -1065,14 +1073,14 @@ const TKAPemantapanLayout = ({ title, backPath = "/tka/modul-pemantapan", materi
                             if (trimmedLine === "[DIAGRAM]" && diagram) {
                               diagramInserted = true;
                               return (
-                                <div key={lineIdx} className="my-2 min-w-0 max-w-full overflow-x-auto">
+                                <div key={lineIdx} className={`${soal.diagramTight ? "my-0" : "my-2"} min-w-0 max-w-full overflow-x-auto`}>
                                   {diagram}
                                 </div>
                               );
                             }
                             return (
                               <Fragment key={lineIdx}>
-                                {lineIdx > 0 && !(soal.diagramTight && lineIdx === 1) && <br />}
+                                {lineIdx > 0 && !skipTightBreak && <br />}
                                 {contentRenderer(line)}
                                 {!hasInlineVisual && !diagramInserted && diagram && /berikut/i.test(line) && (
                                   (() => {
