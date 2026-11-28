@@ -596,7 +596,11 @@ const BrutoNettoTaraPage = () => {
               <p className="font-body text-sm text-white/80 leading-relaxed">{t.introBody}</p>
               <figure className="rounded-xl overflow-hidden border border-border">
                 <div className="flex items-center justify-center p-3">
-                  <img src="/image_bruto_netto_tara.png" alt={t.figcaption} className="object-contain max-h-64 w-auto" />
+                  <img
+                    src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795839144/image_bruto_netto_tara_a3kwbi.png"
+                    alt={t.figcaption}
+                    className="object-contain max-h-64 w-auto"
+                  />
                 </div>
                 <figcaption className="bg-slate-900/70 px-4 py-2 text-center"><span className="font-body text-xs text-white/40">{t.figcaption}</span></figcaption>
               </figure>

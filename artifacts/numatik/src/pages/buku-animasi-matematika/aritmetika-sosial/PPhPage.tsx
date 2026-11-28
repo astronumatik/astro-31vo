@@ -12,10 +12,13 @@ import { playPopSound } from "@/hooks/useAudio";
 import "katex/dist/katex.min.css";
 import { InlineMath, BlockMath } from "react-katex";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useTheme } from "@/contexts/ThemeContext";
 
 const PPhPage = () => {
   const navigate = useNavigate();
   const { language: lang } = useLanguage();
+  const { theme } = useTheme();
+  const isBrightTheme = theme !== "dark" && theme !== "ocean";
 
   const makeFmt = (l: string) => (n: number) =>
     (l === "id" ? "Rp" : "$") + Math.round(n).toLocaleString(l === "id" ? "id-ID" : "en-US");
@@ -72,6 +75,8 @@ const PPhPage = () => {
 
       introTitle: "💡 Apa Itu PPh?",
       introText: "PPh (Pajak Penghasilan) adalah pajak yang dikenakan atas setiap tambahan kemampuan ekonomis yang diterima Wajib Pajak — baik yang berasal dari gaji, usaha, investasi, maupun sumber lain.",
+      imageAlt: "Ilustrasi layanan dan informasi pajak penghasilan",
+      imageSource: "Sumber gambar: detikFinance",
       introBullets: [
         "PPh bersifat pajak langsung — dikenakan dan ditanggung oleh penerima penghasilan",
         "Penghasilan di bawah PTKP: tidak kena PPh sama sekali",
@@ -243,6 +248,8 @@ const PPhPage = () => {
 
       introTitle: "💡 What Is Income Tax?",
       introText: "Income tax is a tax levied on every form of economic benefit received by the taxpayer — including salaries, business income, investments, and other sources.",
+      imageAlt: "Illustration about income tax services and information",
+      imageSource: "Image source: detikFinance",
       introBullets: [
         "Income tax is a direct tax — paid by the person who earns the income",
         "Income below the tax-free threshold (PTKP) is not taxed at all",
@@ -414,6 +421,8 @@ const PPhPage = () => {
 
       introTitle: "💡 所得税とは？",
       introText: "所得税は、給与・事業収入・投資・その他の収入源から得られる経済的利益すべてに課税される税金です。",
+      imageAlt: "所得税に関するサービスと情報のイラスト",
+      imageSource: "画像出典：detikFinance",
       introBullets: [
         "所得税は直接税 — 収入を得た人が直接負担する",
         "非課税基準額（PTKP）以下の収入には税金がかからない",
@@ -620,6 +629,23 @@ const PPhPage = () => {
           {expandedSections.includes("intro") && (
             <div className="px-5 pb-5 space-y-4">
               <p className="font-body text-sm text-white/80 leading-relaxed">{Tr.introText}</p>
+              <figure className="rounded-xl overflow-hidden border border-border">
+                <img
+                  src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795845058/e2ae1a06-9e58-4703-aa18-5204f1b3d351_169_jfmdfp.jpg"
+                  alt={Tr.imageAlt}
+                  className="w-full object-contain max-h-96"
+                />
+                <figcaption className="bg-card/80 px-4 py-2 text-center">
+                  <a
+                    href="https://finance.detik.com/berita-ekonomi-bisnis/d-8748189/djp-beri-peringatan-massal-pemilik-npwp-siap-siap-dapat-pesan-ini"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-body text-xs text-muted-foreground hover:text-primary transition-colors"
+                  >
+                    {Tr.imageSource}
+                  </a>
+                </figcaption>
+              </figure>
               <div className="space-y-2">
                 {Tr.introBullets.map((b, i) => (
                   <div key={i} className="flex items-start gap-2">
@@ -720,7 +746,7 @@ const PPhPage = () => {
           <button onClick={() => toggleSection("kalkulator")} className="w-full flex items-center justify-between px-5 py-4 text-left cursor-pointer">
             <div className="flex items-center gap-3">
               <Calculator className="w-5 h-5 text-emerald-400" />
-              <span className="font-body font-semibold text-white">{Tr.kalcTitle}</span>
+              <span className={`font-body font-semibold ${isBrightTheme ? "text-slate-900" : "text-white"}`}>{Tr.kalcTitle}</span>
             </div>
             {expandedSections.includes("kalkulator") ? <ChevronUp className="w-5 h-5 text-primary" /> : <ChevronDown className="w-5 h-5 text-primary" />}
           </button>
@@ -728,15 +754,23 @@ const PPhPage = () => {
             <div className="px-5 pb-5 space-y-4">
 
               <div className="space-y-1">
-                <label className="font-body text-xs text-emerald-300/80 font-semibold">{Tr.kalcPeriode}</label>
+                <label className={`font-body text-xs font-semibold ${isBrightTheme ? "text-slate-800" : "text-emerald-300/80"}`}>{Tr.kalcPeriode}</label>
                 <div className="flex gap-2">
                   {(["bulan", "tahun"] as const).map((p) => (
                     <button key={p}
                       onClick={() => { setPeriode(p); setKalcResult(null); playPopSound(); }}
                       className="flex-1 py-2 rounded-lg text-xs font-body font-bold transition-all"
                       style={periode === p
-                        ? { background: "rgba(52,211,153,0.25)", border: "1.5px solid rgba(52,211,153,0.8)", color: "#34d399" }
-                        : { background: "rgba(52,211,153,0.05)", border: "1px solid rgba(52,211,153,0.2)", color: "rgba(52,211,153,0.4)" }}>
+                        ? {
+                            background: isBrightTheme ? "rgba(4,120,87,0.1)" : "rgba(52,211,153,0.25)",
+                            border: `1.5px solid ${isBrightTheme ? "rgba(4,120,87,0.55)" : "rgba(52,211,153,0.8)"}`,
+                            color: isBrightTheme ? "#064e3b" : "#34d399",
+                          }
+                        : {
+                            background: isBrightTheme ? "#f8fafc" : "rgba(52,211,153,0.05)",
+                            border: `1px solid ${isBrightTheme ? "rgba(4,120,87,0.2)" : "rgba(52,211,153,0.2)"}`,
+                            color: isBrightTheme ? "#065f46" : "rgba(52,211,153,0.4)",
+                          }}>
                       {p === "bulan" ? Tr.kalcBulan : Tr.kalcTahun}
                     </button>
                   ))}
@@ -744,18 +778,21 @@ const PPhPage = () => {
               </div>
 
               <div className="space-y-1">
-                <label className="font-body text-xs text-emerald-300/80 font-semibold">
+                <label className={`font-body text-xs font-semibold ${isBrightTheme ? "text-slate-800" : "text-emerald-300/80"}`}>
                   {Tr.kalcLabelBruto(periode)}
                 </label>
                 <input type="number" value={bruto}
                   onChange={(e) => { setBruto(e.target.value); setKalcResult(null); }}
                   placeholder={Tr.kalcPhBruto}
-                  className="w-full rounded-lg px-3 py-2.5 text-sm text-white font-body focus:outline-none transition-colors"
-                  style={{ background: "rgba(52,211,153,0.08)", border: "1px solid rgba(52,211,153,0.3)" }} />
+                  className={`w-full rounded-lg px-3 py-2.5 text-sm font-body focus:outline-none transition-colors ${isBrightTheme ? "text-slate-900" : "text-white"}`}
+                  style={{
+                    background: isBrightTheme ? "#ffffff" : "rgba(52,211,153,0.08)",
+                    border: `1px solid ${isBrightTheme ? "rgba(4,120,87,0.3)" : "rgba(52,211,153,0.3)"}`,
+                  }} />
               </div>
 
               <div className="space-y-1">
-                <label className="font-body text-xs text-emerald-300/80 font-semibold">{Tr.kalcLabelPtkp}</label>
+                <label className={`font-body text-xs font-semibold ${isBrightTheme ? "text-slate-800" : "text-emerald-300/80"}`}>{Tr.kalcLabelPtkp}</label>
                 <div className="flex gap-2 flex-wrap">
                   {[
                     { label: "54 Jt", val: "54000000" },
@@ -765,8 +802,16 @@ const PPhPage = () => {
                     <button key={t.val} onClick={() => { setPtkp(t.val); setKalcResult(null); playPopSound(); }}
                       className="flex-1 py-2 rounded-lg text-xs font-body font-bold transition-all"
                       style={ptkp === t.val
-                        ? { background: "rgba(52,211,153,0.25)", border: "1.5px solid rgba(52,211,153,0.8)", color: "#34d399" }
-                        : { background: "rgba(52,211,153,0.05)", border: "1px solid rgba(52,211,153,0.2)", color: "rgba(52,211,153,0.4)" }}>
+                        ? {
+                            background: isBrightTheme ? "rgba(4,120,87,0.1)" : "rgba(52,211,153,0.25)",
+                            border: `1.5px solid ${isBrightTheme ? "rgba(4,120,87,0.55)" : "rgba(52,211,153,0.8)"}`,
+                            color: isBrightTheme ? "#064e3b" : "#34d399",
+                          }
+                        : {
+                            background: isBrightTheme ? "#f8fafc" : "rgba(52,211,153,0.05)",
+                            border: `1px solid ${isBrightTheme ? "rgba(4,120,87,0.2)" : "rgba(52,211,153,0.2)"}`,
+                            color: isBrightTheme ? "#065f46" : "rgba(52,211,153,0.4)",
+                          }}>
                       {t.label}
                     </button>
                   ))}
@@ -774,7 +819,7 @@ const PPhPage = () => {
               </div>
 
               <div className="space-y-1">
-                <label className="font-body text-xs text-emerald-300/80 font-semibold flex items-center gap-1">
+                <label className={`font-body text-xs font-semibold flex items-center gap-1 ${isBrightTheme ? "text-slate-800" : "text-emerald-300/80"}`}>
                   <Percent className="w-3 h-3" /> {Tr.kalcLabelTarif}
                 </label>
                 <div className="flex gap-2">
@@ -782,16 +827,27 @@ const PPhPage = () => {
                     <button key={t} onClick={() => { setTarifPPh(t); setKalcResult(null); playPopSound(); }}
                       className="flex-1 py-2.5 rounded-lg text-xs font-body font-bold transition-all"
                       style={tarifPPh === t
-                        ? { background: "rgba(52,211,153,0.25)", border: "1.5px solid rgba(52,211,153,0.8)", color: "#34d399" }
-                        : { background: "rgba(52,211,153,0.05)", border: "1px solid rgba(52,211,153,0.2)", color: "rgba(52,211,153,0.4)" }}>
+                        ? {
+                            background: isBrightTheme ? "rgba(4,120,87,0.1)" : "rgba(52,211,153,0.25)",
+                            border: `1.5px solid ${isBrightTheme ? "rgba(4,120,87,0.55)" : "rgba(52,211,153,0.8)"}`,
+                            color: isBrightTheme ? "#064e3b" : "#34d399",
+                          }
+                        : {
+                            background: isBrightTheme ? "#f8fafc" : "rgba(52,211,153,0.05)",
+                            border: `1px solid ${isBrightTheme ? "rgba(4,120,87,0.2)" : "rgba(52,211,153,0.2)"}`,
+                            color: isBrightTheme ? "#065f46" : "rgba(52,211,153,0.4)",
+                          }}>
                       {t}%
                     </button>
                   ))}
                   <input type="number" value={!["5","15","25"].includes(tarifPPh) ? tarifPPh : ""}
                     onChange={(e) => { setTarifPPh(e.target.value); setKalcResult(null); }}
                     placeholder={Tr.kalcPhCustomTarif}
-                    className="flex-1 rounded-lg px-2 py-2.5 text-xs text-white font-body focus:outline-none text-center"
-                    style={{ background: "rgba(52,211,153,0.08)", border: "1px solid rgba(52,211,153,0.2)" }} />
+                    className={`flex-1 rounded-lg px-2 py-2.5 text-xs font-body focus:outline-none text-center ${isBrightTheme ? "text-slate-900" : "text-white"}`}
+                    style={{
+                      background: isBrightTheme ? "#ffffff" : "rgba(52,211,153,0.08)",
+                      border: `1px solid ${isBrightTheme ? "rgba(4,120,87,0.25)" : "rgba(52,211,153,0.2)"}`,
+                    }} />
                 </div>
               </div>
 
@@ -803,33 +859,46 @@ const PPhPage = () => {
                 </button>
                 <button onClick={resetKalkulator}
                   className="px-4 rounded-lg font-body text-sm py-3 transition-colors hover:opacity-80"
-                  style={{ background: "rgba(52,211,153,0.08)", border: "1px solid rgba(52,211,153,0.2)", color: "rgba(52,211,153,0.5)" }}>
+                  style={{
+                    background: isBrightTheme ? "rgba(4,120,87,0.07)" : "rgba(52,211,153,0.08)",
+                    border: `1px solid ${isBrightTheme ? "rgba(4,120,87,0.22)" : "rgba(52,211,153,0.2)"}`,
+                    color: isBrightTheme ? "#065f46" : "rgba(52,211,153,0.5)",
+                  }}>
                   <RotateCcw className="w-4 h-4" />
                 </button>
               </div>
 
               {kalcResult && (
-                <div className="rounded-xl p-4 space-y-2 animate-slide-up" style={{ background: "rgba(52,211,153,0.07)", border: "1.5px solid rgba(52,211,153,0.35)" }}>
-                  <p className="font-body text-xs font-bold text-emerald-300">{Tr.kalcResultTitle}</p>
+                <div className="rounded-xl p-4 space-y-2 animate-slide-up" style={{
+                  background: isBrightTheme ? "rgba(255,255,255,0.78)" : "rgba(52,211,153,0.07)",
+                  border: `1.5px solid ${isBrightTheme ? "rgba(4,120,87,0.3)" : "rgba(52,211,153,0.35)"}`,
+                }}>
+                  <p className={`font-body text-xs font-bold ${isBrightTheme ? "text-slate-900" : "text-emerald-300"}`}>{Tr.kalcResultTitle}</p>
                   <div className="space-y-2">
                     {[
-                      { label: Tr.kalcResBruto, val: formatRupiah(kalcResult.bruto), color: "text-white" },
-                      { label: Tr.kalcResPtkp, val: `−${formatRupiah(kalcResult.ptkp)}`, color: "text-orange-400" },
-                      { label: Tr.kalcResPkp, val: formatRupiah(kalcResult.pkp), color: "text-yellow-300" },
-                      { label: Tr.kalcResPph(tarifPPh), val: `−${formatRupiah(kalcResult.pph)}`, color: "text-red-400" },
+                      { label: Tr.kalcResBruto, val: formatRupiah(kalcResult.bruto), color: isBrightTheme ? "text-slate-900" : "text-white" },
+                      { label: Tr.kalcResPtkp, val: `−${formatRupiah(kalcResult.ptkp)}`, color: isBrightTheme ? "text-orange-800" : "text-orange-400" },
+                      { label: Tr.kalcResPkp, val: formatRupiah(kalcResult.pkp), color: isBrightTheme ? "text-amber-900" : "text-yellow-300" },
+                      { label: Tr.kalcResPph(tarifPPh), val: `−${formatRupiah(kalcResult.pph)}`, color: isBrightTheme ? "text-red-800" : "text-red-400" },
                     ].map(({ label, val, color }) => (
-                      <div key={label} className="rounded-lg px-4 py-3 flex justify-between items-center" style={{ background: "var(--bg-secondary)" }}>
-                        <span className="font-body text-xs text-emerald-200/60">{label}</span>
+                      <div key={label} className="rounded-lg px-4 py-3 flex justify-between items-center" style={{ background: isBrightTheme ? "#ffffff" : "var(--bg-secondary)" }}>
+                        <span className={`font-body text-xs ${isBrightTheme ? "text-slate-700" : "text-emerald-200/60"}`}>{label}</span>
                         <span className={`font-body text-sm font-bold ${color}`}>{val}</span>
                       </div>
                     ))}
-                    <div className="rounded-lg px-4 py-3 flex justify-between items-center" style={{ background: "linear-gradient(90deg, rgba(52,211,153,0.2), rgba(52,211,153,0.1))", border: "1px solid rgba(52,211,153,0.4)" }}>
-                      <span className="font-body text-sm font-bold text-emerald-200">{Tr.kalcResBersih}</span>
-                      <span className="font-body text-lg font-black text-emerald-300">{formatRupiah(kalcResult.bersih)}</span>
+                    <div className="rounded-lg px-4 py-3 flex justify-between items-center" style={{
+                      background: isBrightTheme ? "linear-gradient(90deg, #dcfce7, #f0fdf4)" : "linear-gradient(90deg, rgba(52,211,153,0.2), rgba(52,211,153,0.1))",
+                      border: `1px solid ${isBrightTheme ? "rgba(4,120,87,0.3)" : "rgba(52,211,153,0.4)"}`,
+                    }}>
+                      <span className={`font-body text-sm font-bold ${isBrightTheme ? "text-green-900" : "text-emerald-200"}`}>{Tr.kalcResBersih}</span>
+                      <span className={`font-body text-lg font-black ${isBrightTheme ? "text-green-800" : "text-emerald-300"}`}>{formatRupiah(kalcResult.bersih)}</span>
                     </div>
                   </div>
-                  <div className="rounded-lg p-3" style={{ background: "var(--bg-secondary)", border: "1px dashed rgba(52,211,153,0.2)" }}>
-                    <p className="font-body text-xs text-emerald-300/60 text-center">
+                  <div className="rounded-lg p-3" style={{
+                    background: isBrightTheme ? "#ffffff" : "var(--bg-secondary)",
+                    border: `1px dashed ${isBrightTheme ? "rgba(4,120,87,0.25)" : "rgba(52,211,153,0.2)"}`,
+                  }}>
+                    <p className={`font-body text-xs text-center ${isBrightTheme ? "text-slate-700" : "text-emerald-300/60"}`}>
                       {kalcResult.pkp === 0
                         ? Tr.kalcDynZero
                         : Tr.kalcDynFormula(

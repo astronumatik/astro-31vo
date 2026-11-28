@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { playPopSound } from "@/hooks/useAudio";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useTheme } from "@/contexts/ThemeContext";
 
 const makeFmt = (lang: string) => (n: number) =>
   (lang === "id" ? "Rp " : "$ ") + Math.round(n).toLocaleString(lang === "id" ? "id-ID" : "en-US");
@@ -256,6 +257,8 @@ type OrderItem = { id: number; nama: string; emoji: string; harga: number; qty: 
 
 export default function RestoranPPN() {
   const { language: lang } = useLanguage();
+  const { theme } = useTheme();
+  const isBrightTheme = theme !== "dark" && theme !== "ocean";
   const fmt = makeFmt(lang);
 
   const uiMap = {
@@ -450,19 +453,25 @@ export default function RestoranPPN() {
     <div
       className="rounded-2xl overflow-hidden border-2"
       style={{
-        background: "linear-gradient(135deg, #1a0a2e 0%, #2d1b4e 50%, #1a0a2e 100%)",
-        borderColor: "rgba(167,139,250,0.5)",
-        boxShadow: "0 0 50px rgba(124,58,237,0.2)",
+        background: isBrightTheme
+          ? "linear-gradient(135deg, #faf5ff 0%, #f3e8ff 50%, #faf5ff 100%)"
+          : "linear-gradient(135deg, #1a0a2e 0%, #2d1b4e 50%, #1a0a2e 100%)",
+        borderColor: isBrightTheme ? "rgba(124,58,237,0.35)" : "rgba(167,139,250,0.5)",
+        boxShadow: `0 0 50px ${isBrightTheme ? "rgba(124,58,237,0.1)" : "rgba(124,58,237,0.2)"}`,
       }}
     >
       <div
         className="px-5 py-3 flex items-center gap-3"
-        style={{ background: "linear-gradient(90deg, rgba(124,58,237,0.3), rgba(236,72,153,0.15))" }}
+        style={{
+          background: isBrightTheme
+            ? "linear-gradient(90deg, rgba(221,214,254,0.85), rgba(251,207,232,0.6))"
+            : "linear-gradient(90deg, rgba(124,58,237,0.3), rgba(236,72,153,0.15))",
+        }}
       >
         <span className="text-2xl">🍽️</span>
         <div>
-          <p className="font-body font-bold text-purple-200 text-sm">{ui.headerTitle}</p>
-          <p className="font-body text-[10px] text-purple-400/60">{ui.headerSub}</p>
+          <p className={`font-body font-bold text-sm ${isBrightTheme ? "text-purple-900" : "text-purple-200"}`}>{ui.headerTitle}</p>
+          <p className={`font-body text-[10px] ${isBrightTheme ? "text-purple-800/75" : "text-purple-400/60"}`}>{ui.headerSub}</p>
         </div>
         <span className="ml-auto bg-pink-500 text-white text-[10px] font-black px-2 py-0.5 rounded-full">{ui.badge}</span>
       </div>
@@ -609,7 +618,7 @@ export default function RestoranPPN() {
 
       <div className="px-4 pt-3 pb-2">
         <div className="flex items-center gap-2 mb-2 flex-wrap">
-          <p className="font-body text-[10px] text-purple-300 font-bold">{ui.taxRate}:</p>
+          <p className={`font-body text-[10px] font-bold ${isBrightTheme ? "text-purple-900" : "text-purple-300"}`}>{ui.taxRate}:</p>
           <div className="flex gap-1.5 flex-wrap">
             {PRESET_RATES.map((r) => (
               <button key={r}
@@ -617,7 +626,10 @@ export default function RestoranPPN() {
                 className="text-[10px] font-black px-2 py-1 rounded-full transition-all"
                 style={ppnPct === r && !customMode
                   ? { background: "#7c3aed", color: "white" }
-                  : { background: "rgba(167,139,250,0.15)", color: "#a78bfa" }}>
+                  : {
+                      background: isBrightTheme ? "rgba(124,58,237,0.09)" : "rgba(167,139,250,0.15)",
+                      color: isBrightTheme ? "#6d28d9" : "#a78bfa",
+                    }}>
                 {r}%
               </button>
             ))}
@@ -628,7 +640,11 @@ export default function RestoranPPN() {
                 onChange={(e) => { setCustomInput(e.target.value); if (e.target.value) { setPpnPct(parseFloat(e.target.value)); setCustomMode(true); } }}
                 placeholder={ui.taxCustom}
                 className="w-16 text-[10px] rounded-full px-2 py-1 font-body focus:outline-none"
-                style={{ background: "rgba(167,139,250,0.1)", border: "1px solid rgba(167,139,250,0.3)", color: "#a78bfa" }}
+                style={{
+                  background: isBrightTheme ? "#ffffff" : "rgba(167,139,250,0.1)",
+                  border: `1px solid ${isBrightTheme ? "rgba(124,58,237,0.3)" : "rgba(167,139,250,0.3)"}`,
+                  color: isBrightTheme ? "#581c87" : "#a78bfa",
+                }}
               />
             </div>
           </div>
@@ -641,7 +657,10 @@ export default function RestoranPPN() {
               className="text-[10px] font-black px-3 py-1 rounded-full transition-all"
               style={activeKat === kat
                 ? { background: "#ec4899", color: "white" }
-                : { background: "rgba(236,72,153,0.1)", color: "#f9a8d4" }}>
+                : {
+                    background: "rgba(236,72,153,0.1)",
+                    color: isBrightTheme ? "#be185d" : "#f9a8d4",
+                  }}>
               {kat}
             </button>
           ))}
@@ -658,15 +677,19 @@ export default function RestoranPPN() {
                 onClick={() => addItem(item)}
                 className="flex items-center gap-2 rounded-xl px-3 py-2 text-left transition-all"
                 style={{
-                  background: inOrder ? "rgba(167,139,250,0.2)" : "rgba(255,255,255,0.07)",
-                  border: inOrder ? "1px solid rgba(167,139,250,0.5)" : "1px solid rgba(255,255,255,0.1)",
+                  background: inOrder
+                    ? "rgba(167,139,250,0.2)"
+                    : isBrightTheme ? "rgba(255,255,255,0.82)" : "rgba(255,255,255,0.07)",
+                  border: inOrder
+                    ? "1px solid rgba(167,139,250,0.5)"
+                    : `1px solid ${isBrightTheme ? "rgba(124,58,237,0.18)" : "rgba(255,255,255,0.1)"}`,
                 }}>
                 <span className="text-base">{item.emoji}</span>
                 <div className="flex-1 min-w-0">
-                  <p className="text-[9px] text-purple-200 font-body truncate">{item.nama}</p>
-                  <p className="text-[10px] font-black text-purple-300">{fmt(item.harga)}</p>
+                  <p className={`text-[9px] font-body truncate ${isBrightTheme ? "text-purple-900" : "text-purple-200"}`}>{item.nama}</p>
+                  <p className={`text-[10px] font-black ${isBrightTheme ? "text-purple-700" : "text-purple-300"}`}>{fmt(item.harga)}</p>
                 </div>
-                {inOrder && <span className="text-[10px] font-black text-pink-400">×{inOrder.qty}</span>}
+                {inOrder && <span className={`text-[10px] font-black ${isBrightTheme ? "text-pink-700" : "text-pink-400"}`}>×{inOrder.qty}</span>}
               </button>
             );
           })}
@@ -686,7 +709,11 @@ export default function RestoranPPN() {
           <motion.button
             onClick={handleReset}
             className="px-4 py-2.5 rounded-xl font-body font-black text-sm transition-all"
-            style={{ background: "rgba(167,139,250,0.15)", color: "#a78bfa", border: "1px solid rgba(167,139,250,0.3)" }}
+            style={{
+              background: isBrightTheme ? "rgba(124,58,237,0.09)" : "rgba(167,139,250,0.15)",
+              color: isBrightTheme ? "#6d28d9" : "#a78bfa",
+              border: `1px solid ${isBrightTheme ? "rgba(124,58,237,0.25)" : "rgba(167,139,250,0.3)"}`,
+            }}
             whileTap={{ scale: 0.95 }}
           >
             {ui.btnReset}

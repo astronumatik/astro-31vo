@@ -12,10 +12,13 @@ import { playPopSound } from "@/hooks/useAudio";
 import "katex/dist/katex.min.css";
 import { InlineMath, BlockMath } from "react-katex";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useTheme } from "@/contexts/ThemeContext";
 
 const PPNPage = () => {
   const navigate = useNavigate();
   const { language: lang } = useLanguage();
+  const { theme } = useTheme();
+  const isBrightTheme = theme !== "dark" && theme !== "ocean";
 
   const makeFmt = (l: string) => (n: number) =>
     (l === "id" ? "Rp" : "$") + Math.round(n).toLocaleString(l === "id" ? "id-ID" : "en-US");
@@ -654,7 +657,7 @@ const PPNPage = () => {
           <button onClick={() => toggleSection("kalkulator")} className="w-full flex items-center justify-between px-5 py-4 text-left cursor-pointer">
             <div className="flex items-center gap-3">
               <Calculator className="w-5 h-5 text-purple-400" />
-              <span className="font-body font-semibold text-white">{Tr.kalcTitle}</span>
+              <span className={`font-body font-semibold ${isBrightTheme ? "text-slate-900" : "text-white"}`}>{Tr.kalcTitle}</span>
             </div>
             {expandedSections.includes("kalkulator") ? <ChevronUp className="w-5 h-5 text-primary" /> : <ChevronDown className="w-5 h-5 text-primary" />}
           </button>
@@ -665,7 +668,13 @@ const PPNPage = () => {
                   <button
                     key={m}
                     onClick={() => { setMode(m); setKalcResult(null); playPopSound(); }}
-                    className={`flex-1 py-2 rounded-lg text-xs font-body font-bold transition-all ${mode === m ? "bg-primary text-primary-foreground" : "bg-slate-800 text-white/60 hover:bg-slate-700"}`}
+                    className={`flex-1 py-2 rounded-lg text-xs font-body font-bold transition-all ${
+                      mode === m
+                        ? "bg-primary text-primary-foreground"
+                        : isBrightTheme
+                          ? "bg-slate-100 text-slate-800 hover:bg-slate-200"
+                          : "bg-slate-800 text-white/60 hover:bg-slate-700"
+                    }`}
                   >
                     {idx === 0 ? Tr.kalcMode1 : Tr.kalcMode2}
                   </button>
@@ -674,24 +683,27 @@ const PPNPage = () => {
 
               <div className="space-y-3">
                 <div className="space-y-1">
-                  <label className="font-body text-xs text-amber-300/80 font-semibold">
+                  <label className={`font-body text-xs font-semibold ${isBrightTheme ? "text-slate-800" : "text-amber-300/80"}`}>
                     {mode === "tambah" ? Tr.kalcLabelMode1 : Tr.kalcLabelMode2}
                   </label>
                   <div className="relative">
-                    <span className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 font-bold text-sm">{curr}</span>
+                    <span className={`absolute left-3 top-1/2 -translate-y-1/2 font-bold text-sm ${isBrightTheme ? "text-slate-700" : "text-gray-400"}`}>{curr}</span>
                     <input
                       type="number"
                       value={harga}
                       onChange={(e) => { setHarga(e.target.value); setKalcResult(null); }}
                       placeholder={mode === "tambah" ? Tr.kalcPh1 : Tr.kalcPh2}
-                      className="w-full pl-10 pr-3 py-2.5 text-sm text-white font-body focus:outline-none rounded-lg"
-                      style={{ background: "rgba(251,191,36,0.08)", border: "1px solid rgba(251,191,36,0.3)" }}
+                      className={`w-full pl-10 pr-3 py-2.5 text-sm font-body focus:outline-none rounded-lg ${isBrightTheme ? "text-slate-900" : "text-white"}`}
+                      style={{
+                        background: isBrightTheme ? "#ffffff" : "rgba(251,191,36,0.08)",
+                        border: `1px solid ${isBrightTheme ? "rgba(30,58,138,0.25)" : "rgba(251,191,36,0.3)"}`,
+                      }}
                     />
                   </div>
                 </div>
 
                 <div className="space-y-1">
-                  <label className="font-body text-xs text-amber-300/80 font-semibold flex items-center gap-1">
+                  <label className={`font-body text-xs font-semibold flex items-center gap-1 ${isBrightTheme ? "text-slate-800" : "text-amber-300/80"}`}>
                     <Percent className="w-3 h-3" /> {Tr.kalcPreset}
                   </label>
                   <div className="flex gap-2">
@@ -699,16 +711,27 @@ const PPNPage = () => {
                       <button key={p} onClick={() => { setPersen(p); setKalcResult(null); playPopSound(); }}
                         className="flex-1 py-2 rounded-lg text-xs font-body font-bold transition-all"
                         style={persen === p
-                          ? { background: "rgba(251,191,36,0.25)", border: "1.5px solid rgba(251,191,36,0.8)", color: "#fbbf24" }
-                          : { background: "rgba(251,191,36,0.05)", border: "1px solid rgba(251,191,36,0.2)", color: "rgba(251,191,36,0.4)" }}>
+                          ? {
+                              background: isBrightTheme ? "rgba(30,58,138,0.1)" : "rgba(251,191,36,0.25)",
+                              border: `1.5px solid ${isBrightTheme ? "rgba(30,58,138,0.55)" : "rgba(251,191,36,0.8)"}`,
+                              color: isBrightTheme ? "#1e3a8a" : "#fbbf24",
+                            }
+                          : {
+                              background: isBrightTheme ? "#f8fafc" : "rgba(251,191,36,0.05)",
+                              border: `1px solid ${isBrightTheme ? "rgba(30,58,138,0.2)" : "rgba(251,191,36,0.2)"}`,
+                              color: isBrightTheme ? "#1e3a8a" : "rgba(251,191,36,0.4)",
+                            }}>
                         {p}%
                       </button>
                     ))}
                     <input type="number" value={!["10","11","12"].includes(persen) ? persen : ""}
                       onChange={(e) => { setPersen(e.target.value); setKalcResult(null); }}
                       placeholder="..."
-                      className="flex-1 rounded-lg px-2 py-2.5 text-xs text-white font-body focus:outline-none text-center"
-                      style={{ background: "rgba(251,191,36,0.08)", border: "1px solid rgba(251,191,36,0.2)" }} />
+                      className={`flex-1 rounded-lg px-2 py-2.5 text-xs font-body focus:outline-none text-center ${isBrightTheme ? "text-slate-900" : "text-white"}`}
+                      style={{
+                        background: isBrightTheme ? "#ffffff" : "rgba(251,191,36,0.08)",
+                        border: `1px solid ${isBrightTheme ? "rgba(30,58,138,0.2)" : "rgba(251,191,36,0.2)"}`,
+                      }} />
                   </div>
                 </div>
 
@@ -720,28 +743,35 @@ const PPNPage = () => {
                   </button>
                   <button onClick={() => { setHarga(""); setKalcResult(null); playPopSound(); }}
                     className="px-4 rounded-lg font-body text-sm py-3 hover:opacity-80"
-                    style={{ background: "rgba(251,191,36,0.08)", border: "1px solid rgba(251,191,36,0.2)", color: "rgba(251,191,36,0.5)" }}>
+                    style={{
+                      background: isBrightTheme ? "rgba(30,58,138,0.06)" : "rgba(251,191,36,0.08)",
+                      border: `1px solid ${isBrightTheme ? "rgba(30,58,138,0.2)" : "rgba(251,191,36,0.2)"}`,
+                      color: isBrightTheme ? "#1e3a8a" : "rgba(251,191,36,0.5)",
+                    }}>
                     <RotateCcw className="w-4 h-4" />
                   </button>
                 </div>
 
                 {kalcResult && (
                   <div className="rounded-xl p-4 space-y-2" style={{ background: "rgba(251,191,36,0.07)", border: "1.5px solid rgba(251,191,36,0.35)" }}>
-                    <p className="font-body text-xs font-bold text-amber-300">✅ {lang === "id" ? "Hasil Perhitungan" : lang === "ja" ? "計算結果" : "Calculation Result"}:</p>
+                    <p className={`font-body text-xs font-bold ${isBrightTheme ? "text-slate-900" : "text-amber-300"}`}>✅ {lang === "id" ? "Hasil Perhitungan" : lang === "ja" ? "計算結果" : "Calculation Result"}:</p>
                     <div className="space-y-2">
                       {[
-                        { label: Tr.kalcResHarga, val: formatRupiah(kalcResult.asli), color: "text-white" },
-                        { label: Tr.kalcResPPN + ` (${persen}%)`, val: formatRupiah(kalcResult.ppn), color: "text-amber-300" },
-                        { label: Tr.kalcResTotal, val: formatRupiah(kalcResult.total), color: "text-green-300", big: true },
+                        { label: Tr.kalcResHarga, val: formatRupiah(kalcResult.asli), color: isBrightTheme ? "text-slate-900" : "text-white" },
+                        { label: Tr.kalcResPPN + ` (${persen}%)`, val: formatRupiah(kalcResult.ppn), color: isBrightTheme ? "text-blue-900" : "text-amber-300" },
+                        { label: Tr.kalcResTotal, val: formatRupiah(kalcResult.total), color: isBrightTheme ? "text-blue-900" : "text-green-300", big: true },
                       ].map(({ label, val, color, big }) => (
-                        <div key={label} className="rounded-lg px-4 py-3 flex justify-between items-center" style={{ background: "var(--bg-secondary)" }}>
-                          <span className="font-body text-xs text-amber-200/60">{label}</span>
+                        <div key={label} className="rounded-lg px-4 py-3 flex justify-between items-center" style={{ background: isBrightTheme ? "#ffffff" : "var(--bg-secondary)" }}>
+                          <span className={`font-body text-xs ${isBrightTheme ? "text-slate-700" : "text-amber-200/60"}`}>{label}</span>
                           <span className={`font-body font-bold ${big ? "text-base" : "text-sm"} ${color}`}>{val}</span>
                         </div>
                       ))}
                     </div>
-                    <div className="rounded-lg p-3" style={{ background: "var(--bg-secondary)", border: "1px dashed rgba(251,191,36,0.2)" }}>
-                      <p className="font-body text-xs text-amber-300/60 text-center">
+                    <div className="rounded-lg p-3" style={{
+                      background: isBrightTheme ? "#ffffff" : "var(--bg-secondary)",
+                      border: `1px dashed ${isBrightTheme ? "rgba(30,58,138,0.2)" : "rgba(251,191,36,0.2)"}`,
+                    }}>
+                      <p className={`font-body text-xs text-center ${isBrightTheme ? "text-slate-800" : "text-amber-300/60"}`}>
                         {mode === "tambah"
                           ? Tr.kalcDynTambah(formatRupiah(kalcResult.asli), persen, formatRupiah(kalcResult.ppn), formatRupiah(kalcResult.total))
                           : Tr.kalcDynCari(formatRupiah(kalcResult.total), persen, formatRupiah(kalcResult.asli))}

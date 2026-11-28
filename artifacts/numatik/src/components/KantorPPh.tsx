@@ -3,6 +3,7 @@ import { createPortal } from "react-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { playPopSound } from "@/hooks/useAudio";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useTheme } from "@/contexts/ThemeContext";
 
 const makeFmt = (lang: string) => (n: number) =>
   (lang === "id" ? "Rp " : "$ ") + Math.round(n).toLocaleString(lang === "id" ? "id-ID" : "en-US");
@@ -147,52 +148,59 @@ const DeskSVG = () => (
 
 const ResultPanel = ({
   brutoPerBulan, brutoPerTahun, ptkpPerTahun, pkp, pph, bersih,
-  tarif, fmt, fmtM, ui,
+  tarif, fmt, fmtM, ui, isBrightTheme,
 }: {
   brutoPerBulan: number; brutoPerTahun: number; ptkpPerTahun: number;
   pkp: number; pph: number; bersih: number; tarif: string;
   fmt: (n: number) => string;
   fmtM: (n: number) => string;
   ui: Record<string, string>;
+  isBrightTheme: boolean;
 }) => (
   <motion.div
     className="rounded-2xl overflow-hidden shadow-xl"
-    style={{ background: "rgba(15,23,42,0.95)", border: "2px solid rgba(59,130,246,0.4)" }}
+    style={{
+      background: isBrightTheme ? "#eff6ff" : "rgba(15,23,42,0.95)",
+      border: `2px solid ${isBrightTheme ? "rgba(37,99,235,0.35)" : "rgba(59,130,246,0.4)"}`,
+    }}
     initial={{ y: 20, opacity: 0 }}
     animate={{ y: 0, opacity: 1 }}
     transition={{ type: "spring", stiffness: 180 }}
   >
-    <div className="bg-gradient-to-r from-blue-700 to-indigo-700 px-5 py-3">
+    <div
+      className="px-5 py-3"
+      style={{ background: isBrightTheme ? "linear-gradient(90deg, #dbeafe, #e0e7ff)" : "linear-gradient(90deg, #1d4ed8, #4338ca)" }}
+    >
       <p className="text-white font-black text-sm tracking-wider">{ui.resultTitle}</p>
       <p className="text-blue-200 text-[10px]">{ui.resultSub}</p>
     </div>
     <div className="px-5 py-4 space-y-2 font-mono">
       {[
-        { label: `${ui.labelBruto} (${ui.labelBulan})`, val: fmt(brutoPerBulan), color: "text-white" },
-        { label: `${ui.labelBruto} (${ui.labelTahun})`, val: fmt(brutoPerTahun), color: "text-blue-200" },
-        { label: `−${ui.labelPtkp} (${ui.labelTahun})`, val: fmt(ptkpPerTahun), color: "text-orange-400" },
-        { label: ui.labelPkp, val: fmt(Math.max(0, pkp)), color: "text-yellow-300" },
-        { label: `${ui.labelPph} (${tarif})`, val: fmt(pph), color: "text-red-400" },
+        { label: `${ui.labelBruto} (${ui.labelBulan})`, val: fmt(brutoPerBulan), color: isBrightTheme ? "text-slate-900" : "text-white" },
+        { label: `${ui.labelBruto} (${ui.labelTahun})`, val: fmt(brutoPerTahun), color: isBrightTheme ? "text-blue-900" : "text-blue-200" },
+        { label: `−${ui.labelPtkp} (${ui.labelTahun})`, val: fmt(ptkpPerTahun), color: isBrightTheme ? "text-orange-800" : "text-orange-400" },
+        { label: ui.labelPkp, val: fmt(Math.max(0, pkp)), color: isBrightTheme ? "text-amber-900" : "text-yellow-300" },
+        { label: `${ui.labelPph} (${tarif})`, val: fmt(pph), color: isBrightTheme ? "text-red-800" : "text-red-400" },
       ].map(({ label, val, color }) => (
         <div key={label} className="flex justify-between items-center text-xs">
-          <span className="text-white/50">{label}</span>
+          <span className={isBrightTheme ? "text-slate-700" : "text-white/50"}>{label}</span>
           <span className={`font-bold ${color}`}>{val}</span>
         </div>
       ))}
-      <div className="border-t border-blue-700/50 pt-2 flex justify-between">
-        <span className="text-blue-100 font-black text-sm">{ui.labelBersih} ({ui.labelTahun})</span>
-        <motion.span key={bersih} className="text-green-400 font-black text-base"
+      <div className={`border-t pt-2 flex justify-between ${isBrightTheme ? "border-blue-300" : "border-blue-700/50"}`}>
+        <span className={`${isBrightTheme ? "text-blue-900" : "text-blue-100"} font-black text-sm`}>{ui.labelBersih} ({ui.labelTahun})</span>
+        <motion.span key={bersih} className={`${isBrightTheme ? "text-green-800" : "text-green-400"} font-black text-base`}
           initial={{ scale: 0.8 }} animate={{ scale: 1 }} transition={{ type: "spring" }}>
           {fmt(bersih)}
         </motion.span>
       </div>
       <div className="flex justify-between text-xs">
-        <span className="text-white/40">{ui.labelBersih} ({ui.labelBulan})</span>
-        <span className="text-green-300 font-semibold">{fmt(bersih / 12)}</span>
+        <span className={isBrightTheme ? "text-slate-600" : "text-white/40"}>{ui.labelBersih} ({ui.labelBulan})</span>
+        <span className={`${isBrightTheme ? "text-green-800" : "text-green-300"} font-semibold`}>{fmt(bersih / 12)}</span>
       </div>
       {pkp <= 0 && (
         <div className="bg-green-500/10 border border-green-500/30 rounded-lg px-3 py-2 text-center">
-          <p className="text-xs text-green-300 font-semibold">✅ {ui.bebasPajak}</p>
+          <p className={`text-xs ${isBrightTheme ? "text-green-800" : "text-green-300"} font-semibold`}>✅ {ui.bebasPajak}</p>
         </div>
       )}
     </div>
@@ -201,6 +209,8 @@ const ResultPanel = ({
 
 export default function KantorPPh() {
   const { language: lang } = useLanguage();
+  const { theme } = useTheme();
+  const isBrightTheme = theme !== "dark" && theme !== "ocean";
   const fmt  = makeFmt(lang);
   const fmtM = makeFmtM(lang);
 
@@ -307,17 +317,23 @@ export default function KantorPPh() {
     <div
       className="rounded-2xl overflow-hidden"
       style={{
-        background: "linear-gradient(135deg, #020617 0%, #0f172a 50%, #1e3a8a 100%)",
-        border: "2px solid rgba(59,130,246,0.3)",
-        boxShadow: "0 0 40px rgba(59,130,246,0.1)",
+        background: isBrightTheme
+          ? "linear-gradient(135deg, #eff6ff 0%, #dbeafe 50%, #eef2ff 100%)"
+          : "linear-gradient(135deg, #020617 0%, #0f172a 50%, #1e3a8a 100%)",
+        border: `2px solid ${isBrightTheme ? "rgba(37,99,235,0.35)" : "rgba(59,130,246,0.3)"}`,
+        boxShadow: `0 0 40px ${isBrightTheme ? "rgba(37,99,235,0.12)" : "rgba(59,130,246,0.1)"}`,
       }}
     >
       <div className="px-5 py-3 flex items-center gap-3"
-        style={{ background: "linear-gradient(90deg, rgba(59,130,246,0.2), rgba(99,102,241,0.1))" }}>
+        style={{
+          background: isBrightTheme
+            ? "linear-gradient(90deg, rgba(191,219,254,0.9), rgba(224,231,255,0.8))"
+            : "linear-gradient(90deg, rgba(59,130,246,0.2), rgba(99,102,241,0.1))",
+        }}>
         <span className="text-2xl">🏢</span>
         <div>
-          <p className="font-body font-bold text-blue-200 text-sm">{ui.headerTitle}</p>
-          <p className="font-body text-[10px] text-blue-400/60">{ui.headerSub}</p>
+          <p className={`font-body font-bold text-sm ${isBrightTheme ? "text-blue-950" : "text-blue-200"}`}>{ui.headerTitle}</p>
+          <p className={`font-body text-[10px] ${isBrightTheme ? "text-blue-800/80" : "text-blue-400/60"}`}>{ui.headerSub}</p>
         </div>
         <span className="ml-auto bg-blue-700 text-white text-[10px] font-black px-2 py-0.5 rounded-full">{ui.badge}</span>
       </div>
@@ -347,7 +363,7 @@ export default function KantorPPh() {
 
           <div className="space-y-3">
             <div>
-              <p className="font-body text-xs font-bold text-blue-300 mb-2">{ui.profesiTitle}</p>
+              <p className={`font-body text-xs font-bold mb-2 ${isBrightTheme ? "text-blue-900" : "text-blue-300"}`}>{ui.profesiTitle}</p>
               <div className="grid grid-cols-3 gap-1.5">
                 {PROFESI.map((p, i) => (
                   <motion.button
@@ -355,15 +371,21 @@ export default function KantorPPh() {
                     onClick={() => { setSelectedProfesi(i); setGajiInput(""); setShowResult(false); playPopSound(); }}
                     className="rounded-lg px-2 py-2 text-center transition-all"
                     style={selectedProfesi === i
-                      ? { background: "rgba(59,130,246,0.25)", border: "1.5px solid rgba(59,130,246,0.7)" }
-                      : { background: "rgba(255,255,255,0.04)", border: "1px solid rgba(59,130,246,0.15)" }}
+                      ? {
+                          background: isBrightTheme ? "rgba(37,99,235,0.12)" : "rgba(59,130,246,0.25)",
+                          border: `1.5px solid ${isBrightTheme ? "rgba(37,99,235,0.55)" : "rgba(59,130,246,0.7)"}`,
+                        }
+                      : {
+                          background: isBrightTheme ? "rgba(255,255,255,0.8)" : "rgba(255,255,255,0.04)",
+                          border: `1px solid ${isBrightTheme ? "rgba(37,99,235,0.2)" : "rgba(59,130,246,0.15)"}`,
+                        }}
                     whileTap={{ scale: 0.95 }}
                   >
                     <span className="text-lg block">{p.emoji}</span>
-                    <span className="text-[9px] font-body font-bold text-blue-200 block leading-tight mt-0.5">
+                    <span className={`text-[9px] font-body font-bold block leading-tight mt-0.5 ${isBrightTheme ? "text-blue-950" : "text-blue-200"}`}>
                       {getProfesiLabel(p.key, lang)}
                     </span>
-                    <span className="text-[8px] text-blue-400">{fmtM(p.gaji)}/bln</span>
+                    <span className={`text-[8px] ${isBrightTheme ? "text-blue-800" : "text-blue-400"}`}>{fmtM(p.gaji)}/bln</span>
                   </motion.button>
                 ))}
               </div>
@@ -373,9 +395,9 @@ export default function KantorPPh() {
 
         <div className="space-y-3">
           <div>
-            <p className="font-body text-xs font-bold text-blue-300 mb-2">{ui.gajiTitle}</p>
+            <p className={`font-body text-xs font-bold mb-2 ${isBrightTheme ? "text-blue-900" : "text-blue-300"}`}>{ui.gajiTitle}</p>
             <div className="relative">
-              <span className="absolute left-3 top-1/2 -translate-y-1/2 text-blue-400 font-bold text-sm">
+              <span className={`absolute left-3 top-1/2 -translate-y-1/2 font-bold text-sm ${isBrightTheme ? "text-blue-800" : "text-blue-400"}`}>
                 {lang === "id" ? "Rp" : "$"}
               </span>
               <input
@@ -383,14 +405,17 @@ export default function KantorPPh() {
                 value={gajiInput}
                 onChange={(e) => { setGajiInput(e.target.value); setShowResult(false); }}
                 placeholder={`${ui.phGaji} (${fmtM(profesi.gaji)})`}
-                className="w-full pl-10 pr-3 py-2.5 rounded-xl font-body text-sm text-white focus:outline-none"
-                style={{ background: "rgba(59,130,246,0.08)", border: "1px solid rgba(59,130,246,0.3)" }}
+                className={`w-full pl-10 pr-3 py-2.5 rounded-xl font-body text-sm focus:outline-none ${isBrightTheme ? "text-slate-900" : "text-white"}`}
+                style={{
+                  background: isBrightTheme ? "#ffffff" : "rgba(59,130,246,0.08)",
+                  border: `1px solid ${isBrightTheme ? "rgba(37,99,235,0.3)" : "rgba(59,130,246,0.3)"}`,
+                }}
               />
             </div>
           </div>
 
           <div>
-            <p className="font-body text-xs font-bold text-blue-300 mb-2">{ui.ptkpTitle}</p>
+            <p className={`font-body text-xs font-bold mb-2 ${isBrightTheme ? "text-blue-900" : "text-blue-300"}`}>{ui.ptkpTitle}</p>
             <div className="space-y-1">
               {PTKP_LIST.map((item, i) => (
                 <button
@@ -398,18 +423,30 @@ export default function KantorPPh() {
                   onClick={() => { setSelectedPtkpIdx(i); setShowResult(false); playPopSound(); }}
                   className="w-full rounded-lg px-3 py-2 text-left flex justify-between items-center transition-all"
                   style={selectedPtkpIdx === i
-                    ? { background: "rgba(59,130,246,0.2)", border: "1.5px solid rgba(59,130,246,0.6)" }
-                    : { background: "rgba(255,255,255,0.03)", border: "1px solid rgba(59,130,246,0.1)" }}
+                    ? {
+                        background: isBrightTheme ? "rgba(37,99,235,0.12)" : "rgba(59,130,246,0.2)",
+                        border: `1.5px solid ${isBrightTheme ? "rgba(37,99,235,0.5)" : "rgba(59,130,246,0.6)"}`,
+                      }
+                    : {
+                        background: isBrightTheme ? "rgba(255,255,255,0.75)" : "rgba(255,255,255,0.03)",
+                        border: `1px solid ${isBrightTheme ? "rgba(37,99,235,0.18)" : "rgba(59,130,246,0.1)"}`,
+                      }}
                 >
-                  <span className="font-body text-[10px] text-blue-200">{getPtkpLabel(item.key, lang)}</span>
-                  <span className="font-body text-[10px] font-bold text-blue-300">{fmtM(item.nilai)}</span>
+                  <span className={`font-body text-[10px] ${isBrightTheme ? "text-blue-950" : "text-blue-200"}`}>{getPtkpLabel(item.key, lang)}</span>
+                  <span className={`font-body text-[10px] font-bold ${isBrightTheme ? "text-blue-800" : "text-blue-300"}`}>{fmtM(item.nilai)}</span>
                 </button>
               ))}
             </div>
           </div>
 
-          <div className="bg-blue-900/30 border border-blue-700/30 rounded-lg px-3 py-2">
-            <p className="font-body text-[10px] text-blue-400/70 leading-relaxed">{ui.noteLabel}</p>
+          <div
+            className="rounded-lg px-3 py-2"
+            style={{
+              background: isBrightTheme ? "rgba(255,255,255,0.7)" : "rgba(30,58,138,0.3)",
+              border: `1px solid ${isBrightTheme ? "rgba(37,99,235,0.2)" : "rgba(29,78,216,0.3)"}`,
+            }}
+          >
+            <p className={`font-body text-[10px] leading-relaxed ${isBrightTheme ? "text-slate-700" : "text-blue-400/70"}`}>{ui.noteLabel}</p>
           </div>
 
           <motion.button
@@ -435,6 +472,7 @@ export default function KantorPPh() {
                 fmt={fmt}
                 fmtM={fmtM}
                 ui={ui as unknown as Record<string, string>}
+                isBrightTheme={isBrightTheme}
               />
             )}
           </AnimatePresence>

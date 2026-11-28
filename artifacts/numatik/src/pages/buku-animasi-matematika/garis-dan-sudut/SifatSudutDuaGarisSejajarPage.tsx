@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { useLanguage } from "@/contexts/LanguageContext";
 import Starfield from "@/components/Starfield";
 import PageNavigation from "@/components/PageNavigation";
-import { BookOpen, ChevronDown, ChevronUp } from "lucide-react";
+import { BookOpen } from "lucide-react";
 import { BlockMath, InlineMath } from "react-katex";
 import "katex/dist/katex.min.css";
 import { playPopSound } from "@/hooks/useAudio";
@@ -19,34 +19,42 @@ const uiMap = {
     backBtn: "← Kembali ke Garis dan Sudut",
     intisariTitle: "🌌 Ringkasan Intisari",
     intisariP: "Ketika dua garis sejajar dipotong oleh sebuah garis transversal, terbentuklah 8 sudut dengan",
-    intisariBold: "4 sifat hubungan",
+    intisariBold: "5 sifat hubungan",
     intisariEnd: "yang penting:",
     b1bold: "Sudut sehadap", b1: "→ sama besar",
     b2bold: "Sudut dalam berseberangan", b2: "→ sama besar",
     b3bold: "Sudut luar berseberangan", b3: "→ sama besar",
     b4bold: "Sudut dalam sepihak", b4: "→ berjumlah 180°",
+    b5bold: "Sudut luar sepihak", b5: "→ berjumlah 180°",
     materiLabel: "📚 Materi",
     examplesLabel: "✏️ Contoh Soal",
     contoh: "CONTOH",
     pembahasan: "💡 Pembahasan:",
     mudah: "MUDAH", sedang: "SEDANG", sulit: "SULIT",
     // SVG legend text
-    lgSejajar: "g₁ // g₂  (sejajar)",
+    lgSejajar: "g₁ ∥ g₂ (sejajar)",
     lgTransversal: "h = garis pemotong (transversal)",
     lgAtas: "∠A1,A2,B1,B2 = atas garis",
     lgBawah: "∠A3,A4,B3,B4 = bawah garis",
     // SVG footer labels
     svgSehadap: "∠A1 = ∠B1  (sudut sehadap)",
+    nextCorrespondingPair: "Lihat pasangan sudut sehadap lainnya →",
     svgDalamBers: "∠A3 = ∠B1  (dalam berseberangan)",
+    nextAlternateInteriorPair: "Lihat pasangan sudut dalam berseberangan lainnya →",
     svgLuarBers: "∠A1 = ∠B3  (luar berseberangan)",
+    nextAlternateExteriorPair: "Lihat pasangan sudut luar berseberangan lainnya →",
     svgDalamSep: "∠A3 + ∠B2 = 180°  (dalam sepihak)",
+    nextCoInteriorPair: "Lihat pasangan sudut dalam sepihak lainnya →",
+    svgLuarSep: "∠A1 + ∠B4 = 180°  (sudut luar sepihak)",
+    nextSameSideExteriorPair: "Lihat pasangan sudut luar sepihak lainnya →",
     // Section titles
     sec1title: "Kenali Dulu: Apa Itu Dua Garis Sejajar?",
     sec2title: "Sifat 1 — Sudut Sehadap (Corresponding Angles)",
     sec3title: "Sifat 2 — Sudut Dalam Berseberangan (Alternate Interior Angles)",
     sec4title: "Sifat 3 — Sudut Luar Berseberangan (Alternate Exterior Angles)",
     sec5title: "Sifat 4 — Sudut Dalam Sepihak (Co-Interior / Same-Side Interior)",
-    sec6title: "Ringkasan Semua Sifat Sudut",
+    sec6title: "Sifat 5 — Sudut Luar Sepihak (Same-Side Exterior Angles)",
+    sec7title: "Ringkasan Semua Sifat Sudut",
     // Section 1
     s1p1a: "Bayangkan dua rel kereta yang membentang sejauh mata memandang — keduanya tidak pernah bertemu walau diperpanjang sampai tak terhingga. Itulah gambaran",
     s1bold: "dua garis sejajar",
@@ -80,7 +88,7 @@ const uiMap = {
     s3bold1: "dalam",
     s3p1b: "(di antara dua garis sejajar) dan letaknya",
     s3bold2: "berseberangan",
-    s3p1c: "dari garis transversal — satu di kiri atas, satu di kanan bawah.",
+    s3p1c: "dari garis transversal — satu di sisi kiri dan satu di sisi kanan.",
     s3property: "📌 Sifat: Sudut dalam berseberangan sama besar",
     s3tip: "Tips: Bayangkan huruf",
     s3tipBold: "Z",
@@ -106,7 +114,10 @@ const uiMap = {
     s5tipOr: "atau",
     s5tipBold2: "C",
     s5tipEnd: "yang terbentuk. Kedua sudut di \"dasar\" huruf C itulah sudut dalam sepihak — kalau dijumlah selalu 180°!",
-    // Section 6 table
+    // Section 6
+    s6p1: "Sudut luar sepihak terletak di luar dua garis sejajar dan pada sisi yang sama terhadap garis transversal. Kedua sudut itu saling berpelurus.",
+    s6property: "📌 Sifat: Sudut luar sepihak berjumlah 180°",
+    // Summary table
     tblJenis: "Jenis Sudut",
     tblPasangan: "Pasangan Contoh",
     tblHubungan: "Hubungan",
@@ -114,6 +125,7 @@ const uiMap = {
     tblDalamBers: "Dalam Berseberangan",
     tblLuarBers: "Luar Berseberangan",
     tblDalamSep: "Dalam Sepihak",
+    tblLuarSep: "Luar Sepihak",
     tblSamaBesar: "Sama besar",
     tbl180: "= 180°",
     // Example questions/answers
@@ -161,31 +173,39 @@ const uiMap = {
     backBtn: "← Back to Lines & Angles",
     intisariTitle: "🌌 Key Summary",
     intisariP: "When two parallel lines are cut by a transversal, 8 angles are formed with",
-    intisariBold: "4 important relationships",
+    intisariBold: "5 important relationships",
     intisariEnd: ":",
     b1bold: "Corresponding angles", b1: "→ equal",
     b2bold: "Alternate interior angles", b2: "→ equal",
     b3bold: "Alternate exterior angles", b3: "→ equal",
     b4bold: "Co-interior angles", b4: "→ add up to 180°",
+    b5bold: "Same-side exterior angles", b5: "→ add up to 180°",
     materiLabel: "📚 Material",
     examplesLabel: "✏️ Practice Problems",
     contoh: "EXAMPLE",
     pembahasan: "💡 Solution:",
     mudah: "EASY", sedang: "MEDIUM", sulit: "HARD",
-    lgSejajar: "g₁ // g₂  (parallel)",
+    lgSejajar: "g₁ ∥ g₂ (parallel)",
     lgTransversal: "h = transversal line",
     lgAtas: "∠A1,A2,B1,B2 = above lines",
     lgBawah: "∠A3,A4,B3,B4 = below lines",
     svgSehadap: "∠A1 = ∠B1  (corresponding angles)",
+    nextCorrespondingPair: "View another corresponding-angle pair →",
     svgDalamBers: "∠A3 = ∠B1  (alternate interior angles)",
+    nextAlternateInteriorPair: "View another alternate-interior pair →",
     svgLuarBers: "∠A1 = ∠B3  (alternate exterior angles)",
+    nextAlternateExteriorPair: "View another alternate-exterior pair →",
     svgDalamSep: "∠A3 + ∠B2 = 180°  (co-interior angles)",
+    nextCoInteriorPair: "View another co-interior angle pair →",
+    svgLuarSep: "∠A1 + ∠B4 = 180°  (same-side exterior angles)",
+    nextSameSideExteriorPair: "View another same-side exterior pair →",
     sec1title: "First: What Are Parallel Lines?",
     sec2title: "Property 1 — Corresponding Angles",
     sec3title: "Property 2 — Alternate Interior Angles",
     sec4title: "Property 3 — Alternate Exterior Angles",
     sec5title: "Property 4 — Co-Interior (Same-Side Interior) Angles",
-    sec6title: "Summary of All Angle Properties",
+    sec6title: "Property 5 — Same-Side Exterior Angles",
+    sec7title: "Summary of All Angle Properties",
     s1p1a: "Imagine two railway tracks stretching as far as the eye can see — they never meet no matter how far you extend them. This is the concept of",
     s1bold: "parallel lines",
     s1nota: "Notation:",
@@ -216,7 +236,7 @@ const uiMap = {
     s3bold1: "inside",
     s3p1b: "(between the two parallel lines) and on",
     s3bold2: "opposite sides",
-    s3p1c: "of the transversal — one upper-left, one lower-right.",
+    s3p1c: "of the transversal — one on each side of the transversal.",
     s3property: "📌 Property: Alternate interior angles are equal",
     s3tip: "Tips: Picture the letter",
     s3tipBold: "Z",
@@ -240,6 +260,8 @@ const uiMap = {
     s5tipOr: "or",
     s5tipBold2: "C",
     s5tipEnd: "formed by the lines. The two angles at the \"base\" of the C are co-interior angles — they always sum to 180°!",
+    s6p1: "Same-side exterior angles lie outside the parallel lines and on the same side of the transversal. They are supplementary.",
+    s6property: "📌 Property: Same-side exterior angles add up to 180°",
     tblJenis: "Angle Type",
     tblPasangan: "Example Pair",
     tblHubungan: "Relationship",
@@ -247,6 +269,7 @@ const uiMap = {
     tblDalamBers: "Alternate Interior",
     tblLuarBers: "Alternate Exterior",
     tblDalamSep: "Co-Interior",
+    tblLuarSep: "Same-Side Exterior",
     tblSamaBesar: "Equal",
     tbl180: "= 180°",
     ex1qa: "Given",
@@ -293,31 +316,39 @@ const uiMap = {
     backBtn: "← 直線と角に戻る",
     intisariTitle: "🌌 要点まとめ",
     intisariP: "2本の平行線が横断線で切られると、8つの角ができ、それらには",
-    intisariBold: "4つの重要な性質",
+    intisariBold: "5つの重要な性質",
     intisariEnd: "があります：",
     b1bold: "同位角", b1: "→ 等しい",
     b2bold: "錯角（内側・互い違い）", b2: "→ 等しい",
     b3bold: "錯角（外側・互い違い）", b3: "→ 等しい",
     b4bold: "同側内角", b4: "→ 和が180°",
+    b5bold: "同側外角", b5: "→ 和が180°",
     materiLabel: "📚 内容",
     examplesLabel: "✏️ 練習問題",
     contoh: "例題",
     pembahasan: "💡 解説：",
     mudah: "基本", sedang: "標準", sulit: "発展",
-    lgSejajar: "g₁ // g₂  （平行）",
+    lgSejajar: "g₁ ∥ g₂ （平行）",
     lgTransversal: "h = 横断線",
     lgAtas: "∠A1,A2,B1,B2 = 直線の上側",
     lgBawah: "∠A3,A4,B3,B4 = 直線の下側",
     svgSehadap: "∠A1 = ∠B1  （同位角）",
+    nextCorrespondingPair: "ほかの同位角ペアを見る →",
     svgDalamBers: "∠A3 = ∠B1  （錯角・内側）",
+    nextAlternateInteriorPair: "別の錯角（内側）のペアを見る →",
     svgLuarBers: "∠A1 = ∠B3  （錯角・外側）",
+    nextAlternateExteriorPair: "別の錯角（外側）のペアを見る →",
     svgDalamSep: "∠A3 + ∠B2 = 180°  （同側内角）",
+    nextCoInteriorPair: "別の同側内角ペアを見る →",
+    svgLuarSep: "∠A1 + ∠B4 = 180°  （同側外角）",
+    nextSameSideExteriorPair: "別の同側外角ペアを見る →",
     sec1title: "まず：平行線とは何か？",
     sec2title: "性質1 — 同位角（Corresponding Angles）",
     sec3title: "性質2 — 錯角・内側（Alternate Interior Angles）",
     sec4title: "性質3 — 錯角・外側（Alternate Exterior Angles）",
     sec5title: "性質4 — 同側内角（Co-Interior Angles）",
-    sec6title: "すべての角の性質まとめ",
+    sec6title: "性質5 — 同側外角（Same-Side Exterior Angles）",
+    sec7title: "すべての角の性質まとめ",
     s1p1a: "鉄道のレールが地平線まで延びているところを想像してください — どこまで伸ばしても2本のレールは交わりません。これが",
     s1bold: "平行線",
     s1nota: "記号：",
@@ -348,7 +379,7 @@ const uiMap = {
     s3bold1: "内側",
     s3p1b: "（2本の平行線の間）にあり、横断線を",
     s3bold2: "挟んで反対側",
-    s3p1c: "に位置します — 一方が左上、もう一方が右下。",
+    s3p1c: "に位置します — 横断線の左右に1つずつあります。",
     s3property: "📌 性質：錯角（内側）は等しい",
     s3tip: "ヒント：直線でできる",
     s3tipBold: "Z",
@@ -372,6 +403,8 @@ const uiMap = {
     s5tipOr: "または",
     s5tipBold2: "C",
     s5tipEnd: "の字を想像してください。Cのベースにある2つの角が同側内角です — 合計すると常に180°！",
+    s6p1: "同側外角は2本の平行線の外側にあり、横断線の同じ側に位置します。2つの角の和は180°です。",
+    s6property: "📌 性質：同側外角の和は180°",
     tblJenis: "角の種類",
     tblPasangan: "例のペア",
     tblHubungan: "関係",
@@ -379,6 +412,7 @@ const uiMap = {
     tblDalamBers: "錯角（内側）",
     tblLuarBers: "錯角（外側）",
     tblDalamSep: "同側内角",
+    tblLuarSep: "同側外角",
     tblSamaBesar: "等しい",
     tbl180: "= 180°",
     ex1qa: "既知：",
@@ -426,10 +460,63 @@ type UI = typeof uiMap.id;
    SVG DIAGRAMS
 ────────────────────────────────────────── */
 
+const TRANSVERSAL_ANGLE = Math.atan2(180, 84) * 180 / Math.PI;
+const ANGLE_SECTORS = [
+  [180 + TRANSVERSAL_ANGLE, 360],
+  [180, 180 + TRANSVERSAL_ANGLE],
+  [TRANSVERSAL_ANGLE, 180],
+  [0, TRANSVERSAL_ANGLE],
+] as const;
+const POINT_A = { x: 106, y: 70 };
+const POINT_B = { x: 78 + 84 * 145 / 180, y: 155 };
+const ANGLE_LABEL_OFFSETS = [
+  { x: 12, y: -9 },
+  { x: -24, y: -9 },
+  { x: -12, y: 15 },
+  { x: 24, y: 15 },
+] as const;
+
+const angleLabelPosition = (center: { x: number; y: number }, angleNumber: 1 | 2 | 3 | 4) => {
+  const offset = ANGLE_LABEL_OFFSETS[angleNumber - 1];
+  return {
+    x: center.x + offset.x,
+    y: center.y + offset.y,
+  };
+};
+
+const angleSectorPath = (center: { x: number; y: number }, angleNumber: 1 | 2 | 3 | 4) => {
+  const [startAngle, endAngle] = ANGLE_SECTORS[angleNumber - 1];
+  const pointAt = (angle: number) => ({
+    x: center.x + Math.cos(angle * Math.PI / 180) * 19,
+    y: center.y + Math.sin(angle * Math.PI / 180) * 19,
+  });
+  const start = pointAt(startAngle);
+  const end = pointAt(endAngle);
+  const largeArc = endAngle - startAngle > 180 ? 1 : 0;
+  return `M ${center.x} ${center.y} L ${start.x} ${start.y} A 19 19 0 ${largeArc} 1 ${end.x} ${end.y} Z`;
+};
+
+const AngleSector = ({ center, angleNumber, color }: {
+  center: { x: number; y: number }; angleNumber: 1 | 2 | 3 | 4; color: string;
+}) => (
+  <path d={angleSectorPath(center, angleNumber)} fill={color} fillOpacity="0.25" stroke={color} strokeWidth="1.5" />
+);
+
+const AngleLabel = ({ center, angleNumber, color, children, offsetX = 0 }: {
+  center: { x: number; y: number }; angleNumber: 1 | 2 | 3 | 4; color: string; children: string; offsetX?: number;
+}) => {
+  const position = angleLabelPosition(center, angleNumber);
+  return (
+    <text x={position.x + offsetX} y={position.y} fill={color} fontSize="10" fontFamily="monospace" textAnchor="middle">
+      {children}
+    </text>
+  );
+};
+
 const DuaGarisSVGAll = ({ lgSejajar, lgTransversal, lgAtas, lgBawah }: {
   lgSejajar: string; lgTransversal: string; lgAtas: string; lgBawah: string;
 }) => (
-  <svg viewBox="0 0 340 260" className="w-full max-w-sm mx-auto my-3">
+  <svg viewBox="0 0 340 335" className="w-full max-w-sm mx-auto my-3">
     <defs>
       <marker id="ar1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
         <path d="M0,0 L0,6 L8,3 z" fill="#22d3ee" />
@@ -456,31 +543,48 @@ const DuaGarisSVGAll = ({ lgSejajar, lgTransversal, lgAtas, lgBawah }: {
     <line x1="90" y1="15" x2="210" y2="245" stroke="#fb923c" strokeWidth="2.5"
       markerEnd="url(#ar3)" />
     <text x="213" y="248" fill="#fb923c" fontSize="13" fontFamily="monospace">h</text>
-    <circle cx="128" cy="80" r="3.5" fill="#facc15" />
-    <text x="112" y="70" fill="#facc15" fontSize="13" fontFamily="monospace" fontWeight="bold">A</text>
-    <text x="102" y="76" fill="#4ade80" fontSize="11" fontFamily="monospace">∠A2</text>
-    <text x="133" y="76" fill="#4ade80" fontSize="11" fontFamily="monospace">∠A1</text>
-    <text x="102" y="97" fill="#f472b6" fontSize="11" fontFamily="monospace">∠A3</text>
-    <text x="133" y="97" fill="#f472b6" fontSize="11" fontFamily="monospace">∠A4</text>
-    <circle cx="168" cy="180" r="3.5" fill="#facc15" />
-    <text x="152" y="172" fill="#facc15" fontSize="13" fontFamily="monospace" fontWeight="bold">B</text>
-    <text x="142" y="176" fill="#4ade80" fontSize="11" fontFamily="monospace">∠B2</text>
-    <text x="172" y="176" fill="#4ade80" fontSize="11" fontFamily="monospace">∠B1</text>
-    <text x="142" y="197" fill="#f472b6" fontSize="11" fontFamily="monospace">∠B3</text>
-    <text x="172" y="197" fill="#f472b6" fontSize="11" fontFamily="monospace">∠B4</text>
+    <circle cx="123.913" cy="80" r="3.5" fill="#facc15" />
+    <text x="123.913" y="53" fill="#facc15" fontSize="13" fontFamily="monospace" fontWeight="bold" textAnchor="middle">A</text>
+    <text x={angleLabelPosition({ x: 123.913, y: 80 }, 2).x} y={angleLabelPosition({ x: 123.913, y: 80 }, 2).y} fill="#4ade80" fontSize="9" fontFamily="monospace" textAnchor="middle">∠A2</text>
+    <text x={angleLabelPosition({ x: 123.913, y: 80 }, 1).x} y={angleLabelPosition({ x: 123.913, y: 80 }, 1).y} fill="#4ade80" fontSize="9" fontFamily="monospace" textAnchor="middle">∠A1</text>
+    <text x={angleLabelPosition({ x: 123.913, y: 80 }, 3).x} y={angleLabelPosition({ x: 123.913, y: 80 }, 3).y} fill="#f472b6" fontSize="9" fontFamily="monospace" textAnchor="middle">∠A3</text>
+    <text x={angleLabelPosition({ x: 123.913, y: 80 }, 4).x} y={angleLabelPosition({ x: 123.913, y: 80 }, 4).y} fill="#f472b6" fontSize="9" fontFamily="monospace" textAnchor="middle">∠A4</text>
+    <circle cx="176.087" cy="180" r="3.5" fill="#facc15" />
+    <text x="176.087" y="220" fill="#facc15" fontSize="13" fontFamily="monospace" fontWeight="bold" textAnchor="middle">B</text>
+    <text x={angleLabelPosition({ x: 176.087, y: 180 }, 2).x} y={angleLabelPosition({ x: 176.087, y: 180 }, 2).y} fill="#4ade80" fontSize="9" fontFamily="monospace" textAnchor="middle">∠B2</text>
+    <text x={angleLabelPosition({ x: 176.087, y: 180 }, 1).x} y={angleLabelPosition({ x: 176.087, y: 180 }, 1).y} fill="#4ade80" fontSize="9" fontFamily="monospace" textAnchor="middle">∠B1</text>
+    <text x={angleLabelPosition({ x: 176.087, y: 180 }, 3).x} y={angleLabelPosition({ x: 176.087, y: 180 }, 3).y} fill="#f472b6" fontSize="9" fontFamily="monospace" textAnchor="middle">∠B3</text>
+    <text x={angleLabelPosition({ x: 176.087, y: 180 }, 4).x} y={angleLabelPosition({ x: 176.087, y: 180 }, 4).y} fill="#f472b6" fontSize="9" fontFamily="monospace" textAnchor="middle">∠B4</text>
     {/* Legend — translated */}
     <g className="theme-legend-box">
-      <rect x="10" y="215" width="320" height="36" rx="6" fill="rgba(15,23,42,0.7)" stroke="#334155" strokeWidth="1"/>
-      <text x="18" y="229" fill="#22d3ee" fontSize="10" fontFamily="monospace">{lgSejajar}</text>
-      <text x="18" y="244" fill="#fb923c" fontSize="10" fontFamily="monospace">{lgTransversal}</text>
-      <text x="170" y="229" fill="#4ade80" fontSize="10" fontFamily="monospace">{lgAtas}</text>
-      <text x="170" y="244" fill="#f472b6" fontSize="10" fontFamily="monospace">{lgBawah}</text>
+      <rect x="10" y="260" width="320" height="66" rx="6" fill="rgba(15,23,42,0.7)" stroke="#334155" strokeWidth="1"/>
+      <text x="18" y="274" fill="#22d3ee" fontSize="10" fontFamily="monospace">{lgSejajar}</text>
+      <text x="18" y="289" fill="#fb923c" fontSize="10" fontFamily="monospace">{lgTransversal}</text>
+      <text x="18" y="304" fill="#4ade80" fontSize="10" fontFamily="monospace">{lgAtas}</text>
+      <text x="18" y="319" fill="#f472b6" fontSize="10" fontFamily="monospace">{lgBawah}</text>
     </g>
   </svg>
 );
 
-const SehadapSVG = ({ footerText }: { footerText: string }) => (
-  <svg viewBox="0 0 300 200" className="w-full max-w-xs mx-auto my-2">
+const SehadapSVG = ({ footerText, nextPairLabel }: { footerText: string; nextPairLabel: string }) => {
+  const [selectedPair, setSelectedPair] = useState<1 | 2 | 3 | 4>(1);
+  const shownFooter = footerText.replace("A1", `A${selectedPair}`).replace("B1", `B${selectedPair}`);
+
+  return (
+    <div>
+      <div className="mb-3 flex justify-center">
+        <button
+          type="button"
+          onClick={() => {
+            playPopSound();
+            setSelectedPair(current => current === 4 ? 1 : (current + 1) as 1 | 2 | 3 | 4);
+          }}
+          className="inline-flex items-center rounded-full border border-cyan-200 bg-cyan-400 px-5 py-2.5 text-sm font-bold text-slate-950 shadow-lg shadow-cyan-950/40 transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+        >
+          {nextPairLabel}
+        </button>
+      </div>
+      <svg viewBox="0 0 300 225" className="w-full max-w-xs mx-auto my-2">
     <defs>
       <marker id="sh1" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#22d3ee" /></marker>
       <marker id="sh1L" markerWidth="7" markerHeight="7" refX="1" refY="3" orient="auto-start-reverse"><path d="M7,0 L7,6 L0,3 z" fill="#22d3ee" /></marker>
@@ -491,20 +595,45 @@ const SehadapSVG = ({ footerText }: { footerText: string }) => (
     <line x1="15" y1="70" x2="285" y2="70" stroke="#22d3ee" strokeWidth="2" markerEnd="url(#sh1)" markerStart="url(#sh1L)" />
     <line x1="15" y1="155" x2="285" y2="155" stroke="#a78bfa" strokeWidth="2" markerEnd="url(#sh2)" markerStart="url(#sh2L)" />
     <line x1="78" y1="10" x2="162" y2="190" stroke="#fb923c" strokeWidth="2" markerEnd="url(#sh3)" />
-    <circle cx="107" cy="70" r="3" fill="#facc15" />
-    <circle cx="138" cy="155" r="3" fill="#facc15" />
-    <text x="87" y="65" fill="#facc15" fontSize="11" fontFamily="monospace">A</text>
-    <text x="118" y="150" fill="#facc15" fontSize="11" fontFamily="monospace">B</text>
-    <path d="M127,70 A20,20 0 0,0 113,52" fill="rgba(250,204,21,0.25)" stroke="#facc15" strokeWidth="1.5"/>
-    <text x="128" y="62" fill="#facc15" fontSize="11" fontFamily="monospace">∠A1</text>
-    <path d="M158,155 A20,20 0 0,0 144,137" fill="rgba(250,204,21,0.25)" stroke="#facc15" strokeWidth="1.5"/>
-    <text x="159" y="148" fill="#facc15" fontSize="11" fontFamily="monospace">∠B1</text>
-    <text x="60" y="185" fill="#e2e8f0" fontSize="10" fontFamily="monospace">{footerText}</text>
-  </svg>
-);
+    <circle cx={POINT_A.x} cy={POINT_A.y} r="3" fill="#facc15" />
+    <circle cx={POINT_B.x} cy={POINT_B.y} r="3" fill="#facc15" />
+    <text x={POINT_A.x} y={POINT_A.y - 27} fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">A</text>
+    <text x={POINT_B.x} y={POINT_B.y + 38} fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">B</text>
+    <AngleSector center={POINT_A} angleNumber={selectedPair} color="#facc15" />
+    <AngleLabel center={POINT_A} angleNumber={selectedPair} color="#facc15" offsetX={selectedPair === 1 ? 12 : 0}>
+      {`∠A${selectedPair}`}
+    </AngleLabel>
+    <AngleSector center={POINT_B} angleNumber={selectedPair} color="#facc15" />
+    <AngleLabel center={POINT_B} angleNumber={selectedPair} color="#facc15" offsetX={selectedPair === 1 ? 12 : 0}>
+      {`∠B${selectedPair}`}
+    </AngleLabel>
+    <text x="60" y="215" fill="#e2e8f0" fontSize="10" fontFamily="monospace">{shownFooter}</text>
+      </svg>
+    </div>
+  );
+};
 
-const DalamBerseberanganSVG = ({ footerText }: { footerText: string }) => (
-  <svg viewBox="0 0 300 200" className="w-full max-w-xs mx-auto my-2">
+const DalamBerseberanganSVG = ({ footerText, nextPairLabel }: { footerText: string; nextPairLabel: string }) => {
+  const [selectedPair, setSelectedPair] = useState<0 | 1>(0);
+  const angleA: 3 | 4 = selectedPair === 0 ? 3 : 4;
+  const angleB: 1 | 2 = selectedPair === 0 ? 1 : 2;
+  const shownFooter = footerText.replace("A3", `A${angleA}`).replace("B1", `B${angleB}`);
+
+  return (
+    <div>
+      <div className="mb-3 flex justify-center">
+        <button
+          type="button"
+          onClick={() => {
+            playPopSound();
+            setSelectedPair(current => current === 0 ? 1 : 0);
+          }}
+          className="inline-flex items-center rounded-full border border-cyan-200 bg-cyan-400 px-5 py-2.5 text-sm font-bold text-slate-950 shadow-lg shadow-cyan-950/40 transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+        >
+          {nextPairLabel}
+        </button>
+      </div>
+      <svg viewBox="0 0 300 225" className="w-full max-w-xs mx-auto my-2">
     <defs>
       <marker id="db1" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#22d3ee" /></marker>
       <marker id="db1L" markerWidth="7" markerHeight="7" refX="1" refY="3" orient="auto-start-reverse"><path d="M7,0 L7,6 L0,3 z" fill="#22d3ee" /></marker>
@@ -515,20 +644,45 @@ const DalamBerseberanganSVG = ({ footerText }: { footerText: string }) => (
     <line x1="15" y1="70" x2="285" y2="70" stroke="#22d3ee" strokeWidth="2" markerEnd="url(#db1)" markerStart="url(#db1L)" />
     <line x1="15" y1="155" x2="285" y2="155" stroke="#a78bfa" strokeWidth="2" markerEnd="url(#db2)" markerStart="url(#db2L)" />
     <line x1="78" y1="10" x2="162" y2="190" stroke="#fb923c" strokeWidth="2" markerEnd="url(#db3)" />
-    <circle cx="107" cy="70" r="3" fill="#facc15" />
-    <circle cx="138" cy="155" r="3" fill="#facc15" />
-    <text x="87" y="65" fill="#facc15" fontSize="11" fontFamily="monospace">A</text>
-    <text x="118" y="150" fill="#facc15" fontSize="11" fontFamily="monospace">B</text>
-    <path d="M107,90 A20,20 0 0,1 91,72" fill="rgba(74,222,128,0.25)" stroke="#4ade80" strokeWidth="1.5"/>
-    <text x="83" y="98" fill="#4ade80" fontSize="11" fontFamily="monospace">∠A3</text>
-    <path d="M138,135 A20,20 0 0,1 154,153" fill="rgba(74,222,128,0.25)" stroke="#4ade80" strokeWidth="1.5"/>
-    <text x="154" y="135" fill="#4ade80" fontSize="11" fontFamily="monospace">∠B1</text>
-    <text x="40" y="185" fill="#e2e8f0" fontSize="10" fontFamily="monospace">{footerText}</text>
-  </svg>
-);
+    <circle cx={POINT_A.x} cy={POINT_A.y} r="3" fill="#facc15" />
+    <circle cx={POINT_B.x} cy={POINT_B.y} r="3" fill="#facc15" />
+    <text x={POINT_A.x} y={POINT_A.y - 27} fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">A</text>
+    <text x={POINT_B.x} y={POINT_B.y + 38} fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">B</text>
+    <AngleSector center={POINT_A} angleNumber={angleA} color="#4ade80" />
+    <AngleLabel center={POINT_A} angleNumber={angleA} color="#4ade80" offsetX={selectedPair === 0 ? -8 : 0}>
+      {`∠A${angleA}`}
+    </AngleLabel>
+    <AngleSector center={POINT_B} angleNumber={angleB} color="#4ade80" />
+    <AngleLabel center={POINT_B} angleNumber={angleB} color="#4ade80" offsetX={selectedPair === 0 ? 8 : 0}>
+      {`∠B${angleB}`}
+    </AngleLabel>
+    <text x="40" y="215" fill="#e2e8f0" fontSize="10" fontFamily="monospace">{shownFooter}</text>
+      </svg>
+    </div>
+  );
+};
 
-const LuarBerseberanganSVG = ({ footerText }: { footerText: string }) => (
-  <svg viewBox="0 0 300 200" className="w-full max-w-xs mx-auto my-2">
+const LuarBerseberanganSVG = ({ footerText, nextPairLabel }: { footerText: string; nextPairLabel: string }) => {
+  const [selectedPair, setSelectedPair] = useState<0 | 1>(0);
+  const angleA: 1 | 2 = selectedPair === 0 ? 1 : 2;
+  const angleB: 3 | 4 = selectedPair === 0 ? 3 : 4;
+  const shownFooter = footerText.replace("A1", `A${angleA}`).replace("B3", `B${angleB}`);
+
+  return (
+    <div>
+      <div className="mb-3 flex justify-center">
+        <button
+          type="button"
+          onClick={() => {
+            playPopSound();
+            setSelectedPair(current => current === 0 ? 1 : 0);
+          }}
+          className="inline-flex items-center rounded-full border border-cyan-200 bg-cyan-400 px-5 py-2.5 text-sm font-bold text-slate-950 shadow-lg shadow-cyan-950/40 transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+        >
+          {nextPairLabel}
+        </button>
+      </div>
+      <svg viewBox="0 0 300 225" className="w-full max-w-xs mx-auto my-2">
     <defs>
       <marker id="lb1" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#22d3ee" /></marker>
       <marker id="lb1L" markerWidth="7" markerHeight="7" refX="1" refY="3" orient="auto-start-reverse"><path d="M7,0 L7,6 L0,3 z" fill="#22d3ee" /></marker>
@@ -539,20 +693,45 @@ const LuarBerseberanganSVG = ({ footerText }: { footerText: string }) => (
     <line x1="15" y1="70" x2="285" y2="70" stroke="#22d3ee" strokeWidth="2" markerEnd="url(#lb1)" markerStart="url(#lb1L)" />
     <line x1="15" y1="155" x2="285" y2="155" stroke="#a78bfa" strokeWidth="2" markerEnd="url(#lb2)" markerStart="url(#lb2L)" />
     <line x1="78" y1="10" x2="162" y2="190" stroke="#fb923c" strokeWidth="2" markerEnd="url(#lb3)" />
-    <circle cx="107" cy="70" r="3" fill="#facc15" />
-    <circle cx="138" cy="155" r="3" fill="#facc15" />
-    <text x="87" y="65" fill="#facc15" fontSize="11" fontFamily="monospace">A</text>
-    <text x="118" y="150" fill="#facc15" fontSize="11" fontFamily="monospace">B</text>
-    <path d="M127,70 A20,20 0 0,0 113,52" fill="rgba(244,114,182,0.25)" stroke="#f472b6" strokeWidth="1.5"/>
-    <text x="128" y="61" fill="#f472b6" fontSize="11" fontFamily="monospace">∠A1</text>
-    <path d="M138,175 A20,20 0 0,1 154,157" fill="rgba(244,114,182,0.25)" stroke="#f472b6" strokeWidth="1.5"/>
-    <text x="155" y="178" fill="#f472b6" fontSize="11" fontFamily="monospace">∠B3</text>
-    <text x="40" y="195" fill="#e2e8f0" fontSize="10" fontFamily="monospace">{footerText}</text>
-  </svg>
-);
+    <circle cx={POINT_A.x} cy={POINT_A.y} r="3" fill="#facc15" />
+    <circle cx={POINT_B.x} cy={POINT_B.y} r="3" fill="#facc15" />
+    <text x={POINT_A.x} y={POINT_A.y - 27} fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">A</text>
+    <text x={POINT_B.x} y={POINT_B.y + 38} fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">B</text>
+    <AngleSector center={POINT_A} angleNumber={angleA} color="#f472b6" />
+    <AngleLabel center={POINT_A} angleNumber={angleA} color="#f472b6" offsetX={selectedPair === 0 ? 8 : 0}>
+      {`∠A${angleA}`}
+    </AngleLabel>
+    <AngleSector center={POINT_B} angleNumber={angleB} color="#f472b6" />
+    <AngleLabel center={POINT_B} angleNumber={angleB} color="#f472b6" offsetX={selectedPair === 0 ? -8 : 0}>
+      {`∠B${angleB}`}
+    </AngleLabel>
+    <text x="40" y="215" fill="#e2e8f0" fontSize="10" fontFamily="monospace">{shownFooter}</text>
+      </svg>
+    </div>
+  );
+};
 
-const DalamSepihakSVG = ({ footerText }: { footerText: string }) => (
-  <svg viewBox="0 0 300 200" className="w-full max-w-xs mx-auto my-2">
+const DalamSepihakSVG = ({ footerText, nextPairLabel }: { footerText: string; nextPairLabel: string }) => {
+  const [selectedPair, setSelectedPair] = useState<0 | 1>(0);
+  const angleA: 3 | 4 = selectedPair === 0 ? 3 : 4;
+  const angleB: 2 | 1 = selectedPair === 0 ? 2 : 1;
+  const shownFooter = footerText.replace("A3", `A${angleA}`).replace("B2", `B${angleB}`);
+
+  return (
+    <div>
+      <div className="mb-3 flex justify-center">
+        <button
+          type="button"
+          onClick={() => {
+            playPopSound();
+            setSelectedPair(current => current === 0 ? 1 : 0);
+          }}
+          className="inline-flex items-center rounded-full border border-cyan-200 bg-cyan-400 px-5 py-2.5 text-sm font-bold text-slate-950 shadow-lg shadow-cyan-950/40 transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+        >
+          {nextPairLabel}
+        </button>
+      </div>
+      <svg viewBox="0 0 300 225" className="w-full max-w-xs mx-auto my-2">
     <defs>
       <marker id="ds1" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#22d3ee" /></marker>
       <marker id="ds1L" markerWidth="7" markerHeight="7" refX="1" refY="3" orient="auto-start-reverse"><path d="M7,0 L7,6 L0,3 z" fill="#22d3ee" /></marker>
@@ -563,17 +742,68 @@ const DalamSepihakSVG = ({ footerText }: { footerText: string }) => (
     <line x1="15" y1="70" x2="285" y2="70" stroke="#22d3ee" strokeWidth="2" markerEnd="url(#ds1)" markerStart="url(#ds1L)" />
     <line x1="15" y1="155" x2="285" y2="155" stroke="#a78bfa" strokeWidth="2" markerEnd="url(#ds2)" markerStart="url(#ds2L)" />
     <line x1="78" y1="10" x2="162" y2="190" stroke="#fb923c" strokeWidth="2" markerEnd="url(#ds3)" />
-    <circle cx="107" cy="70" r="3" fill="#facc15" />
-    <circle cx="138" cy="155" r="3" fill="#facc15" />
-    <text x="87" y="65" fill="#facc15" fontSize="11" fontFamily="monospace">A</text>
-    <text x="118" y="150" fill="#facc15" fontSize="11" fontFamily="monospace">B</text>
-    <path d="M107,90 A20,20 0 0,1 91,72" fill="rgba(251,146,60,0.25)" stroke="#fb923c" strokeWidth="1.5"/>
-    <text x="74" y="97" fill="#fb923c" fontSize="11" fontFamily="monospace">∠A3</text>
-    <path d="M138,135 A20,20 0 0,1 122,153" fill="rgba(251,146,60,0.25)" stroke="#fb923c" strokeWidth="1.5"/>
-    <text x="104" y="142" fill="#fb923c" fontSize="11" fontFamily="monospace">∠B2</text>
-    <text x="30" y="190" fill="#e2e8f0" fontSize="10" fontFamily="monospace">{footerText}</text>
-  </svg>
-);
+    <circle cx={POINT_A.x} cy={POINT_A.y} r="3" fill="#facc15" />
+    <circle cx={POINT_B.x} cy={POINT_B.y} r="3" fill="#facc15" />
+    <text x={POINT_A.x} y={POINT_A.y - 27} fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">A</text>
+    <text x={POINT_B.x} y={POINT_B.y + 38} fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">B</text>
+    <AngleSector center={POINT_A} angleNumber={angleA} color="#fb923c" />
+    <AngleLabel center={POINT_A} angleNumber={angleA} color="#fb923c" offsetX={selectedPair === 0 ? -8 : 0}>
+      {`∠A${angleA}`}
+    </AngleLabel>
+    <AngleSector center={POINT_B} angleNumber={angleB} color="#fb923c" />
+    <AngleLabel center={POINT_B} angleNumber={angleB} color="#fb923c">
+      {`∠B${angleB}`}
+    </AngleLabel>
+    <text x="30" y="215" fill="#e2e8f0" fontSize="10" fontFamily="monospace">{shownFooter}</text>
+      </svg>
+    </div>
+  );
+};
+
+const SudutLuarSepihakSVG = ({ footerText, nextPairLabel }: { footerText: string; nextPairLabel: string }) => {
+  const [selectedPair, setSelectedPair] = useState<0 | 1>(0);
+  const angleA: 1 | 2 = selectedPair === 0 ? 1 : 2;
+  const angleB: 4 | 3 = selectedPair === 0 ? 4 : 3;
+  const shownFooter = footerText.replace("A1", `A${angleA}`).replace("B4", `B${angleB}`);
+
+  return (
+    <div>
+      <div className="mb-3 flex justify-center">
+        <button
+          type="button"
+          onClick={() => {
+            playPopSound();
+            setSelectedPair(current => current === 0 ? 1 : 0);
+          }}
+          className="inline-flex items-center rounded-full border border-cyan-200 bg-cyan-400 px-5 py-2.5 text-sm font-bold text-slate-950 shadow-lg shadow-cyan-950/40 transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+        >
+          {nextPairLabel}
+        </button>
+      </div>
+      <svg viewBox="0 0 300 225" className="w-full max-w-xs mx-auto my-2">
+        <defs>
+          <marker id="dse1" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#22d3ee" /></marker>
+          <marker id="dse1L" markerWidth="7" markerHeight="7" refX="1" refY="3" orient="auto-start-reverse"><path d="M7,0 L7,6 L0,3 z" fill="#22d3ee" /></marker>
+          <marker id="dse2" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#a78bfa" /></marker>
+          <marker id="dse2L" markerWidth="7" markerHeight="7" refX="1" refY="3" orient="auto-start-reverse"><path d="M7,0 L7,6 L0,3 z" fill="#a78bfa" /></marker>
+          <marker id="dse3" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#fb923c" /></marker>
+        </defs>
+        <line x1="15" y1="70" x2="285" y2="70" stroke="#22d3ee" strokeWidth="2" markerEnd="url(#dse1)" markerStart="url(#dse1L)" />
+        <line x1="15" y1="155" x2="285" y2="155" stroke="#a78bfa" strokeWidth="2" markerEnd="url(#dse2)" markerStart="url(#dse2L)" />
+        <line x1="78" y1="10" x2="162" y2="190" stroke="#fb923c" strokeWidth="2" markerEnd="url(#dse3)" />
+        <circle cx={POINT_A.x} cy={POINT_A.y} r="3" fill="#facc15" />
+        <circle cx={POINT_B.x} cy={POINT_B.y} r="3" fill="#facc15" />
+        <text x={POINT_A.x} y={POINT_A.y - 27} fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">A</text>
+        <text x={POINT_B.x} y={POINT_B.y + 38} fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">B</text>
+        <AngleSector center={POINT_A} angleNumber={angleA} color="#c084fc" />
+        <AngleLabel center={POINT_A} angleNumber={angleA} color="#c084fc">{`∠A${angleA}`}</AngleLabel>
+        <AngleSector center={POINT_B} angleNumber={angleB} color="#c084fc" />
+        <AngleLabel center={POINT_B} angleNumber={angleB} color="#c084fc">{`∠B${angleB}`}</AngleLabel>
+        <text x="40" y="215" fill="#e2e8f0" fontSize="10" fontFamily="monospace">{shownFooter}</text>
+      </svg>
+    </div>
+  );
+};
 
 /* ──────────────────────────────────────────
    SECTION DATA
@@ -617,7 +847,7 @@ const getSections = (ui: UI): Section[] => [
           <BlockMath math="\angle A1 = \angle B1 \quad ; \quad \angle A2 = \angle B2" />
           <BlockMath math="\angle A3 = \angle B3 \quad ; \quad \angle A4 = \angle B4" />
         </div>
-        <SehadapSVG footerText={ui.svgSehadap} />
+        <SehadapSVG footerText={ui.svgSehadap} nextPairLabel={ui.nextCorrespondingPair} />
         <blockquote className="border-l-4 border-cyan-500 bg-cyan-950/40 pl-4 py-2 text-cyan-200 text-xs rounded-r-lg">
           <strong>{ui.tipsBold}</strong> {ui.s2tip}
         </blockquote>
@@ -636,7 +866,7 @@ const getSections = (ui: UI): Section[] => [
           <p className="font-semibold text-green-300">{ui.s3property}</p>
           <BlockMath math="\angle A3 = \angle B1 \quad ; \quad \angle A4 = \angle B2" />
         </div>
-        <DalamBerseberanganSVG footerText={ui.svgDalamBers} />
+        <DalamBerseberanganSVG footerText={ui.svgDalamBers} nextPairLabel={ui.nextAlternateInteriorPair} />
         <blockquote className="border-l-4 border-green-500 bg-green-950/40 pl-4 py-2 text-green-200 text-xs rounded-r-lg">
           <strong>{ui.tipsBold}</strong> {ui.s3tip} <strong>{ui.s3tipBold}</strong> {ui.s3tipOr} <strong>{ui.s3tipBold2}</strong> {ui.s3tipEnd}
         </blockquote>
@@ -654,7 +884,7 @@ const getSections = (ui: UI): Section[] => [
           <p className="font-semibold text-pink-300">{ui.s4property}</p>
           <BlockMath math="\angle A1 = \angle B3 \quad ; \quad \angle A2 = \angle B4" />
         </div>
-        <LuarBerseberanganSVG footerText={ui.svgLuarBers} />
+        <LuarBerseberanganSVG footerText={ui.svgLuarBers} nextPairLabel={ui.nextAlternateExteriorPair} />
         <blockquote className="border-l-4 border-pink-500 bg-pink-950/40 pl-4 py-2 text-pink-200 text-xs rounded-r-lg">
           <strong>{ui.tipsBold}</strong> {ui.s4tip}
         </blockquote>
@@ -675,7 +905,7 @@ const getSections = (ui: UI): Section[] => [
           <BlockMath math="\angle A3 + \angle B2 = 180°" />
           <BlockMath math="\angle A4 + \angle B1 = 180°" />
         </div>
-        <DalamSepihakSVG footerText={ui.svgDalamSep} />
+        <DalamSepihakSVG footerText={ui.svgDalamSep} nextPairLabel={ui.nextCoInteriorPair} />
         <blockquote className="border-l-4 border-orange-500 bg-orange-950/40 pl-4 py-2 text-orange-200 text-xs rounded-r-lg">
           <strong>{ui.tipsBold}</strong> {ui.s5tip} <strong>{ui.s5tipBold}</strong> {ui.s5tipOr} <strong>{ui.s5tipBold2}</strong> {ui.s5tipEnd}
         </blockquote>
@@ -683,7 +913,21 @@ const getSections = (ui: UI): Section[] => [
     ),
   },
   {
-    title: ui.sec6title, icon: "📊",
+    title: ui.sec6title, icon: "🌙",
+    content: (
+      <div className="space-y-3 text-sm text-white/85 font-body leading-relaxed">
+        <p>{ui.s6p1}</p>
+        <div className="bg-violet-950/60 border border-violet-700/50 rounded-lg p-4 space-y-2">
+          <p className="font-semibold text-violet-300">{ui.s6property}</p>
+          <BlockMath math="\angle A1 + \angle B4 = 180°" />
+          <BlockMath math="\angle A2 + \angle B3 = 180°" />
+        </div>
+        <SudutLuarSepihakSVG footerText={ui.svgLuarSep} nextPairLabel={ui.nextSameSideExteriorPair} />
+      </div>
+    ),
+  },
+  {
+    title: ui.sec7title, icon: "📊",
     content: (
       <div className="space-y-3 text-sm font-body">
         <div className="overflow-x-auto rounded-lg border border-slate-700">
@@ -714,6 +958,11 @@ const getSections = (ui: UI): Section[] => [
               <tr className="border-t border-slate-700 bg-orange-950/30">
                 <td className="px-3 py-2 text-orange-300 font-semibold border-r border-slate-700">{ui.tblDalamSep}</td>
                 <td className="px-3 py-2 text-white/70 border-r border-slate-700"><InlineMath math="\angle A3 + \angle B2" /></td>
+                <td className="px-3 py-2 text-white/70">{ui.tbl180}</td>
+              </tr>
+              <tr className="border-t border-slate-700 bg-violet-950/30">
+                <td className="px-3 py-2 text-violet-300 font-semibold border-r border-slate-700">{ui.tblLuarSep}</td>
+                <td className="px-3 py-2 text-white/70 border-r border-slate-700"><InlineMath math="\angle A1 + \angle B4" /></td>
                 <td className="px-3 py-2 text-white/70">{ui.tbl180}</td>
               </tr>
             </tbody>
@@ -878,14 +1127,6 @@ const SifatSudutDuaGarisSejajarPage = () => {
   const { language } = useLanguage();
   const ui: UI = uiMap[language as "id" | "en" | "ja"] ?? uiMap.id;
 
-  const [openSection, setOpenSection] = useState<number[]>([0,1,2,3,4,5,6,7,8,9]);
-  const [openExample, setOpenExample] = useState<number[]>([0,1,2,3,4,5,6,7,8,9]);
-
-  const toggle = (i: number, setter: React.Dispatch<React.SetStateAction<number[]>>, cur: number[]) => {
-    playPopSound();
-    setter(cur.includes(i) ? cur.filter(x => x !== i) : [...cur, i]);
-  };
-
   const sections = getSections(ui);
   const examples = getExamples(ui);
 
@@ -912,6 +1153,7 @@ const SifatSudutDuaGarisSejajarPage = () => {
             <li><span className="text-green-300 font-semibold">{ui.b2bold}</span> {ui.b2}</li>
             <li><span className="text-pink-300 font-semibold">{ui.b3bold}</span> {ui.b3}</li>
             <li><span className="text-orange-300 font-semibold">{ui.b4bold}</span> {ui.b4}</li>
+            <li><span className="text-violet-300 font-semibold">{ui.b5bold}</span> {ui.b5}</li>
           </ul>
         </div>
 
@@ -920,22 +1162,14 @@ const SifatSudutDuaGarisSejajarPage = () => {
         <div className="flex flex-col gap-2 mb-8">
           {sections.map((sec, i) => (
             <div key={i} className="bg-card/80 backdrop-blur border border-border rounded-xl overflow-hidden">
-              <button
-                onClick={() => toggle(i, setOpenSection, openSection)}
-                className="w-full flex items-center justify-between px-4 py-3 text-left hover:bg-white/5 transition-colors"
-              >
+              <div className="w-full flex items-center px-4 py-3 text-left">
                 <span className="font-body text-sm font-semibold text-white flex items-center gap-2">
                   <span className="text-base">{sec.icon}</span> {sec.title}
                 </span>
-                {openSection.includes(i)
-                  ? <ChevronUp className="w-4 h-4 text-primary shrink-0" />
-                  : <ChevronDown className="w-4 h-4 text-muted-foreground shrink-0" />}
-              </button>
-              {openSection.includes(i) && (
-                <div className="px-4 pb-4 pt-1 border-t border-border/50 animate-slide-up">
-                  {sec.content}
-                </div>
-              )}
+              </div>
+              <div className="px-4 pb-4 pt-1 border-t border-border/50">
+                {sec.content}
+              </div>
             </div>
           ))}
         </div>
@@ -945,24 +1179,16 @@ const SifatSudutDuaGarisSejajarPage = () => {
         <div className="flex flex-col gap-3">
           {examples.map((ex, i) => (
             <div key={i} className={`border rounded-xl overflow-hidden ${ex.border} ${ex.bg}`}>
-              <button
-                onClick={() => toggle(i, setOpenExample, openExample)}
-                className="w-full flex items-center justify-between px-4 py-3 text-left hover:bg-white/5 transition-colors"
-              >
+              <div className="w-full flex items-center px-4 py-3 text-left">
                 <span className={`font-display text-xs font-bold ${ex.color}`}>
                   ⭐ {ui.contoh} {i + 1} — {ex.level}
                 </span>
-                {openExample.includes(i)
-                  ? <ChevronUp className="w-4 h-4 shrink-0 text-white/60" />
-                  : <ChevronDown className="w-4 h-4 shrink-0 text-white/60" />}
-              </button>
-              {openExample.includes(i) && (
-                <div className="px-4 pb-4 pt-1 border-t border-white/10 space-y-3 animate-slide-up">
-                  <div className="bg-slate-900/60 rounded-lg p-3">{ex.question}</div>
-                  <p className={`text-xs font-semibold font-body ${ex.color}`}>{ui.pembahasan}</p>
-                  <div className="bg-slate-900/60 rounded-lg p-3">{ex.answer}</div>
-                </div>
-              )}
+              </div>
+              <div className="px-4 pb-4 pt-1 border-t border-white/10 space-y-3">
+                <div className="bg-slate-900/60 rounded-lg p-3">{ex.question}</div>
+                <p className={`text-xs font-semibold font-body ${ex.color}`}>{ui.pembahasan}</p>
+                <div className="bg-slate-900/60 rounded-lg p-3">{ex.answer}</div>
+              </div>
             </div>
           ))}
         </div>

@@ -4,7 +4,8 @@ import Starfield from "@/components/Starfield";
 import PageNavigation from "@/components/PageNavigation";
 import { BookOpen, ChevronUp, Lightbulb, Calculator, Target, AlertTriangle, TrendingUp, TrendingDown } from "lucide-react";
 import { playPopSound } from "@/hooks/useAudio";
-import { useLanguage } from "@/contexts/LanguageContext";
+import { useLanguage, type Language } from "@/contexts/LanguageContext";
+import { pickLang } from "@/lib/pickLang";
 import "katex/dist/katex.min.css";
 import { InlineMath, BlockMath } from "react-katex";
 
@@ -556,10 +557,38 @@ const translations = {
   },
 };
 
+const imageDescriptions = {
+  id: {
+    senilai: "Ilustrasi hubungan antara jumlah bensin dan jarak tempuh",
+    berbalik: "Ilustrasi pembangunan rumah untuk contoh perbandingan berbalik nilai",
+  },
+  en: {
+    senilai: "Illustration of the relationship between fuel quantity and travel distance",
+    berbalik: "House construction illustration for inverse proportion",
+  },
+  "ms-MY": {
+    senilai: "Ilustrasi hubungan antara jumlah petrol dengan jarak perjalanan",
+    berbalik: "Ilustrasi pembinaan rumah untuk contoh perkadaran songsang",
+  },
+  ja: {
+    senilai: "燃料の量と走行距離の関係を示す図",
+    berbalik: "反比例の例としての住宅建設のイラスト",
+  },
+  "zh-CN": {
+    senilai: "汽油量与行驶距离关系示意图",
+    berbalik: "用于说明反比例关系的房屋建造插图",
+  },
+  ru: {
+    senilai: "Иллюстрация зависимости расстояния поездки от количества топлива",
+    berbalik: "Иллюстрация строительства дома для примера обратной пропорциональности",
+  },
+} satisfies Record<Language, { senilai: string; berbalik: string }>;
+
 const PerbandinganSenilaiPage = () => {
   const navigate = useNavigate();
   const { language } = useLanguage();
   const t = translations[language as keyof typeof translations] ?? translations.id;
+  const imageAlt = pickLang(imageDescriptions, language);
   const [expandedSections, setExpandedSections] = useState<string[]>(["intro", "senilai", "berbalik", "kasus", "contoh"]);
 
   const toggleSection = (section: string) => {
@@ -612,13 +641,13 @@ const PerbandinganSenilaiPage = () => {
                     <p className="font-body text-xs text-green-200 mb-3">{t.senilaiExample}</p>
                     <div className="rounded-lg overflow-hidden border border-green-500/20">
                       <img
-                        src={"/images/image_1775451452551.png"}
-                        alt="Fuel and distance illustration"
+                        src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795830999/bensin_a2kryt.jpg"
+                        alt={imageAlt.senilai}
                         className="w-full h-auto object-contain"
                       />
                       <div className="px-2 py-1 bg-black/30">
                         <a
-                          href="https://imgx.gridoto.com/crop/0x0:0x0/700x0/filters:watermark(file/2017/gridoto/img/watermark.png,5,5,60)/photo/gridoto/2017/10/20/292677212.jpg"
+                          href="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795830999/bensin_a2kryt.jpg"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="font-body text-xs text-primary/60 hover:text-primary underline underline-offset-2 break-all"
@@ -649,13 +678,13 @@ const PerbandinganSenilaiPage = () => {
                     <p className="font-body text-xs text-red-200 mb-3">{t.berbalikExample}</p>
                     <div className="rounded-lg overflow-hidden border border-red-500/20">
                       <img
-                        src={"/images/image_1775451578472.png"}
-                        alt="Workers illustration"
+                        src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795831005/siap_membangun_rumah_ig2dkw.jpg"
+                        alt={imageAlt.berbalik}
                         className="w-full h-auto object-contain"
                       />
                       <div className="px-2 py-1 bg-black/30">
                         <a
-                          href="https://www.emporioarchitect.com/img/blog/siap-membangun-rumah-ketahui-dulu-masalah-umum-dalam-proses-pembangunan-rumah-dan-solusi-mengatasinya-070222103548184287.jpg"
+                          href="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795831005/siap_membangun_rumah_ig2dkw.jpg"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="font-body text-xs text-primary/60 hover:text-primary underline underline-offset-2 break-all"

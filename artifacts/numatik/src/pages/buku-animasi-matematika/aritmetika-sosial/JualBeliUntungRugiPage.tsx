@@ -10,11 +10,21 @@ import {
   Search, ArrowRight
 } from "lucide-react";
 import { playPopSound } from "@/hooks/useAudio";
-import { useLanguage } from "@/contexts/LanguageContext";
+import { useLanguage, type Language } from "@/contexts/LanguageContext";
+import { pickLang } from "@/lib/pickLang";
 import "katex/dist/katex.min.css";
 import { InlineMath, BlockMath } from "react-katex";
 
 type Lang = "id" | "en" | "ja";
+
+const buyingSellingImageAlt = {
+  id: { alt: "Ilustrasi kegiatan jual beli", source: "Sumber gambar" },
+  en: { alt: "Illustration of buying and selling", source: "Image source" },
+  "ms-MY": { alt: "Ilustrasi aktiviti jual beli", source: "Sumber gambar" },
+  ja: { alt: "売買のイラスト", source: "画像出典" },
+  "zh-CN": { alt: "买卖活动示意图", source: "图片来源" },
+  ru: { alt: "Иллюстрация купли-продажи", source: "Источник изображения" },
+} satisfies Record<Language, { alt: string; source: string }>;
 
 const makeFmt = (lang: Lang) => (n: number) =>
   lang === "id"
@@ -780,6 +790,7 @@ const JualBeliUntungRugiPage = () => {
   const { language } = useLanguage();
   const lang = (language as Lang) ?? "id";
   const t = translations[lang] ?? translations.id;
+  const imageText = pickLang(buyingSellingImageAlt, language);
   const [expandedSections, setExpandedSections] = useState<string[]>(["intro","konsep","impas","persen","tips","kalkulator","kuis","contoh"]);
   const toggleSection = (section: string) => {
     playPopSound();
@@ -815,9 +826,20 @@ const JualBeliUntungRugiPage = () => {
             <div className="space-y-4">
               <p className="font-body text-sm text-white/80 leading-relaxed">{t.secIntroBody}</p>
               <figure>
-                <img src="/images/image_1775640587265.png" alt={lang === "id" ? "Ilustrasi Jual Beli" : lang === "ja" ? "売買のイラスト" : "Buying & Selling Illustration"} className="w-full rounded-xl object-cover" />
+                <img
+                  src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795831422/image_1775640587265_lzdnms.png"
+                  alt={imageText.alt}
+                  className="w-full rounded-xl object-cover"
+                />
                 <figcaption className="font-body text-xs text-white/50 text-center mt-2">
-                  <a href="https://www.bing.com/images/create" target="_blank" rel="noopener noreferrer" className="underline hover:text-white/80">https://www.bing.com/images/create</a>
+                  <a
+                    href="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795831422/image_1775640587265_lzdnms.png"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-white/80"
+                  >
+                    {imageText.source}
+                  </a>
                 </figcaption>
               </figure>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">

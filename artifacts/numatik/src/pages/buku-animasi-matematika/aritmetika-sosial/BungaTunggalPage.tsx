@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { playPopSound } from "@/hooks/useAudio";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useTheme } from "@/contexts/ThemeContext";
 import "katex/dist/katex.min.css";
 import { InlineMath, BlockMath } from "react-katex";
 
@@ -29,6 +30,8 @@ const translations = {
     back: "← Kembali ke Aritmetika Sosial",
     secIntroTitle: "Apa itu Bunga Tunggal?",
     introBody: "Saat kamu menabung di bank atau meminjam uang, ada tambahan uang yang disebut bunga. Bunga tunggal (simple interest) adalah bunga yang dihitung hanya dari modal awal — tidak berubah setiap tahun seperti bunga majemuk. Ini adalah jenis bunga paling sederhana dan menjadi dasar pemahaman keuangan.",
+    imageAlt: "Ilustrasi menabung untuk mengenal bunga tunggal",
+    imageSource: "Sumber gambar: Kompasiana",
     analogiTitle: "💡 Analogi Nyata:",
     analogiBody: "Bayangkan kamu meminjam uang dari teman sebesar Rp500.000 dengan kesepakatan bayar bunga 10% setiap bulan. Bulan pertama bunganya Rp50.000. Bulan kedua? Tetap Rp50.000 — karena dihitung dari modal awal, bukan dari total yang sudah menumpuk. Itulah bunga tunggal.",
     konsepCards: [
@@ -153,6 +156,8 @@ const translations = {
     back: "← Back to Social Arithmetic",
     secIntroTitle: "What is Simple Interest?",
     introBody: "When you save money at a bank or borrow money, there is an added amount called interest. Simple interest is interest calculated only from the initial capital — it does not change each year like compound interest. This is the simplest type of interest and forms the foundation of financial literacy.",
+    imageAlt: "Illustration of saving money to introduce simple interest",
+    imageSource: "Image source: Kompasiana",
     analogiTitle: "💡 Real Analogy:",
     analogiBody: "Imagine you borrow $500 from a friend with an agreement to pay 10% interest each month. The first month's interest is $50. The second month? Still $50 — because it's calculated from the original capital, not from the accumulated total. That's simple interest.",
     konsepCards: [
@@ -277,6 +282,8 @@ const translations = {
     back: "← 社会算数に戻る",
     secIntroTitle: "単利とは？",
     introBody: "銀行にお金を預けたり借りたりすると、利息という追加のお金が発生します。単利（シンプル・インタレスト）は元金だけから計算される利息です — 複利のように毎年変化することはありません。これは最もシンプルな利息の種類で、金融理解の基礎となります。",
+    imageAlt: "単利を学ぶための貯蓄のイラスト",
+    imageSource: "画像出典：Kompasiana",
     analogiTitle: "💡 具体的な例え：",
     analogiBody: "友達から$500を借りて、毎月10%の利息を払う約束をしたとします。1ヶ月目の利息は$50。2ヶ月目は？やはり$50 — 元金から計算されるため、累積した合計からではありません。これが単利です。",
     konsepCards: [
@@ -459,6 +466,8 @@ const Section = ({ id, expanded, onToggle, icon, title, children }: { id: string
 const BungaTunggalPage = () => {
   const navigate = useNavigate();
   const { language } = useLanguage();
+  const { theme } = useTheme();
+  const isBrightTheme = theme !== "dark" && theme !== "ocean";
   const lang = (language as Lang) ?? "id";
   const t = translations[lang] ?? translations.id;
   const fmt = makeFmt(lang);
@@ -501,6 +510,23 @@ const BungaTunggalPage = () => {
             icon={<Lightbulb className="w-5 h-5 text-yellow-400" />} title={t.secIntroTitle}>
             <div className="space-y-4">
               <p className="font-body text-sm text-white/80 leading-relaxed">{t.introBody}</p>
+              <figure className="rounded-xl overflow-hidden border border-border">
+                <img
+                  src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795844461/Gemini_Generated_Image_2jvqe72jvqe72jvq_y5aql5.jpg"
+                  alt={t.imageAlt}
+                  className="w-full object-contain max-h-96"
+                />
+                <figcaption className="bg-slate-900/70 px-4 py-2 text-center">
+                  <a
+                    href="https://www.kompasiana.com/jora5074/5f3e1dcbd541df688628b005/3-cara-menabung-yang-perlu-dikenalkan-dan-dibiasakan-pada-anak?page=all"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-body text-xs text-white/40 hover:text-primary transition-colors"
+                  >
+                    {t.imageSource}
+                  </a>
+                </figcaption>
+              </figure>
               <div className="bg-cyan-500/10 border border-cyan-500/30 rounded-xl p-4">
                 <p className="font-body text-xs font-semibold text-cyan-300 mb-2">{t.analogiTitle}</p>
                 <p className="font-body text-sm text-white/80 leading-relaxed">{t.analogiBody}</p>
@@ -569,15 +595,31 @@ const BungaTunggalPage = () => {
 
           <BankSimulasi />
 
-          <div className="rounded-xl overflow-hidden shadow-lg shadow-amber-500/10" style={{background:"linear-gradient(135deg,#1a1200 0%,#2a1a00 40%,#1a1200 100%)",border:"2px solid rgba(251,191,36,0.5)"}}>
-            <button onClick={() => toggleSection("kalkulator")} className="w-full flex items-center justify-between px-5 py-4 text-left cursor-pointer" style={{background:"linear-gradient(90deg,rgba(251,191,36,0.18) 0%,rgba(251,191,36,0.07) 100%)"}}>
+          <div
+            className="rounded-xl overflow-hidden shadow-lg shadow-amber-500/10"
+            style={{
+              background: isBrightTheme
+                ? "linear-gradient(135deg,#fffbeb 0%,#fef3c7 45%,#fffbeb 100%)"
+                : "linear-gradient(135deg,#1a1200 0%,#2a1a00 40%,#1a1200 100%)",
+              border: `2px solid ${isBrightTheme ? "rgba(217,119,6,0.4)" : "rgba(251,191,36,0.5)"}`,
+            }}
+          >
+            <button
+              onClick={() => toggleSection("kalkulator")}
+              className="w-full flex items-center justify-between px-5 py-4 text-left cursor-pointer"
+              style={{
+                background: isBrightTheme
+                  ? "linear-gradient(90deg,rgba(251,191,36,0.35) 0%,rgba(254,243,199,0.55) 100%)"
+                  : "linear-gradient(90deg,rgba(251,191,36,0.18) 0%,rgba(251,191,36,0.07) 100%)",
+              }}
+            >
               <div className="flex items-center gap-3">
                 <div className="w-9 h-9 rounded-lg flex items-center justify-center" style={{background:"rgba(251,191,36,0.2)",border:"1px solid rgba(251,191,36,0.4)"}}>
                   <Calculator className="w-5 h-5 text-amber-300" />
                 </div>
                 <div>
                   <span className="font-body font-bold text-amber-200 block leading-tight">🧮 {t.secKalkTitle}</span>
-                  <span className="font-body text-[10px] text-amber-400/70">{t.kalkIntro}</span>
+                  <span className={`font-body text-[10px] ${isBrightTheme ? "text-amber-800/80" : "text-amber-400/70"}`}>{t.kalkIntro}</span>
                 </div>
                 <span className="ml-1 bg-amber-400 text-black text-[10px] font-black px-2 py-0.5 rounded-full tracking-wide">{lang === "id" ? "COBA!" : lang === "ja" ? "試す!" : "TRY!"}</span>
               </div>
@@ -587,22 +629,22 @@ const BungaTunggalPage = () => {
               <div className="px-5 pb-5 space-y-4 pt-2">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div className="space-y-1">
-                    <label className="font-body text-xs text-amber-300/80 flex items-center gap-1 font-semibold"><DollarSign className="w-3 h-3" /> {t.modalLabel}</label>
-                    <input type="number" value={modal} onChange={e => { setModal(e.target.value); setKalcResult(null); }} placeholder={t.phModal} className="w-full rounded-lg px-3 py-2.5 text-sm text-white font-body focus:outline-none" style={{background:"rgba(251,191,36,0.08)",border:"1px solid rgba(251,191,36,0.3)"}} />
+                    <label className={`font-body text-xs ${isBrightTheme ? "text-amber-800" : "text-amber-300/80"} flex items-center gap-1 font-semibold`}><DollarSign className="w-3 h-3" /> {t.modalLabel}</label>
+                    <input type="number" value={modal} onChange={e => { setModal(e.target.value); setKalcResult(null); }} placeholder={t.phModal} className="w-full rounded-lg px-3 py-2.5 text-sm text-white font-body focus:outline-none" style={{background:isBrightTheme ? "#fffef8" : "rgba(251,191,36,0.08)",border:`1px solid ${isBrightTheme ? "rgba(217,119,6,0.4)" : "rgba(251,191,36,0.3)"}`}} />
                   </div>
                   <div className="space-y-1">
-                    <label className="font-body text-xs text-amber-300/80 flex items-center gap-1 font-semibold"><Percent className="w-3 h-3" /> {t.bungaLabel}</label>
-                    <input type="number" value={bunga} onChange={e => { setBunga(e.target.value); setKalcResult(null); }} placeholder={t.phBunga} className="w-full rounded-lg px-3 py-2.5 text-sm text-white font-body focus:outline-none" style={{background:"rgba(251,191,36,0.08)",border:"1px solid rgba(251,191,36,0.3)"}} />
+                    <label className={`font-body text-xs ${isBrightTheme ? "text-amber-800" : "text-amber-300/80"} flex items-center gap-1 font-semibold`}><Percent className="w-3 h-3" /> {t.bungaLabel}</label>
+                    <input type="number" value={bunga} onChange={e => { setBunga(e.target.value); setKalcResult(null); }} placeholder={t.phBunga} className="w-full rounded-lg px-3 py-2.5 text-sm text-white font-body focus:outline-none" style={{background:isBrightTheme ? "#fffef8" : "rgba(251,191,36,0.08)",border:`1px solid ${isBrightTheme ? "rgba(217,119,6,0.4)" : "rgba(251,191,36,0.3)"}`}} />
                   </div>
                   <div className="space-y-1">
-                    <label className="font-body text-xs text-amber-300/80 flex items-center gap-1 font-semibold"><Clock className="w-3 h-3" /> {t.waktuLabel}</label>
-                    <input type="number" value={waktu} onChange={e => { setWaktu(e.target.value); setKalcResult(null); }} placeholder={t.phWaktu} className="w-full rounded-lg px-3 py-2.5 text-sm text-white font-body focus:outline-none" style={{background:"rgba(251,191,36,0.08)",border:"1px solid rgba(251,191,36,0.3)"}} />
+                    <label className={`font-body text-xs ${isBrightTheme ? "text-amber-800" : "text-amber-300/80"} flex items-center gap-1 font-semibold`}><Clock className="w-3 h-3" /> {t.waktuLabel}</label>
+                    <input type="number" value={waktu} onChange={e => { setWaktu(e.target.value); setKalcResult(null); }} placeholder={t.phWaktu} className="w-full rounded-lg px-3 py-2.5 text-sm text-white font-body focus:outline-none" style={{background:isBrightTheme ? "#fffef8" : "rgba(251,191,36,0.08)",border:`1px solid ${isBrightTheme ? "rgba(217,119,6,0.4)" : "rgba(251,191,36,0.3)"}`}} />
                   </div>
                   <div className="space-y-1">
-                    <label className="font-body text-xs text-amber-300/80 font-semibold">{t.satuanLabel}</label>
+                    <label className={`font-body text-xs ${isBrightTheme ? "text-amber-800" : "text-amber-300/80"} font-semibold`}>{t.satuanLabel}</label>
                     <div className="flex gap-2">
                       {(["tahun","bulan"] as const).map(s => (
-                        <button key={s} onClick={() => { setSatuanWaktu(s); setKalcResult(null); playPopSound(); }} className="flex-1 py-2.5 rounded-lg text-xs font-body font-bold transition-all" style={satuanWaktu === s ? {background:"rgba(251,191,36,0.25)",border:"1.5px solid rgba(251,191,36,0.8)",color:"#fbbf24"} : {background:"rgba(251,191,36,0.05)",border:"1px solid rgba(251,191,36,0.2)",color:"rgba(251,191,36,0.4)"}}>
+                        <button key={s} onClick={() => { setSatuanWaktu(s); setKalcResult(null); playPopSound(); }} className="flex-1 py-2.5 rounded-lg text-xs font-body font-bold transition-all" style={satuanWaktu === s ? {background:"rgba(251,191,36,0.25)",border:"1.5px solid rgba(251,191,36,0.8)",color:isBrightTheme ? "#92400e" : "#fbbf24"} : {background:"rgba(251,191,36,0.05)",border:"1px solid rgba(251,191,36,0.2)",color:isBrightTheme ? "rgba(146,64,14,0.75)" : "rgba(251,191,36,0.4)"}}>
                           {s === "tahun" ? t.tahunLabel : t.bulanLabel}
                         </button>
                       ))}
@@ -613,12 +655,12 @@ const BungaTunggalPage = () => {
                   <button onClick={hitungBunga} className="flex-1 font-body font-bold text-sm py-3 rounded-lg flex items-center justify-center gap-2 hover:opacity-90 active:scale-95" style={{background:"linear-gradient(90deg,#d97706,#f59e0b)",color:"#1a1200"}}>
                     <Zap className="w-4 h-4" /> {t.hitungLabel}
                   </button>
-                  <button onClick={resetKalkulator} className="px-4 rounded-lg font-body text-sm py-3" style={{background:"rgba(251,191,36,0.08)",border:"1px solid rgba(251,191,36,0.2)",color:"rgba(251,191,36,0.5)"}}>
+                  <button onClick={resetKalkulator} className="px-4 rounded-lg font-body text-sm py-3" style={{background:isBrightTheme ? "rgba(217,119,6,0.08)" : "rgba(251,191,36,0.08)",border:`1px solid ${isBrightTheme ? "rgba(217,119,6,0.25)" : "rgba(251,191,36,0.2)"}`,color:isBrightTheme ? "rgba(146,64,14,0.75)" : "rgba(251,191,36,0.5)"}}>
                     <RotateCcw className="w-4 h-4" />
                   </button>
                 </div>
                 {kalcResult && (
-                  <div className="rounded-xl p-4 space-y-3 animate-slide-up" style={{background:"rgba(251,191,36,0.07)",border:"1.5px solid rgba(251,191,36,0.35)"}}>
+                  <div className="rounded-xl p-4 space-y-3 animate-slide-up" style={{background:isBrightTheme ? "rgba(255,255,255,0.72)" : "rgba(251,191,36,0.07)",border:`1.5px solid ${isBrightTheme ? "rgba(217,119,6,0.35)" : "rgba(251,191,36,0.35)"}`}}>
                     <p className="font-body text-xs font-bold text-amber-300">✅ {t.hasilLabel}</p>
                     <div className="space-y-2">
                       {[

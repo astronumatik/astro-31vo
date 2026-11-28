@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { playPopSound } from "@/hooks/useAudio";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useTheme } from "@/contexts/ThemeContext";
 
 const makeFmt = (lang: string) => (n: number) =>
   (lang === "id" ? "Rp " : "$ ") + Math.round(n).toLocaleString(lang === "id" ? "id-ID" : "en-US");
@@ -208,7 +209,11 @@ const GrowthChart = ({
 
 export default function BankSimulasi() {
   const { language: lang } = useLanguage();
+  const { theme } = useTheme();
+  const isBrightTheme = theme !== "dark" && theme !== "ocean";
   const fmt = makeFmt(lang);
+  const accentColor = isBrightTheme ? "#047857" : "#34d399";
+  const mutedAccentColor = isBrightTheme ? "rgba(4,120,87,0.72)" : "rgba(52,211,153,0.5)";
 
   const uiMap = {
     id: {
@@ -343,13 +348,19 @@ export default function BankSimulasi() {
     <div
       className="rounded-2xl overflow-hidden"
       style={{
-        background: "linear-gradient(135deg, #022c22 0%, #064e3b 50%, #022c22 100%)",
-        border: "2px solid rgba(52,211,153,0.3)",
-        boxShadow: "0 0 40px rgba(52,211,153,0.1)",
+        background: isBrightTheme
+          ? "linear-gradient(135deg, #f0fdf4 0%, #dcfce7 50%, #f0fdf4 100%)"
+          : "linear-gradient(135deg, #022c22 0%, #064e3b 50%, #022c22 100%)",
+        border: `2px solid ${isBrightTheme ? "rgba(5,150,105,0.35)" : "rgba(52,211,153,0.3)"}`,
+        boxShadow: `0 0 40px ${isBrightTheme ? "rgba(5,150,105,0.12)" : "rgba(52,211,153,0.1)"}`,
       }}
     >
       <div className="px-5 py-3 flex items-center gap-3"
-        style={{ background: "linear-gradient(90deg, rgba(52,211,153,0.2), rgba(16,185,129,0.1))" }}>
+        style={{
+          background: isBrightTheme
+            ? "linear-gradient(90deg, rgba(167,243,208,0.8), rgba(236,253,245,0.9))"
+            : "linear-gradient(90deg, rgba(52,211,153,0.2), rgba(16,185,129,0.1))",
+        }}>
         <span className="text-2xl">🏦</span>
         <div>
           <p className="font-body font-bold text-emerald-200 text-sm">{ui.headerTitle}</p>
@@ -427,7 +438,10 @@ export default function BankSimulasi() {
                 onChange={(e) => { setModal(e.target.value); setShowResult(false); }}
                 placeholder={ui.phModal}
                 className="w-full pl-10 pr-3 py-2.5 rounded-xl font-body text-sm text-white focus:outline-none"
-                style={{ background: "rgba(52,211,153,0.08)", border: "1px solid rgba(52,211,153,0.3)" }}
+                style={{
+                  background: isBrightTheme ? "#f8fffb" : "rgba(52,211,153,0.08)",
+                  border: `1px solid ${isBrightTheme ? "rgba(5,150,105,0.35)" : "rgba(52,211,153,0.3)"}`,
+                }}
               />
             </div>
             <div className="flex gap-1.5 flex-wrap">
@@ -436,8 +450,8 @@ export default function BankSimulasi() {
                   onClick={() => { setModal(v.toString()); setShowResult(false); playPopSound(); }}
                   className="text-[10px] font-body font-bold px-2.5 py-1 rounded-full transition-all"
                   style={modal === v.toString()
-                    ? { background: "rgba(52,211,153,0.3)", border: "1px solid rgba(52,211,153,0.7)", color: "#34d399" }
-                    : { background: "rgba(52,211,153,0.06)", border: "1px solid rgba(52,211,153,0.2)", color: "rgba(52,211,153,0.5)" }}>
+                    ? { background: "rgba(52,211,153,0.3)", border: "1px solid rgba(52,211,153,0.7)", color: accentColor }
+                    : { background: "rgba(52,211,153,0.06)", border: "1px solid rgba(52,211,153,0.2)", color: mutedAccentColor }}>
                   {fmt(v)}
                 </button>
               ))}
@@ -452,8 +466,8 @@ export default function BankSimulasi() {
                   onClick={() => { setBunga(b.toString()); setShowResult(false); playPopSound(); }}
                   className="flex-1 py-2 rounded-lg text-xs font-body font-bold transition-all"
                   style={bunga === b.toString()
-                    ? { background: "rgba(52,211,153,0.25)", border: "1.5px solid rgba(52,211,153,0.8)", color: "#34d399" }
-                    : { background: "rgba(52,211,153,0.05)", border: "1px solid rgba(52,211,153,0.2)", color: "rgba(52,211,153,0.4)" }}>
+                    ? { background: "rgba(52,211,153,0.25)", border: "1.5px solid rgba(52,211,153,0.8)", color: accentColor }
+                    : { background: "rgba(52,211,153,0.05)", border: "1px solid rgba(52,211,153,0.2)", color: mutedAccentColor }}>
                   {b}%
                 </button>
               ))}
@@ -463,7 +477,11 @@ export default function BankSimulasi() {
                 onChange={(e) => { setBunga(e.target.value); setShowResult(false); }}
                 placeholder="..."
                 className="flex-1 rounded-lg px-2 py-2 text-xs font-body focus:outline-none text-center"
-                style={{ background: "rgba(52,211,153,0.08)", border: "1px solid rgba(52,211,153,0.2)", color: "#34d399" }}
+                style={{
+                  background: isBrightTheme ? "#f8fffb" : "rgba(52,211,153,0.08)",
+                  border: `1px solid ${isBrightTheme ? "rgba(5,150,105,0.3)" : "rgba(52,211,153,0.2)"}`,
+                  color: accentColor,
+                }}
               />
             </div>
           </div>
@@ -477,8 +495,8 @@ export default function BankSimulasi() {
                     onClick={() => { setUnitLama(u); setShowResult(false); playPopSound(); }}
                     className="px-3 py-1.5 text-xs font-body font-bold transition-all"
                     style={unitLama === u
-                      ? { background: "rgba(52,211,153,0.3)", color: "#34d399" }
-                      : { background: "transparent", color: "rgba(52,211,153,0.4)" }}>
+                      ? { background: "rgba(52,211,153,0.3)", color: accentColor }
+                      : { background: "transparent", color: mutedAccentColor }}>
                     {u === "tahun" ? ui.unitTahun : ui.unitBulan}
                   </button>
                 ))}
@@ -490,8 +508,8 @@ export default function BankSimulasi() {
                   onClick={() => { setLama(l.toString()); setShowResult(false); playPopSound(); }}
                   className="text-[10px] font-body font-bold px-2.5 py-1 rounded-full transition-all"
                   style={lama === l.toString()
-                    ? { background: "rgba(52,211,153,0.3)", border: "1px solid rgba(52,211,153,0.7)", color: "#34d399" }
-                    : { background: "rgba(52,211,153,0.06)", border: "1px solid rgba(52,211,153,0.2)", color: "rgba(52,211,153,0.5)" }}>
+                    ? { background: "rgba(52,211,153,0.3)", border: "1px solid rgba(52,211,153,0.7)", color: accentColor }
+                    : { background: "rgba(52,211,153,0.06)", border: "1px solid rgba(52,211,153,0.2)", color: mutedAccentColor }}>
                   {l} {unitLama === "tahun" ? ui.unitTahun : ui.unitBulan}
                 </button>
               ))}
@@ -512,7 +530,11 @@ export default function BankSimulasi() {
             <motion.button
               onClick={handleReset}
               className="px-4 py-3 rounded-xl font-body font-black text-sm transition-all"
-              style={{ background: "rgba(52,211,153,0.08)", border: "1px solid rgba(52,211,153,0.2)", color: "rgba(52,211,153,0.5)" }}
+              style={{
+                background: isBrightTheme ? "rgba(5,150,105,0.08)" : "rgba(52,211,153,0.08)",
+                border: `1px solid ${isBrightTheme ? "rgba(5,150,105,0.25)" : "rgba(52,211,153,0.2)"}`,
+                color: mutedAccentColor,
+              }}
               whileTap={{ scale: 0.95 }}
             >
               🔄

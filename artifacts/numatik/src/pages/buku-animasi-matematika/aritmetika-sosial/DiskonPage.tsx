@@ -10,11 +10,21 @@ import {
   Tag, ArrowRight, Percent
 } from "lucide-react";
 import { playPopSound } from "@/hooks/useAudio";
-import { useLanguage } from "@/contexts/LanguageContext";
+import { useLanguage, type Language } from "@/contexts/LanguageContext";
+import { pickLang } from "@/lib/pickLang";
 import "katex/dist/katex.min.css";
 import { InlineMath, BlockMath } from "react-katex";
 
 type Lang = "id" | "en" | "ja";
+
+const discountImageText = {
+  id: { alt: "Suasana pusat perbelanjaan dengan diskon akhir tahun", source: "Sumber gambar" },
+  en: { alt: "Shopping mall during an end-of-year discount sale", source: "Image source" },
+  "ms-MY": { alt: "Suasana pusat beli-belah dengan diskaun akhir tahun", source: "Sumber gambar" },
+  ja: { alt: "年末セール中のショッピングモール", source: "画像出典" },
+  "zh-CN": { alt: "年末促销期间的购物中心", source: "图片来源" },
+  ru: { alt: "Торговый центр во время распродажи в конце года", source: "Источник изображения" },
+} satisfies Record<Language, { alt: string; source: string }>;
 
 const makeFmt = (lang: Lang) => (n: number) =>
   lang === "id"
@@ -777,6 +787,7 @@ const DiskonPage = () => {
   const { language } = useLanguage();
   const lang = (language as Lang) ?? "id";
   const t = translations[lang] ?? translations.id;
+  const imageText = pickLang(discountImageText, language);
   const fmt = makeFmt(lang);
   const [expandedSections, setExpandedSections] = useState<string[]>(["intro","rumus","visual","kalkulator","ganda","persenDiskon","contoh","kesalahan","kuis","rangkuman"]);
   const toggleSection = (s: string) => { playPopSound(); setExpandedSections(prev => prev.includes(s) ? prev.filter(x => x !== s) : [...prev, s]); };
@@ -807,10 +818,19 @@ const DiskonPage = () => {
             <div className="space-y-4">
               <p className="font-body text-sm text-white/80 leading-relaxed">{t.introBody}</p>
               <figure className="rounded-xl overflow-hidden border border-border">
-                <img src="/image_diskon.png" alt={lang === "id" ? "Papan diskon 20% di toko pakaian" : lang === "ja" ? "20%割引の看板" : "20% off sign at a clothing store"} className="w-full object-cover max-h-64" />
+                <img
+                  src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795831645/diskon-akhir-tahun-pusat-belanja--antarafoto_ratio-16x9_fp2hkv.webp"
+                  alt={imageText.alt}
+                  className="w-full object-cover max-h-64"
+                />
                 <figcaption className="bg-slate-900/70 px-4 py-2 text-center">
-                  <a href="https://tirto.id/jenis-jenis-diskon-dan-cara-menghitungnya-dari-harga-jual-f9Ld" target="_blank" rel="noopener noreferrer" className="font-body text-xs text-white/40 hover:text-primary transition-colors">
-                    {lang === "id" ? "Sumber: tirto.id" : lang === "ja" ? "出典: tirto.id" : "Source: tirto.id"}
+                  <a
+                    href="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795831645/diskon-akhir-tahun-pusat-belanja--antarafoto_ratio-16x9_fp2hkv.webp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-body text-xs text-white/40 hover:text-primary transition-colors"
+                  >
+                    {imageText.source}
                   </a>
                 </figcaption>
               </figure>
