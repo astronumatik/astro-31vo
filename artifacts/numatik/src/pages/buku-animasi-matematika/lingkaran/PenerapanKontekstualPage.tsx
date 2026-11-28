@@ -282,7 +282,7 @@ const translations = {
 type T = LanguageMapValue<typeof translations>;
 
 /* ─── SVG: Jam Dinding ─────────────────────────────────── */
-const JamDindingSVG = ({ t }: { t: T }) => (
+const JamDindingSVG = ({ t, isDark }: { t: T; isDark: boolean }) => (
   <svg viewBox="0 0 260 260" className="w-full max-w-xs mx-auto my-2" aria-label={t.svgJamAria}>
     <defs>
       <style>{`
@@ -292,26 +292,26 @@ const JamDindingSVG = ({ t }: { t: T }) => (
         .jarum-menit{animation:rotateJarumMenit 60s linear infinite;}
       `}</style>
     </defs>
-    <circle cx="130" cy="130" r="100" fill="rgba(30,41,59,0.9)" stroke="#06b6d4" strokeWidth="3"/>
-    <circle cx="130" cy="130" r="95" fill="none" stroke="#0e7490" strokeWidth="1"/>
+    <circle cx="130" cy="130" r="100" fill={isDark ? "rgba(30,41,59,0.9)" : "#fef3c7"} stroke={isDark ? "#06b6d4" : "#0284c7"} strokeWidth="3"/>
+    <circle cx="130" cy="130" r="95" fill="none" stroke={isDark ? "#0e7490" : "#38bdf8"} strokeWidth="1"/>
     {[...Array(12)].map((_, i) => {
       const angle = (i * 30 - 90) * Math.PI / 180;
       const x1 = 130 + 82 * Math.cos(angle);
       const y1 = 130 + 82 * Math.sin(angle);
       const x2 = 130 + 95 * Math.cos(angle);
       const y2 = 130 + 95 * Math.sin(angle);
-      return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke="#06b6d4" strokeWidth={i % 3 === 0 ? 3 : 1.5}/>;
+      return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={isDark ? "#06b6d4" : "#0284c7"} strokeWidth={i % 3 === 0 ? 3 : 1.5}/>;
     })}
     {[12,3,6,9].map((n, i) => {
       const angle = (i * 90 - 90) * Math.PI / 180;
       const x = 130 + 70 * Math.cos(angle);
       const y = 130 + 70 * Math.sin(angle);
-      return <text key={n} x={x} y={y + 4} fill="#67e8f9" fontSize="16" textAnchor="middle" fontFamily="monospace" fontWeight="bold">{n}</text>;
+      return <text key={n} x={x} y={y + 4} fill={isDark ? "#67e8f9" : "#0e7490"} fontSize="16" textAnchor="middle" fontFamily="monospace" fontWeight="bold">{n}</text>;
     })}
-    <line x1="130" y1="130" x2="130" y2="80" stroke="#fbbf24" strokeWidth="5" strokeLinecap="round" className="jarum-jam"/>
-    <line x1="130" y1="130" x2="160" y2="68" stroke="#22c55e" strokeWidth="3" strokeLinecap="round" className="jarum-menit"/>
-    <circle cx="130" cy="130" r="5" fill="#f59e0b"/>
-    <text x="130" y="240" fill="#94a3b8" fontSize="9" textAnchor="middle" fontFamily="monospace">{t.svgJamNote}</text>
+    <line x1="130" y1="130" x2="130" y2="80" stroke={isDark ? "#fbbf24" : "#ea580c"} strokeWidth="5" strokeLinecap="round" className="jarum-jam"/>
+    <line x1="130" y1="130" x2="160" y2="68" stroke={isDark ? "#22c55e" : "#15803d"} strokeWidth="3" strokeLinecap="round" className="jarum-menit"/>
+    <circle cx="130" cy="130" r="5" fill={isDark ? "#f59e0b" : "#c2410c"}/>
+    <text x="130" y="240" fill={isDark ? "#94a3b8" : "#475569"} fontSize="9" textAnchor="middle" fontFamily="monospace">{t.svgJamNote}</text>
   </svg>
 );
 
@@ -357,7 +357,7 @@ const KolongSVG = ({ t }: { t: T }) => (
 );
 
 /* ─── SVG: Ban Menggelinding ────────────────────────────── */
-const BanMenggelindingSVG = ({ t }: { t: T }) => {
+const BanMenggelindingSVG = ({ t, isDark }: { t: T; isDark: boolean }) => {
   const r = 35;
   const groundY = 148;
   const startX = 50;
@@ -412,7 +412,7 @@ const BanMenggelindingSVG = ({ t }: { t: T }) => {
           .ban-trail { stroke-dasharray: ${dist}; animation: trailGrow 5s ease-in-out infinite; }
         `}</style>
       </defs>
-      <text x="162" y="15" fill="#94a3b8" fontSize="10" textAnchor="middle" fontFamily="monospace" fontWeight="bold">
+      <text x="162" y="15" fill={isDark ? "#94a3b8" : "#334155"} fontSize="10" textAnchor="middle" fontFamily="monospace" fontWeight="bold">
         {t.svgBanTitle}
       </text>
       <line
@@ -421,25 +421,25 @@ const BanMenggelindingSVG = ({ t }: { t: T }) => {
         stroke="#f59e0b" strokeWidth="2.5" strokeLinecap="round"
         className="ban-trail"
       />
-      <line x1="8" y1={groundY} x2="316" y2={groundY} stroke="#475569" strokeWidth="2.5" strokeLinecap="round"/>
-      <line x1={startX} y1={groundY} x2={startX} y2={groundY + 9} stroke="#06b6d4" strokeWidth="2"/>
-      <text x={startX} y={groundY + 19} fill="#67e8f9" fontSize="8.5" textAnchor="middle" fontFamily="monospace">{t.svgBanStart}</text>
+      <line x1="8" y1={groundY} x2="316" y2={groundY} stroke={isDark ? "#475569" : "#64748b"} strokeWidth="2.5" strokeLinecap="round"/>
+      <line x1={startX} y1={groundY} x2={startX} y2={groundY + 9} stroke={isDark ? "#06b6d4" : "#0284c7"} strokeWidth="2"/>
+      <text x={startX} y={groundY + 19} fill={isDark ? "#67e8f9" : "#0369a1"} fontSize="8.5" textAnchor="middle" fontFamily="monospace">{t.svgBanStart}</text>
       <g className="ban-brace">
-        <line x1={endX} y1={groundY} x2={endX} y2={groundY + 9} stroke="#22c55e" strokeWidth="2"/>
-        <line x1={startX} y1={groundY + 13} x2={endX} y2={groundY + 13} stroke="#fbbf24" strokeWidth="1.5"/>
-        <line x1={startX} y1={groundY + 10} x2={startX} y2={groundY + 16} stroke="#fbbf24" strokeWidth="1.5"/>
-        <line x1={endX}   y1={groundY + 10} x2={endX}   y2={groundY + 16} stroke="#fbbf24" strokeWidth="1.5"/>
-        <text x={(startX + endX) / 2} y={groundY + 29} fill="#fcd34d" fontSize="9.5" textAnchor="middle" fontFamily="monospace" fontWeight="bold">
+        <line x1={endX} y1={groundY} x2={endX} y2={groundY + 9} stroke={isDark ? "#22c55e" : "#16a34a"} strokeWidth="2"/>
+        <line x1={startX} y1={groundY + 13} x2={endX} y2={groundY + 13} stroke={isDark ? "#fbbf24" : "#ca8a04"} strokeWidth="1.5"/>
+        <line x1={startX} y1={groundY + 10} x2={startX} y2={groundY + 16} stroke={isDark ? "#fbbf24" : "#ca8a04"} strokeWidth="1.5"/>
+        <line x1={endX}   y1={groundY + 10} x2={endX}   y2={groundY + 16} stroke={isDark ? "#fbbf24" : "#ca8a04"} strokeWidth="1.5"/>
+        <text x={(startX + endX) / 2} y={groundY + 29} fill={isDark ? "#fcd34d" : "#a16207"} fontSize="9.5" textAnchor="middle" fontFamily="monospace" fontWeight="bold">
           {t.svgBanKeliling}
         </text>
-        <text x={(startX + endX) / 2} y={groundY + 42} fill="#4ade80" fontSize="8.5" textAnchor="middle" fontFamily="monospace">
+        <text x={(startX + endX) / 2} y={groundY + 42} fill={isDark ? "#4ade80" : "#15803d"} fontSize="8.5" textAnchor="middle" fontFamily="monospace">
           {t.svgBanPerfect}
         </text>
       </g>
       <g className="ban-wt">
         <g className="ban-wr">
-          <circle cx="0" cy="0" r={r} fill="rgba(15,23,42,0.95)" stroke="#64748b" strokeWidth="6"/>
-          <circle cx="0" cy="0" r={r - 10} fill="none" stroke="#334155" strokeWidth="2"/>
+          <circle cx="0" cy="0" r={r} fill={isDark ? "rgba(15,23,42,0.95)" : "#bae6fd"} stroke={isDark ? "#64748b" : "#0284c7"} strokeWidth="6"/>
+          <circle cx="0" cy="0" r={r - 10} fill="none" stroke={isDark ? "#334155" : "#38bdf8"} strokeWidth="2"/>
           {spokes.map(deg => {
             const rad = (deg * Math.PI) / 180;
             return (
@@ -447,7 +447,7 @@ const BanMenggelindingSVG = ({ t }: { t: T }) => {
                 x1="0" y1="0"
                 x2={(r - 7) * Math.cos(rad)}
                 y2={(r - 7) * Math.sin(rad)}
-                stroke="#94a3b8" strokeWidth="2" strokeLinecap="round"
+                stroke={isDark ? "#94a3b8" : "#0369a1"} strokeWidth="2" strokeLinecap="round"
               />
             );
           })}
@@ -498,7 +498,7 @@ const PenerapanKontekstualPage = () => {
             {" "}<strong className="text-yellow-300">{t.heroBold2}</strong>
             {t.heroP.split(t.heroBold2)[1]}
           </p>
-          <BanMenggelindingSVG t={t} />
+          <BanMenggelindingSVG t={t} isDark={isDark} />
           <div className="mt-3 flex flex-wrap justify-center gap-3">
             <div className={`${isDark ? "bg-yellow-900/30" : "bg-yellow-50"} border border-yellow-500/30 rounded-lg px-3 py-1.5`}>
               <p className="text-yellow-300 text-xs font-mono font-bold">{t.heroTrail}</p>
@@ -544,7 +544,7 @@ const PenerapanKontekstualPage = () => {
                   {t.summaryP.split(t.summaryBold)[1]}
                 </p>
               </div>
-              <JamDindingSVG t={t} />
+              <JamDindingSVG t={t} isDark={isDark} />
               <div className="space-y-2">
                 {t.steps.map(({ step, color, title, desc }) => (
                   <div key={step} className={`flex gap-3 ${isDark ? `bg-${color}-900/20` : stepBgLight[color]} border border-${color}-500/20 rounded-lg p-3`}>

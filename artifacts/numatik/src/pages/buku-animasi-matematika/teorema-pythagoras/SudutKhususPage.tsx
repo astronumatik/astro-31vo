@@ -385,7 +385,9 @@ const SudutKhususPage = () => {
     const hypMidY = (AY + BY) / 2;
     const showLabels = shortPx >= 26;
     const MK = 11;
-    const txtShadow = { stroke: 'rgba(2,6,23,0.85)', strokeWidth: 2, paintOrder: 'stroke' as const };
+    const txtShadow = isDark
+      ? { stroke: 'rgba(2,6,23,0.85)', strokeWidth: 2, paintOrder: 'stroke' as const }
+      : { stroke: '#f8fafc', strokeWidth: 3, paintOrder: 'stroke' as const };
 
     const toSvgDelta = (dx: number, dy: number) => {
       if (!svgRef.current) return { dx, dy };

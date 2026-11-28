@@ -1,7 +1,7 @@
 import { pickLang, type LanguageMapValue } from "@/lib/pickLang";
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import { useLanguage } from "@/contexts/LanguageContext";
+import { useLanguage, type Language } from "@/contexts/LanguageContext";
 import Starfield from "@/components/Starfield";
 import PageNavigation from "@/components/PageNavigation";
 import { BookOpen, Lightbulb, Target, FlaskConical } from "lucide-react";
@@ -242,6 +242,73 @@ const translations = {
 } as const;
 type T = LanguageMapValue<typeof translations>;
 
+type RightTriangleConcept = {
+  title: string;
+  setup: string;
+  incircleTitle: string;
+  incircleDesc: string;
+  circumcircleTitle: string;
+  circumcircleDesc: string;
+  circumcircleProof: string;
+};
+
+const rightTriangleConcepts = {
+  id: {
+    title: "Khusus Segitiga Siku-Siku",
+    setup: "Misalkan a dan b adalah kaki segitiga, c sisi miring, dan L luas segitiga.",
+    incircleTitle: "Lingkaran dalam",
+    incircleDesc: "Mulai dari r = L/s. Pada segitiga siku-siku, L = ab/2 dan s = (a+b+c)/2:",
+    circumcircleTitle: "Lingkaran luar",
+    circumcircleDesc: "Menurut Teorema Thales, sudut siku-siku menghadap diameter lingkaran luar. Pusatnya O berada di titik tengah sisi miring AB = c.",
+    circumcircleProof: "Karena O titik tengah AB, jarak O ke ketiga titik sudut sama:",
+  },
+  en: {
+    title: "Special Case: Right Triangles",
+    setup: "Let a and b be the legs, c the hypotenuse, and L the triangle's area.",
+    incircleTitle: "Incircle",
+    incircleDesc: "Start with r = L/s. For a right triangle, L = ab/2 and s = (a+b+c)/2:",
+    circumcircleTitle: "Circumcircle",
+    circumcircleDesc: "By Thales' theorem, the right angle subtends the circumcircle's diameter. Its center O is the midpoint of hypotenuse AB = c.",
+    circumcircleProof: "Since O is the midpoint of AB, its distances to all three vertices are equal:",
+  },
+  "ms-MY": {
+    title: "Kes Khusus: Segi Tiga Bersudut Tegak",
+    setup: "Biarkan a dan b ialah sisi tegak, c hipotenus, dan L luas segi tiga.",
+    incircleTitle: "Bulatan dalam",
+    incircleDesc: "Mulakan dengan r = L/s. Bagi segi tiga bersudut tegak, L = ab/2 dan s = (a+b+c)/2:",
+    circumcircleTitle: "Bulatan luar",
+    circumcircleDesc: "Menurut Teorem Thales, sudut tegak menghadap diameter bulatan luar. Pusatnya O ialah titik tengah hipotenus AB = c.",
+    circumcircleProof: "Oleh sebab O ialah titik tengah AB, jarak O ke ketiga-tiga bucu adalah sama:",
+  },
+  ja: {
+    title: "直角三角形の場合",
+    setup: "直角をはさむ辺を a、b、斜辺を c、三角形の面積を L とします。",
+    incircleTitle: "内接円",
+    incircleDesc: "まず r = L/s を使います。直角三角形では L = ab/2、s = (a+b+c)/2 なので:",
+    circumcircleTitle: "外接円",
+    circumcircleDesc: "タレスの定理より、直角の向かい側にある斜辺は外接円の直径です。中心 O は斜辺 AB = c の中点です。",
+    circumcircleProof: "O は AB の中点なので、3つの頂点までの距離は等しくなります:",
+  },
+  "zh-CN": {
+    title: "直角三角形的特殊情况",
+    setup: "设 a、b 为直角边，c 为斜边，L 为三角形面积。",
+    incircleTitle: "内切圆",
+    incircleDesc: "从 r = L/s 开始。直角三角形的面积 L = ab/2，半周长 s = (a+b+c)/2：",
+    circumcircleTitle: "外接圆",
+    circumcircleDesc: "根据泰勒斯定理，直角所对的斜边是外接圆的直径。圆心 O 是斜边 AB = c 的中点。",
+    circumcircleProof: "因为 O 是 AB 的中点，所以 O 到三个顶点的距离相等：",
+  },
+  ru: {
+    title: "Особый случай: прямоугольный треугольник",
+    setup: "Пусть a и b — катеты, c — гипотенуза, а L — площадь треугольника.",
+    incircleTitle: "Вписанная окружность",
+    incircleDesc: "Начнём с r = L/s. Для прямоугольного треугольника L = ab/2 и s = (a+b+c)/2:",
+    circumcircleTitle: "Описанная окружность",
+    circumcircleDesc: "По теореме Фалеса гипотенуза, лежащая напротив прямого угла, является диаметром описанной окружности. Её центр O — середина гипотенузы AB = c.",
+    circumcircleProof: "Так как O — середина AB, расстояния от O до всех трёх вершин равны:",
+  },
+} satisfies Record<Language, RightTriangleConcept>;
+
 /* ─── SVG: Incircle ──────────────────────────────────────── */
 const LingkaranDalamSegitigaSVG = ({ t }: { t: T }) => (
   <svg viewBox="0 0 280 230" className="w-full max-w-xs mx-auto" aria-label={t.svgIncircleAria}>
@@ -324,6 +391,7 @@ const KaitanBangunDatarPage = () => {
   const navigate = useNavigate();
   const { language } = useLanguage();
   const t = pickLang(translations, language);
+  const rightTriangleConcept = pickLang(rightTriangleConcepts, language);
   const { isDark } = useTheme();
 
   const SH = ({
@@ -449,6 +517,39 @@ const KaitanBangunDatarPage = () => {
                         <InlineMath math={t.sec2TipFormula}/>.
                       </p>
                     </div>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                className="rounded-2xl border p-4 sm:p-5 space-y-4"
+                style={{
+                  background: isDark ? "rgba(15,23,42,.6)" : "rgba(248,250,252,.95)",
+                  borderColor: "rgba(168,85,247,.3)",
+                }}
+              >
+                <div>
+                  <h3 className={`font-body text-base font-bold ${isDark ? "text-violet-200" : "text-violet-900"}`}>
+                    {rightTriangleConcept.title}
+                  </h3>
+                  <p className={`mt-1 text-sm ${isDark ? "text-white/75" : "text-gray-700"}`}>
+                    {rightTriangleConcept.setup}
+                  </p>
+                </div>
+                <div className="grid gap-4 md:grid-cols-2">
+                  <div className="rounded-xl border p-3 space-y-2" style={{ background: isDark ? "rgba(34,197,94,.08)" : "#f0fdf4", borderColor: "rgba(34,197,94,.25)" }}>
+                    <h4 className={`font-semibold ${isDark ? "text-green-200" : "text-green-900"}`}>{rightTriangleConcept.incircleTitle}</h4>
+                    <p className={`text-sm ${isDark ? "text-white/75" : "text-gray-700"}`}>{rightTriangleConcept.incircleDesc}</p>
+                    <BlockMath math="r = \frac{L}{s} = \frac{\frac{1}{2}ab}{\frac{1}{2}(a+b+c)} = \frac{ab}{a+b+c}" />
+                    <BlockMath math="c^2 = a^2+b^2" />
+                    <BlockMath math="(a+b-c)(a+b+c) = (a+b)^2-c^2 = a^2+2ab+b^2-(a^2+b^2) = 2ab" />
+                    <BlockMath math="r = \frac{ab}{a+b+c} = \frac{a+b-c}{2}" />
+                  </div>
+                  <div className="rounded-xl border p-3 space-y-2" style={{ background: isDark ? "rgba(249,115,22,.08)" : "#fff7ed", borderColor: "rgba(249,115,22,.25)" }}>
+                    <h4 className={`font-semibold ${isDark ? "text-orange-200" : "text-orange-900"}`}>{rightTriangleConcept.circumcircleTitle}</h4>
+                    <p className={`text-sm ${isDark ? "text-white/75" : "text-gray-700"}`}>{rightTriangleConcept.circumcircleDesc}</p>
+                    <p className={`text-sm ${isDark ? "text-white/75" : "text-gray-700"}`}>{rightTriangleConcept.circumcircleProof}</p>
+                    <BlockMath math="OA = OB = OC = \frac{AB}{2} \;\Longrightarrow\; R = \frac{c}{2}" />
                   </div>
                 </div>
               </div>

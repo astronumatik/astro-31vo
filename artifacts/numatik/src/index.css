@@ -4138,6 +4138,27 @@ html[data-theme="pastel"].light-mode .gradient-snow {
   text-shadow: 0 0 8px rgba(234,88,12,0.3);
 }
 
+/* Circle tangent lesson SVG labels and remaining dark panels */
+.light-mode .tangent-lesson-page [class*="bg-purple-900/"] {
+  background-color: rgba(243,232,255,0.85) !important;
+}
+.light-mode .tangent-lesson-page [class*="bg-orange-600/"]:hover {
+  background-color: rgba(255,237,213,0.95) !important;
+}
+.light-mode .tangent-lesson-page svg rect[fill^="rgba(30,41,59"] {
+  fill: rgba(248,250,252,0.96) !important;
+  stroke: #94a3b8 !important;
+}
+.light-mode .tangent-lesson-page svg text[fill="#94a3b8"] { fill: #475569 !important; }
+.light-mode .tangent-lesson-page svg text[fill="#fbbf24"],
+.light-mode .tangent-lesson-page svg text[fill="#eab308"] { fill: #a16207 !important; }
+.light-mode .tangent-lesson-page svg text[fill="#4ade80"] { fill: #15803d !important; }
+.light-mode .tangent-lesson-page svg text[fill="#60a5fa"] { fill: #1d4ed8 !important; }
+.light-mode .tangent-lesson-page svg text[fill="#c084fc"] { fill: #6b21a8 !important; }
+.light-mode .tangent-lesson-page svg text[fill="#f97316"],
+.light-mode .tangent-lesson-page svg text[fill="#fb923c"] { fill: #c2410c !important; }
+.light-mode .tangent-lesson-page svg text[fill="#ef4444"] { fill: #b91c1c !important; }
+
 /* ── White text → dark navy ── */
 .light-mode .text-white           { color: #0f172a !important; }
 .light-mode .text-white\/10       { color: rgba(15,23,42,0.10) !important; }

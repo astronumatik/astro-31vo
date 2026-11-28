@@ -556,8 +556,8 @@ const TriplePythagorasPage = () => {
                     <text x="26"  y="125" fill="#4ade80" fontSize="13" fontFamily="monospace" fontWeight="bold" textAnchor="middle">5 cm</text>
                     <text x="186" y="108" fill="#facc15" fontSize="13" fontFamily="monospace" fontWeight="bold" textAnchor="middle" transform="rotate(-33,186,108)">13 cm</text>
                     <text x="74" y="188" fill="#4ade80" fontSize="10" fontFamily="monospace" fontWeight="bold">90°</text>
-                    <rect x="285" y="30" width="80" height="28" rx="8" fill="#1e1b4b" stroke="#facc15" strokeWidth="1.5" opacity="0.9"/>
-                    <text x="325" y="49" fill="#facc15" fontSize="12" fontFamily="monospace" fontWeight="bold" textAnchor="middle">5²+12²=13²✓</text>
+                    <rect x="285" y="30" width="80" height="28" rx="8" fill={isDark ? "#1e1b4b" : "#fef3c7"} stroke={isDark ? "#facc15" : "#d97706"} strokeWidth="1.5" opacity={isDark ? 0.9 : 1}/>
+                    <text x="325" y="49" fill={isDark ? "#facc15" : "#1e293b"} fontSize="12" fontFamily="monospace" fontWeight="bold" textAnchor="middle">5²+12²=13²✓</text>
                   </svg>
                   <div className="flex justify-center gap-5 mt-2 flex-wrap">
                     <span className="flex items-center gap-1.5 text-xs font-mono">

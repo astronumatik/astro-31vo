@@ -817,7 +817,7 @@ const AnimasiJuring = ({ t }: { t: T }) => {
 /* ═══════════════════════════════════════════════════════════════════
    Static SVGs — two pizza analogies side by side
 ═══════════════════════════════════════════════════════════════════ */
-const PizzaBusurSVG = ({ t }: { t: T }) => (
+const PizzaBusurSVG = ({ t, isDark }: { t: T; isDark: boolean }) => (
   <svg viewBox="0 0 220 230" className="w-full" aria-label={t.pizzaBusurAria}>
     <defs>
       <style>{`
@@ -828,9 +828,9 @@ const PizzaBusurSVG = ({ t }: { t: T }) => (
         .pb-slice{animation:crustFill 1.2s ease-in-out infinite;}
       `}</style>
     </defs>
-    <circle cx="110" cy="110" r="85" fill="rgba(120,53,15,0.55)" stroke="#92400e" strokeWidth="1.5"/>
-    <circle cx="110" cy="110" r="65" fill="none" stroke="rgba(251,191,36,0.12)" strokeWidth="1"/>
-    <circle cx="110" cy="110" r="40" fill="none" stroke="rgba(251,191,36,0.10)" strokeWidth="1"/>
+    <circle cx="110" cy="110" r="85" fill={isDark ? "rgba(120,53,15,0.55)" : "#e0f2fe"} stroke={isDark ? "#92400e" : "#38bdf8"} strokeWidth="1.5"/>
+    <circle cx="110" cy="110" r="65" fill="none" stroke={isDark ? "rgba(251,191,36,0.12)" : "rgba(14,116,144,0.2)"} strokeWidth="1"/>
+    <circle cx="110" cy="110" r="40" fill="none" stroke={isDark ? "rgba(251,191,36,0.10)" : "rgba(14,116,144,0.16)"} strokeWidth="1"/>
     <path d="M110,110 L195,110 A85,85 0 0,0 110,25 Z"
       fill="rgba(251,191,36,0.15)" stroke="rgba(251,191,36,0.2)" strokeWidth="1"/>
     <path d="M195,110 A85,85 0 0,0 110,25"
@@ -846,7 +846,7 @@ const PizzaBusurSVG = ({ t }: { t: T }) => (
   </svg>
 );
 
-const PizzaJuringSVG = ({ t }: { t: T }) => (
+const PizzaJuringSVG = ({ t, isDark }: { t: T; isDark: boolean }) => (
   <svg viewBox="0 0 220 230" className="w-full" aria-label={t.pizzaJuringAria}>
     <defs>
       <style>{`
@@ -858,9 +858,9 @@ const PizzaJuringSVG = ({ t }: { t: T }) => (
         .pj-outline{animation:juringStroke 1.2s ease-in-out infinite;}
       `}</style>
     </defs>
-    <circle cx="110" cy="110" r="85" fill="rgba(120,53,15,0.55)" stroke="#92400e" strokeWidth="1.5"/>
-    <circle cx="110" cy="110" r="65" fill="none" stroke="rgba(251,191,36,0.12)" strokeWidth="1"/>
-    <circle cx="110" cy="110" r="40" fill="none" stroke="rgba(251,191,36,0.10)" strokeWidth="1"/>
+    <circle cx="110" cy="110" r="85" fill={isDark ? "rgba(120,53,15,0.55)" : "#e0f2fe"} stroke={isDark ? "#92400e" : "#38bdf8"} strokeWidth="1.5"/>
+    <circle cx="110" cy="110" r="65" fill="none" stroke={isDark ? "rgba(251,191,36,0.12)" : "rgba(14,116,144,0.2)"} strokeWidth="1"/>
+    <circle cx="110" cy="110" r="40" fill="none" stroke={isDark ? "rgba(251,191,36,0.10)" : "rgba(14,116,144,0.16)"} strokeWidth="1"/>
     <path d="M110,110 L195,110 A85,85 0 0,0 110,25 Z"
       fill="rgba(168,85,247,0.65)" className="pj-slice"/>
     <path d="M110,110 L195,110 A85,85 0 0,0 110,25 Z"
@@ -883,10 +883,10 @@ const PizzaAnalogiDua = ({ t }: { t: T }) => {
   <div className="space-y-2">
     <div className="grid grid-cols-2 gap-3">
       <div className={`rounded-xl border border-amber-500/30 ${isDark ? "bg-amber-950/20" : "bg-amber-50"} p-2`}>
-        <PizzaBusurSVG t={t} />
+        <PizzaBusurSVG t={t} isDark={isDark} />
       </div>
       <div className={`rounded-xl border border-purple-500/30 ${isDark ? "bg-purple-950/20" : "bg-purple-50"} p-2`}>
-        <PizzaJuringSVG t={t} />
+        <PizzaJuringSVG t={t} isDark={isDark} />
       </div>
     </div>
     <p className={`text-center text-[10px] ${isDark ? "text-white/40" : "text-gray-400"} font-mono`}>

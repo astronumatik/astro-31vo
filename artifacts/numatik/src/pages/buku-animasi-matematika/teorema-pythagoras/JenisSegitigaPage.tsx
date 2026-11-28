@@ -451,7 +451,9 @@ const JenisSegitigaPage = () => {
     const BASE_Y = 188, REF_H = 42;
     const abBar = REF_H;
     const cBar  = Math.min((cSq / abSq) * REF_H, REF_H * 2.1);
-    const SK = { stroke:'rgba(2,6,23,0.85)', strokeWidth:2.5, paintOrder:'stroke' as const };
+    const SK = isDark
+      ? { stroke:'rgba(2,6,23,0.85)', strokeWidth:2.5, paintOrder:'stroke' as const }
+      : { stroke:'#f8fafc', strokeWidth:3, paintOrder:'stroke' as const };
 
     return (
       <div className={isDark ? "bg-slate-800/60 border border-slate-600 rounded-xl p-4 space-y-4" : "bg-gray-100 border border-gray-200 rounded-xl p-4 space-y-4"}>
