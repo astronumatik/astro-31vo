@@ -472,11 +472,11 @@ const UnsurUnsurCartesiusPage = () => {
                   {t.introBody} <strong className="text-cyan-300">{t.introEmph}</strong>{t.introBody2} <strong className="text-cyan-300">{t.introEmph2}</strong> {t.introBody3}
                 </p>
                 <div className="flex flex-col items-center gap-2">
-                  <img src="/koordinat-maps.png" alt="Koordinat GPS pada smartphone"
+                  <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795862406/koordinat-maps_oaypgj.png" alt={t.imgCaption}
                     className="rounded-xl w-full max-w-xs border border-cyan-500/30 shadow-lg" />
                   <p className="text-[11px] text-white/45 font-body text-center">
                     {t.imgCaption}{" "}
-                    <a href="https://www.bing.com/images/create" target="_blank" rel="noopener noreferrer" className="text-cyan-400 underline hover:text-cyan-300">
+                    <a href="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795862406/koordinat-maps_oaypgj.png" target="_blank" rel="noopener noreferrer" className="text-cyan-400 underline hover:text-cyan-300">
                       {t.imgSrc}
                     </a>
                   </p>

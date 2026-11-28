@@ -564,8 +564,8 @@ const PolaAritmetikaPage = ({ audience = "kelas8" }: PolaAritmetikaPageProps) =>
 
               <figure className="flex flex-col items-center gap-2">
                 <img
-                  src="/bioskop-aritmetika.png"
-                  alt="Cinema seats forming an arithmetic sequence"
+                  src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795861994/bioskop-aritmetika_fqctc4.png"
+                  alt={t.figcaption}
                   className="w-full max-w-sm rounded-xl border border-cyan-500/30 shadow-lg object-cover"
                 />
                 <figcaption className="font-body text-xs text-white/50 italic text-center">

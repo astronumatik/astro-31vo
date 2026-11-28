@@ -3,11 +3,12 @@ import React, { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import Starfield from "@/components/Starfield";
 import PageNavigation from "@/components/PageNavigation";
+import BacteriaDivisionAnimation from "@/components/BacteriaDivisionAnimation";
 import { BookOpen, Lightbulb, Target, TrendingUp } from "lucide-react";
 import { playPopSound } from "@/hooks/useAudio";
 import "katex/dist/katex.min.css";
 import { InlineMath, BlockMath } from "react-katex";
-import { useLanguage } from "@/contexts/LanguageContext";
+import { useLanguage, type Language } from "@/contexts/LanguageContext";
 import { useTheme } from "@/contexts/ThemeContext";
 
 const translations = {
@@ -18,7 +19,6 @@ const translations = {
     sec1Banner: "📐 BAGIAN 1 — SUKU KE-N BARISAN GEOMETRI",
     introTitle: "🌟 Apa Itu Barisan Geometri?",
     introBody: "Bayangkan sebuah bakteri yang membelah diri menjadi dua setiap 15 menit. Jika pada menit ke-0 ada 1 bakteri, maka setelah 15 menit ada 2, setelah 30 menit ada 4, setelah 45 menit ada 8, dan seterusnya. Setiap suku diperoleh dengan mengalikan suku sebelumnya dengan bilangan tetap (2). Inilah barisan geometri! Perbedaan utama dengan barisan aritmetika: aritmetika menambah bilangan tetap (beda), geometri mengalikan bilangan tetap (rasio).",
-    figcaption: "🦠 Pembelahan bakteri — contoh nyata pertumbuhan geometri dengan rasio 2",
     componentsTitle: "🔑 Komponen Utama Barisan Geometri",
     components: [
       { simbol: "a atau U₁", nama: "Suku pertama", desc: "Bilangan awal dalam barisan", color: "bg-cyan-900/50 border-cyan-500/40 text-cyan-200" },
@@ -139,7 +139,6 @@ const translations = {
     sec1Banner: "📐 PART 1 — NTH TERM OF GEOMETRIC SEQUENCES",
     introTitle: "🌟 What Is a Geometric Sequence?",
     introBody: "Imagine a bacterium that splits in two every 15 minutes. If there is 1 bacterium at minute 0, after 15 minutes there are 2, after 30 minutes 4, after 45 minutes 8, and so on. Each term is obtained by multiplying the previous term by a fixed number (2). This is a geometric sequence! The key difference from arithmetic sequences: arithmetic adds a fixed number (common difference), geometric multiplies by a fixed number (common ratio).",
-    figcaption: "🦠 Bacterial division — a real example of geometric growth with ratio 2",
     componentsTitle: "🔑 Key Components of a Geometric Sequence",
     components: [
       { simbol: "a or U₁", nama: "First term", desc: "The starting number in the sequence", color: "bg-cyan-900/50 border-cyan-500/40 text-cyan-200" },
@@ -260,7 +259,6 @@ const translations = {
     sec1Banner: "📐 第1節 — 等比数列の第n項",
     introTitle: "🌟 等比数列とは？",
     introBody: "15分ごとに2分裂するバクテリアを想像してください。0分目に1個のバクテリアがいたとすると、15分後は2個、30分後は4個、45分後は8個…と続きます。各項は前の項に一定の数(2)を掛けることで得られます。これが等比数列です！等差数列との主な違い：等差は一定の数を足す（公差）、等比は一定の数を掛ける（公比）。",
-    figcaption: "🦠 バクテリアの分裂 — 公比2の等比成長の実例",
     componentsTitle: "🔑 等比数列の主要な構成要素",
     components: [
       { simbol: "a または U₁", nama: "第1項", desc: "数列の最初の数", color: "bg-cyan-900/50 border-cyan-500/40 text-cyan-200" },
@@ -508,23 +506,7 @@ const PolaGeometriPage = ({ audience = "kelas8" }: PolaGeometriPageProps) => {
             <SectionHeader icon={<Lightbulb className="w-5 h-5" />} iconColor="text-yellow-400" title={t.introTitle} />
             <div className="px-5 pb-5 space-y-4">
               <p className="font-body text-sm text-white/80 leading-relaxed">{t.introBody}</p>
-              <figure className="flex flex-col items-center gap-2">
-                <div className="flex items-end gap-2 p-3 bg-slate-800/50 rounded-xl border border-violet-500/20">
-                  {[1,2,4,8,16].map((n, i) => (
-                    <div key={i} className="flex flex-col items-center gap-1">
-                      <div className="flex flex-col gap-1">
-                        {Array.from({ length: Math.min(n, 8) }).map((_, j) => (
-                          <div key={j} className="w-5 h-5 rounded-full bg-violet-400/70 border border-violet-300/50" />
-                        ))}
-                        {n > 8 && <span className="text-violet-300 text-xs font-bold text-center">+{n - 8}</span>}
-                      </div>
-                      <span className="text-violet-200 text-xs font-bold">{n}</span>
-                    </div>
-                  ))}
-                  <span className="text-white/40 self-end text-lg pb-5">...</span>
-                </div>
-                <figcaption className="font-body text-xs text-white/50 italic text-center">{t.figcaption}</figcaption>
-              </figure>
+              <BacteriaDivisionAnimation isDark={isDark} />
 
               <div className="bg-slate-800/60 border border-violet-500/20 rounded-xl p-4">
                 <p className="font-body text-xs font-bold text-violet-300 uppercase mb-3">{t.componentsTitle}</p>

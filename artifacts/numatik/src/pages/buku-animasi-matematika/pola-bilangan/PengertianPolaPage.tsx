@@ -34,7 +34,7 @@ const translations = {
     sec1Banner: "📘 Bagian 1 — Pengertian Pola & Barisan Bilangan",
     sec1Title: "🌟 Pola — Keteraturan yang Ada di Mana-mana",
     sec1Body: "Coba perhatikan lantai keramik bermotif, petikan dawai gitar, atau jadwal bus yang datang setiap 15 menit — semuanya punya pola! Bahkan motif batik — warisan seni budaya Indonesia yang kaya — pun merupakan contoh nyata dari pola: setiap motif tercipta dari pengulangan bentuk yang mengikuti aturan tertentu. Dalam matematika, pola bilangan adalah susunan angka-angka yang mengikuti aturan tertentu yang bisa kita prediksi dan analisis.",
-    figcaption: "Batik Sidomukti 🇮🇩 — motif batik adalah pola berulang, bukti bahwa seni budaya Indonesia pun penuh matematika!",
+    figcaption: "Susunan kursi bioskop — setiap baris bertambah dengan pola yang teratur!",
     simplePatternsHeader: "🔍 Contoh Pola Sederhana",
     addTwo: "→ Tambah 2",
     squareNum: "→ Bilangan kuadrat",
@@ -175,7 +175,7 @@ const translations = {
     sec1Banner: "📘 Part 1 — Introduction to Patterns & Sequences",
     sec1Title: "🌟 Patterns — Order Everywhere Around Us",
     sec1Body: "Look at patterned tile floors, guitar strings plucked in sequence, or a bus schedule that comes every 15 minutes — they all have patterns! Even batik motifs — the rich cultural heritage of Indonesia — are a real example of patterns: each motif is created by repeating shapes following a specific rule. In mathematics, a number pattern is an arrangement of numbers that follows a specific rule we can predict and analyze.",
-    figcaption: "Batik Sidomukti 🇮🇩 — batik motifs are repeating patterns, proof that Indonesian cultural art is full of mathematics!",
+    figcaption: "Cinema seats — each row increases according to a regular pattern!",
     simplePatternsHeader: "🔍 Simple Pattern Examples",
     addTwo: "→ Add 2",
     squareNum: "→ Square numbers",
@@ -316,7 +316,7 @@ const translations = {
     sec1Banner: "📘 第1節 — パターンと数列の概念",
     sec1Title: "🌟 パターン — 至る所に存在する規則性",
     sec1Body: "タイル張りの床、ギターの弦の音、15分ごとに来るバスの時刻表 — すべてにパターンがあります！インドネシアの豊かな文化遺産であるバティック模様でさえ、パターンの実例です：各模様は特定のルールに従って形を繰り返すことで作られています。数学では、数のパターンとは特定のルールに従って配列された数のことで、予測・分析できるものです。",
-    figcaption: "バティック・シドムクティ 🇮🇩 — バティック模様は繰り返しのパターン、インドネシアの文化芸術が数学に満ちている証拠！",
+    figcaption: "映画館の座席 — 各列の座席数が規則的に増えています！",
     simplePatternsHeader: "🔍 簡単なパターンの例",
     addTwo: "→ +2ずつ増える",
     squareNum: "→ 平方数",
@@ -556,7 +556,7 @@ const PengertianPolaPage = () => {
             <div className="px-5 pb-5 space-y-4">
               <p className={`font-body text-sm leading-relaxed ${prose}`}>{t.sec1Body}</p>
               <figure className="flex flex-col items-center gap-2">
-                <img src="/batik-sidomukti.png" alt="Batik Sidomukti" className="w-full max-w-sm rounded-xl border border-cyan-500/30 shadow-lg object-cover" />
+                <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795861994/bioskop-aritmetika_fqctc4.png" alt={t.figcaption} className="w-full max-w-sm rounded-xl border border-cyan-500/30 shadow-lg object-cover" />
                 <figcaption className={`font-body text-xs italic text-center ${proseSm}`}>{t.figcaption}</figcaption>
               </figure>
               <div className={`${boxAlt} border border-cyan-500/20 rounded-xl p-4`}>
