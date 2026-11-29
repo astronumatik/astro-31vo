@@ -184,7 +184,7 @@ const PengantarStatistikaPage = () => {
               </div>
               <div className="rounded-xl overflow-hidden border border-slate-600/40 bg-slate-800/60">
                 <img
-                  src="/harga-saham-bbca.jpeg"
+                  src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795926713/Gemini_Generated_Image_719ttw719ttw719t_ksoaax.jpg"
                   alt={language === "id" ? "Grafik Harga Saham BBCA — contoh nyata penggunaan statistika dalam dunia keuangan" : language === "en" ? "BBCA Stock Price Chart — real-world example of statistics in finance" : "BBCA株価チャート — 金融における統計の実例"}
                   className="w-full h-auto object-contain"
                 />

@@ -252,7 +252,7 @@ export default function KuartilAnimasiMateri({ language }: { language: Language 
   };
 
   return (
-    <div className="rounded-2xl border border-violet-500/30 bg-gradient-to-br from-[#0c0e24] via-[#0d1230] to-[#090c1e] p-5 mb-6 shadow-2xl shadow-violet-950/40">
+    <div className="statistics-interactive-calculator rounded-2xl border border-violet-500/30 bg-gradient-to-br from-[#0c0e24] via-[#0d1230] to-[#090c1e] p-5 mb-6 shadow-2xl shadow-violet-950/40">
 
       {/* Header */}
       <div className="flex items-center gap-2 mb-4">

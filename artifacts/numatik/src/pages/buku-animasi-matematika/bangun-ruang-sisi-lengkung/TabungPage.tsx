@@ -1396,14 +1396,14 @@ function getSections(language: Language): Sec[] {
           <p className="text-cyan-300 font-bold text-sm text-center">{s1.realWorldTitle}</p>
           <div className="grid grid-cols-4 gap-2">
             {[
-              { src: "/images/image_1780450794282.png", label: s1.imgLabels[0] },
-              { src: "/images/image_1780450814436.png", label: s1.imgLabels[1] },
-              { src: "/images/image_1780450845492.png", label: s1.imgLabels[2] },
-              { src: "/images/image_1780450861720.png", label: s1.imgLabels[3] },
-              { src: "/images/image_1780450884364.png", label: s1.imgLabels[4] },
-              { src: "/images/image_1780450893223.png", label: s1.imgLabels[5] },
-              { src: "/images/image_1780450901986.png", label: s1.imgLabels[6] },
-              { src: "/images/image_1780450906978.png", label: s1.imgLabels[7] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913369/image_1780450794282_uskdpw.png", label: s1.imgLabels[0] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913368/image_1780450814436_gbig9k.png", label: s1.imgLabels[1] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913364/image_1780450845492_atyf4e.png", label: s1.imgLabels[2] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913359/image_1780450861720_tteuge.png", label: s1.imgLabels[3] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913358/image_1780450884364_mwjzra.png", label: s1.imgLabels[4] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913351/image_1780450893223_v1cgat.png", label: s1.imgLabels[5] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913347/image_1780450901986_ibatir.png", label: s1.imgLabels[6] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913354/image_1780450906978_q4warr.png", label: s1.imgLabels[7] },
             ].map(({ src, label }) => (
               <div key={label} className="flex flex-col items-center gap-1">
                 <div className="w-full aspect-square rounded-lg overflow-hidden border border-slate-600/60 bg-slate-900/60">

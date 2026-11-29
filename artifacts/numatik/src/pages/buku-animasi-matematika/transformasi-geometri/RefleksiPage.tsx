@@ -1553,7 +1553,7 @@ const RefleksiPage = () => {
               </p>
               <div>
                 <img
-                  src="/ambulance-refleksi.png"
+                  src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795908222/ambulance-refleksi_ubvtkj.png"
                   alt={g.altAmbulance}
                   className="w-full rounded-xl object-cover"
                 />
@@ -1568,7 +1568,7 @@ const RefleksiPage = () => {
               </div>
               <div>
                 <img
-                  src="/cermin-refleksi.png"
+                  src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795908223/cermin-refleksi_znmpyw.png"
                   alt={g.altCermin}
                   className="w-full rounded-xl object-cover"
                 />

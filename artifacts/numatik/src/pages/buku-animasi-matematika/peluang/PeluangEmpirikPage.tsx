@@ -332,7 +332,7 @@ const PeluangEmpirikPage = () => {
         </p>
 
         <div className="flex justify-center mb-6">
-          <img src={"/images/image_1776224212212.png"} alt={t.imgAlt} className="w-40 rounded-xl shadow-lg shadow-cyan-900/30 border border-cyan-500/20" />
+          <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795928303/image_1776224212212_dcflnv.png" alt={t.imgAlt} className="w-40 rounded-xl shadow-lg shadow-cyan-900/30 border border-cyan-500/20" />
         </div>
 
         <div className="flex flex-col gap-4 animate-slide-up">

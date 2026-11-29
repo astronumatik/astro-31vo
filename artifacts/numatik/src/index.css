@@ -3013,6 +3013,12 @@ html.animations-off *::after {
   border-color: var(--border) !important;
 }
 
+html.light-mode .statistics-interactive-calculator {
+  background: linear-gradient(135deg, #ffffff, #f8fafc 55%, #f5f3ff) !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08) !important;
+}
+
 /* Brighten dark gradient stops used by practice submaterial question cards. */
 .light-mode .animation-submaterial-route [class*="from-"][class*="-900/"] {
   --tw-gradient-from: rgba(248,250,252,0.96) var(--tw-gradient-from-position) !important;

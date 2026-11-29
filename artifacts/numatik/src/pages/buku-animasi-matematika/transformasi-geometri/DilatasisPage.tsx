@@ -2055,7 +2055,7 @@ const DilatasisPage = () => {
                 {/* Gambar kamera */}
                 <div className="rounded-xl overflow-hidden">
                   <img
-                    src="/kamera-dilatasi.jpg"
+                    src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913146/kamera-dilatasi_c4trd9.jpg"
                     alt="Fotografer menggunakan lensa zoom — ilustrasi konsep dilatasi dalam kehidupan nyata"
                     className="w-full max-w-md mx-auto block rounded-xl object-cover"
                   />
@@ -2072,7 +2072,7 @@ const DilatasisPage = () => {
                 {/* Gambar troli */}
                 <div className="rounded-xl overflow-hidden">
                   <img
-                    src="/troli-dilatasi.webp"
+                    src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913145/troli-dilatasi_nmr2nm.webp"
                     alt="Troli belanja dan bayangannya — contoh dilatasi dalam kehidupan sehari-hari"
                     className="w-full max-w-md mx-auto block rounded-xl object-cover"
                   />

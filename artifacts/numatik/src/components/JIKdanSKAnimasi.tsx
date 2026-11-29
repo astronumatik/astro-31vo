@@ -224,7 +224,7 @@ export default function JIKdanSKAnimasi({ language = "id" }: { language?: Langua
   };
 
   return (
-    <div className="rounded-2xl border border-violet-500/30 bg-gradient-to-br from-[#0e0a1e] via-[#100e28] to-[#0a0d1e] p-5 mb-6 shadow-2xl shadow-violet-950/40">
+    <div className="statistics-interactive-calculator rounded-2xl border border-violet-500/30 bg-gradient-to-br from-[#0e0a1e] via-[#100e28] to-[#0a0d1e] p-5 mb-6 shadow-2xl shadow-violet-950/40">
 
       {/* Header */}
       <div className="flex items-center gap-2 mb-4">

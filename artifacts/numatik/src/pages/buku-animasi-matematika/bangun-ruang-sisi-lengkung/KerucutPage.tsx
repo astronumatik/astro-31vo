@@ -1994,12 +1994,12 @@ function getSections(language: Language): Sec[] {
           <p className="text-cyan-300 font-bold text-sm text-center">{s1.realWorldTitle}</p>
           <div className="grid grid-cols-3 gap-2">
             {[
-              { src: "/images/image_1780701179640.png",    label: s1.imgLabels[0] },
-              { src: "/images/image_1780701419978.png",      label: s1.imgLabels[1] },
-              { src: "/images/image_1780701492837.png",     label: s1.imgLabels[2] },
-              { src: "/images/image_1780701574690.png",   label: s1.imgLabels[3] },
-              { src: "/images/image_1780701763127.png", label: s1.imgLabels[4] },
-              { src: "/images/image_1780701892436.png",    label: s1.imgLabels[5] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913679/image_1780701179640_gqodba.png", label: s1.imgLabels[0] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913699/image_1780701419978_i8cs47.png", label: s1.imgLabels[1] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913694/image_1780701492837_jkdnym.png", label: s1.imgLabels[2] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913689/image_1780701574690_lkqoyz.png", label: s1.imgLabels[3] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913681/image_1780701763127_bfkpej.png", label: s1.imgLabels[4] },
+              { src: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795913680/image_1780701892436_psdng4.png", label: s1.imgLabels[5] },
             ].map(({ src, label }) => (
               <div key={label} className="flex flex-col items-center gap-1">
                 <div className="w-full aspect-square rounded-lg overflow-hidden border border-slate-600/60 bg-slate-900/60">

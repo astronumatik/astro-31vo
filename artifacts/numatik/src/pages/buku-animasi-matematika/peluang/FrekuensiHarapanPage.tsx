@@ -367,7 +367,7 @@ const FrekuensiHarapanPage = () => {
         </p>
 
         <div className="flex justify-center mb-6">
-          <img src={"/images/Gemini_Generated_Image_vtcobhvtcobhvtco_1776224453788.png"} alt={pt.imgAlt} className="w-56 rounded-xl shadow-lg shadow-cyan-900/30 border border-cyan-500/20" />
+          <img src="https://res.cloudinary.com/s4ge6not/image/upload/v1795928393/Gemini_Generated_Image_vtcobhvtcobhvtco_1776224453788_ntrlp3.png" alt={pt.imgAlt} className="w-56 rounded-xl shadow-lg shadow-cyan-900/30 border border-cyan-500/20" />
         </div>
 
         <div className="flex flex-col gap-4 animate-slide-up">

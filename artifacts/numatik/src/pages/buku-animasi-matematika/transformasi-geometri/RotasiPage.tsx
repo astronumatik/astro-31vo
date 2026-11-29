@@ -1427,7 +1427,7 @@ const RotasiPage = () => {
                 </p>
                 <div>
                   <img
-                    src="/tata-surya-rotasi.jpg"
+                    src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795912820/tata-surya-rotasi_xbkjkk.jpg"
                     alt="Planet-planet mengelilingi matahari — ilustrasi rotasi pada pusat tertentu"
                     className="w-full rounded-xl object-cover"
                   />
@@ -1435,7 +1435,7 @@ const RotasiPage = () => {
                 </div>
                 <div>
                   <img
-                    src="/pontiac-rotasi.png"
+                    src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795912819/pontiac-rotasi_ghwwqs.png"
                     alt="Ban roda mobil Pontiac GTO yang berputar — ilustrasi konsep rotasi"
                     className="w-full rounded-xl object-cover"
                   />

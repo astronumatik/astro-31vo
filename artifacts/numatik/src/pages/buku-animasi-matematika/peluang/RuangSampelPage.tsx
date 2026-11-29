@@ -248,7 +248,7 @@ const RuangSampelPage = () => {
 
         <div className="mb-6 rounded-xl overflow-hidden border border-cyan-500/20 shadow-lg shadow-cyan-900/30 mx-auto w-40">
           <img
-            src={"/images/image_1776223164069.png"}
+            src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795928146/image_1776223164069_pewdfw.png"
             alt={t.imgAlt}
             className="w-full object-cover"
           />

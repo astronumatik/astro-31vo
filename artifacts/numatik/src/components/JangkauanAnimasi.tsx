@@ -191,7 +191,7 @@ export default function JangkauanAnimasi({ language = "id" }: { language?: Langu
   };
 
   return (
-    <div className="rounded-2xl border border-emerald-500/30 bg-gradient-to-br from-[#0a1a12] via-[#0d1a20] to-[#090f1e] p-5 mb-6 shadow-2xl shadow-emerald-950/40">
+    <div className="statistics-interactive-calculator rounded-2xl border border-emerald-500/30 bg-gradient-to-br from-[#0a1a12] via-[#0d1a20] to-[#090f1e] p-5 mb-6 shadow-2xl shadow-emerald-950/40">
 
       {/* Header */}
       <div className="flex items-center gap-2 mb-4">
