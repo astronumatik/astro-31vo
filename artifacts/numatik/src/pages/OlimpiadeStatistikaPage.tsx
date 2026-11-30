@@ -16,7 +16,7 @@ export const dasarImages: Record<number, string> = {
 
 const olimpiadeImages: Record<number, string[]> = {
   15: ["https://drive.google.com/thumbnail?id=1lqWo5Cc9vHSSHC-WHLnX0ON8F3ylqlkr&sz=w400"],
-  18: ["/images/image_1777276668610.png", "/images/image_1777276672599.png"],
+  18: ["https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796047783/Gemini_Generated_Image_stya9rstya9rstya_ssjy5e.jpg"],
   21: ["https://drive.google.com/thumbnail?id=1ixB2VPBj9P1vqB4CHDCPhAOkUsU_8wTO&sz=w400"],
   24: ["https://drive.google.com/thumbnail?id=1G8bx3BC6JmIMz-M9jdW3VFTvkGgZvv6v&sz=w400"],
   25: ["https://drive.google.com/thumbnail?id=1ldPih5qJD5P6L8dsUapU5D9toR6bTvXH&sz=w400"],

@@ -387,6 +387,62 @@ $y = ax^2 + bx + c$`
   ]
 };
 
+const GraphWithSvg = ({ children }: { children: ReactNode }) => (
+  <div className="mt-1 flex w-full flex-col items-center gap-2">
+    {children}
+  </div>
+);
+
+const no6GraphConfigs = {
+  A: { viewBox: "0 0 799 746", width: 799, height: 746, axisY: 490, path: "M146 46 C210 468 282 670 375 670 C468 670 540 468 604 46", left: "-2", right: "3", leftX: 194, rightX: 535, labelY: 580 },
+  B: { viewBox: "0 0 845 742", width: 845, height: 742, axisY: 512, path: "M146 48 C210 500 280 700 385 700 C490 700 560 500 625 48", left: "-3", right: "2", leftX: 190, rightX: 555, labelY: 608 },
+  C: { viewBox: "0 0 883 677", width: 883, height: 677, axisY: 490, path: "M172 674 C225 220 310 50 395 50 C480 50 560 220 620 674", left: "-1", right: "3", leftX: 225, rightX: 545, labelY: 585 },
+  D: { viewBox: "0 0 849 663", width: 849, height: 663, axisY: 475, path: "M185 662 C250 220 320 34 405 34 C490 34 565 220 635 662", left: "-1", right: "2", leftX: 230, rightX: 570, labelY: 570 },
+} as const;
+
+const No6GraphSvg = ({ variant }: { variant: keyof typeof no6GraphConfigs }) => {
+  const graph = no6GraphConfigs[variant];
+  return (
+    <svg viewBox={graph.viewBox} className="olympiad-fk-svg-dark block w-full max-w-[165px]" role="img" aria-label={`Grafik parabola opsi ${variant} versi SVG`}>
+      <rect width={graph.width} height={graph.height} fill="var(--olympiad-fk-svg-surface)"/>
+      <path d={graph.path} fill="none" stroke="var(--olympiad-fk-svg-ink)" strokeWidth="10" strokeLinecap="round"/>
+      <line x1="18" y1={graph.axisY} x2="718" y2={graph.axisY} stroke="var(--olympiad-fk-svg-ink)" strokeWidth="10" strokeLinecap="round"/>
+      <path d={`M718 ${graph.axisY - 30} L770 ${graph.axisY} L718 ${graph.axisY + 30} Z`} fill="var(--olympiad-fk-svg-ink)"/>
+      <text x="759" y={graph.axisY + 38} fill="var(--olympiad-fk-svg-ink)" fontSize="80" fontFamily="serif" fontStyle="italic">x</text>
+      <text x={graph.leftX} y={graph.labelY} fill="var(--olympiad-fk-svg-ink)" fontSize="82" fontFamily="serif">{graph.left}</text>
+      <text x={graph.rightX} y={graph.labelY} fill="var(--olympiad-fk-svg-ink)" fontSize="82" fontFamily="serif">{graph.right}</text>
+    </svg>
+  );
+};
+
+const olympiadNo1GraphConfigs = {
+  question: { axisX: 225, axisY: 352, path: "M148 120 Q319 660 490 120", pointX: 378, pointY: 395 },
+  A: { axisX: 185, axisY: 369, path: "M230 130 Q370 608 510 130", pointX: 345, pointY: 405 },
+  B: { axisX: 270, axisY: 370, path: "M10 105 Q155 455 300 105", pointX: 345, pointY: 405 },
+  C: { axisX: 185, axisY: 362, path: "M175 95 Q340 445 505 95", pointX: 375, pointY: 398 },
+  D: { axisX: 195, axisY: 365, path: "M15 150 Q195 760 375 150", pointX: 295, pointY: 402 },
+} as const;
+
+const OlympiadNo1GraphSvg = ({ variant }: { variant: keyof typeof olympiadNo1GraphConfigs }) => {
+  const graph = olympiadNo1GraphConfigs[variant];
+  return (
+    <svg viewBox="0 0 512 512" className={`olympiad-fk-svg-white block w-full ${variant === "question" ? "max-w-[140px]" : "max-w-[135px]"}`} role="img" aria-label={`Grafik fungsi kuadrat ${variant === "question" ? "soal" : `opsi ${variant}`} versi SVG`}>
+      <rect width="512" height="512" fill="var(--olympiad-fk-svg-surface)"/>
+      <path d={graph.path} fill="none" stroke="var(--olympiad-fk-svg-ink)" strokeWidth="8" strokeLinecap="round"/>
+      <line x1="25" y1={graph.axisY} x2="470" y2={graph.axisY} stroke="var(--olympiad-fk-svg-ink)" strokeWidth="7" strokeLinecap="round"/>
+      <path d={`M25 ${graph.axisY - 12} L5 ${graph.axisY} L25 ${graph.axisY + 12} Z M470 ${graph.axisY - 12} L490 ${graph.axisY} L470 ${graph.axisY + 12} Z`} fill="var(--olympiad-fk-svg-ink)"/>
+      <line x1={graph.axisX} y1="50" x2={graph.axisX} y2="462" stroke="var(--olympiad-fk-svg-ink)" strokeWidth="7" strokeLinecap="round"/>
+      <path d={`M${graph.axisX - 12} 50 L${graph.axisX} 28 L${graph.axisX + 12} 50 Z M${graph.axisX - 12} 462 L${graph.axisX} 484 L${graph.axisX + 12} 462 Z`} fill="var(--olympiad-fk-svg-ink)"/>
+      <text x="474" y={graph.axisY - 10} fill="var(--olympiad-fk-svg-ink)" fontSize="28" fontFamily="serif" fontStyle="italic">x</text>
+      <text x={graph.axisX - 18} y="45" fill="var(--olympiad-fk-svg-ink)" fontSize="28" fontFamily="serif" fontStyle="italic">y</text>
+      <text x={graph.pointX} y={graph.pointY} fill="var(--olympiad-fk-svg-ink)" fontSize="28" fontFamily="serif" fontStyle="italic">(a,0)</text>
+    </svg>
+  );
+};
+
+const no6Variants = ["A", "B", "C", "D"] as const;
+const olympiadNo1Variants = ["A", "B", "C", "D"] as const;
+
 type PembahasanObj = { konsep: string; langkah: string[]; rumus?: string };
 
 const latihanDasar: { no: number; soal: string; options: string[]; svgOptions?: ReactNode[]; svgQuestion?: ReactNode; jawaban: string; pembahasan: PembahasanObj }[] = [
@@ -395,7 +451,18 @@ const latihanDasar: { no: number; soal: string; options: string[]; svgOptions?: 
   { no: 3, soal: "Grafik fungsi $f(x) = x^2 - 2x - 3$ dipotong oleh garis $y = 5$. Salah satu absis titik potongnya adalah ...", options: ["A. 1", "B. 2", "C. 4", "D. 5"], jawaban: "C", pembahasan: { konsep: "Titik potong dua kurva: samakan persamaannya, lalu selesaikan.", langkah: ["Samakan: $x^2 - 2x - 3 = 5$", "Pindahkan: $x^2 - 2x - 8 = 0$", "Faktorkan: $(x - 4)(x + 2) = 0$", "Absis: $x = 4$ atau $x = -2$"], rumus: "Titik potong dua kurva: $f(x) = g(x)$" } },
   { no: 4, soal: "Fungsi $f(x) = x^2 - x - 12$ memotong sumbu X di titik $(p, 0)$ dan $(q, 0)$. Jika $p > q$, maka nilai p dan q berturut-turut adalah ...", options: ["A. 4 dan 3", "B. 4 dan -3", "C. 3 dan -4", "D. 3 dan 2"], jawaban: "B", pembahasan: { konsep: "Titik potong sumbu X diperoleh dengan memfaktorkan $f(x) = 0$.", langkah: ["Faktorkan: $x^2 - x - 12 = 0 \\Rightarrow (x - 4)(x + 3) = 0$", "Akar: $x = 4$ atau $x = -3$", "Karena $p > q$: $p = 4$, $q = -3$"], rumus: "$(x - p)(x - q) = 0 \\Rightarrow x = p$ atau $x = q$" } },
   { no: 5, soal: "Titik potong kurva $f(x) = x^2 + 4x + 7$ dengan sumbu Y adalah ...", options: ["A. (0, 7)", "B. (0, 3)", "C. (-2, 0)", "D. (-3, 3)"], jawaban: "A", pembahasan: { konsep: "Titik potong sumbu Y selalu berada di $x = 0$. Substitusi $x = 0$.", langkah: ["Substitusi $x = 0$: $f(0) = 0^2 + 4(0) + 7 = 7$", "Titik potong sumbu Y: $(0, 7)$"], rumus: "Titik potong sumbu Y: $(0, c)$ untuk $f(x) = ax^2 + bx + c$" } },
-  { no: 6, soal: "Kurva yang mempunyai sumbu simetri di $x = 1$ adalah ...", options: ["A.", "B.", "C.", "D."], svgOptions: [<img src="/no_6_opsi_A.png" alt="Opsi A" className="mt-1 block max-w-[165px] w-full" />, <img src="/no_6_opsi_B.png" alt="Opsi B" className="mt-1 block max-w-[165px] w-full" />, <img src="/no_6_opsi_C.png" alt="Opsi C" className="mt-1 block max-w-[165px] w-full" />, <img src="/no_6_opsi_D.png" alt="Opsi D" className="mt-1 block max-w-[165px] w-full" />], jawaban: "B", pembahasan: { konsep: "Sumbu simetri parabola terletak tepat di tengah dua akar, atau dihitung dari $x_p = -\\dfrac{b}{2a}$.", langkah: ["Periksa setiap pilihan grafik", "Pilih grafik yang sumbu simetri vertikalnya tepat di $x = 1$", "Grafik B memiliki sumbu simetri tepat di $x = 1$"], rumus: "$x_p = -\\dfrac{b}{2a}$" } },
+  {
+    no: 6,
+    soal: "Kurva yang mempunyai sumbu simetri di $x = 1$ adalah ...",
+    options: ["A.", "B.", "C.", "D."],
+    svgOptions: no6Variants.map((variant) => (
+      <GraphWithSvg>
+        <No6GraphSvg variant={variant}/>
+      </GraphWithSvg>
+    )),
+    jawaban: "B",
+    pembahasan: { konsep: "Sumbu simetri parabola terletak tepat di tengah dua akar, atau dihitung dari $x_p = -\\dfrac{b}{2a}$.", langkah: ["Periksa setiap pilihan grafik", "Pilih grafik yang sumbu simetri vertikalnya tepat di $x = 1$", "Grafik B memiliki sumbu simetri tepat di $x = 1$"], rumus: "$x_p = -\\dfrac{b}{2a}$" }
+  },
   { no: 7, soal: "Sumbu simetri dari kurva $f(x) = x^2 + 6x + 5$ adalah ...", options: ["A. $x = -3$", "B. $x = -35$", "C. $x = 52$", "D. $x = 3$"], jawaban: "A", pembahasan: { konsep: "Gunakan rumus sumbu simetri parabola.", langkah: ["Identifikasi: $a = 1$, $b = 6$", "$x_p = -\\dfrac{b}{2a} = -\\dfrac{6}{2(1)} = -3$", "Sumbu simetri: $x = -3$"], rumus: "$x_p = -\\dfrac{b}{2a}$" } },
   { no: 8, soal: "Sumbu simetri pada fungsi $f(x) = (x + 6)^2 - 5$ adalah ...", options: ["A. $x = 6$", "B. $x = 5$", "C. $x = -3$", "D. $x = -6$"], jawaban: "D", pembahasan: { konsep: "Bentuk vertex $f(x) = (x-h)^2 + k$ langsung menunjukkan puncak di $(h, k)$.", langkah: ["Bentuk vertex: $f(x) = (x - (-6))^2 + (-5)$", "Puncak parabola di $(-6, -5)$", "Sumbu simetri adalah $x = -6$"], rumus: "$f(x) = (x-h)^2 + k \\Rightarrow$ puncak $(h, k)$, sumbu simetri $x = h$" } },
   { no: 9, soal: "Nilai minimum fungsi $f(x) = 3(x + 2)^2 + 5$ adalah ...", options: ["A. 17", "B. 8", "C. 5", "D. -7"], jawaban: "C", pembahasan: { konsep: "Nilai minimum fungsi kuadrat $a > 0$ terjadi di titik puncak (bentuk vertex langsung terbaca).", langkah: ["$a = 3 > 0$ ⇒ parabola membuka ke atas (ada minimum)", "Puncak di $x = -2$: $f(-2) = 3(0)^2 + 5 = 5$", "Nilai minimum = 5"], rumus: "Minimum $= k$ untuk $f(x) = a(x-h)^2 + k$ dengan $a > 0$" } },
@@ -576,7 +643,23 @@ const olimp9Svg = (variant: 'A'|'B'|'C'|'D'): ReactNode => {
 };
 
 const latihanOlimpiade: { no: number; soal: string; options: string[]; svgQuestion?: ReactNode; svgOptions?: ReactNode[]; jawaban: string; pembahasan: PembahasanObj }[] = [
-  { no: 1, soal: "OSN Matematika 2010 Tingkat Kota\nFungsi $f(x) = x^2 - ax$ mempunyai grafik berikut. Grafik fungsi $g(x) = x^2 + ax + 5$ adalah ...", options: ["A.", "B.", "C.", "D."], svgQuestion: <img src="/soal_olimp_no_1.png" alt="Grafik soal no 1" className="mt-1 block max-w-[140px] w-full" />, svgOptions: [<img src="/olimp_no_1_opsi_A.png" alt="Opsi A" className="mt-1 block max-w-[135px] w-full" />, <img src="/olimp_no_1_opsi_B.png" alt="Opsi B" className="mt-1 block max-w-[135px] w-full" />, <img src="/olimp_no_1_opsi_C.png" alt="Opsi C" className="mt-1 block max-w-[135px] w-full" />, <img src="/olimp_no_1_opsi_D.png" alt="Opsi D" className="mt-1 block max-w-[135px] w-full" />], jawaban: "A", pembahasan: { konsep: "Dari grafik $f(x)$ baca nilai $a$, lalu analisis $D$ dan sumbu simetri $g(x)$.", langkah: ["Dari grafik $f(x) = x^2 - ax = x(x-a)$: akar di $x=0$ dan $x=a$ dengan $a > 0$", "Untuk $g(x) = x^2 + ax + 5$: $D = a^2 - 20$", "Sumbu simetri: $x_p = -\\dfrac{a}{2} < 0$ (di kiri sumbu Y)", "Jika $a^2 < 20$ maka $D < 0$ ⇒ $g$ tidak memotong sumbu X, membuka ke atas, puncak di kiri Y", "Grafik yang sesuai: opsi A"], rumus: "$D = b^2 - 4ac$ dan $x_p = -\\dfrac{b}{2a}$" } },
+  {
+    no: 1,
+    soal: "OSN Matematika 2010 Tingkat Kota\nFungsi $f(x) = x^2 - ax$ mempunyai grafik berikut. Grafik fungsi $g(x) = x^2 + ax + 5$ adalah ...",
+    options: ["A.", "B.", "C.", "D."],
+    svgQuestion: (
+      <GraphWithSvg>
+        <OlympiadNo1GraphSvg variant="question"/>
+      </GraphWithSvg>
+    ),
+    svgOptions: olympiadNo1Variants.map((variant) => (
+      <GraphWithSvg>
+        <OlympiadNo1GraphSvg variant={variant}/>
+      </GraphWithSvg>
+    )),
+    jawaban: "A",
+    pembahasan: { konsep: "Dari grafik $f(x)$ baca nilai $a$, lalu analisis $D$ dan sumbu simetri $g(x)$.", langkah: ["Dari grafik $f(x) = x^2 - ax = x(x-a)$: akar di $x=0$ dan $x=a$ dengan $a > 0$", "Untuk $g(x) = x^2 + ax + 5$: $D = a^2 - 20$", "Sumbu simetri: $x_p = -\\dfrac{a}{2} < 0$ (di kiri sumbu Y)", "Jika $a^2 < 20$ maka $D < 0$ ⇒ $g$ tidak memotong sumbu X, membuka ke atas, puncak di kiri Y", "Grafik yang sesuai: opsi A"], rumus: "$D = b^2 - 4ac$ dan $x_p = -\\dfrac{b}{2a}$" }
+  },
   { no: 2, soal: "OSN Matematika 2010 Tingkat Kota\nJika $P(x) = Q(x) \\cdot (x - a)$, Dimana $P(x)$ dan $Q(x)$ polinom, maka:", options: ["A. $P(a) \\neq 0$", "B. $x - a$ bukan faktor dari $P(x)$", "C. Kurva $y = P(x)$ memotong sumbu x di titik $(a, 0)$", "D. Kurva $y = P(x)$ memotong sumbu x di titik $(-a, 0)$", "E. Titik potong terhadap sumbu x tidak dapat ditentukan"], jawaban: "C", pembahasan: { konsep: "Jika $(x-a)$ adalah faktor dari $P(x)$, maka $P(a) = 0$ (Teorema Faktor).", langkah: ["Diberikan: $P(x) = Q(x)(x - a)$", "Substitusi $x = a$: $P(a) = Q(a) \\cdot (a - a) = Q(a) \\cdot 0 = 0$", "Jadi titik $(a, 0)$ terletak pada kurva $y = P(x)$", "Pilihan C benar"], rumus: "Teorema Faktor: $(x-a) \\mid P(x) \\Leftrightarrow P(a) = 0$" } },
   { no: 3, soal: "OSN Matematika 2014 Tingkat Kota\nDiketahui persamaan kurva $y = x^3 + 4x^2 + 5x + 1$ dan $y = x^2 + 2x - 1$. Jika kurva digambarkan pada bidang yang sama, maka banyak titik potong kedua kurva tersebut adalah ...", options: ["A. 0", "B. 1", "C. 2", "D. 3"], jawaban: "B", pembahasan: { konsep: "Titik potong dua kurva: selesaikan persamaan selisihnya, hitung solusi nyata.", langkah: ["Samakan: $x^3 + 4x^2 + 5x + 1 = x^2 + 2x - 1$", "Pindahkan: $x^3 + 3x^2 + 3x + 2 = 0$", "Uji $x = -2$: $-8 + 12 - 6 + 2 = 0$ ✓ ⇒ faktor $(x + 2)$", "Faktorkan: $(x+2)(x^2 + x + 1) = 0$", "$D(x^2 + x + 1) = 1 - 4 = -3 < 0$ ⇒ tidak ada akar real lain", "Hanya 1 titik potong"], rumus: "Banyak titik potong = banyak solusi nyata dari $f(x) = g(x)$" } },
   { no: 4, soal: "OSN Matematika 2015 Tingkat Kota\nParabola $y = ax^2 + bx + c$ melalui titik $(-2, 6)$ dan mempunyai sumbu simetri $x = -1$. Jika a, b dan c merupakan bilangan genap positif berurutan, maka nilai $a + b + c$ adalah ...", options: [], jawaban: "$a + b + c = 12$", pembahasan: { konsep: "Gunakan syarat sumbu simetri dan syarat bilangan genap berurutan untuk mencari $a, b, c$.", langkah: ["Sumbu simetri: $-\\dfrac{b}{2a} = -1 \\Rightarrow b = 2a$", "$a, b, c$ genap positif berurutan: $b = a + 2$, $c = a + 4$", "Dari $b = 2a$ dan $b = a + 2$: $a = 2$, $b = 4$, $c = 6$", "Cek titik $(-2, 6)$: $2(4) + 4(-2) + 6 = 8 - 8 + 6 = 6$ ✓", "$a + b + c = 2 + 4 + 6 = 12$"], rumus: "Sumbu simetri $x_p = -\\dfrac{b}{2a}$" } },

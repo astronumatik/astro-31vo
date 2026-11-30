@@ -721,7 +721,41 @@ const DiagramBarChartPermen = () => {
 };
 
 const DiagramBracketJuara = () => (
-  <img src="/no_34.png" alt="Diagram Bracket Juara" className="w-full max-w-lg mx-auto my-3 block rounded-lg"/>
+    <svg viewBox="0 0 1760 720" className="olympiad-peluang-vector olympiad-peluang-vector-dark w-full max-w-lg mx-auto my-3 block rounded-lg" role="img" aria-label="Diagram bracket juara">
+      <rect width="1760" height="720" fill="var(--olympiad-peluang-svg-surface)"/>
+      <g fill="none" stroke="var(--olympiad-peluang-svg-ink)" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round">
+        <line x1="880" y1="125" x2="880" y2="230" markerEnd="url(#bracket-arrow)"/>
+        <line x1="420" y1="245" x2="1340" y2="245"/>
+        <line x1="420" y1="245" x2="420" y2="345" markerEnd="url(#bracket-arrow)"/>
+        <line x1="1340" y1="245" x2="1340" y2="345" markerEnd="url(#bracket-arrow)"/>
+        <line x1="180" y1="360" x2="650" y2="360"/>
+        <line x1="1110" y1="360" x2="1580" y2="360"/>
+        <line x1="180" y1="360" x2="180" y2="460" markerEnd="url(#bracket-arrow)"/>
+        <line x1="650" y1="360" x2="650" y2="460" markerEnd="url(#bracket-arrow)"/>
+        <line x1="1110" y1="360" x2="1110" y2="460" markerEnd="url(#bracket-arrow)"/>
+        <line x1="1580" y1="360" x2="1580" y2="460" markerEnd="url(#bracket-arrow)"/>
+        <line x1="70" y1="475" x2="300" y2="475"/>
+        <line x1="530" y1="475" x2="760" y2="475"/>
+        <line x1="1000" y1="475" x2="1230" y2="475"/>
+        <line x1="1460" y1="475" x2="1690" y2="475"/>
+        {[70, 300, 530, 760, 1000, 1230, 1460, 1690].map((x) => (
+          <line key={x} x1={x} y1="475" x2={x} y2="575" markerEnd="url(#bracket-arrow)"/>
+        ))}
+      </g>
+      <defs>
+        <marker id="bracket-arrow" markerWidth="16" markerHeight="18" refX="8" refY="16" orient="auto" markerUnits="userSpaceOnUse">
+          <path d="M1 1 L8 16 L15 1 Z" fill="var(--olympiad-peluang-svg-ink)"/>
+        </marker>
+      </defs>
+      <rect x="730" y="5" width="300" height="120" fill="none" stroke="var(--olympiad-peluang-svg-ink)" strokeWidth="10"/>
+      <text x="880" y="88" textAnchor="middle" fill="var(--olympiad-peluang-svg-ink)" fontSize="66" fontWeight="bold">JUARA</text>
+      {[["A", 10], ["B", 240], ["C", 470], ["D", 700], ["E", 940], ["F", 1170], ["G", 1400], ["H", 1630]].map(([label, x]) => (
+        <g key={String(label)}>
+          <rect x={Number(x)} y="585" width="120" height="120" fill="none" stroke="var(--olympiad-peluang-svg-ink)" strokeWidth="10"/>
+          <text x={Number(x) + 60} y="675" textAnchor="middle" fill="var(--olympiad-peluang-svg-ink)" fontSize="64" fontStyle="italic" fontWeight="bold">{label}</text>
+        </g>
+      ))}
+    </svg>
 );
 
 const DiagramKotakKartu = () => {
@@ -760,7 +794,6 @@ const DiagramKotakKartu = () => {
 
 export const latihanDasarSVG: Record<number, JSX.Element> = {
   21: <DiagramBarChartPermen />,
-  34: <DiagramBracketJuara />,
   38: <DiagramKotakKartu />,
 };
 
@@ -830,7 +863,7 @@ const DiagramTabelSMS = () => {
   const hRow = 26, hHead = 30;
   const W = col1 + col2, H = hHead + data.length * hRow;
   return (
-    <svg viewBox={`0 0 ${W + pad*2} ${H + pad*2}`} className="w-full max-w-sm mx-auto my-3 rounded-lg" aria-label="Tabel Jumlah SMS">
+    <svg viewBox={`0 0 ${W + pad*2} ${H + pad*2}`} className="olympiad-peluang-sms-table w-full max-w-sm mx-auto my-3 rounded-lg" aria-label="Tabel Jumlah SMS">
       <rect x="0" y="0" width={W + pad*2} height={H + pad*2} rx="8" fill="#0f172a" opacity="0.7"/>
       <rect x={pad} y={pad} width={W} height={hHead} fill="#1e3a5f" stroke="#60a5fa" strokeWidth="1"/>
       <text x={pad + col1/2} y={pad + hHead*0.65} textAnchor="middle" fill="#93c5fd" fontSize="12" fontWeight="bold">Jumlah sms</text>
@@ -998,14 +1031,75 @@ const GridKosong5x5 = () => {
   );
 };
 
+const DiagramGridPQSVG = () => {
+  const rows = [
+    { y: 95, cells: [[185, 275], [460, 270]] },
+    { y: 330, cells: [[185, 275], [460, 270], [730, 270], [1000, 270], [1270, 270]] },
+    { y: 560, cells: [[185, 1085], [1270, 270]] },
+    { y: 790, cells: [[185, 275], [460, 270], [730, 270], [1000, 270], [1270, 270]] },
+  ];
+  return (
+    <svg viewBox="0 0 1760 1156" className="olympiad-peluang-vector olympiad-peluang-vector-dark w-full max-w-[280px] mx-auto block rounded-lg" role="img" aria-label="Diagram grid P ke Q versi SVG">
+      <rect width="1760" height="1156" fill="var(--olympiad-peluang-svg-surface)"/>
+      <g fill="none" stroke="var(--olympiad-peluang-svg-ink)" strokeWidth="11" strokeLinejoin="round">
+        {rows.map(({ y, cells }) => cells.map(([x, width]) => (
+          <rect key={`${x}-${y}`} x={x} y={y} width={width} height="230"/>
+        )))}
+        <line x1="185" y1="95" x2="185" y2="1020"/>
+        <line x1="460" y1="95" x2="460" y2="1020"/>
+        <line x1="730" y1="95" x2="730" y2="560"/>
+        <line x1="1000" y1="330" x2="1000" y2="560"/>
+        <line x1="1270" y1="330" x2="1270" y2="1020"/>
+        <line x1="1540" y1="330" x2="1540" y2="1020"/>
+        <line x1="730" y1="790" x2="730" y2="1020"/>
+        <line x1="1000" y1="790" x2="1000" y2="1020"/>
+        <line x1="185" y1="330" x2="1540" y2="330"/>
+        <line x1="185" y1="560" x2="1540" y2="560"/>
+        <line x1="185" y1="790" x2="1540" y2="790"/>
+        <line x1="185" y1="1020" x2="1540" y2="1020"/>
+      </g>
+      <circle cx="185" cy="95" r="13" fill="var(--olympiad-peluang-svg-ink)"/>
+      <circle cx="1540" cy="1020" r="13" fill="var(--olympiad-peluang-svg-ink)"/>
+      <text x="38" y="145" fill="var(--olympiad-peluang-svg-ink)" fontSize="150" fontFamily="serif" fontStyle="italic">P</text>
+      <text x="1615" y="1115" fill="var(--olympiad-peluang-svg-ink)" fontSize="150" fontFamily="serif" fontStyle="italic">Q</text>
+    </svg>
+  );
+};
+
+const DiagramSoal87SVG = () => (
+  <svg viewBox="0 0 1515 1200" className="olympiad-peluang-vector olympiad-peluang-vector-icons w-full max-w-[280px] mx-auto block rounded-lg" role="img" aria-label="Diagram lencana, tanda centang, dan hati versi SVG">
+    <rect width="1515" height="1200" fill="var(--olympiad-peluang-svg-surface)"/>
+    {[210, 580].map((cx) => (
+      <g key={cx} transform={`translate(${cx} 195)`}>
+        <path d="M0 -165 L132 -85 L132 42 Q132 70 103 105 L-103 105 Q-132 70 -132 42 L-132 -85 Z" fill="#047857" stroke="#34d399" strokeWidth="14"/>
+        <rect x="-42" y="102" width="84" height="58" rx="12" fill="#047857" stroke="#065f46" strokeWidth="10"/>
+        <path d="M-50 10 L-10 53 L62 -42" fill="none" stroke="#6ee7b7" strokeWidth="28" strokeLinecap="round" strokeLinejoin="round"/>
+      </g>
+    ))}
+    {[210, 580, 960, 1340].map((cx) => (
+      <g key={cx}>
+        <circle cx={cx} cy="580" r="160" fill="#1d4ed8" stroke="#93c5fd" strokeWidth="22"/>
+        <path d={`M${cx - 72} 580 l52 55 95 -112`} fill="none" stroke="#fff" strokeWidth="32" strokeLinecap="round" strokeLinejoin="round"/>
+      </g>
+    ))}
+    {[210, 590, 970].map((cx) => (
+      <g key={cx}>
+        <circle cx={cx} cy="1000" r="160" fill="#b91c1c" stroke="#fb7185" strokeWidth="22"/>
+        <path d={`M${cx} 1047 C${cx - 22} 1024 ${cx - 78} 988 ${cx - 78} 955 C${cx - 78} 917 ${cx - 29} 907 ${cx} 941 C${cx + 29} 907 ${cx + 78} 917 ${cx + 78} 955 C${cx + 78} 988 ${cx + 22} 1024 ${cx} 1047 Z`} fill="#fecdd3"/>
+      </g>
+    ))}
+  </svg>
+);
+
 const latihanOlimpiadeSVG: Record<number, JSX.Element> = {
-  4:  <img src="/peluang_fix_olimp.png" alt="Diagram Grid P ke Q" className="w-full max-w-[280px] mx-auto my-3 rounded-lg" />,
+  4:  <DiagramGridPQSVG />,
+  34: <DiagramBracketJuara />,
   10: <DiagramLingkaranAngka />,
   45: <DiagramTabelSMS />,
   70: <DiagramSurveiInvestasi />,
   71: <TabelTigaBaris8Kolom />,
   73: <TabelLatinSoal73 />,
-  87: <img src="/peluang_olimp_87.png" alt="Diagram Soal 87" className="w-full max-w-[280px] mx-auto my-3 rounded-lg" />,
+  87: <DiagramSoal87SVG />,
   90: <GridKosong5x5 />,
 };
 
@@ -1199,7 +1293,7 @@ export default function OlimpiadePeluangPage() {
 
           {/* ── MATERI TAB ── */}
           {activeTab === "materi" && (
-            <div className="space-y-2">
+            <div className="olympiad-peluang-materi space-y-2">
               {materiSections.map((sec, i) => (
                 <div key={i} className="bg-card/50 backdrop-blur border border-border/50 rounded-xl overflow-hidden">
                   <div className="w-full flex items-center justify-between px-4 py-3 text-left">

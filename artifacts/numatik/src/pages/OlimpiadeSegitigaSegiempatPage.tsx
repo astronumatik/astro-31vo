@@ -440,14 +440,6 @@ const BangunSoal2SegiSVG = () => {
   );
 };
 
-const BangunSoal7SegiSVG = () => (
-  <img
-    src="/soal7-segitiga-segiempat.png"
-    alt="Soal No. 7 - Luas daerah yang diarsir"
-    className="w-full max-w-[320px]"
-  />
-);
-
 /* SVG soal Latihan Dasar No. 8
    Segiempat A(0,0)–T(7,4)–E(7,12)–D(0,12) dengan dua diagonal AE dan DT.
    Diagonal berpotongan di G(4.2,7.2). Arsir: ADG, ATG, TEG (kecuali DEG). */

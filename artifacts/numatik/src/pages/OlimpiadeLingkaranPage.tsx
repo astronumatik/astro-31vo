@@ -9,8 +9,6 @@ import { InlineMath } from 'react-katex';
 import PembahasanCard from "@/components/PembahasanCard";
 import { lingkaranDasarPembahasan } from "@/data/pembahasan/lingkaranDasar";
 import { lingkaranOlimpiadePembahasan } from "@/data/pembahasan/lingkaranOlimpiade";
-import arsiranLingkaran7cm from "@/assets/Gemini_Generated_Image_nznv2pnznv2pnznv_(1)_1788488828137.jpg";
-import arsiranLingkaran14cm from "@/assets/Gemini_Generated_Image_mtiuzxmtiuzxmtiu_1788488895904.jpg";
 
 const M = ({ math }: { math: string }) => <InlineMath math={math} />;
 
@@ -868,7 +866,22 @@ const LingkaranDasar4SVG = () => {
 };
 
 const LingkaranDasar5SVG = () => (
-  <img src="/lingkaran-dasar-5.png" alt="Gambar soal 5" className="max-w-full max-h-64 object-contain mx-auto block" />
+  <svg viewBox="0 0 280 250" className="w-full max-w-xs mx-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram lingkaran dengan sudut 35 derajat dan 140 derajat">
+    <rect width="280" height="250" rx="8" fill="#fff" />
+    <circle cx="135" cy="130" r="100" fill="#f8fafc" stroke="#0f172a" strokeWidth="2" />
+    <path d="M135 130 L105 35 A100 100 0 0 1 165 35 Z" fill="#fbbf24" stroke="#0f172a" strokeWidth="2" />
+    <path d="M135 130 L229 96 A100 100 0 0 1 85 216 Z" fill="#2563eb" stroke="#0f172a" strokeWidth="2" />
+    <path d="M124 94 A38 38 0 0 1 146 94" fill="none" stroke="#0f172a" strokeWidth="2" />
+    <path d="M171 117 A38 38 0 0 1 116 163" fill="none" stroke="#f8fafc" strokeWidth="2" />
+    <circle cx="135" cy="130" r="4" fill="#78350f" />
+    <text x="99" y="34" textAnchor="end" fill="#0f172a" fontSize="18" fontFamily="serif">A</text>
+    <text x="171" y="34" textAnchor="start" fill="#0f172a" fontSize="18" fontFamily="serif">B</text>
+    <text x="242" y="102" fill="#0f172a" fontSize="18" fontFamily="serif">C</text>
+    <text x="66" y="225" fill="#0f172a" fontSize="18" fontFamily="serif">D</text>
+    <text x="116" y="142" fill="#0f172a" fontSize="17" fontFamily="serif">O</text>
+    <text x="135" y="80" textAnchor="middle" fill="#0f172a" fontSize="17" fontFamily="serif">35°</text>
+    <text x="157" y="172" textAnchor="middle" fill="#fff" fontSize="17" fontFamily="serif">140°</text>
+  </svg>
 );
 
 const LingkaranDasar6SVG = () => (
@@ -893,6 +906,35 @@ const LingkaranDasar6SVG = () => (
     {/* Tick marks */}
     <line x1="45" y1="164" x2="45" y2="170" stroke="#94a3b8" strokeWidth="1" />
     <line x1="165" y1="164" x2="165" y2="170" stroke="#94a3b8" strokeWidth="1" />
+  </svg>
+);
+
+const LingkaranDasar12SVG = () => (
+  <svg viewBox="0 0 300 270" className="w-full max-w-xs mx-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Daerah arsiran berbentuk lensa di dalam persegi sisi 7 cm">
+    <rect width="300" height="270" rx="8" fill="#fff" />
+    <rect x="35" y="25" width="190" height="190" fill="none" stroke="#0f172a" strokeWidth="3" />
+    <path d="M35 215 A190 190 0 0 1 225 25 A190 190 0 0 1 35 215 Z" fill="#fef3c7" stroke="#0f172a" strokeWidth="3" />
+    <text x="130" y="250" textAnchor="middle" fill="#0f172a" fontSize="18" fontWeight="bold">7 cm</text>
+    <text x="252" y="125" textAnchor="middle" fill="#0f172a" fontSize="18" fontWeight="bold" transform="rotate(90 252 125)">7 cm</text>
+  </svg>
+);
+
+const LingkaranDasar13SVG = () => (
+  <svg viewBox="0 0 300 270" className="w-full max-w-xs mx-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Empat daerah arsiran berbentuk kelopak di dalam persegi sisi 14 cm">
+    <rect width="300" height="270" rx="8" fill="#fff" />
+    <rect x="30" y="25" width="200" height="200" fill="none" stroke="#0f172a" strokeWidth="3" />
+    {[0, 90, 180, 270].map((rotation) => (
+      <path
+        key={rotation}
+        d="M30 25 A100 100 0 0 1 130 125 A100 100 0 0 1 30 25 Z"
+        transform={`rotate(${rotation} 130 125)`}
+        fill="#fef3c7"
+        stroke="#0f172a"
+        strokeWidth="2.5"
+      />
+    ))}
+    <text x="130" y="258" textAnchor="middle" fill="#0f172a" fontSize="18" fontWeight="bold">14 cm</text>
+    <text x="258" y="125" textAnchor="middle" fill="#0f172a" fontSize="18" fontWeight="bold" transform="rotate(90 258 125)">14 cm</text>
   </svg>
 );
 
@@ -936,19 +978,11 @@ export const latihanDasar = [
 ];
 
 export const dasarImages: Record<number, string> = {
-  1: "/lingkaran-dasar-1.png",
-  2: "/lingkaran-dasar-2.png",
-  3: "/images/3_1778279067121.png",
-  4: "/images/4_1778279067122.png",
-  5: "https://drive.google.com/thumbnail?id=1Up4vcWOdByf4VMVfVXijfa8jiWSbgPM4&sz=w400",
-  6: "/images/6_1778279067124.jpg",
   7: "https://drive.google.com/thumbnail?id=1fmWunW8QrjP9w_XQCb2YZjBwu4lz4zji&sz=w400",
   8: "https://drive.google.com/thumbnail?id=1iiZ7OyuBShN5HpVDISnBXp2x5MdsII_J&sz=w400",
   9: "https://drive.google.com/thumbnail?id=1GMjpq_WbDI8rdaftyeHAX9aHptCiOMcX&sz=w400",
   10: "https://drive.google.com/thumbnail?id=1-MI1v7m9cnAP3zqN7RYHmvQzZEZmRHSe&sz=w400",
   11: "https://drive.google.com/thumbnail?id=1Ou6XsR_gmuUCshF10l7vpy8-bMVBkK-q&sz=w400",
-  12: arsiranLingkaran7cm,
-  13: arsiranLingkaran14cm,
   14: "https://drive.google.com/thumbnail?id=10SJmtwJyVZ63Ydef9n6XTeTsqzQtoDjD&sz=w400",
   15: "https://drive.google.com/thumbnail?id=18Ree_uwr92Iv8i0bbnGeXbYxWDnDQRXC&sz=w400",
   16: "https://drive.google.com/thumbnail?id=1spb_GAwyyN74ttxevbQZEVW3pc0jhdie&sz=w400",
@@ -977,7 +1011,6 @@ const olimpiadeImages: Record<number, string> = {
   7: "https://drive.google.com/thumbnail?id=1hI2z3UKXuBCO7k8j-ppyNt_XcyGfP7bQ&sz=w400",
   8: "https://drive.google.com/thumbnail?id=1OC8-WiQv27zFE1ctMlnPzQCNSxo7YE8v&sz=w400",
   9: "https://drive.google.com/thumbnail?id=1XAv9xwDf7sif37vWBwiSyPLvcHfRnC2o&sz=w400",
-  11: "https://drive.google.com/thumbnail?id=1k5CJ_jPGdanNOPcyTKr8vtdpw1XfHFvx&sz=w400",
   12: "https://drive.google.com/thumbnail?id=1dTFmN2kHbih_vMLmh1WGKrOCtAfX-llZ&sz=w400",
   14: "https://drive.google.com/thumbnail?id=1jlr7yB9zu5a0CCR7cEZmz8_lYRcDe9bD&sz=w400",
   15: "https://drive.google.com/thumbnail?id=1mUCU6QOEB2RHvfhGbci_WHByQd4uAPKY&sz=w400",
@@ -1087,6 +1120,17 @@ const Soal31SVG = () => (
 
     {/* Locus label */}
     <text x="105" y="49"  fill="#fb923c" fontSize="7.5" textAnchor="middle" fontFamily="sans-serif">Locus pusat (R = 5√3)</text>
+  </svg>
+);
+
+const LingkaranOlimpiade11SVG = () => (
+  <svg viewBox="0 0 280 280" className="w-full max-w-[280px]" role="img" aria-label="Sembilan lingkaran kongruen tersusun tiga kali tiga di dalam persegi, dengan daerah di antara lingkaran diarsir">
+    <rect x="20" y="20" width="240" height="240" fill="#fef3c7" stroke="#1e293b" strokeWidth="3" />
+    {[60, 140, 220].flatMap((cx) =>
+      [60, 140, 220].map((cy) => (
+        <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r="40" fill="#fff" stroke="#1e293b" strokeWidth="2.5" />
+      )),
+    )}
   </svg>
 );
 
@@ -1272,7 +1316,7 @@ const OlimpiadeLingkaranPage = () => {
 
         {/* MATERI TAB */}
         {activeTab === "materi" && (
-          <div className="space-y-3 animate-slide-up">
+          <div className="olympiad-circle-materi space-y-3 animate-slide-up">
             {materiSections.map((section, idx) => (
               <div key={idx}
                 className={`relative rounded-2xl overflow-hidden border ${section.borderColor}`}>
@@ -1316,6 +1360,8 @@ const OlimpiadeLingkaranPage = () => {
                         4: <LingkaranDasar4SVG />,
                         5: <LingkaranDasar5SVG />,
                         6: <LingkaranDasar6SVG />,
+                        12: <LingkaranDasar12SVG />,
+                        13: <LingkaranDasar13SVG />,
                       };
                       const hasSVG = soal.no in svgComponents;
                       const hasImage = hasSVG || !!dasarImages[soal.no];
@@ -1391,10 +1437,14 @@ const OlimpiadeLingkaranPage = () => {
                       </span>
                     ))}
                   </div>
-                  {olimpiadeImages[soal.no] && (
+                  {(olimpiadeImages[soal.no] || soal.no === 11) && (
                     <div className="flex justify-center mb-3">
                       <div className="bg-white rounded-lg p-3 shadow-md max-w-sm w-full flex justify-center">
-                        <img src={olimpiadeImages[soal.no]} alt={`Gambar soal ${soal.no}`} className="max-w-full max-h-56 object-contain" />
+                        {soal.no === 11 ? (
+                          <LingkaranOlimpiade11SVG />
+                        ) : (
+                          <img src={olimpiadeImages[soal.no]} alt={`Gambar soal ${soal.no}`} className="max-w-full max-h-56 object-contain" />
+                        )}
                       </div>
                     </div>
                   )}

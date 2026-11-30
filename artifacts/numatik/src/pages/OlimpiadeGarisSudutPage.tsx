@@ -22,7 +22,6 @@ const gambar11 = "https://drive.google.com/thumbnail?id=1CuCTC1EzP10kOIspa_KWSjF
 const gambar12 = "https://drive.google.com/thumbnail?id=1DpHlWvzdBSR62ux_X8Uinkpzhko10RjS&sz=w800";
 const gambar13 = "https://drive.google.com/thumbnail?id=1-tXJ8fspwZJKxkfUC961Z5W8zAjR6a3S&sz=w800";
 const gambar14 = "https://drive.google.com/thumbnail?id=1-tXJ8fspwZJKxkfUC961Z5W8zAjR6a3S&sz=w800";
-import gambar15 from "@/assets/Gambar_15_Jumlah_Sudut_pada_segi-n_1773289509183.png";
 
 const renderWithLatex = (text: string) => {
   const parts = text.split(/(\$[^$]+\$)/g);
@@ -295,7 +294,6 @@ Jumlah sudut segi lima dapat dihitung dengan berpatokan pada jumlah sudut segi e
 
 Jumlah sudut segi enam dihitung berdasarkan jumlah sudut segi lima, dan pola ini terus berlanjut.`
       },
-      { type: "image", src: gambar15, caption: "Gambar 15: Jumlah Sudut pada Segi-n" },
       {
         type: "text",
         value: `2. Rumus Umum Jumlah Sudut

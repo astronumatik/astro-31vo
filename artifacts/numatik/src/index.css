@@ -2954,6 +2954,62 @@ html.animations-off *::after {
   --tw-gradient-via: rgba(248, 250, 252, 0.92) var(--tw-gradient-via-position) !important;
 }
 
+/* Circle diagrams in the Olympiad lesson use dark-mode SVG colors. */
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg circle[fill="#0f172a"],
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg circle[fill="#1e1b4b"],
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg rect[fill="#1e1b4b"] {
+  fill: #f1f5f9 !important;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg circle[fill="#f8fafc"] {
+  fill: #1e293b !important;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#e2e8f0"] {
+  fill: #334155 !important;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#818cf8"],
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#a78bfa"],
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#c4b5fd"] {
+  fill: #6d28d9 !important;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#7dd3fc"] {
+  fill: #0369a1 !important;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#38bdf8"] {
+  fill: #0369a1 !important;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#34d399"],
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#6ee7b7"] {
+  fill: #047857 !important;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#f472b6"],
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#f9a8d4"] {
+  fill: #be185d !important;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#fbbf24"],
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#fcd34d"] {
+  fill: #92400e !important;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#f59e0b"] {
+  fill: #b45309 !important;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#fb923c"] {
+  fill: #c2410c !important;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-circle-materi svg text[fill="#94a3b8"] {
+  fill: #475569 !important;
+}
+
 /* Bilangan Bulat contains legacy inline dark gradients. Replace only those
    dark inline surfaces; transparent SVG backgrounds remain transparent. */
 :is([data-theme="light"], [data-theme="pastel"]) .olympiad-theme-route [style*="rgba(30,41,59)"],
@@ -2963,6 +3019,100 @@ html.animations-off *::after {
 [data-theme="forest"] .olympiad-theme-route [style*="rgba(15,23,42)"],
 [data-theme="sunset"] .olympiad-theme-route [style*="rgba(15,23,42)"] {
   background: var(--bg-card) !important;
+}
+
+/* The probability lesson diagrams use dark-mode colors in their SVGs. */
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-materi svg [fill="#1e3a5f"] {
+  fill: #dbeafe;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-materi svg [stroke="#60a5fa"] {
+  stroke: #2563eb;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-materi svg text[fill="#93c5fd"] {
+  fill: #1e3a8a;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-materi svg text[fill="#fbbf24"] {
+  fill: #92400e;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-materi svg text[fill="#86efac"] {
+  fill: #166534;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-materi svg text[fill="#c4b5fd"] {
+  fill: #5b21b6;
+}
+
+.olympiad-peluang-vector-dark {
+  --olympiad-peluang-svg-surface: #000;
+  --olympiad-peluang-svg-ink: #ffdf00;
+}
+
+.olympiad-peluang-vector-icons {
+  --olympiad-peluang-svg-surface: #4b6871;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-vector-dark {
+  --olympiad-peluang-svg-surface: var(--bg-card);
+  --olympiad-peluang-svg-ink: #92400e;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-vector-icons {
+  --olympiad-peluang-svg-surface: #e2e8f0;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-sms-table rect[fill="#0f172a"] {
+  fill: #f8fafc;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-sms-table rect[fill="#1e3a5f"] {
+  fill: #dbeafe;
+  stroke: #2563eb;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-sms-table rect[fill="#0f2744"] {
+  fill: #ffffff;
+  stroke: #cbd5e1;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-sms-table rect[fill="#091929"] {
+  fill: #f1f5f9;
+  stroke: #cbd5e1;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-sms-table [stroke="#60a5fa"] {
+  stroke: #2563eb;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-sms-table [stroke="#334155"] {
+  stroke: #cbd5e1;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-sms-table text[fill="#93c5fd"],
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-peluang-sms-table text[fill="#e2e8f0"] {
+  fill: #1e293b;
+}
+
+.olympiad-fk-svg-dark {
+  --olympiad-fk-svg-surface: #000;
+  --olympiad-fk-svg-ink: #ffdf00;
+}
+
+.olympiad-fk-svg-white {
+  --olympiad-fk-svg-surface: #fff;
+  --olympiad-fk-svg-ink: #facc15;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-fk-svg-dark {
+  --olympiad-fk-svg-surface: #fff;
+  --olympiad-fk-svg-ink: #92400e;
+}
+
+:is([data-theme="light"], [data-theme="pastel"], [data-theme="forest"], [data-theme="sunset"]) .olympiad-fk-svg-white {
+  --olympiad-fk-svg-ink: #92400e;
 }
 
 /* Buku Animasi Matematik submateri: keep the light themes readable without
