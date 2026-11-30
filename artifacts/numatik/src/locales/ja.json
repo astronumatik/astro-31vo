@@ -306,6 +306,7 @@
     "resultLabel": "変換結果",
     "conversionLadder": "変換スケール",
     "backToMenu": "← メニューに戻る",
+    "swapUnits": "単位を入れ替える",
     "categories": {
       "panjang": "長さ",
       "massa": "質量/重さ",
@@ -324,7 +325,85 @@
     "history": "履歴",
     "closeHistory": "閉じる",
     "noHistory": "履歴がありません",
-    "expressionEditor": "式エディタ — タップしてカーソルを配置"
+    "expressionEditor": "式エディタ — タップしてカーソルを配置",
+    "openHistory": "計算履歴を開く",
+    "moveCursorLeft": "カーソルを左へ移動",
+    "moveCursorRight": "カーソルを右へ移動",
+    "changeDisplayMode": "表示モードを変更",
+    "angleModeDegrees": "角度モード: 度（タップで切替）",
+    "angleModeRadians": "角度モード: ラジアン（タップで切替）",
+    "toggleShift": "シフト機能を切り替え",
+    "toggleAlpha": "アルファ機能を切り替え",
+    "deleteExpression": "カーソルの前の文字を削除",
+    "clearExpression": "式をすべて消去",
+    "recallMemory": "メモリの値を呼び出す",
+    "clearMemory": "メモリを消去",
+    "memoryAdd": "計算結果をメモリに加算",
+    "memorySubtract": "計算結果をメモリから減算",
+    "insertAnswer": "答えを挿入",
+    "insertPreviousAnswer": "前回の答えを挿入",
+    "error": "エラー",
+    "syntaxError": "構文エラー",
+    "modes": {
+      "normal": "標準",
+      "math": "数式",
+      "fraction": "分数"
+    },
+    "buttons": {
+      "matrix": "行列",
+      "vector": "ベクトル",
+      "function": "関数",
+      "statistics": "統計",
+      "complex": "複素",
+      "distribution": "分布",
+      "copy": "コピー",
+      "paste": "貼付",
+      "random": "乱数",
+      "previousAnswer": "前回",
+      "polar": "極座標",
+      "gcd": "最大公約",
+      "lcm": "最小公倍",
+      "modulo": "剰余",
+      "clearMemory": "消去",
+      "recallMemory": "呼出"
+    }
+  },
+  "bankSoalPage": {
+    "title": "問題バンク",
+    "subtitle": "中学校数学の問題を集めたコレクション",
+    "backToMenu": "← メニューに戻る",
+    "topics": {
+      "integers": {
+        "label": "整数",
+        "headline": "問題集と解説",
+        "subheadline": "トピック: 整数（中学校）"
+      },
+      "rationalNumbers": { "label": "有理数" },
+      "algebra": { "label": "代数" },
+      "linearEquationsInequalities": { "label": "一変数の一次方程式と不等式" },
+      "ratio": { "label": "比" },
+      "socialArithmetic": { "label": "生活の中の算数" },
+      "linesAngles": { "label": "直線と角" },
+      "trianglesQuadrilaterals": { "label": "三角形と四角形" },
+      "sets": { "label": "集合" },
+      "numberPatterns": { "label": "数のパターン" },
+      "cartesianCoordinates": { "label": "直交座標" },
+      "relationsFunctions": { "label": "関係と関数" },
+      "linearSystemsTwoVariables": { "label": "二元一次方程式の連立" },
+      "straightLineEquations": { "label": "直線の方程式" },
+      "pythagoreanTheorem": { "label": "ピタゴラスの定理" },
+      "circle": { "label": "円" },
+      "circleTangents": { "label": "円の接線（発展）" },
+      "polyhedra": { "label": "平面で囲まれた立体" },
+      "exponents": { "label": "指数" },
+      "similarityCongruence": { "label": "相似と合同" },
+      "geometricTransformations": { "label": "図形の変換" },
+      "curvedSurfaceSolids": { "label": "曲面で囲まれた立体" },
+      "statistics": { "label": "統計" },
+      "probability": { "label": "確率" },
+      "quadraticEquations": { "label": "二次方程式（発展）" },
+      "quadraticFunctions": { "label": "二次関数（発展）" }
+    }
   },
   "formulas": {
     "title": "数式コレクション",
@@ -523,7 +602,7 @@
       "penjumlahanPecahan": {
         "pageTitle1": "分数の加法",
         "pageTitle2": "と分数の減法",
-        "pageSubtitle": "7年生 · 分数 · 自習",
+        "pageSubtitle": "中学1年 · 分数 · 自習",
         "badgeSoal": "9問 記述式",
         "banner": "📌 問題<strong>1〜6</strong>について、加法または減法の結果を求めなさい。",
         "calcInstruction": "加法または減法の結果を求めなさい！",
@@ -550,7 +629,7 @@
           "instruction": "あるトラックが倉庫Aから<f1/>トンの米、倉庫Bから<f2/>トン、倉庫Cから<f3/>トンを運んでいます。このトラックが運んだ米の合計は何トンですか？"
         },
         "q9": {
-          "context": "サリさんは480 m²の土地を持っています。その土地のうち、<f1/>は家の建築に、<f2/>は花壇に、残りは野菜畑に使われています。",
+          "context": "ある人が480 m²の土地を持っています。その土地のうち、<f1/>は家の建築に、<f2/>は花壇に、残りは野菜畑に使われています。",
           "itemA": "野菜畑として使われた土地の分数を求めなさい。",
           "itemB": "野菜畑として使われた土地の面積を計算しなさい！"
         }
@@ -558,7 +637,7 @@
       "perkalianPecahan": {
         "pageTitle1": "分数の乗法",
         "pageTitle2": "とその演算の性質",
-        "pageSubtitle": "7年生 · 分数 · 自習",
+        "pageSubtitle": "中学1年 · 分数 · 自習",
         "badgeSoal": "6問 記述式",
         "banner": "📌 問題<strong>1〜3</strong>について、次の分数の乗法を簡単にしなさい。",
         "tags": {
@@ -573,7 +652,7 @@
           "instruction": "分配法則を使って次の問題を解きなさい！"
         },
         "q5": {
-          "instruction": "米1kgの値段は鶏肉1kgの値段の<f1/>です。鶏肉1kgの値段は海魚1kgの値段の<f2/>です。海魚1kgの値段がRp40,000のとき、米1kgの値段はいくらですか？"
+          "instruction": "米1kgの値段は鶏肉1kgの値段の<f1/>です。鶏肉1kgの値段は海魚1kgの値段の<f2/>です。海魚1kgの値段が$40,000のとき、米1kgの値段はいくらですか？"
         },
         "q6": {
           "instruction": "あるタンクローリーには、大型缶36個と小型缶48個を満たせるだけのガソリンが入っています。大型缶は1個につき<f1/>リットル、小型缶は1個につき<f2/>リットル入ります。タンクローリーに入っているガソリンは何リットルですか？"
@@ -582,7 +661,7 @@
       "pembagianPecahan": {
         "pageTitle1": "分数の除法",
         "pageTitle2": "とその演算の性質",
-        "pageSubtitle": "7年生 · 分数 · 自習",
+        "pageSubtitle": "中学1年 · 分数 · 自習",
         "badgeSoal": "8問 記述式",
         "calcInstruction": "次の分数の演算の結果を求めなさい！",
         "tags": {
@@ -617,7 +696,7 @@
       "bentukDesimal": {
         "pageTitle1": "小数の形",
         "pageTitle2": "分数と小数",
-        "pageSubtitle": "7年生 · 分数 · 自習",
+        "pageSubtitle": "中学1年 · 分数 · 自習",
         "badgeSoal": "8問 記述式",
         "tags": {
           "q1": "基本変換",
@@ -654,7 +733,7 @@
           "instruction": "次の文章題を解きなさい！",
           "items": {
             "a": "3メートルのリボンを8等分に切りました。各切れのリボンの長さは何メートルですか？答えを小数で表しなさい！",
-            "b": "ブディの日常テストの点数は、20問中17問正解でした。ブディの点数を小数で表しなさい！",
+            "b": "ある生徒は小テストで20問中17問正解しました。その得点を小数で表しなさい！",
             "c": "ある商人は5 kgの砂糖を8袋に均等に分けます。各袋は何kgですか？小数で表しなさい！"
           }
         },
@@ -662,7 +741,7 @@
           "instruction": "情報を調べるか、簡単な測定を行い、その結果を小数で表しなさい！",
           "items": {
             "a": "クラスメイト5人の身長（メートル単位）を測りなさい。平均を計算して小数で表しなさい！",
-            "b": "学校の食堂で3種類の食べ物の値段を調べなさい。それぞれの値段をRp10,000の分数として表してから小数に変換しなさい！",
+            "b": "学校の食堂で3種類の食べ物の値段を調べなさい。それぞれの値段を$10,000に対する分数として表してから小数に変換しなさい！",
             "c": "最後の数学のテスト結果から、クラスメイトのうち70点以上を取った割合を小数で答えなさい？"
           }
         }
@@ -692,7 +771,7 @@
         },
         "q3": {
           "instruction": "次の値をそれぞれ求めなさい！",
-          "itemA": "のRp4,800",
+          "itemA": "の$4,800",
           "itemB": "の1時間（分で答えよ）",
           "itemC": "の1 kg（オンスで答えよ）",
           "itemD": "の16リットル（mLで答えよ）"
@@ -714,14 +793,14 @@
         },
         "q8": {
           "instruction": "次の値をそれぞれ求めなさい！",
-          "itemA": "Rp75,000の8%",
+          "itemA": "$75,000の8%",
           "itemBSuffix": "の60 kg"
         },
         "q9": {
           "instruction": "あるクラスには50人の生徒がおり、そのうち36%が男子です。クラスの女子生徒は何人ですか？"
         },
         "q10": {
-          "instruction": "あるスクールバッグの価格は、Rp60,000の鉛筆ケースより35%高い。そのスクールバッグの価格を計算しなさい！"
+          "instruction": "あるスクールバッグの価格は、$60,000の鉛筆ケースより35%高い。そのスクールバッグの価格を計算しなさい！"
         }
       },
       "artiSenilai": {
@@ -729,6 +808,10 @@
         "pageTitle2": "と分数の大小比較",
         "pageSubtitle": "7年生 · 分数 · 自習",
         "badgeSoal": "8問 記述式",
+        "diagrams": {
+          "diagram1c": "問題1のcの分数図",
+          "diagram1d": "問題1のdの分数図"
+        },
         "tags": {
           "q1": "図",
           "q2": "創造",
@@ -792,8 +875,8 @@
           "items": {
             "a": "7.43 と 15.6",
             "b": "124.8 と 53.07",
-            "c": "2.34、6、11.9、6、5.08",
-            "d": "62.5、6、14.37、6、3.208"
+            "c": "2.34、11.9、5.08",
+            "d": "62.5、14.37、3.208"
           }
         },
         "q2": {
@@ -824,7 +907,7 @@
           "instructionPost": "の値を求めなさい！"
         },
         "q7": {
-          "instruction": "��の文章題を解きなさい！",
+          "instruction": "次の文章題を解きなさい！",
           "items": {
             "a": "ロープの長さは 8.5 メートルです。網を作るために 3.75 メートル切りました。その後、新しいロープ 2.4 メートルをつなぎました。今のロープの長さは何メートルですか？",
             "b": "ある山の頂上の朝の気温は −2.8°C でした。昼に向かって 7.35°C 上がりましたが、夜には 5.6°C 下がりました。夜の気温は何°Cですか？",
@@ -835,7 +918,7 @@
           "instruction": "測定またはデータ収集を行い、小数の加法と減法を使って解きなさい！",
           "items": {
             "a": "勉強机の長さ、部屋の窓の幅、椅子の高さ（メートル単位）を測りなさい。任意の 2 つの測定値の和と差を計算しなさい！",
-            "b": "今日買った 3 種類の食べ物の値段を記録しなさい（万ルピア単位）。小数で表してから、合計支出と Rp50，000 からのおつりを計算しなさい！",
+            "b": "今日買った3種類の食品の値段を記録しなさい（ドル単位）。小数で表し、合計金額と $50 からのお釣りを計算しなさい！",
             "c": "自分の住む街の過去 3 日間の天気予報を見なさい。毎日の最高気温と最低気温を記録しなさい。最高気温と最低気温の差の平均を計算しなさい！"
           }
         }
@@ -883,7 +966,7 @@
           }
         },
         "q7": {
-          "instruction": "<s>24枚のセラミックタイル</s>を積み重ねています。各タイルの厚さは <m/> です。屋称全体の高さを cm と mm で求めなさい！",
+          "instruction": "<s>24枚のセラミックタイル</s>を積み重ねています。各タイルの厚さは <m/> です。積み重ね全体の高さを cm と mm で求めなさい！",
           "svgLabel": "× 24枚",
           "thicknessLabel": "1枚の厚さ =",
           "heightLabel": "積み重ねの高さ = ?"
@@ -927,7 +1010,10 @@
         "q5": {
           "instructionPre": "ある長方形の面積は",
           "instructionMid": "で、その縦の長さは",
-          "instructionPost": "です。この長方形の横の長さを求めなさい！"
+          "instructionPost": "です。この長方形の横の長さを求めなさい！",
+          "areaLabel": "面積",
+          "lengthLabel": "縦",
+          "widthLabel": "横"
         },
         "q6": {
           "instruction": "あるリボンロールの長さは<s>2.16 m</s>です。それを同じ長さに切ったところ、<s>6 cm</s>余りました。各切れが<m/>より長い場合、何本の切れができますか？",
@@ -989,7 +1075,10 @@
           "instruction": "次の商の<s>おおよその値</s>を求めなさい！"
         },
         "q8": {
-          "instruction": "縦<m1/>、横<m2/>の長方形の土地があります。縦と横を一の位に四捨五入して<s>おおよその面積</s>を求めなさい！"
+          "instruction": "縦<m1/>、横<m2/>の長方形の土地があります。縦と横を一の位に四捨五入して<s>おおよその面積</s>を求めなさい！",
+          "lengthLabel": "縦",
+          "widthLabel": "横",
+          "areaFormula": "面積 ≈ … × … = … m²"
         }
       }
     },
@@ -1029,6 +1118,15 @@
         }
       },
       "pengertianUnsur": {
+        "titleLine1": "代数式の概念と",
+        "titleLine2": "構成要素",
+        "grade": "中学1年",
+        "subject": "代数",
+        "breadcrumb": "自習課題",
+        "essayCount": "記述問題 3問",
+        "diagramBoxLabel": "n個のビー玉が入った箱",
+        "looseMarblesLabel": "箱の外にあるビー玉5個",
+        "backTo": "← 代数に戻る",
         "q1": {
           "tag": "同類項",
           "instruction": "次の代数式の項の数と同類項のグループを求めなさい。"
@@ -6599,5 +6697,65 @@
     "forest": "緑の森",
     "pastel": "パステル"
   },
-  "languageContinueText": "メインメニューへ"
+  "languageContinueText": "メインメニューへ",
+  "fastCalcMenu": {
+    "title": "暗算",
+    "subtitle": "暗算のコツを身につけ、より速く正確に計算しましょう",
+    "badges": {
+      "noCalculator": "⚡ 電卓なし",
+      "mentalMath": "🧠 暗算",
+      "examPractice": "🏆 学校の試験対策"
+    },
+    "cards": {
+      "game": {
+        "title": "🎮 暗算ゲーム",
+        "description": "Hajar Mol、Galaksi Defender Math、Bubble Pop をプレイできます。"
+      },
+      "reference": {
+        "title": "⭐ クイック参照表",
+        "description": "九九（1～10）、平方数（1～30）、立方数、平方根、累乗、素数、分数↔パーセント。"
+      },
+      "flashcards": {
+        "title": "🧠 フラッシュカード練習",
+        "description": "表を使ったクイズ：掛け算、平方数、立方数、平方根、分数↔パーセント。"
+      }
+    },
+    "topics": {
+      "multiplyBy11": {
+        "title": "11をかける計算",
+        "description": "隣り合う桁を足して計算するコツ。"
+      },
+      "squareEnding5": {
+        "title": "一の位が5の数の平方",
+        "description": "n × (n+1) を計算し、25を足します。"
+      },
+      "generalSquares": {
+        "title": "平方数の暗算",
+        "description": "(a+b)² と (a−b)² の方法。"
+      },
+      "near100Multiplication": {
+        "title": "100に近い数の掛け算",
+        "description": "ヴェーダ式のコツ：100との差を使います。"
+      },
+      "quickPercentages": {
+        "title": "パーセントの暗算",
+        "description": "電卓を使わずにパーセントを計算します。"
+      },
+      "quickAdditionSubtraction": {
+        "title": "足し算・引き算の暗算",
+        "description": "補正とグループ分けを使います。"
+      },
+      "twoDigitMultiplication": {
+        "title": "2桁の掛け算",
+        "description": "交差法とFOILを使った暗算。"
+      },
+      "quickDivision": {
+        "title": "割り算の暗算",
+        "description": "因数と賢い概算を使います。"
+      }
+    },
+    "whyTitle": "💡 暗算を学ぶメリット",
+    "whyDescription": "暗算は、試験時間の節約、結果の素早い見積もり、集中力の向上に役立ちます。ここで紹介するコツは単なる暗記ではありません。どのコツにも、自分で確かめられる<strong>代数と数学的な論理</strong>の根拠があります。",
+    "backToMenu": "← メインメニューに戻る"
+  }
 }

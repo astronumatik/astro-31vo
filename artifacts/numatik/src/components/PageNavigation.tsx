@@ -45,6 +45,7 @@ const PageNavigation = ({ prevPath, nextPath, hidden = false }: PageNavigationPr
       >
         <button
           onClick={() => { playPopSound(); resolvedPrevPath ? navigate(resolvedPrevPath) : navigate(-1); }}
+          aria-label={t("nav.back")}
           className="w-11 h-11 rounded-full bg-card/80 backdrop-blur border border-border 
             flex items-center justify-center text-primary hover:border-primary/60 
             hover:box-glow-cyan transition-all duration-300 cursor-pointer"
@@ -55,6 +56,7 @@ const PageNavigation = ({ prevPath, nextPath, hidden = false }: PageNavigationPr
         {nextPath && (
           <button
             onClick={() => { playPopSound(); navigate(nextPath); }}
+            aria-label={t("nav.next")}
             className="w-11 h-11 rounded-full bg-card/80 backdrop-blur border border-border 
               flex items-center justify-center text-primary hover:border-primary/60 
               hover:box-glow-cyan transition-all duration-300 cursor-pointer"

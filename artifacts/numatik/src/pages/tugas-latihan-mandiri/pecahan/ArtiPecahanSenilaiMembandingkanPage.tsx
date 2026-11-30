@@ -36,47 +36,53 @@ const SubLabel = ({ letter, color }: { letter: string; color: string }) => (
   </span>
 );
 
-const FractionDiagram1C = () => (
-  <svg width="160" height="160" viewBox="0 0 460 400" className="w-[160px] h-[160px]" role="img" aria-label="1c">
-    {[
-      { points: "230,10 157,137 303,137", shaded: true },
-      { points: "157,137 83,263 230,263", shaded: false },
-      { points: "157,137 303,137 230,263", shaded: true },
-      { points: "303,137 230,263 377,263", shaded: false },
-      { points: "83,263 10,390 157,390", shaded: true },
-      { points: "83,263 230,263 157,390", shaded: false },
-      { points: "230,263 377,263 303,390", shaded: false },
-      { points: "230,263 157,390 303,390", shaded: true },
-      { points: "377,263 303,390 450,390", shaded: true },
-    ].map(({ points, shaded }) => (
-      <polygon
-        key={points}
-        points={points}
-        fill={shaded ? "#a78bfa" : "transparent"}
-        fillOpacity={shaded ? 0.35 : 0}
-      />
-    ))}
-    <path d="M230 10 L10 390 L450 390 Z" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-    <path d="M230 10 L157 137 L83 263 L10 390" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-    <path d="M230 10 L303 137 L377 263 L450 390" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-    <path d="M157 137 L83 263 L157 390" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-    <path d="M157 137 L230 263 L157 390" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-    <path d="M303 137 L230 263 L303 390" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-    <path d="M303 137 L377 263 L303 390" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-  </svg>
-);
+const FractionDiagram1C = () => {
+  const { t } = useTranslation();
+  return (
+    <svg width="160" height="160" viewBox="0 0 460 400" className="w-[160px] h-[160px]" role="img" aria-label={t('practice.pecahan.artiSenilai.diagrams.diagram1c')}>
+      {[
+        { points: "230,10 157,137 303,137", shaded: true },
+        { points: "157,137 83,263 230,263", shaded: false },
+        { points: "157,137 303,137 230,263", shaded: true },
+        { points: "303,137 230,263 377,263", shaded: false },
+        { points: "83,263 10,390 157,390", shaded: true },
+        { points: "83,263 230,263 157,390", shaded: false },
+        { points: "230,263 377,263 303,390", shaded: false },
+        { points: "230,263 157,390 303,390", shaded: true },
+        { points: "377,263 303,390 450,390", shaded: true },
+      ].map(({ points, shaded }) => (
+        <polygon
+          key={points}
+          points={points}
+          fill={shaded ? "#a78bfa" : "transparent"}
+          fillOpacity={shaded ? 0.35 : 0}
+        />
+      ))}
+      <path d="M230 10 L10 390 L450 390 Z" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M230 10 L157 137 L83 263 L10 390" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M230 10 L303 137 L377 263 L450 390" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M157 137 L83 263 L157 390" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M157 137 L230 263 L157 390" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M303 137 L230 263 L303 390" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M303 137 L377 263 L303 390" fill="none" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+    </svg>
+  );
+};
 
-const FractionDiagram1D = () => (
-  <svg width="160" height="160" viewBox="0 0 360 360" className="w-[160px] h-[160px]" role="img" aria-label="1d">
-    <rect x="4" y="4" width="352" height="352" fill="transparent" stroke="#a78bfa" strokeWidth="4" />
-    <path d="M5 5 H240 L120 125 H5 Z" fill="#a78bfa" fillOpacity="0.35" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-    <path d="M5 125 H120 V245 L5 355 Z" fill="#a78bfa" fillOpacity="0.35" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-    <path d="M240 245 L355 125 V355 H240 Z" fill="#a78bfa" fillOpacity="0.35" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-    <path d="M240 5 H355 V125 H120 Z" fill="transparent" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-    <path d="M120 125 H355 L240 245 H120 Z" fill="transparent" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-    <path d="M5 355 H240 V245 H120 Z" fill="transparent" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
-  </svg>
-);
+const FractionDiagram1D = () => {
+  const { t } = useTranslation();
+  return (
+    <svg width="160" height="160" viewBox="0 0 360 360" className="w-[160px] h-[160px]" role="img" aria-label={t('practice.pecahan.artiSenilai.diagrams.diagram1d')}>
+      <rect x="4" y="4" width="352" height="352" fill="transparent" stroke="#a78bfa" strokeWidth="4" />
+      <path d="M5 5 H240 L120 125 H5 Z" fill="#a78bfa" fillOpacity="0.35" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M5 125 H120 V245 L5 355 Z" fill="#a78bfa" fillOpacity="0.35" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M240 245 L355 125 V355 H240 Z" fill="#a78bfa" fillOpacity="0.35" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M240 5 H355 V125 H120 Z" fill="transparent" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M120 125 H355 L240 245 H120 Z" fill="transparent" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M5 355 H240 V245 H120 Z" fill="transparent" stroke="#a78bfa" strokeWidth="4" strokeLinejoin="round" />
+    </svg>
+  );
+};
 
 /* ── Soal 1 ───────────────────────────────────────────── */
 const SoalSatu = () => {

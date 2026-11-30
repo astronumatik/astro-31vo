@@ -145,10 +145,10 @@ const latihanDasarSumber: LatihanSoal[] = [
     soal: "Karet dan kelapa sangat penting bagi banyak industri di dunia, mulai dari ban hingga makanan. Indonesia adalah penghasil utama keduanya, dan meskipun ada tantangan dalam produksi, kedua komoditas ini tetap penting untuk ekonomi Indonesia dan pasokan global. Berikut adalah data produksi karet dan kelapa di Indonesia.\n[DIAGRAM]\nBerdasarkan data di atas, diagram garis manakah yang menunjukkan penyajian data dari salah satu hasil produksi karet atau kelapa di Indonesia?",
     options: ["A", "B", "C", "D"],
     optionsJsx: [
-      <img src="/tka-statistika-produksi-opsi-a.webp" alt="Diagram garis pilihan A" className="block h-auto max-h-56 max-w-full rounded-md bg-white object-contain p-1" loading="lazy" />,
-      <img src="/tka-statistika-produksi-opsi-b.webp" alt="Diagram garis pilihan B" className="block h-auto max-h-56 max-w-full rounded-md bg-white object-contain p-1" loading="lazy" />,
-      <img src="/tka-statistika-produksi-opsi-c.webp" alt="Diagram garis pilihan C" className="block h-auto max-h-56 max-w-full rounded-md bg-white object-contain p-1" loading="lazy" />,
-      <img src="/tka-statistika-produksi-opsi-d.webp" alt="Diagram garis pilihan D" className="block h-auto max-h-56 max-w-full rounded-md bg-white object-contain p-1" loading="lazy" />,
+      <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947901/tka-statistika-produksi-opsi-a_op8n9c.webp" alt="Diagram garis pilihan A" className="block h-auto max-h-56 max-w-full rounded-md bg-white object-contain p-1" loading="lazy" />,
+      <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947896/tka-statistika-produksi-opsi-b_tmxm4k.webp" alt="Diagram garis pilihan B" className="block h-auto max-h-56 max-w-full rounded-md bg-white object-contain p-1" loading="lazy" />,
+      <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947895/tka-statistika-produksi-opsi-c_h60qur.webp" alt="Diagram garis pilihan C" className="block h-auto max-h-56 max-w-full rounded-md bg-white object-contain p-1" loading="lazy" />,
+      <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947899/tka-statistika-produksi-opsi-d_kssa53.webp" alt="Diagram garis pilihan D" className="block h-auto max-h-56 max-w-full rounded-md bg-white object-contain p-1" loading="lazy" />,
     ],
     jawaban: "D",
     pembahasan: "Bandingkan nilai produksi karet pada tabel dengan titik-titik di setiap diagram. Produksi karet berturut-turut adalah 3,68; 3,50; 3,30; 3,12; 2,95; 2,75; dan 2,60 juta ton dari tahun 2018 sampai 2024. Nilainya turun setiap tahun, dan urutan titik tersebut sesuai dengan diagram D.\n\nDiagram A menunjukkan nilai gabungan karet dan kelapa, sedangkan diagram B dan C tidak menyajikan urutan data produksi salah satu komoditas sesuai tabel. Jadi, jawaban yang benar adalah D.",
@@ -582,12 +582,12 @@ const latihanDasar: LatihanSoal[] = urutanNomorSoalSumber.map((nomorSumber, inde
 });
 
 const visualBerdasarkanNomorSumber: Record<number, React.ReactNode> = {
-  26: <img src="/tka-statistika-produksi-karet-kelapa-tabel.webp" alt="Tabel produksi karet dan kelapa di Indonesia tahun 2018–2024, dalam juta ton" className="mx-auto block h-auto w-full max-w-2xl rounded-lg bg-white" loading="lazy" />,
-  27: <img src="/tka-statistika-durasi-game-tory.webp" alt="Diagram batang durasi bermain game Tory selama 12 minggu" className="mx-auto block h-auto w-full max-w-3xl rounded-lg bg-white" loading="lazy" />,
+  26: <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947904/tka-statistika-produksi-karet-kelapa-tabel_mtn6kx.webp" alt="Tabel produksi karet dan kelapa di Indonesia tahun 2018–2024, dalam juta ton" className="mx-auto block h-auto w-full max-w-2xl rounded-lg bg-white" loading="lazy" />,
+  27: <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947892/tka-statistika-durasi-game-tory_z5vyd0.webp" alt="Diagram batang durasi bermain game Tory selama 12 minggu" className="mx-auto block h-auto w-full max-w-3xl rounded-lg bg-white" loading="lazy" />,
   28: (
     <div className="mx-auto grid w-full max-w-4xl gap-3">
-      <img src="/tka-statistika-durasi-game-tory.webp" alt="Diagram batang durasi bermain game Tory selama 12 minggu" className="block h-auto w-full rounded-lg bg-white" loading="lazy" />
-      <img src="/tka-statistika-fase-penyembuhan-tory.webp" alt="Skema fase pemantauan perkembangan kebiasaan bermain game Tory" className="block h-auto w-full rounded-lg bg-white" loading="lazy" />
+      <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947890/tka-statistika-durasi-game-tory_1_vao6a6.webp" alt="Diagram batang durasi bermain game Tory selama 12 minggu" className="block h-auto w-full rounded-lg bg-white" loading="lazy" />
+      <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947663/tka-statistika-fase-penyembuhan-tory_dmvhp7.webp" alt="Skema fase pemantauan perkembangan kebiasaan bermain game Tory" className="block h-auto w-full rounded-lg bg-white" loading="lazy" />
     </div>
   ),
   1: renderTkaStatistikaVisual(1),

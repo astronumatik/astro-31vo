@@ -3,10 +3,15 @@ import TKAPemantapanLayout from "@/components/tka/TKAPemantapanLayout";
 import type { MateriSection, LatihanSoal } from "@/components/tka/TKAPemantapanLayout";
 import { getTkaContohSoal } from "@/data/tkaContohSoal";
 import { latihanDasarHimpunanTka } from "@/data/tka/himpunanLatihanDasar";
+import { useTheme } from "@/contexts/ThemeContext";
 
 type VennOptionKind = "pInsideQ" | "qInsideP" | "disjoint" | "overlap";
 
 const VennOptionSvg = ({ kind }: { kind: VennOptionKind }) => {
+  const { theme } = useTheme();
+  const isLightTheme = theme !== "dark" && theme !== "ocean";
+  const blueText = isLightTheme ? "#1e40af" : "#dbeafe";
+  const pinkText = isLightTheme ? "#9d174d" : "#fce7f3";
   const isPInsideQ = kind === "pInsideQ";
   const isQInsideP = kind === "qInsideP";
   const isDisjoint = kind === "disjoint";
@@ -15,29 +20,29 @@ const VennOptionSvg = ({ kind }: { kind: VennOptionKind }) => {
     <>
       <circle cx="132" cy="69" r="43" fill="rgba(59,130,246,0.2)" stroke="#60a5fa" strokeWidth="2.5" />
       <circle cx="132" cy="69" r="22" fill="rgba(244,114,182,0.28)" stroke="#f9a8d4" strokeWidth="2.5" />
-      <text x="132" y="74" textAnchor="middle" fill="#fce7f3" fontSize="14" fontWeight="700">P</text>
-      <text x="132" y="31" textAnchor="middle" fill="#bfdbfe" fontSize="14" fontWeight="700">Q</text>
+      <text x="132" y="74" textAnchor="middle" fill={pinkText} fontSize="14" fontWeight="700">P</text>
+      <text x="132" y="31" textAnchor="middle" fill={blueText} fontSize="14" fontWeight="700">Q</text>
     </>
   ) : isQInsideP ? (
     <>
       <circle cx="132" cy="69" r="43" fill="rgba(244,114,182,0.2)" stroke="#f9a8d4" strokeWidth="2.5" />
       <circle cx="132" cy="69" r="22" fill="rgba(59,130,246,0.28)" stroke="#93c5fd" strokeWidth="2.5" />
-      <text x="132" y="74" textAnchor="middle" fill="#dbeafe" fontSize="14" fontWeight="700">Q</text>
-      <text x="132" y="31" textAnchor="middle" fill="#fbcfe8" fontSize="14" fontWeight="700">P</text>
+      <text x="132" y="74" textAnchor="middle" fill={blueText} fontSize="14" fontWeight="700">Q</text>
+      <text x="132" y="31" textAnchor="middle" fill={pinkText} fontSize="14" fontWeight="700">P</text>
     </>
   ) : isDisjoint ? (
     <>
       <circle cx="92" cy="69" r="29" fill="rgba(59,130,246,0.24)" stroke="#60a5fa" strokeWidth="2.5" />
       <circle cx="172" cy="69" r="29" fill="rgba(244,114,182,0.24)" stroke="#f9a8d4" strokeWidth="2.5" />
-      <text x="92" y="74" textAnchor="middle" fill="#dbeafe" fontSize="14" fontWeight="700">P</text>
-      <text x="172" y="74" textAnchor="middle" fill="#fce7f3" fontSize="14" fontWeight="700">Q</text>
+      <text x="92" y="74" textAnchor="middle" fill={blueText} fontSize="14" fontWeight="700">P</text>
+      <text x="172" y="74" textAnchor="middle" fill={pinkText} fontSize="14" fontWeight="700">Q</text>
     </>
   ) : (
     <>
       <circle cx="108" cy="69" r="34" fill="rgba(59,130,246,0.24)" stroke="#60a5fa" strokeWidth="2.5" />
       <circle cx="156" cy="69" r="34" fill="rgba(244,114,182,0.24)" stroke="#f9a8d4" strokeWidth="2.5" />
-      <text x="93" y="74" textAnchor="middle" fill="#dbeafe" fontSize="14" fontWeight="700">P</text>
-      <text x="171" y="74" textAnchor="middle" fill="#fce7f3" fontSize="14" fontWeight="700">Q</text>
+      <text x="93" y="74" textAnchor="middle" fill={blueText} fontSize="14" fontWeight="700">P</text>
+      <text x="171" y="74" textAnchor="middle" fill={pinkText} fontSize="14" fontWeight="700">Q</text>
     </>
   );
 
@@ -48,8 +53,8 @@ const VennOptionSvg = ({ kind }: { kind: VennOptionKind }) => {
       aria-label={`Diagram Venn opsi ${kind}`}
       className="h-auto w-full max-w-[264px]"
     >
-      <rect x="4" y="4" width="256" height="124" rx="12" fill="rgba(15,23,42,0.72)" stroke="rgba(148,163,184,0.55)" strokeWidth="2" />
-      <text x="16" y="23" fill="#cbd5e1" fontSize="12" fontWeight="700">S</text>
+      <rect x="4" y="4" width="256" height="124" rx="12" fill={isLightTheme ? "#f8fafc" : "rgba(15,23,42,0.72)"} stroke={isLightTheme ? "#94a3b8" : "rgba(148,163,184,0.55)"} strokeWidth="2" />
+      <text x="16" y="23" fill={isLightTheme ? "#475569" : "#cbd5e1"} fontSize="12" fontWeight="700">S</text>
       {circles}
     </svg>
   );

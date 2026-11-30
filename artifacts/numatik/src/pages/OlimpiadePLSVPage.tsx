@@ -1033,7 +1033,7 @@ const latihanOlimpiade: SoalItem[] = [
   },
   {
     no: 11,
-    soal: "OSN Matematika 2025 Tingkat Kota\nSejumlah kertas berbentuk persegi panjang ditumpuk kemudian dilipat dua sekaligus untuk membentuk buku. Buku yang diberi nomor halaman berurutan mulai dari 1, 2, 3 dan seterusnya hingga akhir. Jika salah satu lembar kertas dari buku tersebut diambil, jumlah keempat nomor halamannya adalah 122. Banyaknya kertas yang digunakan untuk menyusun buku tersebut adalah ... lembar.\nContoh: Berikut ini adalah ilustrasi dari buku menggunakan 2 lembar kertas.\n[IMAGE:https://drive.google.com/thumbnail?id=1zG4tFa2TVyiyL-pUKHkbiTsPwOgMGn9P&sz=w800|medium]\nJumlah nomor halaman untuk lembar kertas berwarna kuning adalah 3 + 4 + 5 + 6 = 18",
+    soal: "OSN Matematika 2025 Tingkat Kota\nSejumlah kertas berbentuk persegi panjang ditumpuk kemudian dilipat dua sekaligus untuk membentuk buku. Buku yang diberi nomor halaman berurutan mulai dari 1, 2, 3 dan seterusnya hingga akhir. Jika salah satu lembar kertas dari buku tersebut diambil, jumlah keempat nomor halamannya adalah 122. Banyaknya kertas yang digunakan untuk menyusun buku tersebut adalah ... lembar.\nContoh: Berikut ini adalah ilustrasi dari buku menggunakan 2 lembar kertas.\n    [IMAGE:https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016936/PLSV_DAN_PTLSV_LATIHAN_OLIMP_NO_11_x98w7s.png|medium]\nJumlah nomor halaman untuk lembar kertas berwarna kuning adalah 3 + 4 + 5 + 6 = 18",
     options: ["A. 60", "B. 15", "C. 12", "D. 10"],
     jawaban: "B. 15",
     pembahasan: {

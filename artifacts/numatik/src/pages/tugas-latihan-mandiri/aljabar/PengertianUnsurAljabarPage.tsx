@@ -94,7 +94,13 @@ const SoalTiga = () => {
       <div className="pl-1 flex items-center gap-3 flex-wrap">
         <div className="flex gap-1.5">
           {[0, 1, 2].map((i) => (
-            <svg key={i} viewBox="0 0 84 76" role="img" aria-label="Kotak berisi n kelereng" className="w-[66px] h-[64px] shrink-0">
+            <svg
+              key={i}
+              viewBox="0 0 84 76"
+              role="img"
+              aria-label={t('practice.aljabar.pengertianUnsur.diagramBoxLabel')}
+              className="w-[66px] h-[64px] shrink-0"
+            >
               <defs>
                 <radialGradient id={`q3-box-marble-${i}`} cx="30%" cy="25%" r="75%">
                   <stop offset="0%" stopColor="#ecfeff" />
@@ -125,7 +131,11 @@ const SoalTiga = () => {
           ))}
         </div>
         <span className="text-white/40 text-sm">+</span>
-        <div className="flex gap-1 flex-wrap items-center" role="img" aria-label="Lima kelereng lepas">
+        <div
+          className="flex gap-1 flex-wrap items-center"
+          role="img"
+          aria-label={t('practice.aljabar.pengertianUnsur.looseMarblesLabel')}
+        >
           {[0, 1, 2, 3, 4].map((i) => (
             <span
               key={i}
@@ -200,14 +210,22 @@ const PengertianUnsurAljabarPage = () => {
             className="font-display text-xl md:text-2xl font-bold text-white text-center mb-1 leading-tight"
             style={{ textShadow: '0 0 32px rgba(167,139,250,0.5)' }}
           >
-            PENGERTIAN DAN UNSUR-UNSUR
+            {t('practice.aljabar.pengertianUnsur.titleLine1')}
             <br />
-            <span className="text-violet-300">BENTUK ALJABAR</span>
+            <span className="text-violet-300">{t('practice.aljabar.pengertianUnsur.titleLine2')}</span>
           </h1>
-          <p className="text-white/40 text-xs text-center font-body mt-2">Kelas 7 · Aljabar · {t('practice.breadcrumb')}</p>
+          <p className="text-white/40 text-xs text-center font-body mt-2">
+            {t('practice.aljabar.pengertianUnsur.grade')} ·{" "}
+            {t('practice.aljabar.pengertianUnsur.subject')} ·{" "}
+            {t('practice.aljabar.pengertianUnsur.breadcrumb')}
+          </p>
           <div className="flex items-center gap-2 mt-3">
-            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white/50 font-body">3 Soal Essay</span>
-            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-violet-500/10 border border-violet-400/20 text-violet-400 font-body">✦ Kelas 7</span>
+            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white/50 font-body">
+              {t('practice.aljabar.pengertianUnsur.essayCount')}
+            </span>
+            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-violet-500/10 border border-violet-400/20 text-violet-400 font-body">
+              ✦ {t('practice.aljabar.pengertianUnsur.grade')}
+            </span>
           </div>
         </div>
 
@@ -244,7 +262,7 @@ const PengertianUnsurAljabarPage = () => {
             onClick={() => { playPopSound(); navigate("/tugas-latihan-mandiri/aljabar"); }}
             className="text-sm text-white/30 hover:text-violet-400 transition-colors cursor-pointer font-body"
           >
-            {t('practice.backTo')} Aljabar
+            {t('practice.aljabar.pengertianUnsur.backTo')}
           </button>
         </div>
       </div>

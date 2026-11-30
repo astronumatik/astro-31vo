@@ -1580,7 +1580,7 @@ const OlimpiadeTeoremaPage = () => {
                 {soal.no === 10 && (
                   <div className="flex justify-center my-3">
                     <img
-                      src={"https://drive.google.com/thumbnail?id=1KDSxytE6N8wiyLS1nGkBVosUBwkv-Q2V&sz=w400"}
+                      src={"https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016887/TEOREMA_PYHTAGORAS_-_LATIHAN_OLIMP_-_NO_10_dwpkiw.png"}
                       alt="Trapesium ABCD dengan AB sejajar CD soal olimpiade nomor 10"
                       className="max-w-xs w-full h-auto rounded-lg bg-white p-2"
                       data-testid="img-soal-pyth-olim-10"

@@ -67,14 +67,13 @@ export const MENU_ITEMS = [
   { key: "academic", icon: Brain, path: "/tka", group: "learn", featured: true },
   { key: "teacherRoom", icon: GraduationCap, path: "/ruang-untuk-guru", group: "more", featured: false },
   { key: "kokurikuler", icon: Lightbulb, path: "/ruang-untuk-guru/kokulikuler", group: "learn", featured: false },
+  { key: "lkpd", icon: PencilRuler, path: "/lkpd", group: "learn", featured: false },
   { key: "video", icon: PlayCircle, path: "/video-pembelajaran", group: "learn", featured: false },
-  { key: "formula", icon: Sigma, path: "/kumpulan-rumus", group: "tools", featured: false },
   { key: "practice", icon: ClipboardList, path: "/tugas-latihan-mandiri", group: "practice", featured: false },
   { key: "gameArena", icon: Gamepad2, path: "/numatik-gamez", group: "practice", featured: true },
-  { key: "questionBank", icon: FileText, path: "/bank-soal", group: "practice", featured: false },
-  { key: "ujiMandiri", icon: Target, path: "/uji-mandiri", group: "practice", featured: false },
   { key: "olympiad", icon: Medal, path: "/olimpiade", group: "practice", featured: false },
-  { key: "lkpd", icon: PencilRuler, path: "/lkpd", group: "learn", featured: false },
+  { key: "ujiMandiri", icon: Target, path: "/uji-mandiri", group: "practice", featured: false },
+  { key: "questionBank", icon: FileText, path: "/bank-soal", group: "practice", featured: false },
   { key: "ai", icon: Bot, path: "/chat-ai", group: "tools", featured: false },
   { key: "calculator", icon: Calculator, path: "/kalkulator-scientific", group: "tools", featured: false },
   { key: "fastCalc", icon: Zap, path: "/menghitung-cepat", group: "tools", featured: false },
@@ -87,6 +86,7 @@ export const MENU_ITEMS = [
   { key: "reference", icon: BookMarked, path: "/referensi", group: "more", featured: false },
   { key: "about", icon: Rocket, path: "/tentang-aplikasi", group: "more", featured: false },
   { key: "kritikSaran", icon: MessageSquare, path: "/kritik-saran", group: "more", featured: false },
+  { key: "formula", icon: Sigma, path: "/kumpulan-rumus", group: "tools", featured: false },
 ] as const satisfies readonly MenuItemConfig[];
 
 export const MENU_SECTIONS = [

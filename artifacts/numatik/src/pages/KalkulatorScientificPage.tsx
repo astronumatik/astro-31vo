@@ -129,8 +129,8 @@ const formatAsFraction = (value: number): { numerator: number; denominator: numb
   return { numerator, denominator };
 };
 
-const formatResult = (value: number, displayMode: DisplayMode): string => {
-  if (!Number.isFinite(value)) return "Error";
+const formatResult = (value: number, displayMode: DisplayMode, errorText: string): string => {
+  if (!Number.isFinite(value)) return errorText;
   
   if (displayMode === "FRAC") {
     const frac = formatAsFraction(value);
@@ -326,7 +326,7 @@ const KalkulatorScientificPage = () => {
       const value = evaluate(mathExpr);
       const numValue = typeof value === "number" ? value : Number(value);
       if (!Number.isFinite(numValue)) return;
-      setResult(formatResult(numValue, displayMode));
+      setResult(formatResult(numValue, displayMode, t("calculator.error")));
       setIsLivePreview(true);
     } catch {
       // ignore — keep showing the last valid result while user is still typing
@@ -508,11 +508,11 @@ const KalkulatorScientificPage = () => {
       const numValue = typeof value === "number" ? value : Number(value);
       
       if (!Number.isFinite(numValue)) {
-        setResult("Error");
+        setResult(t("calculator.error"));
         return;
       }
       
-      const formatted = formatResult(numValue, displayMode);
+      const formatted = formatResult(numValue, displayMode, t("calculator.error"));
       setResult(formatted);
       setLastAnswer(numValue);
       setIsLivePreview(false);
@@ -528,7 +528,7 @@ const KalkulatorScientificPage = () => {
       ].slice(0, 50));
       
     } catch (err) {
-      setResult("Syntax Error");
+      setResult(t("calculator.syntaxError"));
     }
   };
 
@@ -627,7 +627,8 @@ const KalkulatorScientificPage = () => {
     className = "", 
     subLabel = "",
     subLabelColor = "text-amber-400",
-    disabled = false 
+    disabled = false,
+    ariaLabel
   }: { 
     children: React.ReactNode; 
     onClick: () => void; 
@@ -635,6 +636,7 @@ const KalkulatorScientificPage = () => {
     subLabel?: string;
     subLabelColor?: string;
     disabled?: boolean;
+    ariaLabel?: string;
   }) => {
     const handleClick = () => {
       vibrate();
@@ -646,6 +648,7 @@ const KalkulatorScientificPage = () => {
         type="button"
         onClick={handleClick}
         disabled={disabled}
+        aria-label={ariaLabel}
         className={`relative flex flex-col items-center justify-center rounded-lg font-semibold transition-all active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed ${className}`}
       >
         {subLabel && (
@@ -682,6 +685,7 @@ const KalkulatorScientificPage = () => {
           <div className="flex items-center gap-2">
             <button
               onClick={() => setShowHistory(!showHistory)}
+              aria-label={t(showHistory ? "calculator.closeHistory" : "calculator.openHistory")}
               className="p-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-white/70 hover:text-white transition-all"
             >
               <History className="w-4 h-4" />
@@ -692,12 +696,12 @@ const KalkulatorScientificPage = () => {
         {/* Mode Indicators */}
         <div className="flex items-center justify-between px-3 py-1.5 mb-2 text-[10px] font-mono">
           <div className="flex items-center gap-3">
-            <button onClick={toggleDisplayMode} className="text-white/60 hover:text-white transition-colors">
-              <span className={displayMode === "NORM" ? "text-cyan-400" : ""}>NORM</span>
+            <button onClick={toggleDisplayMode} aria-label={t("calculator.changeDisplayMode")} className="text-white/60 hover:text-white transition-colors">
+              <span className={displayMode === "NORM" ? "text-cyan-400" : ""}>{t("calculator.modes.normal")}</span>
               {" "}
-              <span className={displayMode === "MATH" ? "text-cyan-400" : ""}>MATH</span>
+              <span className={displayMode === "MATH" ? "text-cyan-400" : ""}>{t("calculator.modes.math")}</span>
               {" "}
-              <span className={displayMode === "FRAC" ? "text-cyan-400" : ""}>FRAC</span>
+              <span className={displayMode === "FRAC" ? "text-cyan-400" : ""}>{t("calculator.modes.fraction")}</span>
             </button>
           </div>
           <div className="flex items-center gap-2 text-white/50">
@@ -718,7 +722,7 @@ const KalkulatorScientificPage = () => {
                 cursor before it. Empty area sets cursor at end. */}
             <div
               role="textbox"
-              aria-label="Expression editor — tap to position cursor"
+              aria-label={t("calculator.expressionEditor")}
               onClick={() => setCursorPosition(expression.length)}
               className="text-xl text-cyan-300/90 break-all leading-relaxed mb-2 overflow-x-auto tracking-wide cursor-text min-h-[1.75rem]"
             >
@@ -775,27 +779,30 @@ const KalkulatorScientificPage = () => {
           <div className="grid grid-cols-6 gap-1">
             <CalcButton
               onClick={handleShift}
+              ariaLabel={t("calculator.toggleShift")}
               className={`h-9 text-xs ${shiftMode ? "bg-purple-500 text-white shadow-[0_0_15px_rgba(168,85,247,0.6)]" : "bg-purple-500/30 text-purple-300 border border-purple-500/50"}`}
             >
               SHIFT
             </CalcButton>
             <CalcButton
               onClick={handleAlpha}
+              ariaLabel={t("calculator.toggleAlpha")}
               className={`h-9 text-xs ${alphaMode ? "bg-blue-500 text-white shadow-[0_0_15px_rgba(59,130,246,0.6)]" : "bg-blue-500/30 text-blue-300 border border-blue-500/50"}`}
             >
               ALPHA
             </CalcButton>
-            <CalcButton onClick={() => { playPopSound(); moveCursor(-1); }} className="h-9 text-white/80 bg-slate-700/50 border border-white/10 hover:bg-slate-600/60">
+            <CalcButton onClick={() => { playPopSound(); moveCursor(-1); }} ariaLabel={t("calculator.moveCursorLeft")} className="h-9 text-white/80 bg-slate-700/50 border border-white/10 hover:bg-slate-600/60">
               <ChevronLeft className="w-4 h-4" />
             </CalcButton>
-            <CalcButton onClick={() => { playPopSound(); moveCursor(1); }} className="h-9 text-white/80 bg-slate-700/50 border border-white/10 hover:bg-slate-600/60">
+            <CalcButton onClick={() => { playPopSound(); moveCursor(1); }} ariaLabel={t("calculator.moveCursorRight")} className="h-9 text-white/80 bg-slate-700/50 border border-white/10 hover:bg-slate-600/60">
               <ChevronRight className="w-4 h-4" />
             </CalcButton>
-            <CalcButton onClick={toggleDisplayMode} className="h-9 text-xs text-white/80 bg-slate-700/50 border border-white/10">
+            <CalcButton onClick={toggleDisplayMode} ariaLabel={t("calculator.changeDisplayMode")} className="h-9 text-xs text-white/80 bg-slate-700/50 border border-white/10">
               MODE
             </CalcButton>
             <CalcButton
               onClick={toggleAngleMode}
+              ariaLabel={t(angleMode === "DEG" ? "calculator.angleModeDegrees" : "calculator.angleModeRadians")}
               className="h-9 text-xs bg-cyan-500/30 text-cyan-300 border border-cyan-500/40"
             >
               {angleMode}
@@ -848,7 +855,7 @@ const KalkulatorScientificPage = () => {
             <CalcButton
               onClick={() => handleInput("|")}
               className="h-10 text-xs bg-slate-700/60 text-white border border-white/10 hover:bg-slate-600/60"
-              subLabel={shiftMode ? "" : "Pol"}
+              subLabel={shiftMode ? "" : t("calculator.buttons.polar")}
               subLabelColor="text-purple-400"
             >
               {shiftMode ? "Pol" : "|x|"}
@@ -883,12 +890,12 @@ const KalkulatorScientificPage = () => {
             </CalcButton>
             {/* KPK (lcm) | shift: FPB (gcd) */}
             <CalcButton
-              onClick={() => shiftMode ? handleFunction("gcd", "FPB") : handleFunction("lcm", "KPK")}
+              onClick={() => shiftMode ? handleFunction("gcd", "gcd") : handleFunction("lcm", "lcm")}
               className="h-10 text-xs bg-slate-700/60 text-white border border-white/10 hover:bg-slate-600/60"
-              subLabel={shiftMode ? "" : "FPB"}
+              subLabel={shiftMode ? "" : t("calculator.buttons.gcd")}
               subLabelColor="text-purple-400"
             >
-              {shiftMode ? "FPB(" : "KPK"}
+              {shiftMode ? t("calculator.buttons.gcd") : t("calculator.buttons.lcm")}
             </CalcButton>
             {/* ; : separator for KPK / FPB / nPr arguments */}
             <CalcButton
@@ -931,10 +938,10 @@ const KalkulatorScientificPage = () => {
             <CalcButton
               onClick={() => shiftMode ? handleInput(" mod ") : handleInput("%")}
               className="h-10 text-[11px] bg-slate-700/60 text-white border border-white/10 hover:bg-slate-600/60"
-              subLabel={shiftMode ? "" : "mod"}
+              subLabel={shiftMode ? "" : t("calculator.buttons.modulo")}
               subLabelColor="text-purple-400"
             >
-              {shiftMode ? "mod" : "%"}
+              {shiftMode ? t("calculator.buttons.modulo") : "%"}
             </CalcButton>
             <CalcButton
               onClick={() => handleInput("(")}
@@ -961,15 +968,16 @@ const KalkulatorScientificPage = () => {
             <CalcButton
               onClick={() => shiftMode ? handleMemoryClear() : handleMemoryRecall()}
               className="h-11 text-xs bg-slate-800/70 text-emerald-400 border border-emerald-500/30 hover:bg-slate-700/70"
-              subLabel={shiftMode ? "" : "STO"}
+              ariaLabel={t(shiftMode ? "calculator.clearMemory" : "calculator.recallMemory")}
+              subLabel={shiftMode ? "" : t("calculator.buttons.clearMemory")}
               subLabelColor="text-purple-400"
             >
-              {shiftMode ? "STO" : "RCL"}
+              {shiftMode ? t("calculator.buttons.clearMemory") : t("calculator.buttons.recallMemory")}
             </CalcButton>
             <CalcButton
               onClick={() => handleInput("7")}
               className="h-11 text-lg font-bold bg-slate-800/80 text-white border border-white/10 hover:bg-slate-700/80"
-              subLabel="MATRIX"
+              subLabel={t("calculator.buttons.matrix")}
               subLabelColor="text-amber-400"
             >
               7
@@ -977,7 +985,7 @@ const KalkulatorScientificPage = () => {
             <CalcButton
               onClick={() => handleInput("8")}
               className="h-11 text-lg font-bold bg-slate-800/80 text-white border border-white/10 hover:bg-slate-700/80"
-              subLabel="VECTOR"
+              subLabel={t("calculator.buttons.vector")}
               subLabelColor="text-amber-400"
             >
               8
@@ -985,19 +993,21 @@ const KalkulatorScientificPage = () => {
             <CalcButton
               onClick={() => handleInput("9")}
               className="h-11 text-lg font-bold bg-slate-800/80 text-white border border-white/10 hover:bg-slate-700/80"
-              subLabel="FUNC"
+              subLabel={t("calculator.buttons.function")}
               subLabelColor="text-amber-400"
             >
               9
             </CalcButton>
             <CalcButton
               onClick={handleDelete}
+              ariaLabel={t("calculator.deleteExpression")}
               className="h-11 text-sm bg-purple-600/60 text-white border border-purple-500/50 hover:bg-purple-500/60"
             >
               DEL
             </CalcButton>
             <CalcButton
               onClick={handleClearAll}
+              ariaLabel={t("calculator.clearExpression")}
               className="h-11 text-sm font-bold bg-orange-500/80 text-white border border-orange-400/50 hover:bg-orange-400/80 shadow-[0_0_15px_rgba(249,115,22,0.4)]"
             >
               AC
@@ -1008,6 +1018,7 @@ const KalkulatorScientificPage = () => {
           <div className="grid grid-cols-6 gap-1">
             <CalcButton
               onClick={() => shiftMode ? handleMemoryMinus() : handleMemoryPlus()}
+              ariaLabel={t(shiftMode ? "calculator.memorySubtract" : "calculator.memoryAdd")}
               className="h-11 text-xs bg-slate-800/70 text-emerald-400 border border-emerald-500/30 hover:bg-slate-700/70"
               subLabel={shiftMode ? "" : "M-"}
               subLabelColor="text-purple-400"
@@ -1017,7 +1028,7 @@ const KalkulatorScientificPage = () => {
             <CalcButton
               onClick={() => handleInput("4")}
               className="h-11 text-lg font-bold bg-slate-800/80 text-white border border-white/10 hover:bg-slate-700/80"
-              subLabel="STAT"
+              subLabel={t("calculator.buttons.statistics")}
               subLabelColor="text-amber-400"
             >
               4
@@ -1025,7 +1036,7 @@ const KalkulatorScientificPage = () => {
             <CalcButton
               onClick={() => handleInput("5")}
               className="h-11 text-lg font-bold bg-slate-800/80 text-white border border-white/10 hover:bg-slate-700/80"
-              subLabel="CMPLX"
+              subLabel={t("calculator.buttons.complex")}
               subLabelColor="text-amber-400"
             >
               5
@@ -1033,7 +1044,7 @@ const KalkulatorScientificPage = () => {
             <CalcButton
               onClick={() => handleInput("6")}
               className="h-11 text-lg font-bold bg-slate-800/80 text-white border border-white/10 hover:bg-slate-700/80"
-              subLabel="DISTR"
+              subLabel={t("calculator.buttons.distribution")}
               subLabelColor="text-amber-400"
             >
               6
@@ -1056,6 +1067,7 @@ const KalkulatorScientificPage = () => {
           <div className="grid grid-cols-6 gap-1">
             <CalcButton
               onClick={handleMemoryMinus}
+              ariaLabel={t("calculator.memorySubtract")}
               className="h-11 text-xs bg-slate-800/70 text-rose-400 border border-rose-500/30 hover:bg-slate-700/70"
             >
               M−
@@ -1063,7 +1075,7 @@ const KalkulatorScientificPage = () => {
             <CalcButton
               onClick={() => handleInput("1")}
               className="h-11 text-lg font-bold bg-slate-800/80 text-white border border-white/10 hover:bg-slate-700/80"
-              subLabel="COPY"
+              subLabel={t("calculator.buttons.copy")}
               subLabelColor="text-amber-400"
             >
               1
@@ -1071,7 +1083,7 @@ const KalkulatorScientificPage = () => {
             <CalcButton
               onClick={() => handleInput("2")}
               className="h-11 text-lg font-bold bg-slate-800/80 text-white border border-white/10 hover:bg-slate-700/80"
-              subLabel="PASTE"
+              subLabel={t("calculator.buttons.paste")}
               subLabelColor="text-amber-400"
             >
               2
@@ -1079,7 +1091,7 @@ const KalkulatorScientificPage = () => {
             <CalcButton
               onClick={() => handleInput("3")}
               className="h-11 text-lg font-bold bg-slate-800/80 text-white border border-white/10 hover:bg-slate-700/80"
-              subLabel="Ran#"
+              subLabel={t("calculator.buttons.random")}
               subLabelColor="text-amber-400"
             >
               3
@@ -1124,8 +1136,9 @@ const KalkulatorScientificPage = () => {
             </CalcButton>
             <CalcButton
               onClick={() => { playPopSound(); if (shiftMode) { insertAtCursor(lastAnswer.toString()); } else { handleAns(); } setShiftMode(false); }}
+              ariaLabel={t(shiftMode ? "calculator.insertPreviousAnswer" : "calculator.insertAnswer")}
               className="h-11 text-sm bg-slate-800/80 text-amber-400 border border-amber-500/30 hover:bg-slate-700/80"
-              subLabel={shiftMode ? "" : "PreAns"}
+              subLabel={shiftMode ? "" : t("calculator.buttons.previousAnswer")}
               subLabelColor="text-purple-400"
             >
               {shiftMode ? "PreAns" : "Ans"}

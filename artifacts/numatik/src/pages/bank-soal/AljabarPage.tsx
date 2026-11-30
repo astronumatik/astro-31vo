@@ -7,24 +7,34 @@ import PemangkatanAljabarPage from "@/pages/tugas-latihan-mandiri/aljabar/Pemang
 import SubstitusiBilanganAljabarPage from "@/pages/tugas-latihan-mandiri/aljabar/SubstitusiBilanganAljabarPage";
 import FaktorisasiAljabarPage from "@/pages/tugas-latihan-mandiri/aljabar/FaktorisasiAljabarPage";
 import MenyederhanakanPecahanAljabarPage from "@/pages/tugas-latihan-mandiri/aljabar/MenyederhanakanPecahanAljabarPage";
+import { useLanguage } from "@/contexts/LanguageContext";
+import { pickLang } from "@/lib/pickLang";
+import { ALJABAR_TRANSLATIONS } from "./AljabarTranslations";
 
 const sections = [
-  ["PENGERTIAN DAN UNSUR-UNSUR ALJABAR", PengertianUnsurAljabarPage],
-  ["PENJUMLAHAN DAN PENGURANGAN ALJABAR", PenjumlahanPenguranganAljabarPage],
-  ["PERKALIAN ALJABAR", PerkalianAljabarPage],
-  ["PEMBAGIAN ALJABAR", PembagianAljabarPage],
-  ["PEMANGKATAN ALJABAR", PemangkatanAljabarPage],
-  ["SUBSTITUSI BILANGAN PADA BENTUK ALJABAR", SubstitusiBilanganAljabarPage],
-  ["FAKTORISASI ALJABAR", FaktorisasiAljabarPage],
-  ["MENYEDERHANAKAN PECAHAN ALJABAR", MenyederhanakanPecahanAljabarPage],
+  ["concepts", PengertianUnsurAljabarPage],
+  ["additionSubtraction", PenjumlahanPenguranganAljabarPage],
+  ["multiplication", PerkalianAljabarPage],
+  ["division", PembagianAljabarPage],
+  ["powers", PemangkatanAljabarPage],
+  ["substitution", SubstitusiBilanganAljabarPage],
+  ["factoring", FaktorisasiAljabarPage],
+  ["algebraicFractions", MenyederhanakanPecahanAljabarPage],
 ] as const;
 
 export default function AljabarPage() {
+  const { language } = useLanguage();
+  const translations = pickLang(ALJABAR_TRANSLATIONS, language);
+
   return (
     <PracticeCollectionBankPage
-      title="BANK SOAL – ALJABAR"
-      subtitle="Soal dari seluruh subtopik Tugas-Latihan Mandiri Aljabar"
-      sections={sections.map(([label, Page]) => ({ label, Page }))}
+      title={translations.title}
+      subtitle={translations.subtitle}
+      uiText={translations}
+      sections={sections.map(([key, Page]) => ({
+        label: translations.sections[key],
+        Page,
+      }))}
     />
   );
 }

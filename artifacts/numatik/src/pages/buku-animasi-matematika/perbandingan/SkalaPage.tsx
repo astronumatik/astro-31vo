@@ -222,7 +222,7 @@ const SkalaPage = () => {
 
         <div className="rounded-xl overflow-hidden mb-4 border border-white/10 shadow-lg animate-slide-up">
           <img
-            src={"/images/image_1775455799668.png"}
+            src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795934720/image_1775455799668_bczmau.png"
             alt="Scale map illustration"
             className="w-full h-auto object-contain"
           />

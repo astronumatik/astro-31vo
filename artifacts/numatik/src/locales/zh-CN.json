@@ -148,10 +148,16 @@
   },
   "menuItems": {
     "guide": { "label": "使用指南", "desc": "应用使用说明" },
-    "teacherRoom": { "label": "教师空间", "desc": "为教育工作者准备的专属空间" },
+    "teacherRoom": {
+      "label": "教师空间",
+      "desc": "为教育工作者准备的专属空间"
+    },
     "animatedBook": { "label": "动画数学书", "desc": "系统学习数学内容" },
     "practice": { "label": "自主练习任务", "desc": "按主题练习题目" },
-    "gameArena": { "label": "NUMATIK GAMEZ", "desc": "游玩适合初中生的互动数学游戏" },
+    "gameArena": {
+      "label": "NUMATIK GAMEZ",
+      "desc": "游玩适合初中生的互动数学游戏"
+    },
     "ai": { "label": "NUMATIK 人工智能", "desc": "与数学 AI 问答" },
     "lkpd": { "label": "学习工作单", "desc": "带评分的互动工作单" },
     "calculator": { "label": "科学计算器", "desc": "使用科学计算器快速计算" },
@@ -160,7 +166,10 @@
     "ujiMandiri": { "label": "基础数学测评", "desc": "检查你的数学水平" },
     "fastCalc": { "label": "快速计算", "desc": "无需计算器的心算技巧" },
     "academic": { "label": "学业能力测试", "desc": "测试你的学业能力" },
-    "examBrowser": { "label": "NUMATIK 考试浏览器", "desc": "安全、专注的考试模式" },
+    "examBrowser": {
+      "label": "NUMATIK 考试浏览器",
+      "desc": "安全、专注的考试模式"
+    },
     "conversion": { "label": "单位换算", "desc": "换算各种计量单位" },
     "formula": { "label": "公式大全", "desc": "完整的初中数学公式集" },
     "video": { "label": "学习视频", "desc": "通过互动视频学习" },
@@ -168,10 +177,516 @@
     "settings": { "label": "设置", "desc": "调整深色或浅色模式" },
     "donate": { "label": "捐赠", "desc": "支持应用持续发展" },
     "biography": { "label": "开发者简介", "desc": "应用创建者信息" },
-    "gratitude": { "label": "致谢", "desc": "感谢支持和启发 NUMATIK 的老师与伙伴" },
+    "gratitude": {
+      "label": "致谢",
+      "desc": "感谢支持和启发 NUMATIK 的老师与伙伴"
+    },
     "reference": { "label": "参考资料", "desc": "参考文献列表" },
     "about": { "label": "关于应用", "desc": "应用相关信息" },
-    "kritikSaran": { "label": "意见与建议", "desc": "分享建议，帮助改进 NUMATIK" }
+    "kritikSaran": {
+      "label": "意见与建议",
+      "desc": "分享建议，帮助改进 NUMATIK"
+    }
+  },
+  "practice": {
+    "grade7Label": "七年级",
+    "aljabar": {
+      "pengertianUnsur": {
+        "titleLine1": "代数式的概念与",
+        "titleLine2": "组成要素",
+        "grade": "七年级",
+        "subject": "代数",
+        "breadcrumb": "自主练习",
+        "essayCount": "3道解答题",
+        "diagramBoxLabel": "装有n颗弹珠的盒子",
+        "looseMarblesLabel": "五颗散落的弹珠",
+        "backTo": "← 返回代数练习",
+        "q1": {
+          "tag": "同类项",
+          "instruction": "写出下列代数式中项的个数，并将同类项分组。"
+        },
+        "q2": {
+          "tag": "代数式的组成",
+          "introPre": "对于代数式",
+          "introPost": "，求出：",
+          "itemA": "其中所有的变量",
+          "itemB": "每个含变量项的系数",
+          "itemC": "常数项的值",
+          "itemD": "项的总数"
+        },
+        "q3": {
+          "tag": "应用题",
+          "desc": "在下图中，每个盒子里有<n>n</n>颗弹珠。桌上有<boxes>3个装满的盒子</boxes>和<marbles>5颗散落的弹珠</marbles>。",
+          "itemA": "用代数式表示桌上弹珠的总数。",
+          "itemB": "如果再增加2个盒子，写出新的代数式。",
+          "itemC": "当n = 12时，(a)和(b)两种情况下分别有多少颗弹珠？"
+        }
+      }
+    },
+    "pecahan": {
+      "backTo": "← 返回分数",
+      "artiSenilai": {
+        "pageTitle1": "分数的含义与等值分数",
+        "pageTitle2": "及分数比较",
+        "pageSubtitle": "七年级 · 分数 · 自主练习",
+        "badgeSoal": "8道问答题",
+        "diagrams": {
+          "diagram1c": "第1题c小题的分数图示",
+          "diagram1d": "第1题d小题的分数图示"
+        },
+        "tags": {
+          "q1": "图示",
+          "q2": "创意",
+          "q3": "等值分数",
+          "q4": "约分",
+          "q5": "比较",
+          "q6": "排序",
+          "q7": "实际应用",
+          "q8": "调查研究"
+        },
+        "q1": {
+          "instruction": "判断下列图形中阴影部分所表示的分数！"
+        },
+        "q2": {
+          "instruction": "画出平面图形，并给指定部分涂色！",
+          "itemA": "画一个圆，将它平均分成六份，然后给其中两份涂色！",
+          "itemB": "按照a小题的步骤，换用三种不同的平面图形重复操作！"
+        },
+        "q3": {
+          "instruction": "填空，写出与给定分数相等的分数！"
+        },
+        "q4": {
+          "instruction": "将下列分数分别化为最简形式！"
+        },
+        "q5": {
+          "instruction": "使用<gt/>或<lt/>符号表示下列每对分数之间的大小关系！"
+        },
+        "q6": {
+          "instruction": "将下列各组分数按从小到大的顺序排列！",
+          "hint": "升序排列 →"
+        },
+        "q7": {
+          "instruction": "将下列各项表示为分数！",
+          "itemA": "一周内的上学日（星期一至星期五）占一整周总天数的几分之几。",
+          "itemB": "你班女生人数占全班总人数的几分之几。"
+        },
+        "q8": {
+          "instruction": "通过互联网查找信息，然后将结果表示为分数！",
+          "itemA": "印度尼西亚7至15岁学龄人口占印度尼西亚总人口的比例。",
+          "itemB": "爪哇岛海岸线长度占印度尼西亚海岸线总长度的比例。",
+          "itemC": "加里曼丹岛陆地面积占印度尼西亚陆地总面积的比例。"
+        }
+      },
+      "pecahanCampuran": {
+        "pageTitle1": "带分数与百分数",
+        "pageTitle2": "及小数形式",
+        "pageSubtitle": "七年级 · 分数 · 自主练习",
+        "badgeSoal": "10道问答题",
+        "tags": {
+          "q1": "带分数",
+          "q2": "假分数",
+          "q3": "分数的量",
+          "q4": "比较",
+          "q5": "实际应用",
+          "q6": "百分数 → 分数",
+          "q7": "分数 → 百分数",
+          "q8": "百分数的值",
+          "q9": "实际应用",
+          "q10": "实际应用"
+        },
+        "q1": {
+          "instruction": "将下列各数分别写成带分数！"
+        },
+        "q2": {
+          "instruction": "将下列各数分别写成假分数！"
+        },
+        "q3": {
+          "instruction": "求出下列各项的值！",
+          "itemA": "的$4,800",
+          "itemB": "的1小时（以分钟计）",
+          "itemC": "的1千克（以盎司计）",
+          "itemD": "的16升（以毫升计）"
+        },
+        "q4": {
+          "itemA": "<frac1/>的24千克和<frac2/>的32千克，哪一个更重？",
+          "itemB": "它们相差多少千克？"
+        },
+        "q5": {
+          "instruction": "全脂牛奶中纯乳脂占<frac/>。求下列各份全脂牛奶中的纯乳脂含量！",
+          "itemA": "480克全脂牛奶",
+          "itemB": "720克全脂牛奶"
+        },
+        "q6": {
+          "instruction": "将下列各百分数化为最简分数！"
+        },
+        "q7": {
+          "instruction": "将下列各数分别写成百分数！"
+        },
+        "q8": {
+          "instruction": "求出下列各项的值！",
+          "itemA": "$75,000的8%",
+          "itemBSuffix": "的60千克"
+        },
+        "q9": {
+          "instruction": "一个班有50名学生，其中36%是男生。这个班有多少名女生？"
+        },
+        "q10": {
+          "instruction": "一个书包的价格比一个售价为$60,000的铅笔盒贵35%。求书包的价格！"
+        }
+      },
+      "penjumlahanPecahan": {
+        "pageTitle1": "分数加法",
+        "pageTitle2": "与分数减法",
+        "pageSubtitle": "七年级 · 分数 · 自主练习",
+        "badgeSoal": "9道问答题",
+        "banner": "📌 请计算第1至6题的加法或减法结果。",
+        "calcInstruction": "计算下列加法或减法的结果！",
+        "tags": {
+          "q1": "同分母",
+          "q2": "异分母",
+          "q3": "结合律",
+          "q4": "三项运算",
+          "q5": "负分数",
+          "q6": "负数与百分数",
+          "q7": "实际应用",
+          "q8": "实际应用",
+          "q9": "实际应用"
+        },
+        "q3": {
+          "conclusion": "比较<a>a</a>和<b>b</b>的答案。上面的运算体现了什么性质？"
+        },
+        "q7": {
+          "context": "一座岛屿的五分之三是保护林区。",
+          "itemA": "岛上非保护林区的面积占全岛的几分之几？",
+          "itemB": "如果该岛面积为24,000公顷，求保护林区的面积！"
+        },
+        "q8": {
+          "instruction": "一辆卡车从仓库A运来<f1/>吨大米，从仓库B运来<f2/>吨，从仓库C运来<f3/>吨。卡车一共运来多少吨大米？"
+        },
+        "q9": {
+          "context": "一位土地所有者有一块面积为480平方米的土地。其中，<f1/>用于建房，<f2/>用于花圃，其余部分用作菜园。",
+          "itemA": "用作菜园的土地占几分之几？",
+          "itemB": "计算用作菜园的土地面积！"
+        }
+      },
+      "perkalianPecahan": {
+        "pageTitle1": "分数乘法",
+        "pageTitle2": "及其运算性质",
+        "pageSubtitle": "七年级 · 分数 · 自主练习",
+        "badgeSoal": "6道问答题",
+        "banner": "📌 请化简第1至3题中的分数乘法算式。",
+        "tags": {
+          "q1": "交叉约分",
+          "q2": "三个因数",
+          "q3": "混合运算",
+          "q4": "分配律",
+          "q5": "实际应用",
+          "q6": "实际应用"
+        },
+        "q4": {
+          "instruction": "使用分配律解答下列题目！"
+        },
+        "q5": {
+          "instruction": "1千克大米的价格是1千克鸡肉价格的<f1/>。1千克鸡肉的价格是1千克海鱼价格的<f2/>。如果1千克海鱼售价$40,000，1千克大米多少钱？"
+        },
+        "q6": {
+          "instruction": "一辆油罐车里的汽油可装满36个大油桶和48个小油桶。每个大油桶可装<f1/>升，每个小油桶可装<f2/>升。油罐车里共有多少升汽油？"
+        }
+      },
+      "pembagianPecahan": {
+        "pageTitle1": "分数除法",
+        "pageTitle2": "及其运算性质",
+        "pageSubtitle": "七年级 · 分数 · 自主练习",
+        "badgeSoal": "8道问答题",
+        "calcInstruction": "计算下列分数运算的结果！",
+        "tags": {
+          "q1": "化简",
+          "q2": "混合运算",
+          "q3": "实际应用",
+          "q4": "实际应用",
+          "q5": "实际应用",
+          "q6": "实际应用",
+          "q7": "乘法与除法",
+          "q8": "复杂运算"
+        },
+        "q1": {
+          "instruction": "化简下列分数除法算式！"
+        },
+        "q3": {
+          "instruction": "两个数的乘积是15。如果其中一个数是<f1/>，求另一个数！"
+        },
+        "q4": {
+          "instruction": "一块长方形菜地的面积是<f1/>平方米。如果菜地的长是<f2/>米，求它的宽！"
+        },
+        "q5": {
+          "instruction": "仓库里存有72千克大米，准备分给几个家庭。每个家庭分得<f1/>千克大米。可以分给多少个家庭？"
+        },
+        "q6": {
+          "instruction": "沿着一段长360米的河岸安装围栏柱。相邻两根围栏柱之间的距离是<f1/>米。需要多少根围栏柱？"
+        },
+        "q7": {
+          "instruction": "化简下列分数乘法和除法算式！"
+        }
+      },
+      "bentukDesimal": {
+        "pageTitle1": "小数形式",
+        "pageTitle2": "分数与小数",
+        "pageSubtitle": "七年级 · 分数 · 自主练习",
+        "badgeSoal": "8道问答题",
+        "tags": {
+          "q1": "基础转换",
+          "q2": "先化简",
+          "q3": "长除法",
+          "q4": "四舍五入",
+          "q5": "小数 → 分数",
+          "q6": "数位",
+          "q7": "实际应用",
+          "q8": "调查研究"
+        },
+        "q1": {
+          "instruction": "将下列各数表示为小数！"
+        },
+        "q2": {
+          "instruction": "先化简下列分数，再将它们表示为小数！",
+          "hint": "→ 化简 → 小数"
+        },
+        "q3": {
+          "instruction": "使用长除法将下列分数化为小数！"
+        },
+        "q4": {
+          "instruction": "将下列分数化为小数，并四舍五入到小数点后三位！",
+          "hint": "≈ …（保留3位小数）"
+        },
+        "q5": {
+          "instruction": "将下列小数化为最简分数！"
+        },
+        "q6": {
+          "instruction": "写出下列小数中每个带下划线数字所在的数位！",
+          "digitHint": "数字{{digit}}"
+        },
+        "q7": {
+          "instruction": "解答下列应用题！",
+          "items": {
+            "a": "一条长3米的丝带被剪成8段，每段长度相等。每段丝带长多少米？请用小数表示答案！",
+            "b": "一名学生在日常测验中答对了20道题中的17道。请用小数表示该生的成绩！",
+            "c": "一位商贩有5千克糖，要平均装进8个塑料袋。每袋有多少千克糖？请用小数表示！"
+          }
+        },
+        "q8": {
+          "instruction": "查找资料或进行简单测量，然后用小数表示结果！",
+          "items": {
+            "a": "测量5位同学的身高（单位：米），计算平均身高并用小数表示！",
+            "b": "调查学校食堂3种食品的价格。将每种价格表示为相对于$10,000的分数，再化为小数！",
+            "c": "根据最近一次数学测验成绩，得分高于70分的同学占全班人数的几分之几？请用小数表示！"
+          }
+        }
+      },
+      "penjumlahanDesimal": {
+        "pageTitle1": "小数的加法和减法",
+        "pageTitle2": "小数运算",
+        "pageSubtitle": "七年级 · 分数 · 自主练习",
+        "badgeSoal": "8道解答题",
+        "tags": {
+          "q1": "加法",
+          "q2": "减法",
+          "q3": "混合运算",
+          "q4": "探索",
+          "q5": "填空",
+          "q6": "求n",
+          "q7": "实际问题",
+          "q8": "调查"
+        },
+        "q1": {
+          "instruction": "计算下列小数的和！",
+          "items": {
+            "a": "7.43 和 15.6",
+            "b": "124.8 和 53.07",
+            "c": "2.34；11.9；和 5.08",
+            "d": "62.5；14.37；和 3.208"
+          }
+        },
+        "q2": {
+          "instruction": "计算下列小数的差！",
+          "items": {
+            "a": "27.54 减 13.8",
+            "b": "8.005 减 3.47",
+            "c": "50.3 减 22.68",
+            "d": "100 减 34.275"
+          }
+        },
+        "q3": {
+          "instruction": "解答下列小数加减混合运算！"
+        },
+        "q4": {
+          "instruction": "使用数字<strong>2、5、7、4</strong>和<strong>9</strong>组成一个小数点后两位的小数，每个数字恰好使用一次。",
+          "items": {
+            "a": "求可以组成的最大的小数！",
+            "b": "求可以组成的最小的小数！",
+            "c": "计算最大的小数与最小的小数的差！"
+          }
+        },
+        "q5": {
+          "instruction": "在横线上填入正确的小数！"
+        },
+        "q6": {
+          "instructionPre": "求满足下列方程的",
+          "instructionPost": "的值！"
+        },
+        "q7": {
+          "instruction": "解答下列应用题！",
+          "items": {
+            "a": "一根绳子长8.5米。剪去3.75米用于制作渔网，然后再接上一根长2.4米的新绳子。现在绳子有多长？",
+            "b": "山顶上午的气温是−2.8°C。到了中午上升了7.35°C，但晚上又下降了5.6°C。晚上气温是多少？",
+            "c": "桶里有15.6升水。取出4.75升洗东西，然后加回3.2升。桶里现在有多少升水？"
+          }
+        },
+        "q8": {
+          "instruction": "进行测量或收集数据，再用小数加减法解答！",
+          "items": {
+            "a": "测量学习桌的长度、卧室窗户的宽度和椅子的高度（单位：米）。任选两项测量值，计算它们的和与差！",
+            "b": "记录今天购买的三种食物价格（单位：美元的十元倍数）。用小数表示，再计算总支出以及从$50找回的零钱！",
+            "c": "查看你所在城市最近3天的天气报告。记录每天的最高和最低气温，并计算最高与最低气温之差的平均值！"
+          }
+        }
+      },
+      "perkalianDesimal": {
+        "pageTitle": "小数乘法",
+        "pageSubtitle": "七年级 · 分数 · 自主练习",
+        "badgeSoal": "8道解答题",
+        "tags": {
+          "q1": "10的幂",
+          "q2": "基本乘法",
+          "q3": "混合类型",
+          "q4": "正方形面积",
+          "q5": "长方形面积",
+          "q6": "实际问题",
+          "q7": "应用题",
+          "q8": "规律"
+        },
+        "q1": {
+          "instructionPre": "将下列每个小数分别乘以",
+          "instructionMid": "和",
+          "instructionPost": "！"
+        },
+        "q2": { "instruction": "计算下列小数的积！" },
+        "q3": { "instruction": "求下列混合数的积！" },
+        "q4": {
+          "instruction": "根据下列边长计算每个正方形的面积！",
+          "sideLabel": "边长 ="
+        },
+        "q5": {
+          "instructionPre": "计算长为",
+          "instructionMid": "、宽为",
+          "instructionPost": "的长方形面积！"
+        },
+        "q6": {
+          "context": "一位商人以每千克<m1/>购买<s>12.5千克</s>面粉，并以每升<m2/>购买<s>3.75升</s>食用油。",
+          "items": {
+            "a": "购买面粉的总费用是多少？",
+            "b": "购买食用油的总费用是多少？",
+            "c": "商人的总支出是多少？"
+          }
+        },
+        "q7": {
+          "instruction": "一摞瓷砖共有<s>24块</s>。每块瓷砖厚<m/>。求整摞瓷砖的高度，用厘米和毫米表示！",
+          "svgLabel": "× 24块",
+          "thicknessLabel": "每块瓷砖厚度 =",
+          "heightLabel": "瓷砖堆的高度 = ?"
+        },
+        "q8": {
+          "instruction": "观察下列小数乘法规律，并填空！",
+          "patternNote": "你发现每一行中小数点移动有什么规律？"
+        }
+      },
+      "pembulatanDesimal": {
+        "pageTitle": "小数四舍五入",
+        "pageSubtitle": "七年级 · 分数 · 自主练习",
+        "badgeSoal": "8道解答题",
+        "tags": {
+          "q1": "一位小数",
+          "q2": "两位小数",
+          "q3": "不同位数",
+          "q4": "分数→小数",
+          "q5": "最接近整数",
+          "q6": "乘法估算",
+          "q7": "除法估算",
+          "q8": "面积估算"
+        },
+        "q1": { "instruction": "将下列每个数四舍五入到<s>一位小数</s>！" },
+        "q2": { "instruction": "将下列每个数四舍五入到<s>两位小数</s>！" },
+        "q3": {
+          "instructionPre": "将数字",
+          "instructionPost": "四舍五入到：",
+          "items": { "three": "三位小数", "two": "两位小数", "one": "一位小数" }
+        },
+        "q4": {
+          "instructionPre": "将",
+          "instructionPost": "表示为小数，并保留：",
+          "items": { "two": "两位小数", "three": "三位小数" }
+        },
+        "q5": { "instruction": "将下列各数四舍五入到<s>最接近的整数</s>！" },
+        "q6": {
+          "instruction": "先把每个因数四舍五入到最接近的整数，再求下列乘积的<s>估算值</s>！"
+        },
+        "q7": { "instruction": "求下列除法的<s>估算值</s>！" },
+        "q8": {
+          "instruction": "一块长方形场地，长<m1/>，宽<m2/>。将长和宽都四舍五入到最接近的整数，再求场地的<s>估算面积</s>！",
+          "lengthLabel": "长",
+          "widthLabel": "宽",
+          "areaFormula": "面积 ≈ … × … = … m²"
+        }
+      },
+      "pembagianDesimal": {
+        "pageTitle": "小数除法",
+        "pageSubtitle": "七年级 · 分数 · 自主练习",
+        "badgeSoal": "8道解答题",
+        "tags": {
+          "q1": "10的幂",
+          "q2": "除法与规律",
+          "q3": "混合运算",
+          "q4": "求未知数",
+          "q5": "几何",
+          "q6": "应用题",
+          "q7": "实际问题",
+          "q8": "规律"
+        },
+        "q1": {
+          "instructionPre": "将下列每个小数分别除以",
+          "instructionMid": "和",
+          "instructionPost": "！"
+        },
+        "q2": {
+          "instructionPre": "将下列每个数除以",
+          "instructionMid": "，再分别除以",
+          "instructionMid2": "和",
+          "instructionPost": "求商！"
+        },
+        "q3": { "instruction": "求下列混合运算的结果！" },
+        "q4": {
+          "instruction": "两个小数的积为<s>32.856</s>。如果第一个数是<m/>，第二个数是多少？"
+        },
+        "q5": {
+          "instructionPre": "一个长方形的面积是",
+          "instructionMid": "，长度是",
+          "instructionPost": "。求这个长方形的宽度！",
+          "areaLabel": "面积",
+          "lengthLabel": "长度",
+          "widthLabel": "宽度"
+        },
+        "q6": {
+          "instruction": "一卷丝带长<s>2.16米</s>，剪成若干段等长的小段后还剩<s>6厘米</s>。如果每段长度超过<m/>，最多能剪出多少段？",
+          "svgRemainder": "余料"
+        },
+        "q7": {
+          "instruction": "一辆卡车每行驶一公里消耗<s>0.085升</s>汽油。如果油箱还有<s>6.375升</s>，卡车还能行驶多少公里？",
+          "formulaVar": "距离"
+        },
+        "q8": {
+          "instruction": "观察下列小数除法规律，并填空！",
+          "patternNote": "你发现每一行的小数点移动有什么规律？"
+        }
+      }
+    }
   },
   "biografi": {
     "aldi": {
@@ -190,5 +705,174 @@
     "ocean": "蓝色海洋",
     "light": "雪境",
     "forest": "绿意森林"
+  },
+  "unitConverter": {
+    "title": "单位换算器",
+    "subtitle": "换算各种计量单位",
+    "inputLabel": "数值",
+    "inputPlaceholder": "输入数值",
+    "fromLabel": "从",
+    "toLabel": "到",
+    "resultLabel": "换算结果",
+    "conversionLadder": "单位换算表",
+    "backToMenu": "← 返回菜单",
+    "swapUnits": "交换单位",
+    "categories": {
+      "panjang": "长度",
+      "massa": "质量/重量",
+      "waktu": "时间",
+      "luas": "面积",
+      "volume": "体积",
+      "suhu": "温度",
+      "kecepatan": "速度",
+      "sudut": "角度",
+      "data": "数字数据"
+    }
+  },
+  "calculator": {
+    "title": "NUMATIK 科学计算器",
+    "backToMenu": "返回菜单",
+    "history": "计算历史",
+    "closeHistory": "关闭",
+    "noHistory": "暂无历史记录",
+    "expressionEditor": "表达式编辑器 — 点击以放置光标",
+    "openHistory": "打开计算历史",
+    "moveCursorLeft": "光标左移",
+    "moveCursorRight": "光标右移",
+    "changeDisplayMode": "更改显示模式",
+    "angleModeDegrees": "角度模式：度（点击切换）",
+    "angleModeRadians": "角度模式：弧度（点击切换）",
+    "toggleShift": "切换 Shift 功能",
+    "toggleAlpha": "切换 Alpha 功能",
+    "deleteExpression": "删除光标前的字符",
+    "clearExpression": "清除表达式",
+    "recallMemory": "调取存储值",
+    "clearMemory": "清除存储值",
+    "memoryAdd": "将结果加到存储值",
+    "memorySubtract": "从存储值中减去结果",
+    "insertAnswer": "插入答案",
+    "insertPreviousAnswer": "插入上次答案的数值",
+    "error": "错误",
+    "syntaxError": "语法错误",
+    "modes": {
+      "normal": "普通",
+      "math": "数学",
+      "fraction": "分数"
+    },
+    "buttons": {
+      "matrix": "矩阵",
+      "vector": "向量",
+      "function": "函数",
+      "statistics": "统计",
+      "complex": "复数",
+      "distribution": "分布",
+      "copy": "复制",
+      "paste": "粘贴",
+      "random": "随机",
+      "previousAnswer": "上次",
+      "polar": "极坐标",
+      "gcd": "最大公约",
+      "lcm": "最小公倍",
+      "modulo": "取模",
+      "clearMemory": "清除",
+      "recallMemory": "调用"
+    }
+  },
+  "bankSoalPage": {
+    "title": "题库",
+    "subtitle": "初中数学题目全集",
+    "backToMenu": "← 返回菜单",
+    "topics": {
+      "integers": {
+        "label": "整数",
+        "headline": "题库与解析",
+        "subheadline": "主题：整数（初中）"
+      },
+      "rationalNumbers": { "label": "有理数" },
+      "algebra": { "label": "代数" },
+      "linearEquationsInequalities": { "label": "一元一次方程与不等式" },
+      "ratio": { "label": "比" },
+      "socialArithmetic": { "label": "生活中的算术" },
+      "linesAngles": { "label": "直线与角" },
+      "trianglesQuadrilaterals": { "label": "三角形与四边形" },
+      "sets": { "label": "集合" },
+      "numberPatterns": { "label": "数列规律" },
+      "cartesianCoordinates": { "label": "笛卡尔坐标系" },
+      "relationsFunctions": { "label": "关系与函数" },
+      "linearSystemsTwoVariables": { "label": "二元一次方程组" },
+      "straightLineEquations": { "label": "直线方程" },
+      "pythagoreanTheorem": { "label": "勾股定理" },
+      "circle": { "label": "圆" },
+      "circleTangents": { "label": "圆的切线（拓展）" },
+      "polyhedra": { "label": "多面体" },
+      "exponents": { "label": "指数" },
+      "similarityCongruence": { "label": "相似与全等" },
+      "geometricTransformations": { "label": "图形变换" },
+      "curvedSurfaceSolids": { "label": "曲面立体" },
+      "statistics": { "label": "统计学" },
+      "probability": { "label": "概率" },
+      "quadraticEquations": { "label": "一元二次方程（拓展）" },
+      "quadraticFunctions": { "label": "二次函数（拓展）" }
+    }
+  },
+  "fastCalcMenu": {
+    "title": "快速计算",
+    "subtitle": "掌握心算技巧，让计算更快、更准确",
+    "badges": {
+      "noCalculator": "⚡ 无需计算器",
+      "mentalMath": "🧠 心算",
+      "examPractice": "🏆 学校考试练习"
+    },
+    "cards": {
+      "game": {
+        "title": "🎮 快速计算游戏",
+        "description": "游玩 Hajar Mol、Galaksi Defender Math 和 Bubble Pop。"
+      },
+      "reference": {
+        "title": "⭐ 快速参考表",
+        "description": "乘法表 1–10、平方数 1–30、立方数、平方根、幂、素数、分数↔百分比。"
+      },
+      "flashcards": {
+        "title": "🧠 闪卡练习",
+        "description": "基于速查表的快速测验：乘法、平方、立方、平方根或分数↔百分比。"
+      }
+    },
+    "topics": {
+      "multiplyBy11": {
+        "title": "乘以 11",
+        "description": "将相邻数位相加的技巧。"
+      },
+      "squareEnding5": {
+        "title": "个位数为 5 的数的平方",
+        "description": "计算 n × (n+1)，再加上 25。"
+      },
+      "generalSquares": {
+        "title": "常用快速平方技巧",
+        "description": "(a+b)² 和 (a−b)² 的计算方法。"
+      },
+      "near100Multiplication": {
+        "title": "接近 100 的数相乘",
+        "description": "吠陀数学技巧：利用与 100 的差。"
+      },
+      "quickPercentages": {
+        "title": "快速计算百分比",
+        "description": "无需计算器即可计算百分比。"
+      },
+      "quickAdditionSubtraction": {
+        "title": "快速加减法",
+        "description": "使用补偿和分组计算。"
+      },
+      "twoDigitMultiplication": {
+        "title": "两位数乘法",
+        "description": "交叉相乘和心算 FOIL 方法。"
+      },
+      "quickDivision": {
+        "title": "快速除法",
+        "description": "利用因数和巧妙估算。"
+      }
+    },
+    "whyTitle": "💡 为什么要学习快速计算？",
+    "whyDescription": "心算可以帮助你在考试中节省时间、快速估算结果并锻炼专注力。这里的技巧不只是背诵——每个技巧都有<strong>代数和数学逻辑</strong>作为依据，你可以亲自验证。",
+    "backToMenu": "← 返回主菜单"
   }
 }

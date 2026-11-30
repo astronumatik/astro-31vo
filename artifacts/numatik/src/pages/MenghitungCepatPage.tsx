@@ -16,84 +16,70 @@ import {
 } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { playPopSound } from "@/hooks/useAudio";
+import { Trans, useTranslation } from "react-i18next";
 
 const topics = [
   {
-    label: "PERKALIAN DENGAN 11",
+    key: "multiplyBy11",
     icon: Hash,
     path: "/menghitung-cepat/perkalian-11",
-    desc: "Trik menjumlah digit bersebelahan",
     color: "text-sky-400",
     border: "border-sky-500/30 hover:border-sky-400/60",
-    ready: true,
   },
   {
-    label: "KUADRAT BILANGAN BERAKHIRAN 5",
+    key: "squareEnding5",
     icon: Square,
     path: "/menghitung-cepat/kuadrat-berakhiran-5",
-    desc: "n × (n+1) lalu tambahkan 25",
     color: "text-emerald-400",
     border: "border-emerald-500/30 hover:border-emerald-400/60",
-    ready: true,
   },
   {
-    label: "KUADRAT CEPAT UMUM",
+    key: "generalSquares",
     icon: Calculator,
     path: "/menghitung-cepat/kuadrat-cepat",
-    desc: "Metode (a+b)² dan (a−b)²",
     color: "text-violet-400",
     border: "border-violet-500/30 hover:border-violet-400/60",
-    ready: true,
   },
   {
-    label: "PERKALIAN BILANGAN DEKAT 100",
+    key: "near100Multiplication",
     icon: Target,
     path: "/menghitung-cepat/perkalian-dekat-100",
-    desc: "Trik Vedic: selisih dari 100",
     color: "text-orange-400",
     border: "border-orange-500/30 hover:border-orange-400/60",
-    ready: true,
   },
   {
-    label: "PERSENTASE CEPAT",
+    key: "quickPercentages",
     icon: Percent,
     path: "/menghitung-cepat/persentase-cepat",
-    desc: "Hitung % tanpa kalkulator",
     color: "text-pink-400",
     border: "border-pink-500/30 hover:border-pink-400/60",
-    ready: true,
   },
   {
-    label: "PENJUMLAHAN & PENGURANGAN CEPAT",
+    key: "quickAdditionSubtraction",
     icon: Plus,
     path: "/menghitung-cepat/penjumlahan-pengurangan",
-    desc: "Kompensasi dan pengelompokan",
     color: "text-cyan-400",
     border: "border-cyan-500/30 hover:border-cyan-400/60",
-    ready: true,
   },
   {
-    label: "PERKALIAN DUA DIGIT",
+    key: "twoDigitMultiplication",
     icon: X,
     path: "/menghitung-cepat/perkalian-dua-digit",
-    desc: "Metode silang & FOIL mental",
     color: "text-yellow-400",
     border: "border-yellow-500/30 hover:border-yellow-400/60",
-    ready: true,
   },
   {
-    label: "PEMBAGIAN CEPAT",
+    key: "quickDivision",
     icon: Divide,
     path: "/menghitung-cepat/pembagian-cepat",
-    desc: "Faktor & estimasi cerdas",
     color: "text-rose-400",
     border: "border-rose-500/30 hover:border-rose-400/60",
-    ready: true,
   },
 ];
 
 const MenghitungCepatPage = () => {
   const navigate = useNavigate();
+  const { t } = useTranslation();
 
   const handleClick = (path: string) => {
     playPopSound();
@@ -107,20 +93,20 @@ const MenghitungCepatPage = () => {
       <div className="relative z-10 max-w-3xl w-full px-4 pt-20 pb-12 text-center">
         <Zap className="w-12 h-12 text-yellow-400 mx-auto mb-4" />
         <h1 className="font-display text-2xl md:text-3xl font-bold text-yellow-300 text-glow-cyan mb-2">
-          MENGHITUNG CEPAT
+          {t("fastCalcMenu.title")}
         </h1>
         <p className="text-white/60 text-sm font-body mb-2">
-          Kuasai trik-trik mental math untuk berhitung lebih cepat dan akurat
+          {t("fastCalcMenu.subtitle")}
         </p>
         <div className="flex justify-center gap-2 mb-8">
           <span className="bg-yellow-500/20 border border-yellow-500/40 text-yellow-300 text-xs font-body px-3 py-1 rounded-full">
-            ⚡ Tanpa Kalkulator
+            {t("fastCalcMenu.badges.noCalculator")}
           </span>
           <span className="bg-sky-500/20 border border-sky-500/40 text-sky-300 text-xs font-body px-3 py-1 rounded-full">
-            🧠 Mental Math
+            {t("fastCalcMenu.badges.mentalMath")}
           </span>
           <span className="bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs font-body px-3 py-1 rounded-full">
-            🏆 Cocok untuk ANBK & UN
+            {t("fastCalcMenu.badges.examPractice")}
           </span>
         </div>
 
@@ -133,9 +119,11 @@ const MenghitungCepatPage = () => {
               <Gamepad2 className="w-7 h-7 text-amber-400 mt-0.5 group-hover:scale-110 transition-transform shrink-0" />
               <div>
                 <h3 className="font-display text-sm font-bold text-foreground mb-1 leading-tight">
-                  🎮 GAME LATIHAN HITUNG CEPAT
+                  {t("fastCalcMenu.cards.game.title")}
                 </h3>
-                <p className="text-xs text-muted-foreground font-body">Hajar Mol, Galaksi Defender Math, dan Bubble Pop</p>
+                <p className="text-xs text-muted-foreground font-body">
+                  {t("fastCalcMenu.cards.game.description")}
+                </p>
               </div>
             </div>
           </button>
@@ -148,9 +136,11 @@ const MenghitungCepatPage = () => {
               <BookOpen className="w-7 h-7 text-yellow-400 mt-0.5 group-hover:scale-110 transition-transform shrink-0" />
               <div>
                 <h3 className="font-display text-sm font-bold text-foreground mb-1 leading-tight">
-                  ⭐ TABEL REFERENSI CEPAT
+                  {t("fastCalcMenu.cards.reference.title")}
                 </h3>
-                <p className="text-xs text-muted-foreground font-body">Perkalian 1–10, kuadrat 1–30, kubik, akar, pangkat, prima, pecahan↔persen</p>
+                <p className="text-xs text-muted-foreground font-body">
+                  {t("fastCalcMenu.cards.reference.description")}
+                </p>
               </div>
             </div>
           </button>
@@ -163,9 +153,11 @@ const MenghitungCepatPage = () => {
               <Brain className="w-7 h-7 text-fuchsia-400 mt-0.5 group-hover:scale-110 transition-transform shrink-0" />
               <div>
                 <h3 className="font-display text-sm font-bold text-foreground mb-1 leading-tight">
-                  🧠 LATIHAN FLASHCARD
+                  {t("fastCalcMenu.cards.flashcards.title")}
                 </h3>
-                <p className="text-xs text-muted-foreground font-body">Kuis kilat berbasis tabel: perkalian, kuadrat, kubik, akar, atau pecahan↔persen</p>
+                <p className="text-xs text-muted-foreground font-body">
+                  {t("fastCalcMenu.cards.flashcards.description")}
+                </p>
               </div>
             </div>
           </button>
@@ -179,12 +171,16 @@ const MenghitungCepatPage = () => {
               style={{ animationDelay: `${i * 0.07}s` }}
             >
               <div className="flex items-start gap-4">
-                <topic.icon className={`w-7 h-7 ${topic.color} mt-0.5 group-hover:scale-110 transition-transform shrink-0`} />
+                <topic.icon
+                  className={`w-7 h-7 ${topic.color} mt-0.5 group-hover:scale-110 transition-transform shrink-0`}
+                />
                 <div>
                   <h3 className="font-display text-sm font-bold text-foreground mb-1 leading-tight">
-                    {topic.label}
+                    {t(`fastCalcMenu.topics.${topic.key}.title`)}
                   </h3>
-                  <p className="text-xs text-muted-foreground font-body">{topic.desc}</p>
+                  <p className="text-xs text-muted-foreground font-body">
+                    {t(`fastCalcMenu.topics.${topic.key}.description`)}
+                  </p>
                 </div>
               </div>
             </button>
@@ -192,19 +188,28 @@ const MenghitungCepatPage = () => {
         </div>
 
         <div className="mt-10 bg-yellow-500/10 border border-yellow-500/30 rounded-xl p-4 text-left">
-          <p className="text-yellow-300 font-body text-sm font-bold mb-1">💡 Mengapa Belajar Menghitung Cepat?</p>
+          <p className="text-yellow-300 font-body text-sm font-bold mb-1">
+            {t("fastCalcMenu.whyTitle")}
+          </p>
           <p className="text-white/70 text-xs font-body leading-relaxed">
-            Kemampuan berhitung cepat di kepala (<em>mental math</em>) membantu kamu menghemat waktu saat ujian,
-            memperkirakan hasil dengan cepat, dan melatih konsentrasi. Trik-trik di sini bukan sekadar hafalan —
-            setiap trik memiliki dasar <strong className="text-cyan-300">aljabar dan logika matematika</strong> yang bisa kamu buktikan sendiri.
+            <Trans
+              i18nKey="fastCalcMenu.whyDescription"
+              components={{
+                em: <em />,
+                strong: <strong className="text-cyan-300" />,
+              }}
+            />
           </p>
         </div>
 
         <button
-          onClick={() => { playPopSound(); navigate("/menu"); }}
+          onClick={() => {
+            playPopSound();
+            navigate("/menu");
+          }}
           className="mt-8 text-sm text-muted-foreground hover:text-primary transition-colors font-body cursor-pointer"
         >
-          ← Kembali ke Menu Utama
+          {t("fastCalcMenu.backToMenu")}
         </button>
       </div>
     </div>

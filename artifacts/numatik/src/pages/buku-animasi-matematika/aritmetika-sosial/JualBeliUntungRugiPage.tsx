@@ -1028,7 +1028,7 @@ const JualBeliUntungRugiPage = () => {
                   <p className="font-body text-sm text-white leading-relaxed">{t.c1Q}</p>
                 </div>
                 <figure>
-                  <img src="/images/image_1775640978525.png" alt={lang === "id" ? "Pedagang beras di pasar" : lang === "ja" ? "市場の米商人" : "Rice merchant at market"} className="w-full rounded-xl object-cover" />
+                  <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795934589/image_1775640978525_yktw8g.png" alt={lang === "id" ? "Pedagang beras di pasar" : lang === "ja" ? "市場の米商人" : "Rice merchant at market"} className="w-full rounded-xl object-cover" />
                   <figcaption className="font-body text-xs text-white/50 text-center mt-2">
                     <a href="https://infoburuh.com/wp-content/uploads/2022/12/Harga_Beras_Indonesia_Disebut_Bank_Dunia_Paling_Mahal_di_Asia_Tenggara.jpg" target="_blank" rel="noopener noreferrer" className="underline hover:text-white/80">{lang === "id" ? "sumber gambar" : lang === "ja" ? "画像出典" : "image source"}</a>
                   </figcaption>

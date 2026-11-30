@@ -1642,7 +1642,7 @@ const PenjumlahanBilanganBulatPage = () => {
                   </p>
                   <figure className="flex flex-col items-center gap-2">
                     <img
-                      src="/images/termometer-penjumlahan.png"
+                      src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795934895/termometer-penjumlahan_zkdkqh.png"
                       alt={c.imgAlt}
                       className="w-full max-w-xl rounded-lg shadow-lg border border-white/10"
                     />

@@ -1,10 +1,21 @@
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { useLanguage, type Language } from "@/contexts/LanguageContext";
 import Starfield from "@/components/Starfield";
 import PageNavigation from "@/components/PageNavigation";
 import { playPopSound } from "@/hooks/useAudio";
+import { pickLang } from "@/lib/pickLang";
 import { InlineMath } from "react-katex";
 import "katex/dist/katex.min.css";
+
+const decimalExamples = {
+  id: ["0{,}6", "0{,}35", "0{,}125", "1{,}8", "2{,}04", "3{,}75"],
+  en: ["0.6", "0.35", "0.125", "1.8", "2.04", "3.75"],
+  "ms-MY": ["0.6", "0.35", "0.125", "1.8", "2.04", "3.75"],
+  ja: ["0.6", "0.35", "0.125", "1.8", "2.04", "3.75"],
+  "zh-CN": ["0.6", "0.35", "0.125", "1.8", "2.04", "3.75"],
+  ru: ["0{,}6", "0{,}35", "0{,}125", "1{,}8", "2{,}04", "3{,}75"],
+} satisfies Record<Language, string[]>;
 
 /* ── Reusable atoms ───────────────────────────────────── */
 const F = ({ n, d }: { n: string; d: string }) => (
@@ -134,6 +145,8 @@ const SoalEmpat = () => {
 /* ── Soal 5 ───────────────────────────────────────────── */
 const SoalLima = () => {
   const { t } = useTranslation();
+  const { language } = useLanguage();
+  const values = pickLang(decimalExamples, language);
   return (
     <div className="space-y-4">
       <p className="font-body text-sm text-white/90 leading-relaxed">
@@ -141,16 +154,16 @@ const SoalLima = () => {
       </p>
       <div className="grid grid-cols-2 gap-3 pl-1">
         {[
-          { l: "a", val: "0{,}6" },
-          { l: "b", val: "0{,}35" },
-          { l: "c", val: "0{,}125" },
-          { l: "d", val: "1{,}8" },
-          { l: "e", val: "2{,}04" },
-          { l: "f", val: "3{,}75" },
-        ].map(({ l, val }) => (
+          { l: "a", valueIndex: 0 },
+          { l: "b", valueIndex: 1 },
+          { l: "c", valueIndex: 2 },
+          { l: "d", valueIndex: 3 },
+          { l: "e", valueIndex: 4 },
+          { l: "f", valueIndex: 5 },
+        ].map(({ l, valueIndex }) => (
           <div key={l} className="flex items-center gap-2.5 bg-rose-500/5 border border-rose-500/15 rounded-lg px-3 py-2">
             <SubLabel letter={l} color="bg-rose-500/20 text-rose-300 border border-rose-400/30" />
-            <InlineMath math={val} />
+            <InlineMath math={values[valueIndex]} />
             <span className="text-white/25 text-sm ml-auto">=</span>
             <span className="text-white/20 text-sm">…</span>
           </div>

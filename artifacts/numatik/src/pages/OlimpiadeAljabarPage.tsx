@@ -509,7 +509,7 @@ const latihanOlimpiade: SoalOlimpiade[] = [
   },
   {
     no: 5,
-    soal: "OSN Matematika 2007 Tingkat Kota\nPerhatikan gambar berikut. Jika bilangan pada daerah persegi tidak diarsir diperoleh dengan menjumlahkan dua bilangan pada persegi tidak diarsir di bawah dan terhubung dengannya maka nilai $x$ adalah ...\n[IMAGE:https://drive.google.com/thumbnail?id=1C5J-SvUCjxjvg5bQ2VaSYfNdu3e_o_TZ&sz=w800|small]",
+    soal: "OSN Matematika 2007 Tingkat Kota\nPerhatikan gambar berikut. Jika bilangan pada daerah persegi tidak diarsir diperoleh dengan menjumlahkan dua bilangan pada persegi tidak diarsir di bawah dan terhubung dengannya maka nilai $x$ adalah ...\n[IMAGE:https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016787/ALJABAR_LATIHAN_OLIMP_NO_5_xzcexv.png|small]",
     options: ["A. $1$", "B. $6$", "C. $9$", "D. $27$", "E. $54$"],
     jawaban: "C. $9$",
     pembahasan: {
@@ -576,7 +576,7 @@ const latihanOlimpiade: SoalOlimpiade[] = [
   },
   {
     no: 9,
-    soal: "OSN Matematika 2013 Tingkat Kota\nDiberikan tabel bilangan berikut:\n[IMAGE:https://drive.google.com/thumbnail?id=1DHfkf19p61hjxSarVMqGfFC8m_RaOPpr&sz=w800|small]\nJika diketahui bahwa jumlah masing-masing baris, kolom dan diagonal adalah sama, maka nilai $x + y$ adalah …",
+    soal: "OSN Matematika 2013 Tingkat Kota\nDiberikan tabel bilangan berikut:\n[IMAGE:https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016781/ALJABAR_LATIHAN_OLIMP_NO_9_nytd8j.png|small]\nJika diketahui bahwa jumlah masing-masing baris, kolom dan diagonal adalah sama, maka nilai $x + y$ adalah …",
     options: [],
     jawaban: "$x + y = -3$",
     pembahasan: {
@@ -647,7 +647,7 @@ const latihanOlimpiade: SoalOlimpiade[] = [
   },
   {
     no: 13,
-    soal: "OSN Matematika 2022 Tingkat Kota\nBerikut ini adalah sel $3 \\times 3$ yang akan diisi dengan bilangan bulat positif sedemikian sehingga jumlah 3 bilangan dalam setiap baris, kolom maupun diagonal sama.\n[IMAGE:https://drive.google.com/thumbnail?id=1jK9qg-E8xKqznZcYnzfRZgZnT-UXhZ9A&sz=w800|small]\nJika $n$ adalah nilai terkecil yang mungkin untuk mengisi sel pojok kiri atas, maka jumlah semua bilangan yang berada di keempat sel pojok adalah ...",
+    soal: "OSN Matematika 2022 Tingkat Kota\nBerikut ini adalah sel $3 \\times 3$ yang akan diisi dengan bilangan bulat positif sedemikian sehingga jumlah 3 bilangan dalam setiap baris, kolom maupun diagonal sama.\n[IMAGE:https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016776/ALJABAR_LATIHAN_OLIMP_NO_13_b5j2ku.png|small]\nJika $n$ adalah nilai terkecil yang mungkin untuk mengisi sel pojok kiri atas, maka jumlah semua bilangan yang berada di keempat sel pojok adalah ...",
     options: ["A. $104$", "B. $105$", "C. $107$", "D. $110$"],
     jawaban: "C. $107$",
     pembahasan: {

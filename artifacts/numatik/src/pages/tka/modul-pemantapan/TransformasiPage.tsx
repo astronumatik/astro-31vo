@@ -144,7 +144,7 @@ const DilatasiSegitigaGrid = () => {
   );
 };
 
-const uploadedTranslasiKongruenImage = "/tka-transformasi-kongruen-translasi.png";
+const uploadedTranslasiKongruenImage = "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796013349/tka-transformasi-kongruen-translasi_1_isdoii.png";
 
 // `no` is the stable source key for answer/variant lookup; array order sets the displayed number.
 const latihanDasarSource: LatihanSoal[] = [
@@ -391,7 +391,7 @@ const latihanDasar: LatihanSoal[] = latihanDasarSource
       : soal
   ));
 
-const uploadedRefleksiImage = "/soal-refleksi-segitiga-klm.png";
+const uploadedRefleksiImage = "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796013688/soal-refleksi-segitiga-klm_qkuwf0.png";
 
 const uploadedContohSoal: LatihanSoal[] = [
   {

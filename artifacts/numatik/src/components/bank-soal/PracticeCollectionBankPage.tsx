@@ -1,5 +1,7 @@
 import type { ComponentType } from "react";
-import PageNavigation, { PageNavigationVisibilityContext } from "@/components/PageNavigation";
+import PageNavigation, {
+  PageNavigationVisibilityContext,
+} from "@/components/PageNavigation";
 import { StarfieldVisibilityContext } from "@/components/Starfield";
 
 export interface PracticeCollectionSection {
@@ -11,12 +13,20 @@ interface PracticeCollectionBankPageProps {
   title: string;
   subtitle: string;
   sections: PracticeCollectionSection[];
+  uiText?: {
+    sourceNote: string;
+    instruction: string;
+  };
 }
 
 export default function PracticeCollectionBankPage({
   title,
   subtitle,
   sections,
+  uiText = {
+    sourceNote: "Seluruh soal diambil langsung dari Tugas-Latihan Mandiri.",
+    instruction: "Kerjakan soal-soal berikut lengkap dengan caranya.",
+  },
 }: PracticeCollectionBankPageProps) {
   return (
     <main className="practice-collection relative min-h-screen bg-background px-4 py-10 text-foreground">
@@ -95,27 +105,33 @@ export default function PracticeCollectionBankPage({
           <div className="px-5 py-7 text-center md:px-8">
             <div className="mx-auto mb-4 flex items-center justify-center gap-3">
               <span className="h-px w-12 bg-primary/50" />
-              <span className="text-[10px] font-bold uppercase tracking-[0.24em] text-primary">Numatik</span>
+              <span className="text-[10px] font-bold uppercase tracking-[0.24em] text-primary">
+                Numatik
+              </span>
               <span className="h-px w-12 bg-primary/50" />
             </div>
-            <h1 className="text-balance text-2xl font-bold text-primary md:text-3xl">{title}</h1>
-            <p className="mt-2 text-sm font-medium text-muted-foreground">{subtitle}</p>
+            <h1 className="text-balance text-2xl font-bold text-primary md:text-3xl">
+              {title}
+            </h1>
+            <p className="mt-2 text-sm font-medium text-muted-foreground">
+              {subtitle}
+            </p>
             <p className="mt-4 text-xs text-muted-foreground/80">
-              Seluruh soal diambil langsung dari Tugas-Latihan Mandiri.
+              {uiText.sourceNote}
             </p>
           </div>
         </header>
 
         <div className="practice-questions">
           <p className="mb-6 text-sm font-body text-yellow-400">
-            Kerjakan soal-soal berikut lengkap dengan caranya.
+            {uiText.instruction}
           </p>
           {sections.map(({ Page }, index) => (
             <div key={index}>
               <StarfieldVisibilityContext.Provider value={false}>
-              <PageNavigationVisibilityContext.Provider value={false}>
-                <Page />
-              </PageNavigationVisibilityContext.Provider>
+                <PageNavigationVisibilityContext.Provider value={false}>
+                  <Page />
+                </PageNavigationVisibilityContext.Provider>
               </StarfieldVisibilityContext.Provider>
             </div>
           ))}

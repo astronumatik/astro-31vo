@@ -41,7 +41,7 @@ const CoinFace = ({ side, size = 96, alt }: { side: "angka" | "gambar"; size?: n
     className="rounded-full overflow-hidden border-2 border-yellow-400/60 shadow-lg shadow-yellow-900/40 shrink-0"
   >
     <img
-      src={"/images/koin_fix_1776223721630.png"}
+      src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795934062/koin_fix_1776223721630_vjfoau.png"
       alt={alt ?? (side === "angka" ? "Angka" : "Gambar")}
       style={{
         width: size * 2,

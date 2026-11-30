@@ -2170,9 +2170,6 @@ function getVolExamples(language: Language): Ex[] {
     level: "SULIT", color: "text-red-400", bg: "bg-red-950/30", border: "border-red-700/50", badgeBg: "bg-red-900/60",
     question: (
       <div className="text-sm text-white/85 font-body space-y-3">
-        <div className="flex justify-center">
-          <img src={"/images/image_1780761862129.png"} alt="Bak mandi tabung" className="max-h-32 object-contain rounded" />
-        </div>
         {language === "id" ? (
           <>
             <p>Sebuah bak mandi terbuat dari drum plastik yang dipotong. Drum tersebut memiliki diameter <InlineMath math="60 \text{ cm}" />, tinggi <InlineMath math="42 \text{ cm}" />, dan berisi air dengan tinggi <strong className="text-red-300">seperempat</strong> dari tinggi tabung.</p>

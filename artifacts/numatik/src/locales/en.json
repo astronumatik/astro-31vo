@@ -306,6 +306,7 @@
     "resultLabel": "Conversion Result",
     "conversionLadder": "Conversion Scale",
     "backToMenu": "← Back to Menu",
+    "swapUnits": "Swap units",
     "categories": {
       "panjang": "Length",
       "massa": "Mass/Weight",
@@ -324,7 +325,89 @@
     "history": "History",
     "closeHistory": "Close",
     "noHistory": "No history yet",
-    "expressionEditor": "Expression editor — tap to position cursor"
+    "expressionEditor": "Expression editor — tap to position cursor",
+    "openHistory": "Open calculation history",
+    "moveCursorLeft": "Move cursor left",
+    "moveCursorRight": "Move cursor right",
+    "changeDisplayMode": "Change display mode",
+    "angleModeDegrees": "Angle mode: degrees (tap to switch)",
+    "angleModeRadians": "Angle mode: radians (tap to switch)",
+    "toggleShift": "Toggle shift functions",
+    "toggleAlpha": "Toggle alpha functions",
+    "deleteExpression": "Delete character before cursor",
+    "clearExpression": "Clear expression",
+    "recallMemory": "Recall memory value",
+    "clearMemory": "Clear memory",
+    "memoryAdd": "Add result to memory",
+    "memorySubtract": "Subtract result from memory",
+    "insertAnswer": "Insert answer",
+    "insertPreviousAnswer": "Insert previous answer value",
+    "error": "Error",
+    "syntaxError": "Syntax error",
+    "modes": {
+      "normal": "NORM",
+      "math": "MATH",
+      "fraction": "FRAC"
+    },
+    "buttons": {
+      "matrix": "MATRIX",
+      "vector": "VECTOR",
+      "function": "FUNC",
+      "statistics": "STAT",
+      "complex": "CMPLX",
+      "distribution": "DISTR",
+      "copy": "COPY",
+      "paste": "PASTE",
+      "random": "RAND",
+      "previousAnswer": "PreAns",
+      "polar": "POL",
+      "gcd": "GCD",
+      "lcm": "LCM",
+      "modulo": "mod",
+      "clearMemory": "CLR M",
+      "recallMemory": "RCL"
+    }
+  },
+  "bankSoalPage": {
+    "title": "QUESTION BANK",
+    "subtitle": "A complete collection of junior high school math questions",
+    "backToMenu": "← Back to Menu",
+    "topics": {
+      "integers": {
+        "label": "INTEGERS",
+        "headline": "QUESTION BANK & SOLUTIONS",
+        "subheadline": "Topic: Integers (Junior High School)"
+      },
+      "rationalNumbers": { "label": "RATIONAL NUMBERS" },
+      "algebra": { "label": "ALGEBRA" },
+      "linearEquationsInequalities": {
+        "label": "LINEAR EQUATIONS AND INEQUALITIES IN ONE VARIABLE"
+      },
+      "ratio": { "label": "RATIO" },
+      "socialArithmetic": { "label": "SOCIAL ARITHMETIC" },
+      "linesAngles": { "label": "LINES AND ANGLES" },
+      "trianglesQuadrilaterals": { "label": "TRIANGLES AND QUADRILATERALS" },
+      "sets": { "label": "SETS" },
+      "numberPatterns": { "label": "NUMBER PATTERNS" },
+      "cartesianCoordinates": { "label": "CARTESIAN COORDINATES" },
+      "relationsFunctions": { "label": "RELATIONS AND FUNCTIONS" },
+      "linearSystemsTwoVariables": {
+        "label": "SYSTEMS OF LINEAR EQUATIONS IN TWO VARIABLES"
+      },
+      "straightLineEquations": { "label": "STRAIGHT-LINE EQUATIONS" },
+      "pythagoreanTheorem": { "label": "PYTHAGOREAN THEOREM" },
+      "circle": { "label": "CIRCLE" },
+      "circleTangents": { "label": "TANGENTS TO A CIRCLE (ENRICHMENT)" },
+      "polyhedra": { "label": "POLYHEDRA" },
+      "exponents": { "label": "EXPONENTS" },
+      "similarityCongruence": { "label": "SIMILARITY AND CONGRUENCE" },
+      "geometricTransformations": { "label": "GEOMETRIC TRANSFORMATIONS" },
+      "curvedSurfaceSolids": { "label": "SOLIDS WITH CURVED SURFACES" },
+      "statistics": { "label": "STATISTICS" },
+      "probability": { "label": "PROBABILITY" },
+      "quadraticEquations": { "label": "QUADRATIC EQUATIONS (ENRICHMENT)" },
+      "quadraticFunctions": { "label": "QUADRATIC FUNCTIONS (ENRICHMENT)" }
+    }
   },
   "formulas": {
     "title": "FORMULA COLLECTION",
@@ -550,7 +633,7 @@
           "instruction": "A truck carries <f1/> tonnes of rice from warehouse A, <f2/> tonnes from warehouse B, and <f3/> tonnes from warehouse C. How many tonnes of rice does the truck carry in total?"
         },
         "q9": {
-          "context": "Mrs Sari has a plot of land of 480 m². From this land, <f1/> is used for a house, <f2/> is made into a flower garden, and the rest is used as a vegetable garden.",
+          "context": "A landowner has a plot of land measuring 480 m². Of this land, <f1/> is used for a house, <f2/> for a flower garden, and the rest for a vegetable garden.",
           "itemA": "What fraction of the land is used as a vegetable garden?",
           "itemB": "Calculate the area of land used as a vegetable garden!"
         }
@@ -573,7 +656,7 @@
           "instruction": "Solve the following problems using the distributive property!"
         },
         "q5": {
-          "instruction": "The price of 1 kg of rice is <f1/> of the price of 1 kg of chicken. The price of 1 kg of chicken is <f2/> of the price of 1 kg of sea fish. If the price of 1 kg of sea fish is Rp40,000, how much does 1 kg of rice cost?"
+          "instruction": "The price of 1 kg of rice is <f1/> of the price of 1 kg of chicken. The price of 1 kg of chicken is <f2/> of the price of 1 kg of sea fish. If the price of 1 kg of sea fish is $40,000, how much does 1 kg of rice cost?"
         },
         "q6": {
           "instruction": "A tanker truck carries enough petrol to fill 36 large canisters and 48 small canisters. Each large canister holds <f1/> litres and each small canister holds <f2/> litres. How many litres of petrol are in the tanker truck?"
@@ -654,7 +737,7 @@
           "instruction": "Solve the following word problems!",
           "items": {
             "a": "A ribbon 3 metres long is cut into 8 equal pieces. How long is each piece? Express your answer as a decimal!",
-            "b": "Budi's daily quiz score is 17 out of 20 questions answered correctly. Express Budi's score as a decimal!",
+            "b": "A student answered 17 out of 20 questions correctly on a daily quiz. Express the student's score as a decimal!",
             "c": "A trader has 5 kg of sugar to be distributed equally into 8 plastic bags. How many kilograms are in each bag? Express as a decimal!"
           }
         },
@@ -662,7 +745,7 @@
           "instruction": "Find information or do a simple measurement, then express the result as a decimal!",
           "items": {
             "a": "Measure the height of 5 classmates (in metres). Calculate the average and express it as a decimal!",
-            "b": "Find the price of 3 types of food at the school canteen. Express each price as a fraction of Rp10,000, then convert to a decimal!",
+            "b": "Find the price of 3 types of food at the school canteen. Express each price as a fraction of $10,000, then convert to a decimal!",
             "c": "From the last maths test results, what fraction (as a decimal) of your classmates scored above 70?"
           }
         }
@@ -692,7 +775,7 @@
         },
         "q3": {
           "instruction": "Find each of the following values!",
-          "itemA": "of Rp4,800",
+          "itemA": "of $4,800",
           "itemB": "of 1 hour (in minutes)",
           "itemC": "of 1 kg (in ounces)",
           "itemD": "of 16 litres (in mL)"
@@ -714,14 +797,14 @@
         },
         "q8": {
           "instruction": "Find each of the following values!",
-          "itemA": "8% of Rp75,000",
+          "itemA": "8% of $75,000",
           "itemBSuffix": "of 60 kg"
         },
         "q9": {
           "instruction": "A class has 50 students, 36% of whom are male. How many female students are in the class?"
         },
         "q10": {
-          "instruction": "The price of a school bag is 35% more expensive than a pencil case priced at Rp60,000. Calculate the price of the school bag!"
+          "instruction": "The price of a school bag is 35% more expensive than a pencil case priced at $60,000. Calculate the price of the school bag!"
         }
       },
       "artiSenilai": {
@@ -729,6 +812,10 @@
         "pageTitle2": "AND COMPARING FRACTIONS",
         "pageSubtitle": "Grade 7 · Fractions · Self-Practice",
         "badgeSoal": "8 Essay Questions",
+        "diagrams": {
+          "diagram1c": "Fraction diagram for question 1, part c",
+          "diagram1d": "Fraction diagram for question 1, part d"
+        },
         "tags": {
           "q1": "Diagram",
           "q2": "Creativity",
@@ -835,7 +922,7 @@
           "instruction": "Take measurements or collect data, then solve using addition and subtraction of decimals!",
           "items": {
             "a": "Measure the length of your study desk, the width of your bedroom window, and the height of your chair (in metres). Calculate the sum and difference of any two measurements!",
-            "b": "Record the prices of three foods you buy today (in tens of thousands of rupiah). Express them as decimals, then calculate the total spending and the change from Rp50,000!",
+            "b": "Record the prices of three foods you buy today (in tens of dollars). Express them as decimals, then calculate the total spending and the change from $50!",
             "c": "Look at the weather report for your city over the last 3 days. Record the highest and lowest temperature each day. Calculate the average difference between the highest and lowest temperatures!"
           }
         }
@@ -927,7 +1014,10 @@
         "q5": {
           "instructionPre": "The area of a rectangle is",
           "instructionMid": "and its length is",
-          "instructionPost": ". Find the width of the rectangle!"
+          "instructionPost": ". Find the width of the rectangle!",
+          "areaLabel": "A",
+          "lengthLabel": "l",
+          "widthLabel": "w"
         },
         "q6": {
           "instruction": "A ribbon roll is <s>2.16 m</s> long. It is cut into equal-length pieces with a remainder of <s>6 cm</s>. How many pieces can be cut if each piece is longer than <m/>?",
@@ -989,7 +1079,10 @@
           "instruction": "Find the <s>estimated quotient</s> for each of the following!"
         },
         "q8": {
-          "instruction": "A rectangular field measures <m1/> long and <m2/> wide. Find the <s>estimated area</s> of the field by rounding the length and width to the nearest whole number!"
+          "instruction": "A rectangular field measures <m1/> long and <m2/> wide. Find the <s>estimated area</s> of the field by rounding the length and width to the nearest whole number!",
+          "lengthLabel": "l",
+          "widthLabel": "w",
+          "areaFormula": "A ≈ … × … = … m²"
         }
       }
     },
@@ -1029,6 +1122,15 @@
         }
       },
       "pengertianUnsur": {
+        "titleLine1": "CONCEPTS AND ELEMENTS OF",
+        "titleLine2": "ALGEBRAIC EXPRESSIONS",
+        "grade": "Grade 7",
+        "subject": "Algebra",
+        "breadcrumb": "Self-Practice Tasks",
+        "essayCount": "3 Essay Questions",
+        "diagramBoxLabel": "Box containing n marbles",
+        "looseMarblesLabel": "Five loose marbles",
+        "backTo": "← Back to Algebra",
         "q1": {
           "tag": "Like Terms",
           "instruction": "Determine the number of terms and group the like terms in the following algebraic expressions!"
@@ -6599,5 +6701,65 @@
     "forest": "Green Forest",
     "pastel": "Pastel"
   },
-  "languageContinueText": "Continue to Main Menu"
+  "languageContinueText": "Continue to Main Menu",
+  "fastCalcMenu": {
+    "title": "QUICK MATH",
+    "subtitle": "Master mental math tricks to calculate faster and more accurately",
+    "badges": {
+      "noCalculator": "⚡ No Calculator",
+      "mentalMath": "🧠 Mental Math",
+      "examPractice": "🏆 School Exam Practice"
+    },
+    "cards": {
+      "game": {
+        "title": "🎮 QUICK MATH GAMES",
+        "description": "Play Hajar Mol, Galaksi Defender Math, and Bubble Pop."
+      },
+      "reference": {
+        "title": "⭐ QUICK REFERENCE TABLE",
+        "description": "Multiplication tables 1–10, squares 1–30, cubes, roots, powers, prime numbers, fractions↔percentages."
+      },
+      "flashcards": {
+        "title": "🧠 FLASHCARD PRACTICE",
+        "description": "Quick table-based quizzes: multiplication, squares, cubes, roots, or fractions↔percentages."
+      }
+    },
+    "topics": {
+      "multiplyBy11": {
+        "title": "MULTIPLYING BY 11",
+        "description": "Add adjacent digits to multiply by 11."
+      },
+      "squareEnding5": {
+        "title": "SQUARING NUMBERS ENDING IN 5",
+        "description": "Calculate n × (n+1), then add 25."
+      },
+      "generalSquares": {
+        "title": "GENERAL QUICK SQUARING",
+        "description": "The (a+b)² and (a−b)² methods."
+      },
+      "near100Multiplication": {
+        "title": "MULTIPLYING NUMBERS NEAR 100",
+        "description": "Vedic trick: find the difference from 100."
+      },
+      "quickPercentages": {
+        "title": "QUICK PERCENTAGES",
+        "description": "Calculate percentages without a calculator."
+      },
+      "quickAdditionSubtraction": {
+        "title": "QUICK ADDITION & SUBTRACTION",
+        "description": "Use compensation and grouping."
+      },
+      "twoDigitMultiplication": {
+        "title": "TWO-DIGIT MULTIPLICATION",
+        "description": "Cross-multiplication and mental FOIL."
+      },
+      "quickDivision": {
+        "title": "QUICK DIVISION",
+        "description": "Use factors and smart estimation."
+      }
+    },
+    "whyTitle": "💡 Why Learn Quick Math?",
+    "whyDescription": "Mental math helps you save time during exams, estimate results quickly, and improve concentration. These tricks are more than memorization — each one is based on <strong>algebra and mathematical reasoning</strong> that you can prove yourself.",
+    "backToMenu": "← Back to Main Menu"
+  }
 }

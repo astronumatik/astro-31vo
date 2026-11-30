@@ -322,7 +322,7 @@ const RuangSampelPage = () => {
                 <div className="space-y-3">
                   <p className="font-body text-sm font-bold text-white">{t.coinTitle}</p>
                   <div className="flex justify-center">
-                    <img src={"/images/koin_fix_1776223721630.png"} alt={t.coinImgAlt} className="w-44 rounded-lg" />
+                    <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795934062/koin_fix_1776223721630_vjfoau.png" alt={t.coinImgAlt} className="w-44 rounded-lg" />
                   </div>
                   <div className="flex gap-3 justify-center">
                     {[
@@ -347,7 +347,7 @@ const RuangSampelPage = () => {
                 <div className="space-y-3">
                   <p className="font-body text-sm font-bold text-white">{t.dieTitle}</p>
                   <div className="flex justify-center">
-                    <img src={"/images/image_1776223510131.png"} alt={language === "id" ? "Dadu bermuka enam" : language === "en" ? "Six-sided die" : "六面サイコロ"} className="w-60 rounded-lg" />
+                    <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795934062/image_1776223510131_lehqvu.png" alt={language === "id" ? "Dadu bermuka enam" : language === "en" ? "Six-sided die" : "六面サイコロ"} className="w-60 rounded-lg" />
                   </div>
                   <div className="flex gap-2 justify-center flex-wrap">
                     {[1, 2, 3, 4, 5, 6].map((n) => (
@@ -396,7 +396,7 @@ const RuangSampelPage = () => {
                 <div className="space-y-3">
                   <p className="font-body text-sm font-bold text-white">{t.cardTitle}</p>
                   <div className="flex justify-center">
-                    <img src={"/images/image_1776224003366.png"} alt={language === "id" ? "Simbol kartu bridge" : language === "en" ? "Playing card suits" : "トランプのスート"} className="w-44 rounded-lg" />
+                    <img src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795934061/image_1776224003366_odsvy2.png" alt={language === "id" ? "Simbol kartu bridge" : language === "en" ? "Playing card suits" : "トランプのスート"} className="w-44 rounded-lg" />
                   </div>
                   <p className="font-body text-xs text-white/70 leading-relaxed">
                     {language === "id"

@@ -3,10 +3,10 @@ import type { MateriSection, LatihanSoal } from "@/components/tka/TKAPemantapanL
 import { getTkaContohSoal } from "@/data/tkaContohSoal";
 import { tkaBrslLatihanPembahasan } from "@/data/tka/modul-pemantapan/brslLatihanPembahasan";
 import type { ReactNode } from "react";
-import bolaTigaPerempatImage from "@/assets/image_1792232484011.png";
-import duaTopiUlangTahunImage from "@/assets/image_1792232576189.png";
-import nasiTumpengImage from "@/assets/image_1792232780263.png";
-import gedungKubahImage from "@/assets/image_1792233102504.png";
+const bolaTigaPerempatImage = "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947380/image_1792232484011_w6i1s5.png";
+const duaTopiUlangTahunImage = "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947381/image_1792232576189_e03sbw.png";
+const nasiTumpengImage = "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947380/image_1792232780263_aqfcwe.png";
+const gedungKubahImage = "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947379/image_1792233102504_kwaovc.png";
 import {
   BakAirDikurasAnimation,
   BolaDalamTabungAnimation,

@@ -8,6 +8,44 @@ import { AlertCircle } from "lucide-react";
 import { useTheme } from "@/contexts/ThemeContext";
 import "katex/dist/katex.min.css";
 
+const tka2025Images = {
+  bacaan1: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014008/tka-2025-bacaan1_fohgnz.png",
+  soal3p1: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014130/tka-2025-soal3-p1_zjtxli.png",
+  soal3p2: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014127/tka-2025-soal3-p2_wnsxy7.png",
+  soal3p3: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014123/tka-2025-soal3-p3_vhzcja.png",
+  soal5: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014120/tka-2025-soal5_z0p0kx.png",
+  soal7: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014116/tka-2025-soal7_svmkon.png",
+  soal8: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014112/tka-2025-soal8_ghorer.png",
+  soal9: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014109/tka-2025-soal9_nv0chk.png",
+  soal10a: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014104/tka-2025-soal10a_x0g65y.png",
+  soal10b: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014101/tka-2025-soal10b_tvj7ku.png",
+  soal10c: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014097/tka-2025-soal10c_mtdljc.png",
+  soal10d: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014093/tka-2025-soal10d_z7rcxa.png",
+  soal11: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014090/tka-2025-soal11_xfkosz.png",
+  soal12: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014086/tka-2025-soal12_vyswrx.png",
+  soal13: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014083/tka-2025-soal13_jidhxv.png",
+  bacaan2: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014079/tka-2025-bacaan2_wfvfzu.png",
+  soal16: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014076/tka-2025-soal16_qembxs.png",
+  soal17: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014071/tka-2025-soal17_kakyog.png",
+  soal18: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014067/tka-2025-soal18_yi2san.png",
+  soal19: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014065/tka-2025-soal19_etmidm.png",
+  soal20: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014061/tka-2025-soal20_1_g7lqsj.png",
+  soal21: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014057/tka-2025-soal21_ltmha3.png",
+  soal22: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014053/tka-2025-soal22_gdbih1.png",
+  bacaan3: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014050/tka-2025-bacaan3_lk6ouk.png",
+  soal25Tabel: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014046/tka-2025-soal25-tabel_qeh3qf.png",
+  soal25a: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014042/tka-2025-soal25a_m0jrwl.png",
+  soal25b: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014038/tka-2025-soal25b_wwojud.png",
+  soal25c: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014035/tka-2025-soal25c_wo1bcb.png",
+  soal25d: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014030/tka-2025-soal25d_ibzu0c.png",
+  soal26: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014027/tka-2025-soal26_rus6lr.png",
+  soal27Bar: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014023/tka-2025-soal27-bar_jblchn.png",
+  soal27: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014020/tka-2025-soal27_wgo8cr.png",
+  soal28: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014016/tka-2025-soal28_z41ytg.png",
+  soal29: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014013/tka-2025-soal29_eg3qs7.png",
+  soal30: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796014010/tka-2025-soal30_qywgrh.png",
+} as const;
+
 const TKASoalAsli2025Page = () => {
   const navigate = useNavigate();
   const { isDark, theme } = useTheme();
@@ -306,7 +344,7 @@ const TKASoalAsli2025Page = () => {
         hingga voucher. Berikut beberapa penawaran cashback yang ada di aplikasi belanja online Rina.
       </p>
       <div className="mb-3 flex justify-center">
-        <img src="/tka-2025-bacaan1.png" alt="Tabel voucher cashback Bacaan 1" className="max-w-full rounded-lg border border-white/10" />
+        <img src={tka2025Images.bacaan1} alt="Tabel voucher cashback Bacaan 1" className="max-w-full rounded-lg border border-white/10" />
       </div>
       <p className={`text-xs font-body leading-relaxed mb-2 ${isDark ? "text-white/70" : "text-gray-600"}`}>
         <span className={`font-bold ${isDark ? "text-cyan-300" : "text-cyan-600"}`}>Cashback 25% s/d 100RB</span> artinya uang yang dikembalikan sebanyak 25% dari total belanjaan dan tidak lebih dari Rp100.000,00.
@@ -478,17 +516,17 @@ const TKASoalAsli2025Page = () => {
               {
                 key: "p1",
                 correct: "benar",
-                text: <img src="/tka-2025-soal3-p1.png" alt="Pernyataan 1 soal 3" className="landscape-full max-w-full rounded-lg border border-white/10" />,
+                text: <img src={tka2025Images.soal3p1} alt="Pernyataan 1 soal 3" className="landscape-full max-w-full rounded-lg border border-white/10" />,
               },
               {
                 key: "p2",
                 correct: "salah",
-                text: <img src="/tka-2025-soal3-p2.png" alt="Pernyataan 2 soal 3" className="landscape-full max-w-full rounded-lg border border-white/10" />,
+                text: <img src={tka2025Images.soal3p2} alt="Pernyataan 2 soal 3" className="landscape-full max-w-full rounded-lg border border-white/10" />,
               },
               {
                 key: "p3",
                 correct: "salah",
-                text: <img src="/tka-2025-soal3-p3.png" alt="Pernyataan 3 soal 3" className="landscape-full max-w-full rounded-lg border border-white/10" />,
+                text: <img src={tka2025Images.soal3p3} alt="Pernyataan 3 soal 3" className="landscape-full max-w-full rounded-lg border border-white/10" />,
               },
             ]} />
             <PembahasanBtn n={3} />
@@ -599,7 +637,7 @@ const TKASoalAsli2025Page = () => {
               Serikat (FDA).
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal5.png" alt="Tabel suhu penyimpanan FDA soal 5" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal5} alt="Tabel suhu penyimpanan FDA soal 5" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <div className={`border rounded-lg px-3 py-2 mb-3 text-xs font-body ${isDark ? "bg-white/5 border-white/10 text-white/60" : "bg-gray-50 border-gray-200 text-gray-600"}`}>
               <p><span className={`font-semibold ${isDark ? "text-white/80" : "text-gray-700"}`}>Catatan:</span> daging unggas adalah daging yang berasal dari burung ternak seperti ayam, merpati dan sebagainya. Daging merah adalah daging yang berasal dari mamalia ternak seperti sapi, kambing dan sebagainya.</p>
@@ -673,7 +711,7 @@ const TKASoalAsli2025Page = () => {
               Perhatikan diagram panah berikut ini.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal7.png" alt="Tiga diagram panah soal 7" className="landscape-full max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal7} alt="Tiga diagram panah soal 7" className="landscape-full max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm mb-2 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Apakah diagram 1, diagram 2, dan diagram 3 merupakan fungsi?
@@ -719,7 +757,7 @@ const TKASoalAsli2025Page = () => {
               dapat dilihat pada grafik berikut.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal8.png" alt="Grafik tarif pemakaian air PDAM soal 8" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal8} alt="Grafik tarif pemakaian air PDAM soal 8" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm leading-relaxed mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Seseorang menghabiskan biaya{" "}
@@ -767,7 +805,7 @@ const TKASoalAsli2025Page = () => {
               pohon mangga di pekarangan tersebut. Berikut adalah peta pekarangan rumah Ayunda.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal9.png" alt="Peta pekarangan koordinat kartesius soal 9" className="landscape-full max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal9} alt="Peta pekarangan koordinat kartesius soal 9" className="landscape-full max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm leading-relaxed mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Dalam menentukan lokasi penanaman, Ayunda harus mempertimbangkan beberapa faktor
@@ -842,7 +880,7 @@ const TKASoalAsli2025Page = () => {
                   onClick={() => selectAnswer(10, i)}
                 >
                   <img
-                    src={`/tka-2025-soal10${opt.toLowerCase()}.png`}
+                    src={tka2025Images[`soal10${opt.toLowerCase()}` as "soal10a" | "soal10b" | "soal10c" | "soal10d"]}
                     alt={`Pilihan ${opt} soal 10`}
                     className="landscape-full w-full rounded"
                   />
@@ -889,7 +927,7 @@ const TKASoalAsli2025Page = () => {
               Berikut merupakan harga jajanan tradisional kue putu mayang dan kue pancong yang dijual di sebuah bazar makanan.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal11.png" alt="Gambar kue putu mayang dan kue pancong soal 11" className="landscape-full max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal11} alt="Gambar kue putu mayang dan kue pancong soal 11" className="landscape-full max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Berapa harga <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>3 kotak kue putu mayang</span> dan <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>1 kotak kue pancong</span>?
@@ -939,7 +977,7 @@ const TKASoalAsli2025Page = () => {
               Rino, Tiko, dan Bayu pergi ke toko buku untuk membeli buku tulis dan pulpen. Keterangan pembelian:
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal12.png" alt="Keterangan pembelian buku soal 12" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal12} alt="Keterangan pembelian buku soal 12" className="max-w-full rounded-lg border border-white/10" />
             </div>
 
             <p className={`font-body text-sm mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
@@ -978,7 +1016,7 @@ const TKASoalAsli2025Page = () => {
               Naura menggunakan operator seluler "Nusantara Mobile". Naura menuliskan pilihan paket kuota dan harganya dalam bentuk himpunan pasangan berurutan:
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal13.png" alt="Paket kuota Nusantara Mobile soal 13" className="landscape-full max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal13} alt="Paket kuota Nusantara Mobile soal 13" className="landscape-full max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Jika <InlineMath math="x" /> adalah paket kuota dalam GB, rumus fungsi <InlineMath math="f(x)" /> yang menyatakan harga paket kuota adalah …
@@ -1019,7 +1057,7 @@ const TKASoalAsli2025Page = () => {
           <div className={`rounded-xl border p-4 mb-4 ${isDark ? "border-blue-500/30 bg-blue-950/20" : "bg-blue-50 border-blue-200"}`}>
             <p className={`font-display font-bold text-xs mb-2 ${isDark ? "text-blue-300" : "text-blue-600"}`}>📖 BACAAN 2 — untuk menjawab Soal Nomor 14 dan 15</p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-bacaan2.png" alt="Bacaan 2 pola batu bata" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.bacaan2} alt="Bacaan 2 pola batu bata" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm leading-relaxed mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Suatu kompleks X memiliki kebiasaan membuat pagar rumah dengan desain yang unik. Hampir seluruh warga kompleks X menyusun pagar membentuk pola barisan. Desain pagar rumah tersebut disusun menggunakan <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>2 jenis batu bata</span>, yang jika dilihat dari depan batu bata tersebut terlihat berbentuk segitiga dan persegi panjang. Batu bata tersebut disusun membentuk pola seperti gambar di bawah.
@@ -1102,7 +1140,7 @@ const TKASoalAsli2025Page = () => {
               Garis AB dan garis PQ berpotongan di titik Q. Sudut yang terbentuk:
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal16.png" alt="Garis AB dan PQ berpotongan soal 16" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal16} alt="Garis AB dan PQ berpotongan soal 16" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>Nilai <InlineMath math="x" /> yang tepat adalah …</p>
             <MCQ qn={16} correct={1} options={[
@@ -1136,7 +1174,7 @@ const TKASoalAsli2025Page = () => {
               Perhatikan gambar jaring-jaring prisma segitiga berikut.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal17.png" alt="Jaring-jaring prisma segitiga soal 17" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal17} alt="Jaring-jaring prisma segitiga soal 17" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm leading-relaxed mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Sisi tutup pada prisma adalah <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>sisi ABC</span>. Rusuk <span className={`font-bold ${isDark ? "text-cyan-300" : "text-cyan-600"}`}>AC</span> pada sisi tutup akan berhimpit dengan salah satu rusuk pada sisi tegak prisma nomor …
@@ -1168,7 +1206,7 @@ const TKASoalAsli2025Page = () => {
               Perhatikan gambar dua garis sejajar <InlineMath math="p \parallel q" /> yang dipotong transversal berikut ini.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal18.png" alt="Dua garis sejajar p dan q dipotong transversal soal 18" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal18} alt="Dua garis sejajar p dan q dipotong transversal soal 18" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>Berdasarkan gambar tersebut, berapa nilai <InlineMath math="b" />?</p>
             <MCQ qn={18} correct={0} options={[
@@ -1205,7 +1243,7 @@ const TKASoalAsli2025Page = () => {
               Pak Anton baru saja membangun rumah. Ada beberapa bagian dalam rumahnya yang belum terpasang. Salah satunya adalah pagar tangga. Pagar tangga berfungsi untuk pegangan saat naik maupun turun tangga. Berikut adalah gambar tangga Pak Anton.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal19.png" alt="Gambar tangga Pak Anton soal 19" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal19} alt="Gambar tangga Pak Anton soal 19" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm leading-relaxed mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Gambar garis putus-putus adalah rancangan pagar tangga. Setiap anak tangga memiliki tinggi yang sama yaitu <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>25 cm</span>. Tersedia 4 jenis bahan:
@@ -1263,7 +1301,7 @@ const TKASoalAsli2025Page = () => {
               Perhatikan dua segitiga kongruen pada koordinat kartesius berikut.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal20.png" alt="Koordinat kartesius segitiga PQR dan KLM soal 20" className="landscape-full max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal20} alt="Koordinat kartesius segitiga PQR dan KLM soal 20" className="landscape-full max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm leading-relaxed mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Diketahui titik <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>Q = titik K</span>. Segitiga PQR akan ditranslasikan oleh{" "}
@@ -1313,7 +1351,7 @@ const TKASoalAsli2025Page = () => {
               Perhatikan gambar juring pada lingkaran di bawah ini.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal21.png" alt="Gambar juring lingkaran soal 21" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal21} alt="Gambar juring lingkaran soal 21" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>Manakah pernyataan yang benar terkait luas juring A, B, dan C?</p>
             <MCQ qn={21} correct={1} cols={1} options={[
@@ -1350,7 +1388,7 @@ const TKASoalAsli2025Page = () => {
               Perhatikan dua persegi panjang berikut.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal22.png" alt="Dua persegi panjang sebangun soal 22" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal22} alt="Dua persegi panjang sebangun soal 22" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm leading-relaxed mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Diketahui luas persegi panjang yang lebih besar adalah <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>320 cm²</span> dan kedua persegi panjang tersebut <span className={`font-bold ${isDark ? "text-cyan-300" : "text-cyan-600"}`}>sebangun</span>. Berapakah keliling persegi panjang yang lebih kecil?
@@ -1389,7 +1427,7 @@ const TKASoalAsli2025Page = () => {
               Pak Dodi adalah pemasok minyak goreng curah di Pasar Maju. Minyak goreng curah adalah minyak goreng tanpa kemasan khusus dan tidak memiliki label atau merek. Terdapat dua jenis minyak goreng curah yang dijual Pak Dodi yakni jenis A dan jenis B. Masing-masing jenis minyak goreng dimasukkan dalam tangki berikut.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-bacaan3.png" alt="Bacaan 3 tangki minyak goreng" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.bacaan3} alt="Bacaan 3 tangki minyak goreng" className="max-w-full rounded-lg border border-white/10" />
             </div>
           </div>
 
@@ -1475,7 +1513,7 @@ const TKASoalAsli2025Page = () => {
               Karet dan kelapa sangat penting bagi banyak industri di dunia, mulai dari ban hingga makanan. Indonesia adalah penghasil utama keduanya, dan meskipun ada tantangan dalam produksi, kedua komoditas ini tetap penting untuk ekonomi Indonesia dan pasokan global. Berikut adalah data produksi karet dan kelapa di Indonesia.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal25-tabel.png" alt="Tabel produksi karet dan kelapa 2018-2024 soal 25" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal25Tabel} alt="Tabel produksi karet dan kelapa 2018-2024 soal 25" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Berdasarkan data di atas, diagram garis manakah yang menunjukkan penyajian data dari salah satu hasil produksi karet atau kelapa di Indonesia?
@@ -1495,7 +1533,7 @@ const TKASoalAsli2025Page = () => {
                   `}
                   onClick={() => selectAnswer(25, i)}
                 >
-                  <img src={`/tka-2025-soal25${opt.toLowerCase()}.png`} alt={`Pilihan ${opt} soal 25`} className="landscape-full w-full rounded" />
+                  <img src={tka2025Images[`soal25${opt.toLowerCase()}` as "soal25a" | "soal25b" | "soal25c" | "soal25d"]} alt={`Pilihan ${opt} soal 25`} className="landscape-full w-full rounded" />
                   <div className="flex items-center justify-between w-full px-1">
                     <span className={`font-bold ${selectedAnswers[25] === i ? (i === 3 ? (isDark ? "text-green-300" : "text-green-600") : (isDark ? "text-red-300" : "text-red-600")) : (isDark ? "text-white/70" : "text-gray-600")}`}>{opt}.</span>
                     {selectedAnswers[25] !== undefined && i === 3 && <span className={`font-bold ${isDark ? "text-green-400" : "text-green-600"}`}>✓</span>}
@@ -1543,7 +1581,7 @@ const TKASoalAsli2025Page = () => {
               Tory suka sekali bermain game online. Dia selalu mengabaikan batasan waktu dalam bermain game online. Belakangan ini Tory sering merasa gelisah dan mudah marah apabila tidak diijinkan bermain. Dia juga sering merasakan sakit mata dan pusing. Dokter mengatakan bahwa Tory telah kecanduan bermain game online. Tory harus berusaha perlahan-lahan mengontrol waktu bermainnya. Dokter mengatakan bahwa batas waktu maksimal Tory diperbolehkan bermain adalah <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>7 jam dalam satu minggu</span>. Selama <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>12 minggu</span>, waktu bermain game Tory terus dipantau oleh kedua orang tuanya dan dilaporkan ke dokter.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal26.png" alt="Diagram batang durasi Tory bermain game soal 26" className="landscape-full max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal26} alt="Diagram batang durasi Tory bermain game soal 26" className="landscape-full max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Dalam 12 minggu terakhir, Tory paling sering menghabiskan waktu bermain game online setiap minggunya yaitu selama …
@@ -1588,13 +1626,13 @@ const TKASoalAsli2025Page = () => {
               Selama <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>12 minggu</span>, waktu bermain game Tory terus dipantau oleh kedua orang tuanya dan dilaporkan ke dokter.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal27-bar.png" alt="Diagram batang durasi Tory bermain game soal 27" className="landscape-full max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal27Bar} alt="Diagram batang durasi Tory bermain game soal 27" className="landscape-full max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm leading-relaxed mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Dokter dan orang tua Tory memahami bahwa tidak mudah menghilangkan kecanduan bermain game online, namun mereka ingin terus memantau bagaimana perkembangan Tory. Dokter membuat skema sebagai berikut.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal27.png" alt="Diagram fase penyembuhan soal 27" className="landscape-full max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal27} alt="Diagram fase penyembuhan soal 27" className="landscape-full max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm leading-relaxed mb-2 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Dokter memantau dan membandingkan rata-rata jam bermain game online setiap 4 minggu dan menyebutnya sebagai <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>fase</span>.
@@ -1647,7 +1685,7 @@ const TKASoalAsli2025Page = () => {
               Suatu paket terdiri dari <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>20 kotak misteri</span>. Kotak misteri tersebut berisi patung figur karakter yang bernama <span className={`font-bold ${isDark ? "text-blue-300" : "text-blue-600"}`}>Saka</span> dan <span className={`font-bold ${isDark ? "text-pink-300" : "text-pink-600"}`}>Kirana</span>. Berikut ini banyak paket figur karakter yang tersedia dalam satu paket.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal28.png" alt="Figur Saka 8 buah dan Kirana 12 buah soal 28" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal28} alt="Figur Saka 8 buah dan Kirana 12 buah soal 28" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm leading-relaxed mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Riana mengambil <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>3 kotak secara acak</span> dan mendapat <span className={`font-bold ${isDark ? "text-blue-300" : "text-blue-600"}`}>1 Saka + 2 Kirana</span>. Kemudian, <span className={`font-bold ${isDark ? "text-cyan-300" : "text-cyan-600"}`}>Santi</span> akan mengambil 1 kotak misteri. Berapakah peluang Santi mendapatkan <span className={`font-bold ${isDark ? "text-blue-300" : "text-blue-600"}`}>Saka</span>?
@@ -1687,7 +1725,7 @@ const TKASoalAsli2025Page = () => {
               Mesin tetas telur adalah sebuah alat yang digunakan untuk membantu proses penetasan telur. Cara kerja alat atau mesin ini adalah melakukan proses pengeraman tanpa induk dengan menggunakan sebuah lampu pijar. Mesin ini dilengkapi dengan motor yang berfungsi untuk meratakan proses pemanasan telur agar telur dapat menetas secara maksimal. Mesin ini umumnya hanya bisa digunakan untuk menetaskan telur unggas seperti telur ayam, puyuh, bebek, dan entok.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal29.png" alt="Gambar mesin tetas telur soal 29" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal29} alt="Gambar mesin tetas telur soal 29" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <p className={`font-body text-sm leading-relaxed mb-3 ${isDark ? "text-white/80" : "text-gray-700"}`}>
               Penetasan berlangsung selama <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>18 hari</span> terhitung dari awal masuknya telur ke dalam mesin tetas. Dilakukan pengamatan terhadap beberapa telur puyuh dengan usia yang berbeda-beda. Berikut rincian usia telur di mesin tetas tersebut saat ini.
@@ -1747,7 +1785,7 @@ const TKASoalAsli2025Page = () => {
               Seorang guru menyiapkan sejumlah kertas soal ujian yang digulung dan dimasukkan ke dalam sebuah kotak. Setiap kertas berisi kode soal <span className={`font-bold ${isDark ? "text-amber-300" : "text-amber-600"}`}>A, B, atau C</span>.
             </p>
             <div className="mb-3 flex justify-center">
-              <img src="/tka-2025-soal30.png" alt="Guru ujian matematika kode soal A B atau C soal 30" className="max-w-full rounded-lg border border-white/10" />
+              <img src={tka2025Images.soal30} alt="Guru ujian matematika kode soal A B atau C soal 30" className="max-w-full rounded-lg border border-white/10" />
             </div>
             <div className={`border rounded-xl p-4 mb-3 ${isDark ? "bg-cyan-900/15 border-cyan-500/30" : "bg-cyan-50 border-cyan-200"}`}>
               <p className={`text-[10px] font-body font-bold uppercase tracking-wider mb-2 ${isDark ? "text-cyan-400" : "text-cyan-600"}`}>Salinan teks dari gambar</p>

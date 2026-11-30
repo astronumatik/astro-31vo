@@ -306,6 +306,7 @@
     "resultLabel": "Hasil Konversi",
     "conversionLadder": "Tangga Konversi",
     "backToMenu": "← Kembali ke Menu",
+    "swapUnits": "Tukar satuan",
     "categories": {
       "panjang": "Panjang",
       "massa": "Massa/Berat",
@@ -324,7 +325,89 @@
     "history": "Riwayat",
     "closeHistory": "Tutup",
     "noHistory": "Belum ada riwayat",
-    "expressionEditor": "Editor ekspresi — ketuk untuk memposisikan kursor"
+    "expressionEditor": "Editor ekspresi — ketuk untuk memposisikan kursor",
+    "openHistory": "Buka riwayat perhitungan",
+    "moveCursorLeft": "Pindahkan kursor ke kiri",
+    "moveCursorRight": "Pindahkan kursor ke kanan",
+    "changeDisplayMode": "Ubah mode tampilan",
+    "angleModeDegrees": "Mode sudut: derajat (ketuk untuk beralih)",
+    "angleModeRadians": "Mode sudut: radian (ketuk untuk beralih)",
+    "toggleShift": "Alihkan fungsi Shift",
+    "toggleAlpha": "Alihkan fungsi Alpha",
+    "deleteExpression": "Hapus karakter sebelum kursor",
+    "clearExpression": "Hapus seluruh ekspresi",
+    "recallMemory": "Panggil nilai dari memori",
+    "clearMemory": "Hapus nilai memori",
+    "memoryAdd": "Tambahkan hasil ke memori",
+    "memorySubtract": "Kurangi hasil dari memori",
+    "insertAnswer": "Sisipkan jawaban",
+    "insertPreviousAnswer": "Sisipkan nilai jawaban sebelumnya",
+    "error": "Kesalahan",
+    "syntaxError": "Kesalahan sintaks",
+    "modes": {
+      "normal": "BIASA",
+      "math": "MAT",
+      "fraction": "PECAH"
+    },
+    "buttons": {
+      "matrix": "MATRIKS",
+      "vector": "VEKTOR",
+      "function": "FUNGSI",
+      "statistics": "STAT",
+      "complex": "KOMPLEKS",
+      "distribution": "DIST",
+      "copy": "SALIN",
+      "paste": "TEMPEL",
+      "random": "ACAK",
+      "previousAnswer": "JawabSblm",
+      "polar": "POL",
+      "gcd": "FPB",
+      "lcm": "KPK",
+      "modulo": "mod",
+      "clearMemory": "HAPUS",
+      "recallMemory": "AMBIL"
+    }
+  },
+  "bankSoalPage": {
+    "title": "BANK SOAL",
+    "subtitle": "Koleksi lengkap soal-soal matematika SMP",
+    "backToMenu": "← Kembali ke Menu",
+    "topics": {
+      "integers": {
+        "label": "BILANGAN BULAT",
+        "headline": "BANK SOAL & PEMBAHASAN",
+        "subheadline": "Topik: Bilangan Bulat (Tingkat SMP)"
+      },
+      "rationalNumbers": { "label": "BILANGAN RASIONAL" },
+      "algebra": { "label": "ALJABAR" },
+      "linearEquationsInequalities": {
+        "label": "PERSAMAAN DAN PERTIDAKSAMAAN LINEAR SATU VARIABEL"
+      },
+      "ratio": { "label": "PERBANDINGAN" },
+      "socialArithmetic": { "label": "ARITMETIKA SOSIAL" },
+      "linesAngles": { "label": "GARIS DAN SUDUT" },
+      "trianglesQuadrilaterals": { "label": "SEGITIGA DAN SEGIEMPAT" },
+      "sets": { "label": "HIMPUNAN" },
+      "numberPatterns": { "label": "POLA BILANGAN" },
+      "cartesianCoordinates": { "label": "KOORDINAT KARTESIUS" },
+      "relationsFunctions": { "label": "RELASI DAN FUNGSI" },
+      "linearSystemsTwoVariables": {
+        "label": "SISTEM PERSAMAAN LINEAR DUA VARIABEL"
+      },
+      "straightLineEquations": { "label": "PERSAMAAN GARIS LURUS" },
+      "pythagoreanTheorem": { "label": "TEOREMA PYTHAGORAS" },
+      "circle": { "label": "LINGKARAN" },
+      "circleTangents": { "label": "GARIS SINGGUNG LINGKARAN (PENGAYAAN)" },
+      "polyhedra": { "label": "BANGUN RUANG SISI DATAR" },
+      "exponents": { "label": "BILANGAN BERPANGKAT" },
+      "similarityCongruence": { "label": "KESEBANGUNAN DAN KEKONGRUENAN" },
+      "geometricTransformations": { "label": "TRANSFORMASI GEOMETRI" },
+      "curvedSurfaceSolids": { "label": "BANGUN RUANG SISI LENGKUNG" },
+      "statistics": { "label": "STATISTIKA" },
+      "probability": { "label": "PELUANG" },
+      "quadraticEquations": { "label": "PERSAMAAN KUADRAT (PENGAYAAN)" },
+      "quadraticFunctions": { "label": "FUNGSI KUADRAT (PENGAYAAN)" }
+    }
   },
   "formulas": {
     "title": "KUMPULAN RUMUS",
@@ -550,7 +633,7 @@
           "instruction": "Sebuah truk mengangkut <f1/> ton beras dari gudang A, <f2/> ton dari gudang B, dan <f3/> ton dari gudang C. Berapa ton beras yang diangkut truk tersebut seluruhnya?"
         },
         "q9": {
-          "context": "Bu Sari memiliki sebidang tanah seluas 480 m². Dari tanah tersebut, <f1/> bagian dibangun rumah, <f2/> bagian dibuat taman bunga, dan sisanya dijadikan kebun sayur.",
+          "context": "Seseorang memiliki sebidang tanah seluas 480 m². Dari tanah tersebut, <f1/> bagian dibangun rumah, <f2/> bagian dibuat taman bunga, dan sisanya dijadikan kebun sayur.",
           "itemA": "Berapa bagian tanah yang dijadikan kebun sayur?",
           "itemB": "Hitunglah luas tanah yang dijadikan kebun sayur tersebut!"
         }
@@ -654,7 +737,7 @@
           "instruction": "Selesaikan soal cerita berikut!",
           "items": {
             "a": "Sebuah pita sepanjang 3 meter dipotong menjadi 8 bagian sama panjang. Berapa meter panjang setiap potongan pita? Nyatakan jawabanmu dalam bentuk desimal!",
-            "b": "Nilai ulangan harian Budi adalah 17 dari 20 soal yang dijawab benar. Nyatakan nilai Budi tersebut dalam bentuk desimal!",
+            "b": "Seorang siswa menjawab benar 17 dari 20 soal ulangan harian. Nyatakan nilainya dalam bentuk desimal!",
             "c": "Seorang pedagang memiliki 5 kg gula yang akan dibagi rata ke dalam 8 kantong plastik. Berapa kilogram isi setiap kantong? Nyatakan dalam desimal!"
           }
         },
@@ -729,6 +812,10 @@
         "pageTitle2": "DAN MEMBANDINGKAN PECAHAN",
         "pageSubtitle": "Kelas 7 · Pecahan · TUGAS-LATIHAN MANDIRI",
         "badgeSoal": "8 Soal Essay",
+        "diagrams": {
+          "diagram1c": "Diagram pecahan soal 1 bagian c",
+          "diagram1d": "Diagram pecahan soal 1 bagian d"
+        },
         "tags": {
           "q1": "Gambar",
           "q2": "Kreativitas",
@@ -927,7 +1014,10 @@
         "q5": {
           "instructionPre": "Luas sebuah persegi panjang adalah",
           "instructionMid": "dan panjangnya",
-          "instructionPost": ". Tentukanlah lebar persegi panjang tersebut!"
+          "instructionPost": ". Tentukanlah lebar persegi panjang tersebut!",
+          "areaLabel": "L",
+          "lengthLabel": "p",
+          "widthLabel": "l"
         },
         "q6": {
           "instruction": "Sebuah rol pita memiliki panjang <s>2,16 m</s>. Pita tersebut dipotong menjadi beberapa bagian yang sama panjang sehingga masih tersisa <s>6 cm</s>. Berapa banyak potongan pita yang dapat dibuat jika setiap potongan lebih dari <m/>?",
@@ -989,7 +1079,10 @@
           "instruction": "Tentukan <s>taksiran</s> hasil pembagian berikut!"
         },
         "q8": {
-          "instruction": "Sebuah lapangan berbentuk persegi panjang berukuran panjang <m1/> dan lebar <m2/>. Tentukan <s>taksiran luas</s> lapangan tersebut dengan cara membulatkan panjang dan lebar ke satuan terdekat!"
+          "instruction": "Sebuah lapangan berbentuk persegi panjang berukuran panjang <m1/> dan lebar <m2/>. Tentukan <s>taksiran luas</s> lapangan tersebut dengan cara membulatkan panjang dan lebar ke satuan terdekat!",
+          "lengthLabel": "p",
+          "widthLabel": "l",
+          "areaFormula": "L ≈ … × … = … m²"
         }
       }
     },
@@ -1029,6 +1122,15 @@
         }
       },
       "pengertianUnsur": {
+        "titleLine1": "PENGERTIAN DAN UNSUR-UNSUR",
+        "titleLine2": "BENTUK ALJABAR",
+        "grade": "Kelas 7",
+        "subject": "Aljabar",
+        "breadcrumb": "TUGAS-LATIHAN MANDIRI",
+        "essayCount": "3 Soal Esai",
+        "diagramBoxLabel": "Kotak berisi n kelereng",
+        "looseMarblesLabel": "Lima kelereng lepas",
+        "backTo": "← Kembali ke Aljabar",
         "q1": {
           "tag": "Suku Sejenis",
           "instruction": "Tentukan banyak suku dan kelompok suku-suku yang sejenis dari bentuk aljabar berikut!"
@@ -6595,5 +6697,65 @@
     "forest": "Hutan Hijau",
     "pastel": "Pastel"
   },
-  "languageContinueText": "Lanjut ke Menu Utama"
+  "languageContinueText": "Lanjut ke Menu Utama",
+  "fastCalcMenu": {
+    "title": "MENGHITUNG CEPAT",
+    "subtitle": "Kuasai trik berhitung mental agar lebih cepat dan akurat",
+    "badges": {
+      "noCalculator": "⚡ Tanpa Kalkulator",
+      "mentalMath": "🧠 Berhitung di Kepala",
+      "examPractice": "🏆 Cocok untuk ANBK & UN"
+    },
+    "cards": {
+      "game": {
+        "title": "🎮 GAME LATIHAN HITUNG CEPAT",
+        "description": "Mainkan Hajar Mol, Galaksi Defender Math, dan Bubble Pop."
+      },
+      "reference": {
+        "title": "⭐ TABEL REFERENSI CEPAT",
+        "description": "Perkalian 1–10, kuadrat 1–30, kubik, akar, pangkat, bilangan prima, pecahan↔persen."
+      },
+      "flashcards": {
+        "title": "🧠 LATIHAN FLASHCARD",
+        "description": "Kuis kilat berbasis tabel: perkalian, kuadrat, kubik, akar, atau pecahan↔persen."
+      }
+    },
+    "topics": {
+      "multiplyBy11": {
+        "title": "PERKALIAN DENGAN 11",
+        "description": "Trik menjumlahkan digit yang bersebelahan."
+      },
+      "squareEnding5": {
+        "title": "KUADRAT BILANGAN BERAKHIRAN 5",
+        "description": "n × (n+1), lalu tambahkan 25."
+      },
+      "generalSquares": {
+        "title": "KUADRAT CEPAT UMUM",
+        "description": "Metode (a+b)² dan (a−b)²."
+      },
+      "near100Multiplication": {
+        "title": "PERKALIAN BILANGAN DEKAT 100",
+        "description": "Trik Veda: selisih dari 100."
+      },
+      "quickPercentages": {
+        "title": "PERSENTASE CEPAT",
+        "description": "Hitung persen tanpa kalkulator."
+      },
+      "quickAdditionSubtraction": {
+        "title": "PENJUMLAHAN & PENGURANGAN CEPAT",
+        "description": "Kompensasi dan pengelompokan."
+      },
+      "twoDigitMultiplication": {
+        "title": "PERKALIAN DUA DIGIT",
+        "description": "Metode silang dan FOIL mental."
+      },
+      "quickDivision": {
+        "title": "PEMBAGIAN CEPAT",
+        "description": "Faktor dan estimasi cerdas."
+      }
+    },
+    "whyTitle": "💡 Mengapa Belajar Menghitung Cepat?",
+    "whyDescription": "Kemampuan berhitung cepat di kepala (<em>berhitung mental</em>) membantu kamu menghemat waktu saat ujian, memperkirakan hasil dengan cepat, dan melatih konsentrasi. Trik-trik di sini bukan sekadar hafalan — setiap trik memiliki dasar <strong>aljabar dan logika matematika</strong> yang bisa kamu buktikan sendiri.",
+    "backToMenu": "← Kembali ke Menu Utama"
+  }
 }

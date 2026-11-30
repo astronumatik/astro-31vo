@@ -585,7 +585,7 @@ export const latihanOlimpiade: Soal[] = [
   },
   {
     no: 11,
-    soal: "OSN Matematika 2021 Tingkat Kota\nSebuah lantai berbentuk persegi dilapisi dengan ubin berbentuk persegi dengan panjang sisi p satuan sebanyak n buah. Untuk n = 4 dapat dilihat seperti gambar berikut.\n[IMAGE:https://drive.google.com/thumbnail?id=1pVIlulEKE7FPC39UJfxasPwxbBIwX9bR&sz=w800|small]\nDiketahui q adalah jarak antar ubin pada satu baris dan kolom serta jarak ubin terluar dengan sisi lantai. Jika n = 81 maka persentase luas seluruh ubin dibandingkan luas lantai adalah 64%. Perbandingan nilai p dan q adalah ...",
+    soal: "OSN Matematika 2021 Tingkat Kota\nSebuah lantai berbentuk persegi dilapisi dengan ubin berbentuk persegi dengan panjang sisi p satuan sebanyak n buah. Untuk n = 4 dapat dilihat seperti gambar berikut.\n[IMAGE:https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016793/PERBANDINGAN_LATIHAN_OLIMP_NO_11_wbvih4.png|small]\nDiketahui q adalah jarak antar ubin pada satu baris dan kolom serta jarak ubin terluar dengan sisi lantai. Jika n = 81 maka persentase luas seluruh ubin dibandingkan luas lantai adalah 64%. Perbandingan nilai p dan q adalah ...",
     options: ["A. 40 : 9", "B. 40 : 3", "C. 8 : 6", "D. 8 : 3"],
     jawaban: "A. 40 : 9",
     pembahasan: {

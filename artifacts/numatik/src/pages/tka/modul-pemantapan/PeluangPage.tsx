@@ -1,11 +1,11 @@
 import TKAPemantapanLayout from "@/components/tka/TKAPemantapanLayout";
 import type { MateriSection, LatihanSoal } from "@/components/tka/TKAPemantapanLayout";
 import RuangSampelMateri from "@/components/tka/RuangSampelMateri";
-import diagramKelereng from "@/assets/image_1787583206453.png";
-import papanSpinner from "@/assets/image_1791865167639.png";
-import gambarSakaKirana from "@/assets/image_1791860500613.png";
-import gambarMesinTetas from "@/assets/image_1791860506939.png";
-import gambarSoalKode from "@/assets/image_1791860512596.png";
+const diagramKelereng = "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796013597/image_1787583206453-DiZbDAKS_qdw8ws.png";
+const papanSpinner = "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947667/image_1791865167639_j7pniy.png";
+const gambarSakaKirana = "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795942172/image_1791860500613_psey0u.png";
+const gambarMesinTetas = "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795942171/image_1791860506939_pzm3mk.png";
+const gambarSoalKode = "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795942170/image_1791860512596_jexj6u.png";
 
 const materiSections: MateriSection[] = [
   { heading: "A. Ruang Sampel", renderContent: () => <RuangSampelMateri /> },

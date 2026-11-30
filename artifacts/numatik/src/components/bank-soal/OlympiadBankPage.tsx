@@ -18,6 +18,44 @@ type OlympiadQuestion = {
   pembahasan?: { konsep?: string; langkah?: string[]; rumus?: string };
 };
 
+export type OlympiadBankUI = {
+  questionNumber: (number: number) => string;
+  imageAlt: (number: number) => string;
+  correct: string;
+  incorrect: string;
+  checkAnswers: string;
+  allCorrect: string;
+  needsCorrection: string;
+  statement: string;
+  trueLabel: string;
+  falseLabel: string;
+};
+
+export type OlympiadBankDiagramText = {
+  numberLineDescription: string;
+  temperatureGlassesDescription: string;
+  temperatureGlassesTitle: string;
+};
+
+const DEFAULT_UI_TEXT: OlympiadBankUI = {
+  questionNumber: (number) => `Soal ${number}`,
+  imageAlt: (number) => `Gambar soal ${number}`,
+  correct: "Benar",
+  incorrect: "Salah",
+  checkAnswers: "Periksa Jawaban",
+  allCorrect: "Semua jawaban benar!",
+  needsCorrection: "Masih ada jawaban yang perlu diperbaiki.",
+  statement: "Pernyataan",
+  trueLabel: "Benar",
+  falseLabel: "Salah",
+};
+
+const DEFAULT_DIAGRAM_TEXT: OlympiadBankDiagramText = {
+  numberLineDescription: "Garis bilangan dengan P di minus 4, Q di minus 2, R di 1, dan S di 3",
+  temperatureGlassesDescription: "Ilustrasi empat gelas dengan suhu W 18 derajat Celsius, X minus 25 derajat Celsius, Y minus 4 derajat Celsius, dan Z 7 derajat Celsius",
+  temperatureGlassesTitle: "Perbandingan suhu air dalam gelas",
+};
+
 export default function OlympiadBankPage({
   title,
   questions,
@@ -29,6 +67,8 @@ export default function OlympiadBankPage({
   questionLabel = "Olimpiade Matematika",
   showDiscussion = true,
   showQuestionCategory = true,
+  uiText = DEFAULT_UI_TEXT,
+  diagramText = DEFAULT_DIAGRAM_TEXT,
 }: {
   title: string;
   questions: OlympiadQuestion[];
@@ -40,6 +80,8 @@ export default function OlympiadBankPage({
   questionLabel?: string;
   showDiscussion?: boolean;
   showQuestionCategory?: boolean;
+  uiText?: OlympiadBankUI;
+  diagramText?: OlympiadBankDiagramText;
 }) {
   return <main className="relative min-h-screen overflow-hidden bg-background px-4 py-10 text-foreground">
     {backPath && <PageNavigation prevPath={backPath} />}
@@ -65,7 +107,7 @@ export default function OlympiadBankPage({
           {!topicLabel && <p className="mt-4 text-sm text-muted-foreground">Soal Olimpiade Matematika lengkap dengan pembahasan</p>}
         </div>
       </div>
-      <div className="grid gap-5">{questions.map((question) => <QuestionCard key={question.no} question={question} questionLabel={questionLabel} showDiscussion={showDiscussion} showQuestionCategory={showQuestionCategory} />)}</div>
+      <div className="grid gap-5">{questions.map((question) => <QuestionCard key={question.no} question={question} questionLabel={questionLabel} showDiscussion={showDiscussion} showQuestionCategory={showQuestionCategory} uiText={uiText} diagramText={diagramText} />)}</div>
     </section>
   </main>;
 }
@@ -75,11 +117,15 @@ function QuestionCard({
   questionLabel,
   showDiscussion,
   showQuestionCategory,
+  uiText,
+  diagramText,
 }: {
   question: OlympiadQuestion;
   questionLabel: string;
   showDiscussion: boolean;
   showQuestionCategory: boolean;
+  uiText: OlympiadBankUI;
+  diagramText: OlympiadBankDiagramText;
 }) {
   const [open, setOpen] = useState(false);
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
@@ -105,11 +151,11 @@ function QuestionCard({
     question.correctIndices?.includes(index) ?? false;
 
   return <article className="rounded-2xl border border-border bg-card p-5 shadow-sm">
-    <div className="mb-3 flex items-center justify-between gap-3"><span className="rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">Soal {question.no}</span>{showQuestionCategory && <span className="text-right text-xs text-muted-foreground">{question.category || questionLabel}</span>}</div>
+    <div className="mb-3 flex items-center justify-between gap-3"><span className="rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">{uiText.questionNumber(question.no)}</span>{showQuestionCategory && <span className="text-right text-xs text-muted-foreground">{question.category || questionLabel}</span>}</div>
     <p className="whitespace-pre-line text-base leading-7">{question.soal}</p>
-    {question.image && <img src={question.image} alt={`Gambar soal ${question.no}`} className="mx-auto my-4 max-h-72 max-w-full rounded-lg object-contain" />}
-    {question.diagram === "numberLine" && <IntegerNumberLine />}
-    {question.diagram === "temperatureGlasses" && <TemperatureGlassesDiagram />}
+    {question.image && <img src={question.image} alt={uiText.imageAlt(question.no)} className="mx-auto my-4 max-h-72 max-w-full rounded-lg object-contain" />}
+    {question.diagram === "numberLine" && <IntegerNumberLine description={diagramText.numberLineDescription} />}
+    {question.diagram === "temperatureGlasses" && <TemperatureGlassesDiagram description={diagramText.temperatureGlassesDescription} title={diagramText.temperatureGlassesTitle} />}
     {question.statementList && (
       <ol className="mt-3 grid gap-1 pl-6 text-base leading-7 marker:font-semibold marker:text-primary">
         {question.statementList.map((statement) => <li key={statement}>{statement}</li>)}
@@ -136,7 +182,7 @@ function QuestionCard({
               className={`w-full rounded-xl border px-4 py-3 text-left text-sm transition-all ${stateClass}`}
             >
               <span>{option}</span>
-              {answered && selected && <span className="float-right font-bold">{correct ? "✓ Benar" : "✗ Salah"}</span>}
+              {answered && selected && <span className="float-right font-bold">{correct ? `✓ ${uiText.correct}` : `✗ ${uiText.incorrect}`}</span>}
             </button>
           );
         })}
@@ -168,7 +214,7 @@ function QuestionCard({
                   {selected ? "✓" : ""}
                 </span>
                 <span>{option}</span>
-                {checked && <span className="float-right font-bold">{correct ? "✓ Benar" : selected ? "✗ Salah" : ""}</span>}
+                {checked && <span className="float-right font-bold">{correct ? `✓ ${uiText.correct}` : selected ? `✗ ${uiText.incorrect}` : ""}</span>}
               </button>
             );
           })}
@@ -178,13 +224,13 @@ function QuestionCard({
           onClick={checkMultipleChoice}
           className="mt-3 w-full rounded-xl border border-primary/30 bg-primary/10 px-4 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-primary/20"
         >
-          Periksa Jawaban
+          {uiText.checkAnswers}
         </button>
         {checked && (
           <p className={`mt-2 text-center text-sm font-semibold ${[...selectedIndices].every(multipleChoiceIsCorrect) && selectedIndices.size === question.correctIndices.length ? "text-emerald-600 dark:text-emerald-300" : "text-rose-600 dark:text-rose-300"}`}>
             {[...selectedIndices].every(multipleChoiceIsCorrect) && selectedIndices.size === question.correctIndices.length
-              ? "Jawaban kamu benar!"
-              : "Masih ada jawaban yang perlu diperbaiki."}
+              ? uiText.allCorrect
+              : uiText.needsCorrection}
           </p>
         )}
       </div>
@@ -194,9 +240,9 @@ function QuestionCard({
         <table className="w-full min-w-[520px] border-collapse text-sm">
           <thead>
             <tr className="bg-primary/10">
-              <th className="border border-border px-3 py-2 text-left">Pernyataan</th>
-              <th className="w-24 border border-border px-2 py-2 text-center">Benar</th>
-              <th className="w-24 border border-border px-2 py-2 text-center">Salah</th>
+              <th className="border border-border px-3 py-2 text-left">{uiText.statement}</th>
+              <th className="w-24 border border-border px-2 py-2 text-center">{uiText.trueLabel}</th>
+              <th className="w-24 border border-border px-2 py-2 text-center">{uiText.falseLabel}</th>
             </tr>
           </thead>
           <tbody>
@@ -225,7 +271,7 @@ function QuestionCard({
                             : "border-border bg-background/40 hover:border-primary/60"
                         }`}
                       >
-                        {value ? "Benar" : "Salah"}
+                        {value ? uiText.trueLabel : uiText.falseLabel}
                         {selected === value && (correct ? " ✓" : " ✗")}
                       </button>
                     </td>
@@ -238,8 +284,8 @@ function QuestionCard({
         {Object.keys(selectedStatements).length === question.statementAnswers.length && (
           <p className={`mt-2 text-center text-sm font-semibold ${Object.entries(selectedStatements).every(([key, value]) => value === question.statementAnswers?.[Number(key)]) ? "text-emerald-600 dark:text-emerald-300" : "text-rose-600 dark:text-rose-300"}`}>
             {Object.entries(selectedStatements).every(([key, value]) => value === question.statementAnswers?.[Number(key)])
-              ? "Semua jawaban benar!"
-              : "Ada pernyataan yang jawabannya belum tepat."}
+              ? uiText.allCorrect
+              : uiText.needsCorrection}
           </p>
         )}
       </div>
@@ -250,7 +296,7 @@ function QuestionCard({
   </article>;
 }
 
-function IntegerNumberLine() {
+function IntegerNumberLine({ description }: { description: string }) {
   const values = Array.from({ length: 13 }, (_, index) => index - 6);
   const xFor = (value: number) => 34 + (value + 6) * 38;
   const points = [
@@ -261,8 +307,8 @@ function IntegerNumberLine() {
   ];
 
   return (
-    <div className="my-4 overflow-x-auto rounded-xl border border-primary/20 bg-primary/5 px-3 py-2" aria-label="Garis bilangan dengan P di minus 4, Q di minus 2, R di 1, dan S di 3">
-      <svg viewBox="0 0 524 112" className="mx-auto h-auto min-w-[440px] max-w-full" role="img">
+    <div className="my-4 overflow-x-auto rounded-xl border border-primary/20 bg-primary/5 px-3 py-2">
+      <svg viewBox="0 0 524 112" className="mx-auto h-auto min-w-[440px] max-w-full" role="img" aria-label={description}>
         <line x1="24" y1="58" x2="500" y2="58" stroke="currentColor" strokeWidth="2" className="text-primary" />
         <path d="M24 58 L34 52 L34 64 Z M500 58 L490 52 L490 64 Z" fill="currentColor" className="text-primary" />
         {values.map((value) => (
@@ -282,7 +328,7 @@ function IntegerNumberLine() {
   );
 }
 
-function TemperatureGlassesDiagram() {
+function TemperatureGlassesDiagram({ description, title }: { description: string; title: string }) {
   const glasses = [
     { label: "W", temperature: "18°C", x: 28, color: "#fbbf24", fill: "#f59e0b", level: 102 },
     { label: "X", temperature: "−25°C", x: 148, color: "#60a5fa", fill: "#2563eb", level: 122 },
@@ -291,9 +337,9 @@ function TemperatureGlassesDiagram() {
   ];
 
   return (
-    <div className="my-4 overflow-x-auto rounded-xl border border-primary/20 bg-primary/5 px-3 py-2" aria-label="Ilustrasi empat gelas dengan suhu W 18 derajat Celsius, X minus 25 derajat Celsius, Y minus 4 derajat Celsius, dan Z 7 derajat Celsius">
-      <svg viewBox="0 0 520 180" className="mx-auto h-auto min-w-[440px] max-w-full" role="img">
-        <text x="260" y="18" textAnchor="middle" fontSize="13" fontWeight="700" fill="currentColor">Perbandingan suhu air dalam gelas</text>
+    <div className="my-4 overflow-x-auto rounded-xl border border-primary/20 bg-primary/5 px-3 py-2">
+      <svg viewBox="0 0 520 180" className="mx-auto h-auto min-w-[440px] max-w-full" role="img" aria-label={description}>
+        <text x="260" y="18" textAnchor="middle" fontSize="13" fontWeight="700" fill="currentColor">{title}</text>
         {glasses.map((glass) => (
           <g key={glass.label}>
             <text x={glass.x + 42} y="43" textAnchor="middle" fontSize="15" fontWeight="700" fill={glass.color}>{glass.label}</text>

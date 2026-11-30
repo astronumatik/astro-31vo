@@ -147,31 +147,612 @@
     }
   },
   "menuItems": {
-    "guide": { "label": "PANDUAN PENGGUNAAN", "desc": "Panduan menggunakan aplikasi" },
-    "teacherRoom": { "label": "BILIK GURU", "desc": "Ruang khas untuk para pendidik" },
-    "animatedBook": { "label": "BUKU MATEMATIK ANIMASI", "desc": "Pelajari topik matematik dengan lengkap" },
-    "practice": { "label": "TUGASAN - LATIHAN KENDIRI", "desc": "Latihan soalan mengikut topik" },
-    "gameArena": { "label": "NUMATIK GAMEZ", "desc": "Main permainan matematik interaktif untuk sekolah menengah" },
-    "ai": { "label": "KECERDASAN BUATAN NUMATIK (AI)", "desc": "Tanya jawab dengan AI matematik" },
-    "lkpd": { "label": "LEMBARAN KERJA", "desc": "Lembaran kerja interaktif dengan pemarkahan" },
-    "calculator": { "label": "KALKULATOR SAINTIFIK", "desc": "Buat pengiraan pantas dengan kalkulator saintifik" },
-    "olympiad": { "label": "OLIMPIAD MATEMATIK", "desc": "Untuk mereka yang gemar cabaran" },
-    "kokurikuler": { "label": "KOKURIKULUM", "desc": "Projek matematik kreatif untuk murid" },
-    "ujiMandiri": { "label": "PENILAIAN MATEMATIK ASAS", "desc": "Semak tahap matematik anda" },
-    "fastCalc": { "label": "PENGIRAAN PANTAS", "desc": "Teknik kiraan mental tanpa kalkulator" },
-    "academic": { "label": "UJIAN KEUPAYAAN AKADEMIK", "desc": "Uji keupayaan akademik anda" },
-    "examBrowser": { "label": "PELAYAR PEPERIKSAAN NUMATIK", "desc": "Mod peperiksaan yang selamat dan fokus" },
-    "conversion": { "label": "PENUKARAN UNIT", "desc": "Tukar pelbagai unit ukuran" },
-    "formula": { "label": "KOLEKSI FORMULA", "desc": "Koleksi lengkap formula matematik sekolah menengah" },
-    "video": { "label": "VIDEO PEMBELAJARAN", "desc": "Belajar melalui video interaktif" },
-    "questionBank": { "label": "BANK SOALAN", "desc": "Koleksi lengkap soalan matematik" },
+    "guide": {
+      "label": "PANDUAN PENGGUNAAN",
+      "desc": "Panduan menggunakan aplikasi"
+    },
+    "teacherRoom": {
+      "label": "BILIK GURU",
+      "desc": "Ruang khas untuk para pendidik"
+    },
+    "animatedBook": {
+      "label": "BUKU MATEMATIK ANIMASI",
+      "desc": "Pelajari topik matematik dengan lengkap"
+    },
+    "practice": {
+      "label": "TUGASAN - LATIHAN KENDIRI",
+      "desc": "Latihan soalan mengikut topik"
+    },
+    "gameArena": {
+      "label": "NUMATIK GAMEZ",
+      "desc": "Main permainan matematik interaktif untuk sekolah menengah"
+    },
+    "ai": {
+      "label": "KECERDASAN BUATAN NUMATIK (AI)",
+      "desc": "Tanya jawab dengan AI matematik"
+    },
+    "lkpd": {
+      "label": "LEMBARAN KERJA",
+      "desc": "Lembaran kerja interaktif dengan pemarkahan"
+    },
+    "calculator": {
+      "label": "KALKULATOR SAINTIFIK",
+      "desc": "Buat pengiraan pantas dengan kalkulator saintifik"
+    },
+    "olympiad": {
+      "label": "OLIMPIAD MATEMATIK",
+      "desc": "Untuk mereka yang gemar cabaran"
+    },
+    "kokurikuler": {
+      "label": "KOKURIKULUM",
+      "desc": "Projek matematik kreatif untuk murid"
+    },
+    "ujiMandiri": {
+      "label": "PENILAIAN MATEMATIK ASAS",
+      "desc": "Semak tahap matematik anda"
+    },
+    "fastCalc": {
+      "label": "PENGIRAAN PANTAS",
+      "desc": "Teknik kiraan mental tanpa kalkulator"
+    },
+    "academic": {
+      "label": "UJIAN KEUPAYAAN AKADEMIK",
+      "desc": "Uji keupayaan akademik anda"
+    },
+    "examBrowser": {
+      "label": "PELAYAR PEPERIKSAAN NUMATIK",
+      "desc": "Mod peperiksaan yang selamat dan fokus"
+    },
+    "conversion": {
+      "label": "PENUKARAN UNIT",
+      "desc": "Tukar pelbagai unit ukuran"
+    },
+    "formula": {
+      "label": "KOLEKSI FORMULA",
+      "desc": "Koleksi lengkap formula matematik sekolah menengah"
+    },
+    "video": {
+      "label": "VIDEO PEMBELAJARAN",
+      "desc": "Belajar melalui video interaktif"
+    },
+    "questionBank": {
+      "label": "BANK SOALAN",
+      "desc": "Koleksi lengkap soalan matematik"
+    },
     "settings": { "label": "TETAPAN", "desc": "Laraskan mod gelap atau cerah" },
-    "donate": { "label": "SUMBANGAN", "desc": "Sokong perkembangan aplikasi ini" },
+    "donate": {
+      "label": "SUMBANGAN",
+      "desc": "Sokong perkembangan aplikasi ini"
+    },
     "biography": { "label": "BIOGRAFI", "desc": "Maklumat pencipta aplikasi" },
-    "gratitude": { "label": "PENGHARGAAN", "desc": "Penghargaan kepada guru dan inspirasi NUMATIK" },
+    "gratitude": {
+      "label": "PENGHARGAAN",
+      "desc": "Penghargaan kepada guru dan inspirasi NUMATIK"
+    },
     "reference": { "label": "SUMBER RUJUKAN", "desc": "Senarai bibliografi" },
-    "about": { "label": "TENTANG APLIKASI", "desc": "Maklumat tentang aplikasi" },
-    "kritikSaran": { "label": "MAKLUM BALAS DAN CADANGAN", "desc": "Kongsikan maklum balas untuk NUMATIK" }
+    "about": {
+      "label": "TENTANG APLIKASI",
+      "desc": "Maklumat tentang aplikasi"
+    },
+    "kritikSaran": {
+      "label": "MAKLUM BALAS DAN CADANGAN",
+      "desc": "Kongsikan maklum balas untuk NUMATIK"
+    }
+  },
+  "practice": {
+    "grade7Label": "Tingkatan 1",
+    "aljabar": {
+      "pengertianUnsur": {
+        "titleLine1": "KONSEP DAN UNSUR-UNSUR",
+        "titleLine2": "UNGKAPAN ALGEBRA",
+        "grade": "Tingkatan 1",
+        "subject": "Algebra",
+        "breadcrumb": "Latihan Kendiri",
+        "essayCount": "3 Soalan Esei",
+        "diagramBoxLabel": "Kotak yang mengandungi n biji guli",
+        "looseMarblesLabel": "Lima biji guli di luar kotak",
+        "backTo": "← Kembali ke Algebra",
+        "q1": {
+          "tag": "Sebutan Sejenis",
+          "instruction": "Tentukan bilangan sebutan dan kumpulkan sebutan sejenis dalam ungkapan algebra berikut!"
+        },
+        "q2": {
+          "tag": "Unsur Ungkapan Algebra",
+          "introPre": "Daripada ungkapan algebra",
+          "introPost": ", tentukan:",
+          "itemA": "Semua pemboleh ubah yang terdapat dalam ungkapan",
+          "itemB": "Pekali bagi setiap sebutan yang mengandungi pemboleh ubah",
+          "itemC": "Nilai sebutan pemalar",
+          "itemD": "Jumlah bilangan sebutan"
+        },
+        "q3": {
+          "tag": "Soalan Berayat",
+          "desc": "Dalam rajah berikut, setiap kotak mengandungi <n>n</n> biji guli. Di atas meja terdapat <boxes>3 kotak penuh</boxes> dan <marbles>5 biji guli di luar kotak</marbles>.",
+          "itemA": "Nyatakan jumlah guli di atas meja dalam bentuk ungkapan algebra!",
+          "itemB": "Jika 2 kotak lagi ditambah, tulis ungkapan algebra yang baharu!",
+          "itemC": "Jika n = 12, berapakah jumlah guli bagi keadaan (a) dan (b)?"
+        }
+      }
+    },
+    "pecahan": {
+      "backTo": "← Kembali ke Pecahan",
+      "artiSenilai": {
+        "pageTitle1": "PENGERTIAN PECAHAN DAN PECAHAN SETARA",
+        "pageTitle2": "SERTA PERBANDINGAN PECAHAN",
+        "pageSubtitle": "Tingkatan 1 · Pecahan · Latihan Kendiri",
+        "badgeSoal": "8 Soalan Esei",
+        "diagrams": {
+          "diagram1c": "Rajah pecahan soalan 1 bahagian c",
+          "diagram1d": "Rajah pecahan soalan 1 bahagian d"
+        },
+        "tags": {
+          "q1": "Rajah",
+          "q2": "Kreativiti",
+          "q3": "Pecahan Setara",
+          "q4": "Pemudahan",
+          "q5": "Perbandingan",
+          "q6": "Susunan",
+          "q7": "Kontekstual",
+          "q8": "Penyelidikan"
+        },
+        "q1": {
+          "instruction": "Tentukan pecahan yang diwakili oleh bahagian berlorek dalam setiap rajah berikut!"
+        },
+        "q2": {
+          "instruction": "Lukis bentuk dua dimensi dan lorek bahagian yang ditunjukkan!",
+          "itemA": "Lukis sebuah bulatan, bahagikannya kepada enam bahagian yang sama besar, kemudian lorek dua bahagian!",
+          "itemB": "Ulangi langkah dalam bahagian a dengan menggunakan tiga bentuk dua dimensi yang berbeza!"
+        },
+        "q3": {
+          "instruction": "Isikan tempat kosong untuk menunjukkan pecahan-pecahan yang setara!"
+        },
+        "q4": {
+          "instruction": "Tuliskan setiap pecahan berikut dalam bentuk yang paling ringkas!"
+        },
+        "q5": {
+          "instruction": "Gunakan simbol <gt/> atau <lt/> untuk menunjukkan hubungan antara setiap pasangan pecahan berikut!"
+        },
+        "q6": {
+          "instruction": "Susun setiap kumpulan pecahan berikut mengikut tertib menaik (daripada yang terkecil kepada yang terbesar)!",
+          "hint": "tertib menaik →"
+        },
+        "q7": {
+          "instruction": "Nyatakan setiap perkara berikut sebagai pecahan!",
+          "itemA": "Bilangan hari persekolahan dalam seminggu (Isnin–Jumaat) sebagai pecahan daripada jumlah hari dalam seminggu.",
+          "itemB": "Bilangan murid perempuan dalam kelas anda sebagai pecahan daripada jumlah semua murid dalam kelas."
+        },
+        "q8": {
+          "instruction": "Cari maklumat di internet, kemudian nyatakan hasilnya sebagai pecahan!",
+          "itemA": "Bilangan penduduk usia persekolahan (7–15 tahun) di Indonesia berbanding jumlah penduduk Indonesia.",
+          "itemB": "Panjang garis pantai Pulau Jawa berbanding jumlah panjang garis pantai seluruh Indonesia.",
+          "itemC": "Luas daratan Pulau Kalimantan berbanding jumlah luas daratan seluruh Indonesia."
+        }
+      },
+      "pecahanCampuran": {
+        "pageTitle1": "PECAHAN BERCAMPUR DAN PERATUS",
+        "pageTitle2": "SERTA BENTUK PERPULUHAN",
+        "pageSubtitle": "Tingkatan 1 · Pecahan · Latihan Kendiri",
+        "badgeSoal": "10 Soalan Esei",
+        "tags": {
+          "q1": "Pecahan Bercampur",
+          "q2": "Pecahan Tak Wajar",
+          "q3": "Nilai Pecahan",
+          "q4": "Perbandingan",
+          "q5": "Kontekstual",
+          "q6": "Peratus → Pecahan",
+          "q7": "Pecahan → Peratus",
+          "q8": "Nilai Peratus",
+          "q9": "Kontekstual",
+          "q10": "Kontekstual"
+        },
+        "q1": {
+          "instruction": "Nyatakan setiap nombor berikut sebagai pecahan bercampur!"
+        },
+        "q2": {
+          "instruction": "Nyatakan setiap nombor berikut sebagai pecahan tak wajar!"
+        },
+        "q3": {
+          "instruction": "Tentukan nilai setiap yang berikut!",
+          "itemA": "daripada $4,800",
+          "itemB": "daripada 1 jam (dalam minit)",
+          "itemC": "daripada 1 kg (dalam auns)",
+          "itemD": "daripada 16 liter (dalam mL)"
+        },
+        "q4": {
+          "itemA": "Yang manakah lebih berat, <frac1/> daripada 24 kg atau <frac2/> daripada 32 kg?",
+          "itemB": "Berapakah perbezaan beratnya dalam kg?"
+        },
+        "q5": {
+          "instruction": "Susu krim penuh mengandungi <frac/> bahagian lemak susu tulen. Tentukan jumlah lemak susu tulen dalam setiap kuantiti berikut!",
+          "itemA": "480 gram susu krim penuh",
+          "itemB": "720 gram susu krim penuh"
+        },
+        "q6": {
+          "instruction": "Nyatakan setiap peratus berikut sebagai pecahan dalam bentuk paling ringkas!"
+        },
+        "q7": {
+          "instruction": "Nyatakan setiap nombor berikut dalam bentuk peratus!"
+        },
+        "q8": {
+          "instruction": "Tentukan nilai setiap yang berikut!",
+          "itemA": "8% daripada $75,000",
+          "itemBSuffix": "daripada 60 kg"
+        },
+        "q9": {
+          "instruction": "Sebuah kelas mempunyai 50 orang murid, dan 36%-nya ialah murid lelaki. Berapakah bilangan murid perempuan dalam kelas itu?"
+        },
+        "q10": {
+          "instruction": "Harga sebuah beg sekolah 35% lebih mahal daripada harga bekas pensel yang berharga $60,000. Hitung harga beg sekolah itu!"
+        }
+      },
+      "penjumlahanPecahan": {
+        "pageTitle1": "PENAMBAHAN PECAHAN",
+        "pageTitle2": "DAN PENOLAKAN PECAHAN",
+        "pageSubtitle": "Tingkatan 1 · Pecahan · Latihan Kendiri",
+        "badgeSoal": "9 Soalan Esei",
+        "banner": "📌 Untuk soalan 1 hingga 6, cari hasil penambahan atau penolakan.",
+        "calcInstruction": "Cari hasil penambahan atau penolakan!",
+        "tags": {
+          "q1": "Penyebut Sama",
+          "q2": "Penyebut Berbeza",
+          "q3": "Sifat Asosiatif",
+          "q4": "Tiga Sebutan",
+          "q5": "Pecahan Negatif",
+          "q6": "Negatif dan Peratus",
+          "q7": "Kontekstual",
+          "q8": "Kontekstual",
+          "q9": "Kontekstual"
+        },
+        "q3": {
+          "conclusion": "Bandingkan jawapan bagi <a>a</a> dan <b>b</b>. Apakah sifat yang ditunjukkan?"
+        },
+        "q7": {
+          "context": "Tiga perlima daripada sebuah pulau ialah kawasan hutan perlindungan.",
+          "itemA": "Berapakah bahagian pulau itu yang bukan kawasan hutan perlindungan?",
+          "itemB": "Jika luas pulau itu ialah 24,000 hektar, hitung luas kawasan hutan perlindungan!"
+        },
+        "q8": {
+          "instruction": "Sebuah lori membawa <f1/> tan beras dari gudang A, <f2/> tan dari gudang B, dan <f3/> tan dari gudang C. Berapakah jumlah tan beras yang dibawa oleh lori itu?"
+        },
+        "q9": {
+          "context": "Seseorang memiliki sebidang tanah seluas 480 m². Daripada tanah itu, <f1/> bahagian dibina rumah, <f2/> bahagian dijadikan taman bunga, dan selebihnya dijadikan kebun sayur.",
+          "itemA": "Berapakah bahagian tanah yang dijadikan kebun sayur?",
+          "itemB": "Hitung luas tanah yang dijadikan kebun sayur itu!"
+        }
+      },
+      "perkalianPecahan": {
+        "pageTitle1": "PENDARABAN PECAHAN",
+        "pageTitle2": "DAN SIFAT-SIFATNYA",
+        "pageSubtitle": "Tingkatan 1 · Pecahan · Latihan Kendiri",
+        "badgeSoal": "6 Soalan Esei",
+        "banner": "📌 Untuk soalan 1 hingga 3, ringkaskan hasil pendaraban pecahan berikut!",
+        "tags": {
+          "q1": "Pemudahan Silang",
+          "q2": "Tiga Faktor",
+          "q3": "Operasi Campuran",
+          "q4": "Sifat Taburan",
+          "q5": "Kontekstual",
+          "q6": "Kontekstual"
+        },
+        "q4": {
+          "instruction": "Selesaikan soalan berikut menggunakan sifat taburan!"
+        },
+        "q5": {
+          "instruction": "Harga 1 kg beras ialah <f1/> daripada harga 1 kg daging ayam. Harga 1 kg daging ayam ialah <f2/> daripada harga 1 kg ikan laut. Jika harga 1 kg ikan laut ialah $40,000, berapakah harga 1 kg beras?"
+        },
+        "q6": {
+          "instruction": "Sebuah lori tangki membawa petrol yang cukup untuk mengisi 36 bekas besar dan 48 bekas kecil. Setiap bekas besar memuatkan <f1/> liter dan setiap bekas kecil memuatkan <f2/> liter. Berapakah jumlah liter petrol dalam lori tangki itu?"
+        }
+      },
+      "pembagianPecahan": {
+        "pageTitle1": "PEMBAHAGIAN PECAHAN",
+        "pageTitle2": "DAN SIFAT-SIFATNYA",
+        "pageSubtitle": "Tingkatan 1 · Pecahan · Latihan Kendiri",
+        "badgeSoal": "8 Soalan Esei",
+        "calcInstruction": "Hitung hasil operasi pecahan berikut!",
+        "tags": {
+          "q1": "Pemudahan",
+          "q2": "Operasi Campuran",
+          "q3": "Kontekstual",
+          "q4": "Kontekstual",
+          "q5": "Kontekstual",
+          "q6": "Kontekstual",
+          "q7": "Pendaraban dan Pembahagian",
+          "q8": "Operasi Kompleks"
+        },
+        "q1": {
+          "instruction": "Permudahkan operasi pembahagian pecahan berikut!"
+        },
+        "q3": {
+          "instruction": "Hasil darab dua nombor ialah 15. Jika salah satu nombor itu ialah <f1/>, tentukan nombor yang satu lagi!"
+        },
+        "q4": {
+          "instruction": "Luas sebuah kebun berbentuk segi empat tepat ialah <f1/> m². Jika panjang kebun itu <f2/> m, tentukan lebarnya!"
+        },
+        "q5": {
+          "instruction": "Sebuah gudang menyimpan 72 kg beras untuk diagihkan kepada beberapa keluarga. Setiap keluarga mendapat <f1/> kg beras. Berapa keluarga yang boleh menerima beras tersebut?"
+        },
+        "q6": {
+          "instruction": "Tiang pagar akan dipasang di sepanjang tebing sungai sepanjang 360 meter. Jarak antara dua tiang ialah <f1/> meter. Berapa tiang pagar diperlukan?"
+        },
+        "q7": {
+          "instruction": "Permudahkan operasi pendaraban dan pembahagian pecahan berikut!"
+        }
+      },
+      "bentukDesimal": {
+        "pageTitle1": "BENTUK PERPULUHAN",
+        "pageTitle2": "PECAHAN DAN NOMBOR PERPULUHAN",
+        "pageSubtitle": "Tingkatan 1 · Pecahan · Latihan Kendiri",
+        "badgeSoal": "8 Soalan Esei",
+        "tags": {
+          "q1": "Penukaran Asas",
+          "q2": "Permudahan",
+          "q3": "Pembahagian Panjang",
+          "q4": "Pembundaran",
+          "q5": "Perpuluhan → Pecahan",
+          "q6": "Nilai Tempat",
+          "q7": "Kontekstual",
+          "q8": "Penyelidikan"
+        },
+        "q1": {
+          "instruction": "Nyatakan nombor berikut dalam bentuk perpuluhan!"
+        },
+        "q2": {
+          "instruction": "Permudahkan pecahan berikut, kemudian nyatakannya dalam bentuk perpuluhan!",
+          "hint": "→ permudahkan → perpuluhan"
+        },
+        "q3": {
+          "instruction": "Nyatakan pecahan berikut sebagai nombor perpuluhan menggunakan kaedah bahagi panjang!"
+        },
+        "q4": {
+          "instruction": "Nyatakan pecahan berikut sebagai nombor perpuluhan yang dibundarkan kepada tiga tempat perpuluhan!",
+          "hint": "≈ … (3 tempat perpuluhan)"
+        },
+        "q5": {
+          "instruction": "Nyatakan nombor perpuluhan berikut sebagai pecahan dalam bentuk paling ringkas!"
+        },
+        "q6": {
+          "instruction": "Tentukan nilai tempat bagi setiap digit bergaris bawah dalam nombor perpuluhan berikut!",
+          "digitHint": "digit {{digit}}"
+        },
+        "q7": {
+          "instruction": "Selesaikan masalah berayat berikut!",
+          "items": {
+            "a": "Seutas reben sepanjang 3 meter dipotong kepada 8 bahagian yang sama panjang. Berapakah panjang setiap potongan? Nyatakan jawapan dalam bentuk perpuluhan!",
+            "b": "Seorang murid menjawab dengan betul 17 daripada 20 soalan kuiz harian. Nyatakan markahnya dalam bentuk perpuluhan!",
+            "c": "Seorang peniaga mempunyai 5 kg gula untuk dibahagikan sama rata ke dalam 8 beg plastik. Berapa kilogram gula dalam setiap beg? Nyatakan dalam bentuk perpuluhan!"
+          }
+        },
+        "q8": {
+          "instruction": "Cari maklumat atau lakukan pengukuran mudah, kemudian nyatakan hasilnya dalam bentuk perpuluhan!",
+          "items": {
+            "a": "Ukur ketinggian 5 orang rakan sekelas (dalam meter). Hitung puratanya dan nyatakan dalam bentuk perpuluhan!",
+            "b": "Cari harga 3 jenis makanan di kantin sekolah. Nyatakan setiap harga sebagai pecahan daripada $10,000, kemudian tukarkannya kepada perpuluhan!",
+            "c": "Berdasarkan keputusan ujian matematik yang lalu, berapakah bahagian rakan sekelas yang mendapat markah melebihi 70? Nyatakan dalam bentuk perpuluhan!"
+          }
+        }
+      },
+      "penjumlahanDesimal": {
+        "pageTitle1": "PENAMBAHAN DAN PENOLAKAN",
+        "pageTitle2": "NOMBOR PERPULUHAN",
+        "pageSubtitle": "Tingkatan 1 · Pecahan · Latihan Kendiri",
+        "badgeSoal": "8 Soalan Esei",
+        "tags": {
+          "q1": "Penambahan",
+          "q2": "Penolakan",
+          "q3": "Operasi Campuran",
+          "q4": "Eksplorasi",
+          "q5": "Isi Tempat Kosong",
+          "q6": "Cari n",
+          "q7": "Kontekstual",
+          "q8": "Penyelidikan"
+        },
+        "q1": {
+          "instruction": "Hitung hasil tambah nombor perpuluhan berikut!",
+          "items": {
+            "a": "7.43 dan 15.6",
+            "b": "124.8 dan 53.07",
+            "c": "2.34; 11.9; dan 5.08",
+            "d": "62.5; 14.37; dan 3.208"
+          }
+        },
+        "q2": {
+          "instruction": "Hitung beza nombor perpuluhan berikut!",
+          "items": {
+            "a": "27.54 ditolak 13.8",
+            "b": "8.005 ditolak 3.47",
+            "c": "50.3 ditolak 22.68",
+            "d": "100 ditolak 34.275"
+          }
+        },
+        "q3": {
+          "instruction": "Selesaikan operasi campuran penambahan dan penolakan perpuluhan berikut!"
+        },
+        "q4": {
+          "instruction": "Daripada digit <strong>2, 5, 7, 4,</strong> dan <strong>9</strong>, bentuk satu nombor perpuluhan dengan dua tempat perpuluhan dengan setiap digit digunakan tepat sekali.",
+          "items": {
+            "a": "Tentukan nombor perpuluhan terbesar yang boleh dibentuk!",
+            "b": "Tentukan nombor perpuluhan terkecil yang boleh dibentuk!",
+            "c": "Hitung beza antara nombor perpuluhan terbesar dan terkecil itu!"
+          }
+        },
+        "q5": {
+          "instruction": "Isi tempat kosong dengan nombor perpuluhan yang betul!"
+        },
+        "q6": {
+          "instructionPre": "Tentukan nilai",
+          "instructionPost": "yang memenuhi persamaan berikut!"
+        },
+        "q7": {
+          "instruction": "Selesaikan masalah berayat berikut!",
+          "items": {
+            "a": "Tali mempunyai panjang 8.5 meter. Tali itu dipotong 3.75 meter untuk membuat jaring. Kemudian, seutas tali baharu sepanjang 2.4 meter disambung. Berapakah panjang tali sekarang?",
+            "b": "Suhu di puncak gunung pada pagi hari ialah −2.8°C. Menjelang tengah hari suhu naik 7.35°C, tetapi pada malam hari turun 5.6°C. Berapakah suhu pada waktu malam?",
+            "c": "Sebuah baldi mengandungi 15.6 liter air. Sebanyak 4.75 liter diambil untuk mencuci, kemudian 3.2 liter ditambah. Berapakah isi padu air dalam baldi sekarang?"
+          }
+        },
+        "q8": {
+          "instruction": "Lakukan pengukuran atau kumpulkan data, kemudian selesaikan menggunakan penambahan dan penolakan perpuluhan!",
+          "items": {
+            "a": "Ukur panjang meja belajar, lebar tingkap bilik, dan tinggi kerusi anda (dalam meter). Hitung hasil tambah dan beza mana-mana dua ukuran!",
+            "b": "Catat harga tiga jenis makanan yang dibeli hari ini (dalam puluhan dolar). Nyatakan sebagai perpuluhan, kemudian hitung jumlah perbelanjaan dan baki daripada $50!",
+            "c": "Lihat laporan cuaca di bandar anda dalam tempoh 3 hari terakhir. Catat suhu tertinggi dan terendah setiap hari. Hitung purata beza suhu tertinggi dan terendah!"
+          }
+        }
+      },
+      "perkalianDesimal": {
+        "pageTitle": "PENDARABAN PERPULUHAN",
+        "pageSubtitle": "Tingkatan 1 · Pecahan · Latihan Kendiri",
+        "badgeSoal": "8 Soalan Esei",
+        "tags": {
+          "q1": "Kuasa 10",
+          "q2": "Pendaraban Asas",
+          "q3": "Jenis Campuran",
+          "q4": "Luas Segi Empat Sama",
+          "q5": "Luas Segi Empat Tepat",
+          "q6": "Kontekstual",
+          "q7": "Masalah Berayat",
+          "q8": "Corak"
+        },
+        "q1": {
+          "instructionPre": "Darabkan setiap nombor perpuluhan berikut dengan",
+          "instructionMid": "dan",
+          "instructionPost": "!"
+        },
+        "q2": {
+          "instruction": "Hitung hasil darab nombor perpuluhan berikut!"
+        },
+        "q3": { "instruction": "Cari hasil darab nombor bercampur berikut!" },
+        "q4": {
+          "instruction": "Hitung luas setiap segi empat sama dengan panjang sisi berikut!",
+          "sideLabel": "sisi ="
+        },
+        "q5": {
+          "instructionPre": "Hitung luas segi empat tepat yang panjangnya",
+          "instructionMid": "dan lebarnya",
+          "instructionPost": "!"
+        },
+        "q6": {
+          "context": "Seorang peniaga membeli <s>12.5 kg</s> tepung gandum pada harga <m1/> per kg dan <s>3.75 liter</s> minyak masak pada harga <m2/> per liter.",
+          "items": {
+            "a": "Berapa jumlah kos tepung gandum?",
+            "b": "Berapa jumlah kos minyak masak?",
+            "c": "Berapa jumlah perbelanjaan peniaga itu?"
+          }
+        },
+        "q7": {
+          "instruction": "Sebanyak <s>24 keping jubin seramik</s> disusun bertingkat. Tebal setiap jubin ialah <m/>. Cari jumlah ketinggian timbunan dalam cm dan mm!",
+          "svgLabel": "× 24 keping",
+          "thicknessLabel": "ketebalan setiap jubin =",
+          "heightLabel": "ketinggian timbunan = ?"
+        },
+        "q8": {
+          "instruction": "Perhatikan corak pendaraban perpuluhan berikut, kemudian lengkapkan baris yang kosong!",
+          "patternNote": "Apakah corak yang anda perhatikan pada anjakan titik perpuluhan setiap baris?"
+        }
+      },
+      "pembulatanDesimal": {
+        "pageTitle": "PEMBUNDARAN PERPULUHAN",
+        "pageSubtitle": "Tingkatan 1 · Pecahan · Latihan Kendiri",
+        "badgeSoal": "8 Soalan Esei",
+        "tags": {
+          "q1": "1 Tempat Perpuluhan",
+          "q2": "2 Tempat Perpuluhan",
+          "q3": "Pelbagai Tempat",
+          "q4": "Pecahan → Perpuluhan",
+          "q5": "Nombor Bulat Terdekat",
+          "q6": "Anggaran Darab",
+          "q7": "Anggaran Bahagi",
+          "q8": "Anggaran Luas"
+        },
+        "q1": {
+          "instruction": "Bundarkan setiap nombor berikut kepada <s>satu tempat perpuluhan</s>!"
+        },
+        "q2": {
+          "instruction": "Bundarkan setiap nombor berikut kepada <s>dua tempat perpuluhan</s>!"
+        },
+        "q3": {
+          "instructionPre": "Bundarkan nombor",
+          "instructionPost": "kepada:",
+          "items": {
+            "three": "tiga tempat perpuluhan",
+            "two": "dua tempat perpuluhan",
+            "one": "satu tempat perpuluhan"
+          }
+        },
+        "q4": {
+          "instructionPre": "Nyatakan",
+          "instructionPost": "sebagai perpuluhan sehingga:",
+          "items": {
+            "two": "dua tempat perpuluhan",
+            "three": "tiga tempat perpuluhan"
+          }
+        },
+        "q5": {
+          "instruction": "Bundarkan nombor berikut kepada <s>nombor bulat terdekat</s>!"
+        },
+        "q6": {
+          "instruction": "Cari <s>anggaran</s> hasil darab berikut dengan membundarkan setiap faktor kepada nombor bulat terdekat dahulu!"
+        },
+        "q7": { "instruction": "Cari <s>anggaran</s> hasil bahagi berikut!" },
+        "q8": {
+          "instruction": "Sebidang tanah berbentuk segi empat tepat berukuran panjang <m1/> dan lebar <m2/>. Cari <s>anggaran luas</s> tanah itu dengan membundarkan panjang dan lebar kepada nombor bulat terdekat!",
+          "lengthLabel": "p",
+          "widthLabel": "l",
+          "areaFormula": "L ≈ … × … = … m²"
+        }
+      },
+      "pembagianDesimal": {
+        "pageTitle": "PEMBAHAGIAN PERPULUHAN",
+        "pageSubtitle": "Tingkatan 1 · Pecahan · Latihan Kendiri",
+        "badgeSoal": "8 Soalan Esei",
+        "tags": {
+          "q1": "Kuasa 10",
+          "q2": "Bahagi & Corak",
+          "q3": "Operasi Campuran",
+          "q4": "Cari Nombor",
+          "q5": "Geometri",
+          "q6": "Masalah Berayat",
+          "q7": "Kontekstual",
+          "q8": "Corak"
+        },
+        "q1": {
+          "instructionPre": "Bahagikan setiap nombor perpuluhan berikut dengan",
+          "instructionMid": "dan",
+          "instructionPost": "!"
+        },
+        "q2": {
+          "instructionPre": "Bahagikan setiap nombor berikut dengan",
+          "instructionMid": ", kemudian tentukan juga hasil bahagi dengan",
+          "instructionMid2": "dan",
+          "instructionPost": "!"
+        },
+        "q3": { "instruction": "Cari hasil setiap operasi campuran berikut!" },
+        "q4": {
+          "instruction": "Hasil darab dua nombor perpuluhan ialah <s>32.856</s>. Jika nombor pertama ialah <m/>, apakah nombor kedua?"
+        },
+        "q5": {
+          "instructionPre": "Luas sebuah segi empat tepat ialah",
+          "instructionMid": "dan panjangnya",
+          "instructionPost": ". Cari lebar segi empat tepat itu!",
+          "areaLabel": "L",
+          "lengthLabel": "p",
+          "widthLabel": "l"
+        },
+        "q6": {
+          "instruction": "Segulung pita sepanjang <s>2.16 m</s> dipotong kepada bahagian yang sama panjang dengan baki <s>6 cm</s>. Berapa banyak potongan boleh dibuat jika setiap potongan melebihi <m/>?",
+          "svgRemainder": "baki"
+        },
+        "q7": {
+          "instruction": "Sebuah lori menggunakan <s>0.085 liter</s> bahan api bagi setiap kilometer perjalanan. Jika lori itu mempunyai <s>6.375 liter</s> bahan api, berapa kilometer jarak yang boleh dilalui?",
+          "formulaVar": "jarak"
+        },
+        "q8": {
+          "instruction": "Perhatikan corak pembahagian perpuluhan berikut, kemudian lengkapkan baris yang kosong!",
+          "patternNote": "Apakah corak yang anda dapati daripada anjakan titik perpuluhan pada setiap baris?"
+        }
+      }
+    }
   },
   "biografi": {
     "aldi": {
@@ -190,5 +771,180 @@
     "ocean": "Lautan Biru",
     "light": "Salji Cerah",
     "forest": "Hutan Hijau"
+  },
+  "unitConverter": {
+    "title": "PENUKAR UNIT",
+    "subtitle": "Tukar pelbagai unit ukuran",
+    "inputLabel": "Nilai",
+    "inputPlaceholder": "Masukkan nilai",
+    "fromLabel": "Daripada",
+    "toLabel": "Kepada",
+    "resultLabel": "Hasil Penukaran",
+    "conversionLadder": "Skala Penukaran",
+    "backToMenu": "← Kembali ke Menu",
+    "swapUnits": "Tukar unit",
+    "categories": {
+      "panjang": "Panjang",
+      "massa": "Jisim/Berat",
+      "waktu": "Masa",
+      "luas": "Luas",
+      "volume": "Isi padu",
+      "suhu": "Suhu",
+      "kecepatan": "Kelajuan",
+      "sudut": "Sudut",
+      "data": "Data Digital"
+    }
+  },
+  "calculator": {
+    "title": "KALKULATOR SAINTIFIK NUMATIK",
+    "backToMenu": "Kembali ke Menu",
+    "history": "Sejarah",
+    "closeHistory": "Tutup",
+    "noHistory": "Belum ada sejarah",
+    "expressionEditor": "Editor ungkapan — ketik untuk meletakkan kursor",
+    "openHistory": "Buka sejarah pengiraan",
+    "moveCursorLeft": "Gerakkan kursor ke kiri",
+    "moveCursorRight": "Gerakkan kursor ke kanan",
+    "changeDisplayMode": "Tukar mod paparan",
+    "angleModeDegrees": "Mod sudut: darjah (ketik untuk menukar)",
+    "angleModeRadians": "Mod sudut: radian (ketik untuk menukar)",
+    "toggleShift": "Tukar fungsi Shift",
+    "toggleAlpha": "Tukar fungsi Alpha",
+    "deleteExpression": "Padam aksara sebelum kursor",
+    "clearExpression": "Kosongkan ungkapan",
+    "recallMemory": "Panggil nilai memori",
+    "clearMemory": "Kosongkan memori",
+    "memoryAdd": "Tambah hasil ke memori",
+    "memorySubtract": "Tolak hasil daripada memori",
+    "insertAnswer": "Sisipkan jawapan",
+    "insertPreviousAnswer": "Sisipkan nilai jawapan sebelumnya",
+    "error": "Ralat",
+    "syntaxError": "Ralat sintaks",
+    "modes": {
+      "normal": "BIASA",
+      "math": "MAT",
+      "fraction": "PECAH"
+    },
+    "buttons": {
+      "matrix": "MATRIKS",
+      "vector": "VEKTOR",
+      "function": "FUNGSI",
+      "statistics": "STAT",
+      "complex": "KOMPL",
+      "distribution": "AGIH",
+      "copy": "SALIN",
+      "paste": "TAMPAL",
+      "random": "RAWAK",
+      "previousAnswer": "JawabLalu",
+      "polar": "POL",
+      "gcd": "GCD",
+      "lcm": "LCM",
+      "modulo": "mod",
+      "clearMemory": "PADAM",
+      "recallMemory": "AMBIL"
+    }
+  },
+  "bankSoalPage": {
+    "title": "BANK SOALAN",
+    "subtitle": "Koleksi lengkap soalan matematik sekolah menengah rendah",
+    "backToMenu": "← Kembali ke Menu",
+    "topics": {
+      "integers": {
+        "label": "INTEGER",
+        "headline": "BANK SOAL & PENYELESAIAN",
+        "subheadline": "Topik: Integer (Sekolah Menengah Rendah)"
+      },
+      "rationalNumbers": { "label": "NOMBOR NISBAH" },
+      "algebra": { "label": "ALGEBRA" },
+      "linearEquationsInequalities": {
+        "label": "PERSAMAAN DAN KETAKSAMAAN LINEAR SATU PEMBOLEH UBAH"
+      },
+      "ratio": { "label": "NISBAH" },
+      "socialArithmetic": { "label": "ARITMETIK SOSIAL" },
+      "linesAngles": { "label": "GARIS DAN SUDUT" },
+      "trianglesQuadrilaterals": { "label": "SEGI TIGA DAN SEGI EMPAT" },
+      "sets": { "label": "HIMPUNAN" },
+      "numberPatterns": { "label": "POLA NOMBOR" },
+      "cartesianCoordinates": { "label": "KOORDINAT CARTES" },
+      "relationsFunctions": { "label": "HUBUNGAN DAN FUNGSI" },
+      "linearSystemsTwoVariables": {
+        "label": "SISTEM PERSAMAAN LINEAR DUA PEMBOLEH UBAH"
+      },
+      "straightLineEquations": { "label": "PERSAMAAN GARIS LURUS" },
+      "pythagoreanTheorem": { "label": "TEOREM PYTHAGORAS" },
+      "circle": { "label": "BULATAN" },
+      "circleTangents": { "label": "GARIS SINGGUNG BULATAN (PENGAYAAN)" },
+      "polyhedra": { "label": "BENTUK TIGA DIMENSI SISI RATA" },
+      "exponents": { "label": "INDEKS" },
+      "similarityCongruence": { "label": "KESERUPAAN DAN KEKONGRUENAN" },
+      "geometricTransformations": { "label": "PENJELMAAN GEOMETRI" },
+      "curvedSurfaceSolids": {
+        "label": "BENTUK TIGA DIMENSI PERMUKAAN MELENGKUNG"
+      },
+      "statistics": { "label": "STATISTIK" },
+      "probability": { "label": "KEBARANGKALIAN" },
+      "quadraticEquations": { "label": "PERSAMAAN KUADRATIK (PENGAYAAN)" },
+      "quadraticFunctions": { "label": "FUNGSI KUADRATIK (PENGAYAAN)" }
+    }
+  },
+  "fastCalcMenu": {
+    "title": "PENGIRAAN PANTAS",
+    "subtitle": "Kuasai petua kiraan mental untuk mengira dengan lebih pantas dan tepat",
+    "badges": {
+      "noCalculator": "⚡ Tanpa Kalkulator",
+      "mentalMath": "🧠 Kiraan Mental",
+      "examPractice": "🏆 Persediaan Peperiksaan Sekolah"
+    },
+    "cards": {
+      "game": {
+        "title": "🎮 PERMAINAN KIRAAN PANTAS",
+        "description": "Mainkan Hajar Mol, Galaksi Defender Math dan Bubble Pop."
+      },
+      "reference": {
+        "title": "⭐ JADUAL RUJUKAN PANTAS",
+        "description": "Sifir 1–10, kuasa dua 1–30, kuasa tiga, punca, kuasa, nombor perdana, pecahan↔peratus."
+      },
+      "flashcards": {
+        "title": "🧠 LATIHAN KAD IMBAS",
+        "description": "Kuiz pantas berasaskan jadual: pendaraban, kuasa dua, kuasa tiga, punca atau pecahan↔peratus."
+      }
+    },
+    "topics": {
+      "multiplyBy11": {
+        "title": "PENDARABAN DENGAN 11",
+        "description": "Petua menjumlahkan digit yang bersebelahan."
+      },
+      "squareEnding5": {
+        "title": "KUASA DUA NOMBOR BERAKHIRAN 5",
+        "description": "Kira n × (n+1), kemudian tambah 25."
+      },
+      "generalSquares": {
+        "title": "KUASA DUA PANTAS UMUM",
+        "description": "Kaedah (a+b)² dan (a−b)²."
+      },
+      "near100Multiplication": {
+        "title": "PENDARABAN NOMBOR HAMPIR 100",
+        "description": "Petua Veda: cari beza daripada 100."
+      },
+      "quickPercentages": {
+        "title": "PERATUS PANTAS",
+        "description": "Kira peratus tanpa kalkulator."
+      },
+      "quickAdditionSubtraction": {
+        "title": "TAMBAH & TOLAK PANTAS",
+        "description": "Gunakan pampasan dan pengelompokan."
+      },
+      "twoDigitMultiplication": {
+        "title": "PENDARABAN DUA DIGIT",
+        "description": "Kaedah silang dan FOIL secara mental."
+      },
+      "quickDivision": {
+        "title": "PEMBAHAGIAN PANTAS",
+        "description": "Gunakan faktor dan anggaran bijak."
+      }
+    },
+    "whyTitle": "💡 Mengapa Belajar Mengira dengan Cepat?",
+    "whyDescription": "Kiraan mental membantu anda menjimatkan masa ketika peperiksaan, menganggarkan hasil dengan cepat dan melatih tumpuan. Petua di sini bukan sekadar hafalan — setiap petua berasaskan <strong>algebra dan penaakulan matematik</strong> yang boleh anda buktikan sendiri.",
+    "backToMenu": "← Kembali ke Menu Utama"
   }
 }

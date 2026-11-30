@@ -783,7 +783,7 @@ const OlimpiadePolaBilanganPage = () => {
                   <div className="my-3 flex flex-col items-center gap-1">
                     <div className="bg-white rounded-xl p-3 shadow-md max-w-sm w-full flex justify-center">
                       <img
-                        src="https://drive.google.com/thumbnail?id=1KearxAyFrHXOqyOAT_0_TJAw-SLM46iR&sz=w800"
+                        src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016931/POLA_BILANGAN_-_LATIHAN_OLIMP_NO_1_cjwbnb.jpg"
                         alt="Pola bulatan hitam dan putih OSN 2003"
                         className="max-w-full h-auto object-contain"
                       />

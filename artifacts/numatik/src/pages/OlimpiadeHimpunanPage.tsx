@@ -823,7 +823,7 @@ const latihanOlimpiade: Soal[] = [
   {
     no: 18,
     soal: "OSN Matematika 2024 Tingkat Kota\nSuatu Perusahaan pembuat baterai mobil Listrik sedang melakukan kontrol kualitas terhadap 2000 baterai hasil produksinya. Ada 3 hasil pengecekan kerusakan pada baterai yang dicek, yaitu kerusakan pelat penutup, kerusakan elektrolit dan kerusakan terminal.\n[IMAGE]\nBaterai yang tidak mengalami kerusakan sama sekali dikatakan memenuhi standar. Berdasarkan data tersebut, banyak baterai yang memenuhi standar adalah ...",
-    image: "https://drive.google.com/thumbnail?id=1HRZUo7keYdDURt8rKXIfGxHbqBLHNHDB&sz=w800",
+    image: "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016832/HIMPUNAN_LATIHAN_OLIMP_NO_18_ts6cao.png",
     options: ["A. 1804","B. 1880","C. 1919","D. 1920"],
     jawaban: "C. 1919",
     pembahasan: {

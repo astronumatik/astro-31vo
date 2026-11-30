@@ -1432,7 +1432,7 @@ const OlimpiadeBilanganRasionalPage = () => {
                     <div className="flex justify-center mb-4">
                       <div className="bg-white rounded-xl p-3 shadow-lg shadow-black/30 inline-block">
                         <img
-                          src="https://drive.google.com/thumbnail?id=18IvJRdPa5Sg2BpODyVKJxab-lKn81pwW&sz=w800"
+                          src="https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016849/BILANGAN_RASIONAL_LAT_OLIMP_NO_1_uenijf.png"
                           alt="Kotak operasi: □ + □/□ × □"
                           className="h-32 w-auto object-contain"
                         />

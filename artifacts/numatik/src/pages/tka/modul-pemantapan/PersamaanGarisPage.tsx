@@ -1,5 +1,6 @@
 import TKAPemantapanLayout from "@/components/tka/TKAPemantapanLayout";
 import type { MateriSection, LatihanSoal } from "@/components/tka/TKAPemantapanLayout";
+import { useTheme } from "@/contexts/ThemeContext";
 
 const materiSections: MateriSection[] = [
   { heading: "A. Gradien (Kemiringan) Garis", content: `Gradien (m) menyatakan kemiringan garis lurus.\n\n1. Dari dua titik $(x_1, y_1)$ dan $(x_2, y_2)$:\n$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$\n\n2. Dari persamaan $y = mx + c$: gradien = m\n\n3. Dari persamaan $ax + by + c = 0$:\n$m = -\\dfrac{a}{b}$\n\nCatatan:\n- Garis naik (kiri ke kanan): m > 0\n- Garis turun (kiri ke kanan): m < 0\n- Garis mendatar: m = 0\n- Garis tegak: m tidak terdefinisi` },
@@ -115,6 +116,10 @@ const GrafikSoal3 = () => (
 
 // No. 4 — grid, line g through (1,6) and (7,2)
 const GrafikSoal4 = () => {
+  const { theme } = useTheme();
+  const isLightTheme = theme !== "dark" && theme !== "ocean";
+  const gridColor = isLightTheme ? "#cbd5e1" : "#FACC15";
+  const graphColor = isLightTheme ? "#0369a1" : "#38BDF8";
   const offset = 8;
   const cell = 16;
   const cols = 8;
@@ -132,24 +137,24 @@ const GrafikSoal4 = () => {
   for (let c = 0; c <= cols; c++) {
     gridLines.push(
       <line key={`v${c}`} x1={gx(c)} y1={offset} x2={gx(c)} y2={h - offset}
-        stroke="#FACC15" strokeWidth="0.7" strokeOpacity="0.6" />
+        stroke={gridColor} strokeWidth="0.7" strokeOpacity={isLightTheme ? 1 : 0.6} />
     );
   }
   for (let r = 0; r <= rows; r++) {
     gridLines.push(
       <line key={`h${r}`} x1={offset} y1={gy(r)} x2={w - offset} y2={gy(r)}
-        stroke="#FACC15" strokeWidth="0.7" strokeOpacity="0.6" />
+        stroke={gridColor} strokeWidth="0.7" strokeOpacity={isLightTheme ? 1 : 0.6} />
     );
   }
 
   return (
     <svg viewBox={`0 0 ${w} ${h}`} width="160" height="160"
       style={{ display: "block", margin: "0 auto" }}>
-      <rect x="0" y="0" width={w} height={h} rx="6" fill="rgba(0,0,0,0.35)" />
+      <rect x="0" y="0" width={w} height={h} rx="6" fill={isLightTheme ? "#f8fafc" : "rgba(0,0,0,0.35)"} />
       {gridLines}
-      <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#38BDF8" strokeWidth="2.2" strokeLinecap="round" />
-      <circle cx={x1} cy={y1} r="3.5" fill="#38BDF8" />
-      <circle cx={x2} cy={y2} r="3.5" fill="#38BDF8" />
+      <line x1={x1} y1={y1} x2={x2} y2={y2} stroke={graphColor} strokeWidth="2.2" strokeLinecap="round" />
+      <circle cx={x1} cy={y1} r="3.5" fill={graphColor} />
+      <circle cx={x2} cy={y2} r="3.5" fill={graphColor} />
       <text x={(x1 + x2) / 2 + 6} y={(y1 + y2) / 2 + 4}
         fill="var(--icon-color)" fontSize="13" fontFamily="serif" fontStyle="italic" fontWeight="bold">g</text>
     </svg>

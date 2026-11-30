@@ -9,9 +9,15 @@ import PenjumlahanPenguranganDesimalPage from "@/pages/tugas-latihan-mandiri/pec
 import PerkalianDesimalPage from "@/pages/tugas-latihan-mandiri/pecahan/PerkalianDesimalPage";
 import PembagianDesimalPage from "@/pages/tugas-latihan-mandiri/pecahan/PembagianDesimalPage";
 import PembulatanDesimalPage from "@/pages/tugas-latihan-mandiri/pecahan/PembulatanDesimalPage";
+import { useLanguage } from "@/contexts/LanguageContext";
+import { pickLang } from "@/lib/pickLang";
+import { BILANGAN_RASIONAL_TRANSLATIONS } from "./BilanganRasionalTranslations";
 
 const sections = [
-  ["ARTI PECAHAN, PECAHAN SENILAI, DAN MEMBANDINGKAN PECAHAN", ArtiPecahanSenilaiMembandingkanPage],
+  [
+    "ARTI PECAHAN, PECAHAN SENILAI, DAN MEMBANDINGKAN PECAHAN",
+    ArtiPecahanSenilaiMembandingkanPage,
+  ],
   ["PECAHAN CAMPURAN DAN PERSEN", PecahanCampuranPersenPage],
   ["PENJUMLAHAN DAN PENGURANGAN PECAHAN", PenjumlahanPecahanPage],
   ["PERKALIAN PECAHAN", PerkalianPecahanPage],
@@ -24,10 +30,14 @@ const sections = [
 ] as const;
 
 export default function BilanganRasionalPage() {
+  const { language } = useLanguage();
+  const translations = pickLang(BILANGAN_RASIONAL_TRANSLATIONS, language);
+
   return (
     <PracticeCollectionBankPage
-      title="BANK SOAL – BILANGAN RASIONAL"
-      subtitle="Soal dari seluruh subtopik Tugas-Latihan Mandiri Bilangan Rasional"
+      title={translations.title}
+      subtitle={translations.subtitle}
+      uiText={translations}
       sections={sections.map(([label, Page]) => ({ label, Page }))}
     />
   );

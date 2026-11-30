@@ -27,10 +27,10 @@ const materiSection = {
 Misal himpunan A = {1, 2, 4} dan himpunan B = {(1, 1), (1, 2), (1, 4), (2, 2), (2, 4), (4, 4)} mempunyai relasi bahwa himpunan A merupakan faktor dari himpunan B. Relasi himpunan A dan himpunan B dapat dinyatakan dalam tiga cara yaitu Diagram Panah, Pasangan Berurutan dan Diagram Kartesius.
 
 1. Diagram panah
-[IMAGE:https://drive.google.com/thumbnail?id=1Y-yZAbq_xIkLbcPWkB0FZpNkDaSTovSp&sz=w800]
+[IMAGE:https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016827/RELASI_DAN_FUNGSI_MATERI_A._RELASI_1._DIAGRAM_PANAH_ox95w5.png]
 2. Himpunan pasangan terurut: {(1, 2), (1, 3), (1, 4), (2, 2), (2, 4), (4, 4)}
 3. Koordinat Kartesius
-[IMAGE:https://drive.google.com/thumbnail?id=1PbZEtxhMoQidTbTFEsNeMcDTD1-YfONb&sz=w800]`
+[IMAGE:https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016821/RELASI_DAN_FUNGSI_MATERI_A._RELASI_3._DIAGRAM_KARTESIUS_dxzizl.png]`
     },
     {
       heading: "B. Domain, Kodomain, Range",
@@ -41,7 +41,7 @@ Misal himpunan A = {1, 2, 4} dan himpunan B = {(1, 1), (1, 2), (1, 4), (2, 2), (
 3. Range adalah daerah hasil, atau himpunan semua anggota himpunan B yang memiliki pasangan anggota himpunan A.
 
 Contoh:
-[IMAGE:https://drive.google.com/thumbnail?id=1Z2TXwogxkXGzotL83KVPwia4UJEsdtB6&sz=w800]
+[IMAGE:https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016816/RELASI_DAN_FUNGSI_MATERI_B._DOMAIN_KODOMAIN_RANGE_cffd8a.png]
 Tentukan Domain, Kodomain dan Range pada diagram panah berikut.
 - Dari diagram panah tersebut didapat domainnya adalah $D_f = \\{a, b, c, d, e\\}$.
 - Dari diagram panah tersebut didapat kodomainnya adalah $K_f = \\{1, 2, 3, 4, 5\\}$.
@@ -57,11 +57,11 @@ Syarat fungsi:
 
 Jika himpunan A adalah Domain (daerah asal) dan himpunan B adalah kodomain (daerah kawan) maka relasi himpunan A ke himpunan B merupakan fungsi saat anggota domain mempunyai pasangan tepat satu pada kodomain.
 
-[IMAGE:https://drive.google.com/thumbnail?id=117McnW2tpZK5cqY1U61VE8kAT1HeY8fa&sz=w800]
+[IMAGE:https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016810/RELASI_DAN_FUNGSI_MATERI_-_C._FUNGSI_PEMETAAN_-_CONTOH_FUNGSI_zdfmwc.png]
 [CENTER:Contoh fungsi]
 Relasi himpunan A ke himpunan B di atas adalah contoh relasi yang merupakan fungsi karena anggota pada domain (daerah asal) A mempunyai pasangan tepat satu di kodomain (daerah kawan) B, yaitu {(a, y), (b, z), (c, z)}. Pada diagram panah di atas kita peroleh Range (daerah hasil) yaitu {y, z}
 
-[IMAGE:https://drive.google.com/thumbnail?id=1xp2mUJRi8nJ0yXPPOF4abq3sEmmaxJWz&sz=w800]
+[IMAGE:https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016805/RELASI_DAN_FUNGSI_MATERI_-_C._FUNGSI_PEMETAAN_-_CONTOH_BUKAN_FUNGSI_m9bcnj.png]
 [CENTER:Contoh bukan fungsi]
 Relasi himpunan A ke himpunan B di atas adalah contoh relasi yang bukan fungsi karena anggota pada domain A ada yang mempunyai pasangan di kodomain B lebih dari satu, yaitu {(b, x)} dan {(b, z)}.
 
@@ -757,7 +757,7 @@ const latihanOlimpiade: Soal[] = [
   },
   {
     no: 13,
-    soal: "OSN Matematika 2018 Tingkat Kota\nDiketahui grafik fungsi bernilai real f dan g seperti pada gambar berikut.\n[IMAGE:https://drive.google.com/thumbnail?id=1c1Abhd8JBEg-zj30zeIBOOydxS4rgIe9&sz=w800]\nJumlah semua nilai x yang memenuhi $\\frac{f(x)}{g(x)} = -1$ adalah ...",
+    soal: "OSN Matematika 2018 Tingkat Kota\nDiketahui grafik fungsi bernilai real f dan g seperti pada gambar berikut.\n[IMAGE:https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1796016799/RELASI_DAN_FUNGSI_LATIHAN_OLIMP_NO_13_flmred.png]\nJumlah semua nilai x yang memenuhi $\\frac{f(x)}{g(x)} = -1$ adalah ...",
     options: ["A. $-3 - \\sqrt{2}$", "B. -1", "C. 0", "D. 2"],
     jawaban: "C. 0",
     pembahasan: {

@@ -2,7 +2,7 @@ import TKAPemantapanLayout from "@/components/tka/TKAPemantapanLayout";
 import type { MateriSection, LatihanSoal } from "@/components/tka/TKAPemantapanLayout";
 import { getTkaContohSoal } from "@/data/tkaContohSoal";
 import { koordinatKartesiusDasarPembahasan } from "@/data/pembahasan/koordinatKartesiusDasar";
-import petaPekaranganAyunda from "@/assets/image_1792161242034.png";
+const petaPekaranganAyunda = "https://res.cloudinary.com/s4ge6not/image/upload/f_auto,q_auto,w_800,fl_progressive/v1795947761/image_1792161242034_sfu9ly.png";
 import type { ReactNode } from "react";
 
 const materiSections: MateriSection[] = [
