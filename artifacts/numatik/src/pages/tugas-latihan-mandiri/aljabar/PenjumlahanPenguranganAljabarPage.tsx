@@ -63,7 +63,7 @@ const SoalDua = () => {
         {/* Segitiga sama kaki */}
         <div className="flex flex-col items-center gap-1.5">
           <SubLabel letter="a" color="bg-indigo-500/20 text-indigo-300 border border-indigo-400/30" />
-          <svg width="130" height="120" viewBox="0 0 130 120">
+          <svg width="130" height="120" viewBox="0 0 130 120" role="img" aria-label={t('practice.aljabar.penjumlahanPengurangan.q2.svgLabelA')}>
             <polygon points="65,15 18,90 112,90"
               fill="#818cf8" fillOpacity={0.08} stroke="#818cf8" strokeWidth={1.5} />
             <text x="32" y="46" textAnchor="middle" dominantBaseline="middle" fill={isDark ? "#c7d2fe" : "#4f46e5"} stroke={isDark ? "#111827" : "#fff"} strokeWidth={3} paintOrder="stroke" strokeLinejoin="round" fontSize={9} fontFamily="monospace" transform="rotate(-58 32 46)">(3x+2) cm</text>
@@ -77,7 +77,7 @@ const SoalDua = () => {
         {/* Persegi panjang */}
         <div className="flex flex-col items-center gap-1.5">
           <SubLabel letter="b" color="bg-indigo-500/20 text-indigo-300 border border-indigo-400/30" />
-          <svg width="170" height="124" viewBox="0 0 170 124">
+          <svg width="170" height="124" viewBox="0 0 170 124" role="img" aria-label={t('practice.aljabar.penjumlahanPengurangan.q2.svgLabelB')}>
             <rect x={24} y={18} width={122} height={72} rx={5}
               fill="#818cf8" fillOpacity={0.08} stroke="#818cf8" strokeWidth={1.5} />
             <text x="85" y="11" textAnchor="middle" fill={isDark ? "#c7d2fe" : "#4f46e5"} fontSize={9} fontFamily="monospace">(4y+3) cm</text>

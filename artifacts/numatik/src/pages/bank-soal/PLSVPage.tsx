@@ -6,23 +6,33 @@ import ModelMatematikaPLSVPage from "@/pages/tugas-latihan-mandiri/plsv-ptlsv/Mo
 import PengertianPtLSVPage from "@/pages/tugas-latihan-mandiri/plsv-ptlsv/PengertianPtLSVPage";
 import PenyelesaianPtLSVPage from "@/pages/tugas-latihan-mandiri/plsv-ptlsv/PenyelesaianPtLSVPage";
 import ModelMatematikaPtLSVPage from "@/pages/tugas-latihan-mandiri/plsv-ptlsv/ModelMatematikaPtLSVPage";
+import { useLanguage } from "@/contexts/LanguageContext";
+import { pickLang } from "@/lib/pickLang";
+import { PLSV_TRANSLATIONS } from "./PLSVTranslations";
 
 const sections = [
-  ["KALIMAT TERBUKA DAN TERTUTUP", KalimatTerbukaTertutupPage],
-  ["PENGERTIAN PERSAMAAN LINEAR SATU VARIABEL", PengertianPLSVPage],
-  ["PENYELESAIAN PERSAMAAN LINEAR SATU VARIABEL", PenyelesaianPLSVPage],
-  ["MODEL MATEMATIKA DAN PENERAPAN PERSAMAAN", ModelMatematikaPLSVPage],
-  ["PENGERTIAN PERTIDAKSAMAAN LINEAR SATU VARIABEL", PengertianPtLSVPage],
-  ["PENYELESAIAN PERTIDAKSAMAAN LINEAR SATU VARIABEL", PenyelesaianPtLSVPage],
-  ["MODEL MATEMATIKA DAN PENERAPAN PERTIDAKSAMAAN", ModelMatematikaPtLSVPage],
+  ["openClosed", KalimatTerbukaTertutupPage],
+  ["linearEquationConcept", PengertianPLSVPage],
+  ["linearEquationSolution", PenyelesaianPLSVPage],
+  ["linearEquationModel", ModelMatematikaPLSVPage],
+  ["linearInequalityConcept", PengertianPtLSVPage],
+  ["linearInequalitySolution", PenyelesaianPtLSVPage],
+  ["linearInequalityModel", ModelMatematikaPtLSVPage],
 ] as const;
 
 export default function PLSVPage() {
+  const { language } = useLanguage();
+  const translations = pickLang(PLSV_TRANSLATIONS, language);
+
   return (
     <PracticeCollectionBankPage
-      title="BANK SOAL – PERSAMAAN DAN PERTIDAKSAMAAN LINEAR SATU VARIABEL"
-      subtitle="Soal dari seluruh subtopik Tugas-Latihan Mandiri PLSV dan PtLSV"
-      sections={sections.map(([label, Page]) => ({ label, Page }))}
+      title={translations.title}
+      subtitle={translations.subtitle}
+      uiText={translations}
+      sections={sections.map(([key, Page]) => ({
+        label: translations.sections[key],
+        Page,
+      }))}
     />
   );
 }

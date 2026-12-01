@@ -124,6 +124,14 @@ const id = {
   summary3:"Kulit tabung: V=2π∫(jari-jari)(tinggi) tebal irisan.",
   summary4:"Pilih metode yang memberi batas dan fungsi paling sederhana.",
   closing:"Mantap, Sobat Numatik! Kamu sudah menghubungkan irisan kecil dengan volume benda putar. Terus berlatih membaca jari-jari, tinggi, dan batas integralnya.",
+  arcTitle:"3. Panjang Busur",
+  arcIntro:"Panjang busur adalah panjang lintasan lengkung pada grafik di antara dua titik. Kita mendekatinya dengan ruas-ruas garis kecil; ketika potongan makin halus, jumlah panjang ruas mendekati panjang kurva.",
+  arcDerivation:"Untuk satu potongan kecil, perubahan horizontal dan vertikal membentuk segitiga siku-siku. Teorema Pythagoras memberi (Δs)²≈(Δx)²+(Δy)². Jika y merupakan fungsi x, bagi dengan (Δx)² lalu ambil limit: ds=√(1+(dy/dx)²) dx. Menjumlahkan semua ds dari x=a sampai x=b menghasilkan rumus pertama.",
+  arcFormulaX:"S=\\int_a^b\\sqrt{1+\\left(\\frac{dy}{dx}\\right)^2}\\,dx",
+  arcFormulaY:"S=\\int_c^d\\sqrt{1+\\left(\\frac{dx}{dy}\\right)^2}\\,dy",
+  arcTerms:"Pada rumus pertama, a dan b adalah batas x; pada rumus kedua, c dan d adalah batas y. Turunan di dalam akar mengukur kemiringan kurva terhadap variabel integrasi.",
+  arcNote:"Gunakan rumus terhadap x bila kurva paling mudah ditulis y=f(x), atau terhadap y bila paling mudah ditulis x=g(y). Pastikan fungsi mulus pada interval dan gunakan batas yang sesuai dengan variabel integrasinya.",
+  arcDiagramLabel:"Potongan kecil kurva dengan perubahan dx, dy, dan panjang busur ds",
   back:"Kembali ke daftar Integral Fungsi",
 };
 type T = typeof id;
@@ -243,6 +251,14 @@ const en: T = {
   summary3:"Shell: V=2π∫(radius)(height) slice thickness.",
   summary4:"Choose the method with the simplest bounds and functions.",
   closing:"Well done, Numatik friends! You have connected small slices to volumes of revolution. Keep practicing how to identify each radius, height, and integration bound.",
+  arcTitle:"3. Arc Length",
+  arcIntro:"Arc length is the length of a curved path on a graph between two points. We approximate it with short line segments; as the segments become finer, their total length approaches the curve's length.",
+  arcDerivation:"For a small piece, the horizontal and vertical changes form a right triangle. The Pythagorean theorem gives (Δs)²≈(Δx)²+(Δy)². If y is a function of x, divide by (Δx)² and take the limit: ds=√(1+(dy/dx)²) dx. Adding all ds from x=a to x=b gives the first formula.",
+  arcFormulaX:"S=\\int_a^b\\sqrt{1+\\left(\\frac{dy}{dx}\\right)^2}\\,dx",
+  arcFormulaY:"S=\\int_c^d\\sqrt{1+\\left(\\frac{dx}{dy}\\right)^2}\\,dy",
+  arcTerms:"In the first formula, a and b are x-bounds; in the second, c and d are y-bounds. The derivative inside the radical measures the curve's slope with respect to the integration variable.",
+  arcNote:"Use the x-form when the curve is easiest to write as y=f(x), or the y-form when x=g(y) is simpler. The function should be smooth on the interval, and the bounds must match the integration variable.",
+  arcDiagramLabel:"A small curve segment showing changes dx, dy, and arc length ds",
   back:"Back to Integral Functions",
 };
 
@@ -361,6 +377,14 @@ const msMY: T = {
   summary3:"Kulit silinder: V=2π∫(jejari)(tinggi) ketebalan hirisan.",
   summary4:"Pilih kaedah yang memberikan fungsi dan had paling mudah.",
   closing:"Syabas, Sobat Numatik! Kamu sudah menghubungkan hirisan kecil dengan isi padu pepejal putaran. Terus berlatih mengenal pasti jejari, tinggi dan had kamiran.",
+  arcTitle:"3. Panjang Lengkok",
+  arcIntro:"Panjang lengkok ialah panjang laluan melengkung pada graf antara dua titik. Kita menganggarkannya dengan beberapa ruas garis pendek; apabila bahagiannya semakin halus, jumlah panjang ruas menghampiri panjang lengkung.",
+  arcDerivation:"Bagi satu potongan kecil, perubahan mengufuk dan menegak membentuk segi tiga bersudut tegak. Teorem Pythagoras memberikan (Δs)²≈(Δx)²+(Δy)². Jika y ialah fungsi x, bahagikan dengan (Δx)² dan ambil had: ds=√(1+(dy/dx)²) dx. Menjumlahkan semua ds dari x=a hingga x=b menghasilkan rumus pertama.",
+  arcFormulaX:"S=\\int_a^b\\sqrt{1+\\left(\\frac{dy}{dx}\\right)^2}\\,dx",
+  arcFormulaY:"S=\\int_c^d\\sqrt{1+\\left(\\frac{dx}{dy}\\right)^2}\\,dy",
+  arcTerms:"Dalam rumus pertama, a dan b ialah had x; dalam rumus kedua, c dan d ialah had y. Terbitan di dalam punca kuasa dua mengukur kecerunan lengkung terhadap pemboleh ubah kamiran.",
+  arcNote:"Gunakan rumus terhadap x jika lengkung lebih mudah ditulis sebagai y=f(x), atau terhadap y jika x=g(y) lebih mudah. Pastikan fungsi licin pada selang itu dan had sepadan dengan pemboleh ubah kamiran.",
+  arcDiagramLabel:"Segmen kecil lengkung yang menunjukkan perubahan dx, dy dan panjang lengkok ds",
   back:"Kembali ke senarai Fungsi Kamiran",
 };
 
@@ -479,6 +503,14 @@ const ja: T = {
   summary3:"円筒殻：V=2π∫(半径)(高さ)断面の厚さ。",
   summary4:"関数と積分区間が最も簡単になる方法を選びます。",
   closing:"よくできました、Numatikの皆さん！小さな断面を回転体の体積につなげられました。半径・高さ・積分区間を見分ける練習を続けましょう。",
+  arcTitle:"3. 弧の長さ",
+  arcIntro:"弧の長さは、グラフ上の二点を結ぶ曲線の長さです。短い線分で近似し、分割を細かくすると、その長さの合計は曲線の長さに近づきます。",
+  arcDerivation:"小さな区間では、水平方向と垂直方向の変化が直角三角形を作ります。三平方の定理より(Δs)²≈(Δx)²+(Δy)²です。yをxの関数とすると、(Δx)²で割って極限をとり、ds=√(1+(dy/dx)²) dxを得ます。x=aからbまでdsを足し合わせると最初の公式になります。",
+  arcFormulaX:"S=\\int_a^b\\sqrt{1+\\left(\\frac{dy}{dx}\\right)^2}\\,dx",
+  arcFormulaY:"S=\\int_c^d\\sqrt{1+\\left(\\frac{dx}{dy}\\right)^2}\\,dy",
+  arcTerms:"最初の公式ではa,bがxの範囲、二つ目ではc,dがyの範囲です。根号内の導関数は、積分変数に対する曲線の傾きを表します。",
+  arcNote:"曲線をy=f(x)と表すのが簡単ならxについて、x=g(y)と表すのが簡単ならyについて積分します。区間で関数が滑らかであることと、積分変数に合った範囲を使うことを確認しましょう。",
+  arcDiagramLabel:"dx、dy、弧の長さdsを示す曲線の小区間",
   back:"積分関数の一覧に戻る",
 };
 
@@ -597,6 +629,14 @@ const zhCN: T = {
   summary3:"圆柱壳：V=2π∫(半径)(高度)切片厚度。",
   summary4:"选择函数和积分限最简单的方法。",
   closing:"做得好，Numatik的同学们！你已经把微小切片与旋转体积联系起来了。继续练习判断半径、高度和积分限吧。",
+  arcTitle:"3. 弧长",
+  arcIntro:"弧长是图像上两点之间曲线路径的长度。我们用许多短线段近似；分割越细，线段长度总和越接近曲线的长度。",
+  arcDerivation:"对一小段曲线，水平变化和竖直变化构成直角三角形。由勾股定理，(Δs)²≈(Δx)²+(Δy)²。若y是x的函数，两边除以(Δx)²并取极限，得到ds=√(1+(dy/dx)²) dx。从x=a到x=b累加所有ds，就得到第一个公式。",
+  arcFormulaX:"S=\\int_a^b\\sqrt{1+\\left(\\frac{dy}{dx}\\right)^2}\\,dx",
+  arcFormulaY:"S=\\int_c^d\\sqrt{1+\\left(\\frac{dx}{dy}\\right)^2}\\,dy",
+  arcTerms:"第一个公式中的a、b是x的积分限；第二个公式中的c、d是y的积分限。根号内的导数表示曲线相对于积分变量的斜率。",
+  arcNote:"若曲线容易写成y=f(x)，就对x积分；若容易写成x=g(y)，就对y积分。函数在区间内应当光滑，积分限也要与积分变量一致。",
+  arcDiagramLabel:"标出dx、dy和弧长ds的曲线小段",
   back:"返回积分函数目录",
 };
 
@@ -715,6 +755,14 @@ const ru: T = {
   summary3:"Цилиндрический слой: V=2π∫(радиус)(высота) толщину сечения.",
   summary4:"Выбирайте способ с наиболее простыми функциями и пределами.",
   closing:"Отлично, друзья Numatik! Теперь вы связываете малые сечения с объёмом тела вращения. Продолжайте определять радиусы, высоты и пределы интегрирования.",
+  arcTitle:"3. Длина дуги",
+  arcIntro:"Длина дуги — это длина криволинейного участка графика между двумя точками. Сначала приближаем его короткими отрезками; при более мелком разбиении сумма длин приближается к длине кривой.",
+  arcDerivation:"На маленьком участке горизонтальное и вертикальное изменения образуют прямоугольный треугольник. По теореме Пифагора (Δs)²≈(Δx)²+(Δy)². Если y — функция x, делим на (Δx)² и переходим к пределу: ds=√(1+(dy/dx)²) dx. Суммирование всех ds от x=a до x=b даёт первую формулу.",
+  arcFormulaX:"S=\\int_a^b\\sqrt{1+\\left(\\frac{dy}{dx}\\right)^2}\\,dx",
+  arcFormulaY:"S=\\int_c^d\\sqrt{1+\\left(\\frac{dx}{dy}\\right)^2}\\,dy",
+  arcTerms:"В первой формуле a и b — пределы по x; во второй c и d — пределы по y. Производная под корнем показывает наклон кривой относительно переменной интегрирования.",
+  arcNote:"Используйте интегрирование по x, если удобнее записать y=f(x), или по y, если проще x=g(y). Функция должна быть гладкой на интервале, а пределы должны соответствовать переменной интегрирования.",
+  arcDiagramLabel:"Малый участок кривой с изменениями dx, dy и длиной дуги ds",
   back:"К списку интегральных функций",
 };
 
@@ -734,6 +782,32 @@ const Formula = ({ math }: { math: string }) => (
   <div className="overflow-x-auto rounded-2xl border border-cyan-200/15 bg-cyan-200/[.045] px-3 py-1 text-center text-cyan-50">
     <BlockMath math={math} />
   </div>
+);
+
+const ArcLengthDiagram = ({ label }: { label: string }) => (
+  <figure className="overflow-hidden rounded-2xl border border-violet-200/15 bg-slate-950/45 p-3">
+    <svg viewBox="0 0 460 190" role="img" aria-label={label} className="mx-auto w-full max-w-2xl">
+      <title>{label}</title>
+      <line x1="38" y1="148" x2="425" y2="148" stroke="#cbd5e1" strokeOpacity=".8" />
+      <line x1="58" y1="166" x2="58" y2="20" stroke="#cbd5e1" strokeOpacity=".8" />
+      <text x="426" y="144" fill="#e2e8f0" fontSize="13">x</text>
+      <text x="64" y="24" fill="#e2e8f0" fontSize="13">y</text>
+      <path d="M 75 140 C 145 137 190 116 235 89 C 285 58 330 40 395 28" fill="none" stroke="#f0abfc" strokeWidth="3" strokeLinecap="round" />
+      <path d="M 205 104 C 235 82 270 61 310 48" fill="none" stroke="#67e8f9" strokeWidth="5" strokeLinecap="round" />
+      <line x1="205" y1="104" x2="310" y2="48" stroke="#fbbf24" strokeWidth="1.8" strokeDasharray="5 4" />
+      <line x1="205" y1="104" x2="310" y2="104" stroke="#94a3b8" strokeWidth="1.4" strokeDasharray="4 4" />
+      <line x1="310" y1="104" x2="310" y2="48" stroke="#94a3b8" strokeWidth="1.4" strokeDasharray="4 4" />
+      <circle cx="205" cy="104" r="3.5" fill="#fde68a" />
+      <circle cx="310" cy="48" r="3.5" fill="#fde68a" />
+      <text x="248" y="122" fill="#e2e8f0" fontSize="12">dx</text>
+      <text x="316" y="80" fill="#e2e8f0" fontSize="12">dy</text>
+      <text x="249" y="68" fill="#67e8f9" fontSize="12">ds</text>
+      <text x="205" y="166" textAnchor="middle" fill="#fde68a" fontSize="12">x</text>
+      <text x="310" y="166" textAnchor="middle" fill="#fde68a" fontSize="12">x+dx</text>
+      <text x="190" y="98" textAnchor="end" fill="#fde68a" fontSize="12">y</text>
+      <text x="316" y="47" fill="#fde68a" fontSize="12">y+dy</text>
+    </svg>
+  </figure>
 );
 
 type PlotProps = {
@@ -1185,6 +1259,15 @@ const SmaPenerapanIntegralVolumeBendaPutarPage = () => {
       <Panel title={t.summaryTitle} icon={<CheckCircle2 className="h-5 w-5" aria-hidden="true" />}>
         <ol className="list-decimal space-y-2 pl-5 marker:text-cyan-200"><li>{t.summary1}</li><li>{t.summary2}</li><li>{t.summary3}</li><li>{t.summary4}</li></ol>
         <p className="rounded-xl border border-emerald-200/15 bg-emerald-200/[.045] p-3 text-emerald-50/90">{t.closing}</p>
+      </Panel>
+      <Panel title={t.arcTitle} icon={<BookOpen className="h-5 w-5" aria-hidden="true" />}>
+        <p>{t.arcIntro}</p>
+        <ArcLengthDiagram label={t.arcDiagramLabel} />
+        <p>{t.arcDerivation}</p>
+        <Formula math={t.arcFormulaX} />
+        <p>{t.arcTerms}</p>
+        <Formula math={t.arcFormulaY} />
+        <p className="rounded-xl border border-amber-200/20 bg-amber-300/[.06] p-3 text-amber-50">{t.arcNote}</p>
       </Panel>
       <div className="flex flex-col items-center gap-3 pt-3 text-center">
         <p className="text-xs text-white/45">{t.title} · Numatik</p>

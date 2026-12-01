@@ -1195,7 +1195,9 @@
           "tag": "Perimeter",
           "instruction": "Determine the perimeter of each shape below in algebraic form!",
           "shapeA": "isosceles triangle",
-          "shapeB": "rectangle"
+          "shapeB": "rectangle",
+          "svgLabelA": "Isosceles triangle with two sides 3x+2 cm and base 5x−1 cm",
+          "svgLabelB": "Rectangle with length 4y+3 cm and width 2y−1 cm"
         },
         "q3": {
           "tag": "Addition",
@@ -1241,6 +1243,8 @@
           "instruction": "Determine the perimeter of the following shapes!",
           "shapeA": "rectangle",
           "shapeB": "isosceles trapezoid",
+          "svgLabelA": "Rectangle with length 4x + 3 and width 2x − 1",
+          "svgLabelB": "Isosceles trapezoid with top side 3x, bottom side 5x + 2, and legs 2y",
           "tag": "Perimeter"
         },
         "q4": {
@@ -1253,6 +1257,7 @@
         },
         "q6": {
           "instruction": "Determine the area of the following rectangle in simplified algebraic form!",
+          "svgLabel": "Rectangle with length p = 3x + 5 cm and width l = 2x − 1 cm",
           "itemA": "Write the area of the rectangle as a product of two binomials!",
           "itemB": "Expand and simplify the product!",
           "itemC": "If x = 4, calculate the area of the rectangle in cm²!",
@@ -1264,6 +1269,7 @@
           "tag": "Special Patterns"
         },
         "q8": {
+          "svgLabel": "Rectangular garden with length 3n + 4 metres and width n + 6 metres",
           "introPre": "A rectangular garden has a length of ",
           "introBetween": " metres and a width of ",
           "introEnd": " metres.",
@@ -1302,6 +1308,7 @@
         },
         "q6": {
           "instruction": "The area of a rectangle is expressed as an algebraic expression. Find the length!",
+          "svgLabel": "Rectangle with area 6x² + 11x − 10 cm² and width 2x + 5 cm",
           "itemA": "Write the division operation to find the length of the rectangle!",
           "itemB": "Determine the length in simplified algebraic form!",
           "itemC": "If x = 3, calculate the length and area of the rectangle in cm!",
@@ -1316,6 +1323,7 @@
           "tag": "Algebraic Fractions"
         },
         "q8": {
+          "svgLabel": "Rectangular garden plot with area 2n² + 9n + 4 square metres and width n + 4 metres",
           "introPre": "The area of a rectangular garden plot is ",
           "introMid": " square metres. If the width is ",
           "introEnd": " metres, determine:",
@@ -1342,6 +1350,7 @@
         },
         "q3": {
           "instruction": "Observe the coefficient pattern of Pascal's Triangle, then use it to expand the following!",
+          "svgLabel": "Pascal's Triangle through the coefficient row 1, 4, 6, 4, 1",
           "tag": "Pascal's Triangle"
         },
         "q4": {
@@ -1358,6 +1367,7 @@
         },
         "q7": {
           "instruction": "Determine the area of the following square in simplified algebraic form!",
+          "svgLabel": "Square with side length 3x + 2 cm",
           "shapeLabel": "Square",
           "itemA": "Write the area of the square as a binomial square!",
           "itemB": "Expand and simplify the square form!",
@@ -1365,6 +1375,7 @@
           "tag": "Shape Area"
         },
         "q8": {
+          "svgLabel": "Cube-shaped aquarium with edge length 2k + 3 cm",
           "introPre": "A cube-shaped aquarium has an edge length of ",
           "introEnd": " cm.",
           "itemA": "Express the volume of the aquarium in algebraic form (hint: use (a+b)³)!",
@@ -1399,6 +1410,7 @@
         },
         "q4": {
           "instruction": "Observe the following rectangle!",
+          "svgLabel": "Rectangle with length 3x + 1 and width 2y − 3",
           "a": "Determine the perimeter and area of the rectangle above expressed in x and y!",
           "b": "Calculate the perimeter and area of the rectangle if x = 3 and y = 4!"
         },
@@ -1531,6 +1543,8 @@
         "title": "OPEN AND CLOSED SENTENCES (STATEMENTS) AND LINEAR EQUATIONS IN ONE VARIABLE",
         "subtitle": "(Statements)",
         "badge": "8 Essay Questions",
+        "grade": "Grade 7",
+        "backTo": "Back to PLSV & PtLSV",
         "tags": {
           "q1": "Sentence Table",
           "q2": "Sentence Classification",
@@ -1595,6 +1609,8 @@
         "title1": "DEFINITION OF LEOV, IDENTITY,",
         "title2": "AND EQUIVALENT EQUATIONS",
         "badge": "3 Essay Questions",
+        "grade": "Grade 7",
+        "backTo": "Back to PLSV & PtLSV",
         "tags": {
           "q1": "Identify LEOV",
           "q2": "Equation or Identity",
@@ -1615,6 +1631,8 @@
       "penyelesaianPLSV": {
         "title1": "SOLVING LINEAR EQUATIONS",
         "title2": "IN ONE VARIABLE",
+        "grade": "Grade 7",
+        "backTo": "Back to PLSV & PtLSV",
         "tags": {
           "q1": "Substitution Method",
           "q2": "Addition / Subtraction of Both Sides",
@@ -1669,6 +1687,8 @@
         "title2": "EQUATION APPLICATIONS",
         "title3": "IN WORD PROBLEMS",
         "badge": "13 Questions",
+        "grade": "Grade 7",
+        "backTo": "Back to PLSV & PtLSV",
         "tags": {
           "soalA": "Building a Mathematical Model",
           "soalB": "Applying Equations to Word Problems"
@@ -1739,6 +1759,8 @@
         "title2": "INEQUALITY APPLICATIONS",
         "title3": "IN WORD PROBLEMS",
         "badge": "22 Questions",
+        "grade": "Grade 7",
+        "backTo": "Back to PLSV & PtLSV",
         "tags": {
           "soalA": "Building an Inequality Model",
           "soalB": "Applying Inequalities to Word Problems",
@@ -1852,6 +1874,8 @@
         "title1": "UNDERSTANDING INEQUALITIES,",
         "title2": "LIN. INEQUALITY IN ONE VARIABLE",
         "badge": "13 Questions",
+        "grade": "Grade 7",
+        "backTo": "Back to PLSV & PtLSV",
         "tags": {
           "mudah": "Easy",
           "sedang": "Medium",
@@ -1871,7 +1895,9 @@
           "instruction": "Write in words the meaning of each inequality symbol below, then give <a>one example number</a> that satisfies it!",
           "thSimbol": "Symbol",
           "thDibaca": "Meaning",
-          "thContoh": "Example (x = …)"
+          "thContoh": "Example (x = …)",
+          "thDaerah": "Solution region on a number line",
+          "svgLabel": "Solution region for x less than 5, shaded left of an open circle at 5"
         },
         "q2": {
           "instruction": "Determine whether each inequality below is <b>TRUE</b> or <s>FALSE</s>!",
@@ -1938,6 +1964,8 @@
         "title2": "IN ONE VARIABLE",
         "badge": "75 Questions",
         "kelasLabel": "✦ Grade 7",
+        "grade": "Grade 7",
+        "backTo": "Back to PLSV & PtLSV",
         "tags": {
           "q1": "Simple Inequalities",
           "q2": "Mixed & Distributive Inequalities",
@@ -4043,7 +4071,7 @@
           "pre": "Given",
           "instrPre": "Determine",
           "instrMid": "and verify that",
-          "instrPost": ""
+          "instrPost": " always holds"
         },
         "q10": {
           "badge": "De Morgan's Law",
@@ -4052,6 +4080,9 @@
         },
         "title": "SET OPERATIONS",
         "grade": "Grade 7",
+        "tagNationalExam": "National Exam",
+        "tagAcademicTest": "Academic Competency Test",
+        "tagComputerAssessment": "National Computer-Based Assessment",
         "topicName": "Sets",
         "backBtn": "Back to Sets",
         "sectionC": "Part C · Word Problems & HOTS",

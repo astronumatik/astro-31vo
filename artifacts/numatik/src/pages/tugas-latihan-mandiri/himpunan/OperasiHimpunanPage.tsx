@@ -13,7 +13,7 @@ import "katex/dist/katex.min.css";
 type VennDiagramProps = { label: string };
 
 const VennUnion = ({ label }: VennDiagramProps) => (
-  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" aria-label={label}>
+  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" role="img" aria-label={label}>
     <rect x="5" y="5" width="310" height="150" rx="10" fill="none" stroke="#ffffff30" strokeWidth="1.5" />
     {/* A ∪ B shaded */}
     <ellipse cx="120" cy="80" rx="90" ry="60" fill="rgba(96,165,250,0.30)" stroke="#60a5fa" strokeWidth="2" />
@@ -26,7 +26,7 @@ const VennUnion = ({ label }: VennDiagramProps) => (
 
 /* Intersection */
 const VennIntersection = ({ label }: VennDiagramProps) => (
-  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" aria-label={label}>
+  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" role="img" aria-label={label}>
     <rect x="5" y="5" width="310" height="150" rx="10" fill="none" stroke="#ffffff30" strokeWidth="1.5" />
     <ellipse cx="120" cy="80" rx="90" ry="60" fill="rgba(96,165,250,0.12)" stroke="#60a5fa" strokeWidth="2" />
     <ellipse cx="200" cy="80" rx="90" ry="60" fill="rgba(167,139,250,0.12)" stroke="#a78bfa" strokeWidth="2" />
@@ -40,7 +40,7 @@ const VennIntersection = ({ label }: VennDiagramProps) => (
 
 /* Difference A - B */
 const VennDifference = ({ label }: VennDiagramProps) => (
-  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" aria-label={label}>
+  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" role="img" aria-label={label}>
     <rect x="5" y="5" width="310" height="150" rx="10" fill="none" stroke="#ffffff30" strokeWidth="1.5" />
     <ellipse cx="120" cy="80" rx="90" ry="60" fill="rgba(251,146,60,0.30)" stroke="#fb923c" strokeWidth="2" />
     <ellipse cx="200" cy="80" rx="90" ry="60" fill="rgba(167,139,250,0.10)" stroke="#a78bfa" strokeWidth="2" />
@@ -54,7 +54,7 @@ const VennDifference = ({ label }: VennDiagramProps) => (
 
 /* Complement */
 const VennComplement = ({ label }: VennDiagramProps) => (
-  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" aria-label={label}>
+  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" role="img" aria-label={label}>
     <rect x="5" y="5" width="310" height="150" rx="10" fill="rgba(74,222,128,0.15)" stroke="#4ade80" strokeWidth="1.5" />
     <ellipse cx="160" cy="80" rx="90" ry="60" fill="rgba(10,10,30,0.60)" stroke="#60a5fa" strokeWidth="2" />
     <text x="18"  y="30" fill="#4ade80" fontSize="13" fontFamily="monospace" fontWeight="bold">S</text>
@@ -116,8 +116,8 @@ const OperasiHimpunanLatihanPage = () => {
           </h1>
           <p className="text-white/50 text-xs font-body">{t(`${p}.grade`)} · {t('practice.breadcrumb')} · {t(`${p}.topicName`)}</p>
           <div className="mt-3 flex justify-center gap-2 flex-wrap">
-            {["UN", "TKA", "ANBK"].map(tag => (
-              <span key={tag} className="text-xs font-bold px-3 py-1 rounded-full bg-yellow-400/15 text-yellow-300 border border-yellow-400/30">{tag}</span>
+            {["tagNationalExam", "tagAcademicTest", "tagComputerAssessment"].map(tag => (
+              <span key={tag} className="text-xs font-bold px-3 py-1 rounded-full bg-yellow-400/15 text-yellow-300 border border-yellow-400/30">{t(`${p}.${tag}`)}</span>
             ))}
           </div>
         </div>

@@ -168,7 +168,7 @@ const SoalEnam = () => {
         {t('practice.aljabar.pembagian.q6.instruction')}
       </p>
       <div className="pl-1">
-        <svg width="220" height="92" viewBox="0 0 220 92">
+        <svg width="220" height="92" viewBox="0 0 220 92" role="img" aria-label={t('practice.aljabar.pembagian.q6.svgLabel')}>
           <rect x={8} y={10} width={194} height={70} rx={6}
             fill="#818cf8" fillOpacity={0.07} stroke="#818cf8" strokeWidth={1.5} />
           {Array.from({ length: 12 }, (_, i) => (
@@ -235,7 +235,7 @@ const SoalDelapan = () => {
         {t('practice.aljabar.pembagian.q8.introPre')}<InlineMath math="(2n^2 + 9n + 4)" />{t('practice.aljabar.pembagian.q8.introMid')}<InlineMath math="(n + 4)" />{t('practice.aljabar.pembagian.q8.introEnd')}
       </p>
       <div className="pl-1 flex gap-4 items-center flex-wrap">
-        <svg width="168" height="82" viewBox="0 0 168 82">
+        <svg width="168" height="82" viewBox="0 0 168 82" role="img" aria-label={t('practice.aljabar.pembagian.q8.svgLabel')}>
           <rect x={8} y={8} width={152} height={62} rx={5}
             fill="#4ade80" fillOpacity={0.07} stroke="#4ade80" strokeWidth={1.5} />
           {Array.from({ length: 8 }, (_, i) => (

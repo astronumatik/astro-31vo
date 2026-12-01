@@ -88,7 +88,7 @@ const SoalTiga = () => {
       </p>
       {/* Pascal's triangle visual */}
       <div className="pl-1">
-        <svg width="260" height="88" viewBox="0 0 260 88">
+        <svg width="260" height="88" viewBox="0 0 260 88" role="img" aria-label={t('practice.aljabar.pemangkatan.q3.svgLabel')}>
           {[
             { row: ["1"],            y: 10 },
             { row: ["1","1"],        y: 28 },
@@ -215,7 +215,7 @@ const SoalTujuh = () => {
         {t('practice.aljabar.pemangkatan.q7.instruction')}
       </p>
       <div className="pl-1">
-        <svg width="170" height="120" viewBox="0 0 170 120">
+        <svg width="170" height="120" viewBox="0 0 170 120" role="img" aria-label={t('practice.aljabar.pemangkatan.q7.svgLabel')}>
           <rect x={10} y={10} width={130} height={100} rx={6}
             fill="#f59e0b" fillOpacity={0.07} stroke="#f59e0b" strokeWidth={1.5} />
           {Array.from({ length: 8 }, (_, i) => (
@@ -256,7 +256,7 @@ const SoalDelapan = () => {
         {t('practice.aljabar.pemangkatan.q8.introPre')}<InlineMath math="(2k + 3)" />{t('practice.aljabar.pemangkatan.q8.introEnd')}
       </p>
       <div className="pl-1 flex gap-4 items-center flex-wrap">
-        <svg width="110" height="100" viewBox="0 0 110 100">
+        <svg width="110" height="100" viewBox="0 0 110 100" role="img" aria-label={t('practice.aljabar.pemangkatan.q8.svgLabel')}>
           {/* Cube wireframe */}
           <polygon points="15,75 65,75 65,25 15,25" fill="#22d3ee" fillOpacity={0.06} stroke="#22d3ee" strokeWidth={1.4} />
           <polygon points="65,25 95,10 95,60 65,75" fill="#22d3ee" fillOpacity={0.04} stroke="#22d3ee" strokeWidth={1.4} />

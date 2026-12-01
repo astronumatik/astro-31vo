@@ -183,12 +183,12 @@ const KalimatTerbukaTertutupPage = () => {
           >
             {t('practice.plsvPtlsv.kalimatTerbukaTertutup.title')}
           </h1>
-          <p className="text-white/40 text-xs text-center font-body mt-1">Kelas 7 · PLSV & PtLSV · {t('practice.breadcrumb')}</p>
+          <p className="text-white/40 text-xs text-center font-body mt-1">{t('practice.plsvPtlsv.kalimatTerbukaTertutup.grade')} · PLSV & PtLSV · {t('practice.breadcrumb')}</p>
           <div className="flex items-center gap-2 mt-3">
             <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white/50 font-body">
               {t('practice.plsvPtlsv.kalimatTerbukaTertutup.badge')}
             </span>
-            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-orange-500/10 border border-orange-400/20 text-orange-400 font-body">✦ Kelas 7</span>
+            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-orange-500/10 border border-orange-400/20 text-orange-400 font-body">✦ {t('practice.plsvPtlsv.kalimatTerbukaTertutup.grade')}</span>
           </div>
         </div>
 
@@ -235,7 +235,7 @@ const KalimatTerbukaTertutupPage = () => {
             onClick={() => { playPopSound(); navigate("/tugas-latihan-mandiri/plsv-ptlsv"); }}
             className="text-sm text-white/30 hover:text-orange-400 transition-colors cursor-pointer font-body"
           >
-            {t('practice.backTo')} PLSV & PtLSV
+            {t('practice.plsvPtlsv.kalimatTerbukaTertutup.backTo')}
           </button>
         </div>
       </div>

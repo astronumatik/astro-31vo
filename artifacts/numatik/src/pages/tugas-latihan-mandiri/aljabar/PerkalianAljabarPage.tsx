@@ -92,7 +92,7 @@ const SoalTiga = () => {
         {/* Persegi panjang */}
         <div className="flex flex-col items-center gap-1.5">
           <SubLabel letter="a" color="bg-cyan-500/20 text-cyan-300 border border-cyan-400/30" />
-          <svg width="150" height="88" viewBox="0 0 150 88">
+          <svg width="150" height="88" viewBox="0 0 150 88" role="img" aria-label={t('practice.aljabar.perkalian.q3.svgLabelA')}>
             <rect x={8} y={10} width={134} height={64} rx={5}
               fill="#22d3ee" fillOpacity={0.07} stroke="#22d3ee" strokeWidth={1.5} />
             <text x={75} y={7} textAnchor="middle" fill="#67e8f9" fontSize={9} fontFamily="monospace">(4x + 3)</text>
@@ -104,7 +104,7 @@ const SoalTiga = () => {
         {/* Trapesium */}
         <div className="flex flex-col items-center gap-1.5">
           <SubLabel letter="b" color="bg-cyan-500/20 text-cyan-300 border border-cyan-400/30" />
-          <svg width="150" height="100" viewBox="0 0 150 100">
+          <svg width="150" height="100" viewBox="0 0 150 100" role="img" aria-label={t('practice.aljabar.perkalian.q3.svgLabelB')}>
             <polygon points="30,10 120,10 142,82 8,82"
               fill="#22d3ee" fillOpacity={0.07} stroke="#22d3ee" strokeWidth={1.5} />
             <text x={75} y={7} textAnchor="middle" fill="#67e8f9" fontSize={9} fontFamily="monospace">3x</text>
@@ -183,7 +183,7 @@ const SoalEnam = () => {
         {t('practice.aljabar.perkalian.q6.instruction')}
       </p>
       <div className="pl-1">
-        <svg width="210" height="92" viewBox="0 0 210 92">
+        <svg width="210" height="92" viewBox="0 0 210 92" role="img" aria-label={t('practice.aljabar.perkalian.q6.svgLabel')}>
           <rect x={8} y={10} width={194} height={70} rx={6}
             fill="#a78bfa" fillOpacity={0.07} stroke="#a78bfa" strokeWidth={1.5} />
           {Array.from({ length: 12 }, (_, i) => (
@@ -250,7 +250,7 @@ const SoalDelapan = () => {
         {t('practice.aljabar.perkalian.q8.introPre')}<InlineMath math="(3n + 4)" />{t('practice.aljabar.perkalian.q8.introBetween')}<InlineMath math="(n + 6)" />{t('practice.aljabar.perkalian.q8.introEnd')}
       </p>
       <div className="pl-1 flex gap-4 items-center flex-wrap">
-        <svg width="160" height="80" viewBox="0 0 160 80">
+        <svg width="160" height="80" viewBox="0 0 160 80" role="img" aria-label={t('practice.aljabar.perkalian.q8.svgLabel')}>
           <rect x={8} y={8} width={144} height={62} rx={5}
             fill="#4ade80" fillOpacity={0.07} stroke="#4ade80" strokeWidth={1.5} />
           {Array.from({ length: 8 }, (_, i) => (

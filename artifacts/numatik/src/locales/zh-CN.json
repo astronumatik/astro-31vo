@@ -488,42 +488,102 @@
     }
   },
   "menuItems": {
-    "guide": { "label": "使用指南", "desc": "应用使用说明" },
+    "guide": {
+      "label": "使用指南",
+      "desc": "应用使用说明"
+    },
     "teacherRoom": {
       "label": "教师空间",
       "desc": "为教育工作者准备的专属空间"
     },
-    "animatedBook": { "label": "动画数学书", "desc": "系统学习数学内容" },
-    "practice": { "label": "自主练习任务", "desc": "按主题练习题目" },
+    "animatedBook": {
+      "label": "动画数学书",
+      "desc": "系统学习数学内容"
+    },
+    "practice": {
+      "label": "自主练习任务",
+      "desc": "按主题练习题目"
+    },
     "gameArena": {
       "label": "NUMATIK GAMEZ",
       "desc": "游玩适合初中生的互动数学游戏"
     },
-    "ai": { "label": "NUMATIK 人工智能", "desc": "与数学 AI 问答" },
-    "lkpd": { "label": "学习工作单", "desc": "带评分的互动工作单" },
-    "calculator": { "label": "科学计算器", "desc": "使用科学计算器快速计算" },
-    "olympiad": { "label": "数学奥林匹克", "desc": "适合喜欢挑战的人" },
-    "kokurikuler": { "label": "课外活动", "desc": "面向学生的创意数学项目" },
-    "ujiMandiri": { "label": "基础数学测评", "desc": "检查你的数学水平" },
-    "fastCalc": { "label": "快速计算", "desc": "无需计算器的心算技巧" },
-    "academic": { "label": "学业能力测试", "desc": "测试你的学业能力" },
+    "ai": {
+      "label": "NUMATIK 人工智能",
+      "desc": "与数学 AI 问答"
+    },
+    "lkpd": {
+      "label": "学习工作单",
+      "desc": "带评分的互动工作单"
+    },
+    "calculator": {
+      "label": "科学计算器",
+      "desc": "使用科学计算器快速计算"
+    },
+    "olympiad": {
+      "label": "数学奥林匹克",
+      "desc": "适合喜欢挑战的人"
+    },
+    "kokurikuler": {
+      "label": "课外活动",
+      "desc": "面向学生的创意数学项目"
+    },
+    "ujiMandiri": {
+      "label": "基础数学测评",
+      "desc": "检查你的数学水平"
+    },
+    "fastCalc": {
+      "label": "快速计算",
+      "desc": "无需计算器的心算技巧"
+    },
+    "academic": {
+      "label": "学业能力测试",
+      "desc": "测试你的学业能力"
+    },
     "examBrowser": {
       "label": "NUMATIK 考试浏览器",
       "desc": "安全、专注的考试模式"
     },
-    "conversion": { "label": "单位换算", "desc": "换算各种计量单位" },
-    "formula": { "label": "公式大全", "desc": "完整的初中数学公式集" },
-    "video": { "label": "学习视频", "desc": "通过互动视频学习" },
-    "questionBank": { "label": "题库", "desc": "完整的数学题目合集" },
-    "settings": { "label": "设置", "desc": "调整深色或浅色模式" },
-    "donate": { "label": "捐赠", "desc": "支持应用持续发展" },
-    "biography": { "label": "开发者简介", "desc": "应用创建者信息" },
+    "conversion": {
+      "label": "单位换算",
+      "desc": "换算各种计量单位"
+    },
+    "formula": {
+      "label": "公式大全",
+      "desc": "完整的初中数学公式集"
+    },
+    "video": {
+      "label": "学习视频",
+      "desc": "通过互动视频学习"
+    },
+    "questionBank": {
+      "label": "题库",
+      "desc": "完整的数学题目合集"
+    },
+    "settings": {
+      "label": "设置",
+      "desc": "调整深色或浅色模式"
+    },
+    "donate": {
+      "label": "捐赠",
+      "desc": "支持应用持续发展"
+    },
+    "biography": {
+      "label": "开发者简介",
+      "desc": "应用创建者信息"
+    },
     "gratitude": {
       "label": "致谢",
       "desc": "感谢支持和启发 NUMATIK 的老师与伙伴"
     },
-    "reference": { "label": "参考资料", "desc": "参考文献列表" },
-    "about": { "label": "关于应用", "desc": "应用相关信息" },
+    "reference": {
+      "label": "参考资料",
+      "desc": "参考文献列表"
+    },
+    "about": {
+      "label": "关于应用",
+      "desc": "应用相关信息"
+    },
     "kritikSaran": {
       "label": "意见与建议",
       "desc": "分享建议，帮助改进 NUMATIK"
@@ -583,7 +643,9 @@
           "tag": "图形周长",
           "instruction": "用代数式表示下列各图形的周长！",
           "shapeA": "等腰三角形",
-          "shapeB": "长方形"
+          "shapeB": "长方形",
+          "svgLabelA": "等腰三角形，两腰均为3x+2 cm，底边为5x−1 cm",
+          "svgLabelB": "长方形，长为4y+3 cm，宽为2y−1 cm"
         },
         "q3": {
           "tag": "加法",
@@ -629,6 +691,8 @@
           "instruction": "求下列各图形的周长！",
           "shapeA": "长方形",
           "shapeB": "等腰梯形",
+          "svgLabelA": "长为4x + 3、宽为2x − 1的长方形",
+          "svgLabelB": "上底为3x、下底为5x + 2、腰为2y的等腰梯形",
           "tag": "图形周长"
         },
         "q4": {
@@ -641,6 +705,7 @@
         },
         "q6": {
           "instruction": "用已化简的代数式表示下列长方形的面积！",
+          "svgLabel": "长p = 3x + 5 cm、宽l = 2x − 1 cm的长方形",
           "itemA": "把长方形的面积写成两个二项式的乘积！",
           "itemB": "展开并化简该乘积！",
           "itemC": "当 x = 4 时，求这个长方形的面积，单位为 cm²！",
@@ -652,6 +717,7 @@
           "tag": "特殊乘法公式"
         },
         "q8": {
+          "svgLabel": "长为3n + 4米、宽为n + 6米的长方形菜园",
           "introPre": "一个菜园是长方形，长为 ",
           "introBetween": " 米，宽为 ",
           "introEnd": " 米。",
@@ -690,6 +756,7 @@
         },
         "q6": {
           "instruction": "已知长方形的面积用代数式表示，求它的长！",
+          "svgLabel": "面积为6x² + 11x − 10 cm²、宽为2x + 5 cm的长方形",
           "itemA": "写出求长方形长的除法算式！",
           "itemB": "用已化简的代数式表示长方形的长！",
           "itemC": "当 x = 3 时，求长方形的长和面积，单位为 cm！",
@@ -704,6 +771,7 @@
           "tag": "代数分式"
         },
         "q8": {
+          "svgLabel": "面积为2n² + 9n + 4平方米、宽为n + 4米的长方形菜园",
           "introPre": "一个长方形菜园的面积是 ",
           "introMid": " 平方米。如果宽是 ",
           "introEnd": " 米，求：",
@@ -739,6 +807,7 @@
         },
         "q4": {
           "instruction": "观察下列长方形！",
+          "svgLabel": "长为3x + 1、宽为2y − 3的长方形",
           "a": "用 x 和 y 表示上面长方形的周长和面积！",
           "b": "当 x = 3 且 y = 4 时，求长方形的周长和面积！"
         },
@@ -800,6 +869,7 @@
         },
         "q3": {
           "instruction": "观察杨辉三角形的系数规律，并用它展开下列各式！",
+          "svgLabel": "显示到系数行1、4、6、4、1的杨辉三角形",
           "tag": "杨辉三角形"
         },
         "q4": {
@@ -816,6 +886,7 @@
         },
         "q7": {
           "instruction": "用已化简的代数式表示下列正方形的面积！",
+          "svgLabel": "边长为3x + 2 cm的正方形",
           "shapeLabel": "正方形",
           "itemA": "把正方形的面积写成二项式的平方！",
           "itemB": "展开并化简平方形式！",
@@ -823,6 +894,7 @@
           "tag": "图形面积"
         },
         "q8": {
+          "svgLabel": "棱长为2k + 3 cm的立方体水族箱",
           "introPre": "一个立方体水族箱的棱长为 ",
           "introEnd": " cm。",
           "itemA": "用代数式表示水族箱的体积（提示：使用 (a+b)³）！",
@@ -911,6 +983,461 @@
           "itemCPre": "证明两个连续整数平方的差总是等于这两个整数的和！（提示：使用",
           "itemCMid": "和",
           "itemCEnd": "）"
+        }
+      }
+    },
+    "plsvPtlsv": {
+      "kalimatTerbukaTertutup": {
+        "title": "开语句、闭语句（命题）及一元一次方程的概念",
+        "subtitle": "（命题）",
+        "badge": "8道解答题",
+        "grade": "七年级",
+        "backTo": "返回 PLSV 与 PtLSV",
+        "tags": {
+          "q1": "语句表",
+          "q2": "语句分类",
+          "q3": "变量取值",
+          "q4": "集合 {3, 4, 9, 15, 20}",
+          "q5": "集合 {1, 2, …, 12}"
+        },
+        "q1": {
+          "instruction": "复制下表并完成其中的内容！",
+          "colOpen": "开语句",
+          "colTrue": "真命题",
+          "colFalse": "假命题",
+          "colVar": "变量取值",
+          "rowDSuffix": "是24的因数"
+        },
+        "q2": {
+          "instruction": "下列语句中，哪些是<a>开语句</a>、<b>真命题</b>和<c>假命题</c>？",
+          "itemA": "是15到30之间的质数。",
+          "itemB": "11月有30天。",
+          "itemC": "两个正数的乘积总是正数。",
+          "itemDPre": "如果一家商店每天营业 ",
+          "itemDMid": " 小时，那么每周营业总时间是 ",
+          "itemDEnd": "。",
+          "itemEPre": "边长为 ",
+          "itemEMid": " 的正方形面积是 ",
+          "itemEEnd": "。",
+          "itemG": "是小于40的6的倍数。",
+          "itemHPre": "如果 ",
+          "itemHMid": "，那么 ",
+          "itemHEnd": "。",
+          "itemIPre": "如果 ",
+          "itemIMid": "，那么 ",
+          "itemISuffix": "是奇数。"
+        },
+        "q3": {
+          "instruction": "求出使下列语句为真的变量取值！",
+          "itemAPre": "一年有 ",
+          "itemASuffix": " 个月。",
+          "itemBSuffix": "是小于30的5的奇数倍。",
+          "itemCSuffix": "是介于18和32之间且能被5整除的整数。",
+          "itemDSuffix": "是18的因数。",
+          "itemEMid": "、",
+          "itemESuffix": "是整数。",
+          "itemFSuffix": "是偶质数。"
+        },
+        "q4": {
+          "instrPre": "变量取自集合 ",
+          "instrSuffix": "，求下列各开语句的解！",
+          "itemASuffix": " 大于12。",
+          "itemBSuffix": " 不大于8。",
+          "itemCSuffix": " 大于2。",
+          "itemDSuffix": " 是完全平方数。"
+        },
+        "q5": {
+          "instrPre": "变量取自集合 ",
+          "instrSuffix": "，求下列各开语句的解！",
+          "itemAMid": "、",
+          "itemASuffix": " 是20的因数。"
+        }
+      },
+      "pengertianPLSV": {
+        "title1": "一元一次方程、恒等式",
+        "title2": "与同解方程的概念",
+        "badge": "3道解答题",
+        "grade": "七年级",
+        "backTo": "返回 PLSV 与 PtLSV",
+        "tags": {
+          "q1": "识别一元一次方程",
+          "q2": "方程或恒等式",
+          "q3": "是否同解"
+        },
+        "q1": {
+          "instruction": "下列开语句中，哪些是一元一次方程（PLSV）？"
+        },
+        "q2": {
+          "instruction": "下列语句中，哪些是<a>方程</a>，哪些是<b>恒等式</b>？",
+          "itemHint": "方程 / 恒等式？"
+        },
+        "q3": {
+          "instruction": "判断下列每一组方程是<a>“同解”</a>还是<b>“不同解”</b>！",
+          "connector": "和"
+        }
+      },
+      "penyelesaianPLSV": {
+        "title1": "解一元一次",
+        "title2": "方程",
+        "grade": "七年级",
+        "backTo": "返回 PLSV 与 PtLSV",
+        "tags": {
+          "q1": "代入法",
+          "q2": "方程两边同时加减",
+          "q3": "方程求解",
+          "q4": "进阶方程与代入检验",
+          "q5": "乘除、分配律与应用题",
+          "q6": "使用最小公倍数求解分式方程"
+        },
+        "q1": {
+          "instruction": "变量取自整数，使用<a>代入法</a>求下列方程的解！"
+        },
+        "q2": {
+          "instruction": "对方程的<a>两边同时加上或减去相同的数</a>，求下列方程的解！"
+        },
+        "q3": {
+          "instruction": "求下列方程的解！"
+        },
+        "q4": {
+          "q37": {
+            "introPre": "对于方程 ",
+            "introPost": "，求下列各值！"
+          }
+        },
+        "q5": {
+          "qA": {
+            "instruction": "求下列各方程的解！使用<a>方程两边同时乘以或除以相同的数</a>的方法求解！"
+          },
+          "qB": {
+            "instruction": "求下列方程的解！"
+          },
+          "ujiNilai": {
+            "introPre": "对于方程 ",
+            "introPost": "，求下列各值！"
+          },
+          "qD": {
+            "instruction": "求下列各方程的解！"
+          },
+          "q68": {
+            "text": "下图中的两个长方形面积相同。求每个长方形的面积！",
+            "captionLine1": "第一个长方形：长 <m/> cm，宽12 cm。",
+            "captionLine2": "第二个长方形：长16 cm，宽 <m/> cm。"
+          }
+        },
+        "q6": {
+          "qA": {
+            "instruction": "用各分母的<a>最小公倍数同时乘以方程两边</a>，求下列方程的解！"
+          }
+        }
+      },
+      "modelMatematikaPLSV": {
+        "title1": "数学模型与",
+        "title2": "方程在",
+        "title3": "应用题中的应用",
+        "badge": "13道题",
+        "grade": "七年级",
+        "backTo": "返回 PLSV 与 PtLSV",
+        "tags": {
+          "soalA": "建立数学模型",
+          "soalB": "方程在应用题中的应用"
+        },
+        "qA": {
+          "instruction": "第1至4题请建立<a>数学模型</a>！"
+        },
+        "qB": {
+          "instruction": "回答下列题目时请给出<a>完整解答</a>！"
+        },
+        "q1": {
+          "text": "三个连续<a>偶数</a>整数的和为<a>72</a>。",
+          "hintPre": "（设第一个偶数为",
+          "hintPost": "。）"
+        },
+        "q2": {
+          "text": "一把<a>尺</a>比一本<a>画图本</a>便宜<a>30元</a>。5把尺和2本画图本共<a>330元</a>。",
+          "hintPre": "（设一本画图本的价格为",
+          "hintPost": "元。）"
+        },
+        "q3": {
+          "text": "<a>哥哥/姐姐</a>的钱是<a>弟弟/妹妹</a>的<a>5倍</a>。两人的钱共有<a>1800元</a>。",
+          "hintPre": "（设弟弟/妹妹的钱为",
+          "hintPost": "元。）"
+        },
+        "q4": {
+          "text": "一个<a>长方形</a>的长比宽的3倍多<a>8 cm</a>，周长为<a>64 cm</a>。",
+          "hintPre": "（设长方形的宽为",
+          "hintPost": " cm。）"
+        },
+        "q5": {
+          "text": "三个连续<a>奇数</a>整数的和为<a>99</a>。",
+          "subA": "如果第一个数是n，用n表示第二和第三个数！",
+          "subB": "求这三个数！"
+        },
+        "q6": {
+          "text": "一台<a>平板电脑</a>的价格是一台<a>扬声器</a>的<a>4倍</a>。3台扬声器和2台平板电脑共<a>6600元</a>。",
+          "hintPre": "（设一台扬声器的价格为",
+          "hintPost": "元。）",
+          "question": "一台平板电脑的价格是多少？"
+        },
+        "q7": {
+          "text": "三个整数之和为<a>84</a>。第一个数是第二个数的<a>2倍</a>，第二个数比第三个数<a>大5</a>。求这三个数！"
+        },
+        "q8": {
+          "text": "一支<a>记号笔</a>比一支<a>圆珠笔</a>贵<a>40元</a>。3支记号笔和5支圆珠笔共<a>480元</a>。2支记号笔的价格是多少？"
+        },
+        "q9": {
+          "text": "一块尺寸为<a>40 cm × 25 cm</a>的<a>长方形</a>木板，从每边切去宽<m/> cm。切割后木板的周长为<a>88 cm</a>，求切去的宽度！"
+        },
+        "q10": {
+          "text": "<a>Dani</a>、<a>Eka</a>和<a>Fani</a>收集弹珠。Eka收集的弹珠是Fani的<a>3倍</a>。Dani和Eka的弹珠合计是Fani的<a>5倍</a>。三人中谁收集的弹珠最多？"
+        },
+        "q11": {
+          "text": "一个<a>游泳池</a>是长方形，宽比长<a>短8 m</a>，周长为<a>48 m</a>。",
+          "subA": "求游泳池的长和宽！",
+          "subB": "求游泳池的面积！"
+        },
+        "q12": {
+          "text": "<a>Rian</a>今年比<a>叔叔</a>小<a>25岁</a>。10年后，两人年龄之和为<a>65岁</a>。求叔叔和Rian今年的年龄！"
+        },
+        "q13": {
+          "text": "一位商人有<a>24枚</a>硬币，包括<a>10元</a>和<a>20元</a>硬币。硬币总值为<a>370元</a>。求每种硬币的数量！"
+        }
+      },
+      "pengertianPtLSV": {
+        "title1": "不等式及",
+        "title2": "一元一次不等式的概念",
+        "badge": "13道题",
+        "grade": "七年级",
+        "backTo": "返回 PLSV 与 PtLSV",
+        "tags": {
+          "mudah": "简单",
+          "sedang": "中等",
+          "sulit": "困难",
+          "c1": "读写不等号",
+          "c2": "判断不等式正误",
+          "c3": "填写正确符号",
+          "c4": "识别一元一次不等式",
+          "c5": "将文字改写为符号",
+          "c6": "检验不等式的解",
+          "c7": "解集与数轴",
+          "c8": "建立不等式数学模型",
+          "c9": "匹配不等式与描述",
+          "c10": "含分数的一元一次不等式"
+        },
+        "q1": {
+          "instruction": "用文字写出下列每个不等号的含义，并给出<a>一个满足条件的数</a>！",
+          "thSimbol": "符号",
+          "thDibaca": "读作",
+          "thContoh": "例（x = …）",
+          "thDaerah": "数轴上的解集区域",
+          "svgLabel": "x 小于5的解集区域，从5处的空心圆向左涂色"
+        },
+        "q2": {
+          "instruction": "判断下列不等式是<b>正确</b>还是<s>错误</s>！",
+          "benarSalah": "正确 / 错误？"
+        },
+        "q3": {
+          "instruction": "在<box>□</box>中填入正确符号：<m1/> 或 <m2/>！"
+        },
+        "q4": {
+          "instruction": "下列式子中，哪些是一元一次不等式（PtLSV）？请说明理由！",
+          "hint": "有效的 PtLSV：a、b、e、f、j"
+        },
+        "q5": {
+          "instruction": "用<a>不等号符号</a>写出下列文字！",
+          "a": "x 大于10",
+          "b": "y 小于或等于−4",
+          "c": "n 不小于7",
+          "d": "一个数m的2倍不超过14",
+          "e": "p与3的差大于8",
+          "f": "整数k介于−2和5之间（不包括端点）"
+        },
+        "q6": {
+          "instruction": "检验给定变量的值是否<a>满足</a>或<b>不满足</b>下列各不等式！",
+          "thPtLSV": "PtLSV",
+          "thNilai": "数值",
+          "thMemenuhi": "满足？"
+        },
+        "q7": {
+          "instruction": "已知<z/>（整数）。求下列各不等式的<hp>解集（HP）</hp>，并在数轴上表示！",
+          "hp": "HP =",
+          "garisLabel": "数轴："
+        },
+        "q8": {
+          "instruction": "将下列文字改写成<a>一元一次不等式数学模型</a>，并指出变量！",
+          "modelLabel": "模型：",
+          "a": "一个数的3倍减去4小于11。",
+          "b": "一个数的一半加2不超过9。",
+          "c": "一个数的5倍加6大于21。",
+          "d": "一个数减去8的结果不小于−3。",
+          "e": "一个数的一半的4倍最多为10。"
+        },
+        "q9": {
+          "instruction": "把左列的每个<a>PtLSV</a>与右列的<a>正确描述</a>配对！",
+          "colPtLSV": "PtLSV",
+          "colDesc": "描述",
+          "descP": "x 大于3",
+          "descQ": "x 至少为3",
+          "descR": "x 小于−2",
+          "descS": "x 不大于−2",
+          "descT": "x 不小于2",
+          "jawabanLabel": "答案："
+        },
+        "q13": {
+          "instruction": "检验下列数值是否是各PtLSV的<a>解</a>！完整写出代入过程。"
+        },
+        "legend": {
+          "descMudah": "第1–5题：符号基础概念与识别",
+          "descSedang": "第6–9题：代入、解集、数学模型",
+          "descSulit": "第10题：含分数的不等式"
+        }
+      },
+      "penyelesaianPtLSV": {
+        "title1": "解一元一次",
+        "title2": "不等式",
+        "badge": "75道题",
+        "kelasLabel": "✦ 七年级",
+        "grade": "七年级",
+        "backTo": "返回 PLSV 与 PtLSV",
+        "tags": {
+          "q1": "简单不等式",
+          "q2": "混合与分配不等式",
+          "q3": "双重不等式",
+          "q4": "分数不等式",
+          "q5": "解集（B / C / Q）"
+        },
+        "q1": {
+          "instruction": "变量取自整数时，求下列各不等式的解集！"
+        },
+        "q2": {
+          "instruction": "变量取自整数时，求下列各不等式的解集！"
+        },
+        "q3": {
+          "instruction": "变量取自整数时，求下列各<a>双重不等式</a>的解集！"
+        },
+        "q4": {
+          "instruction": "变量取自整数时，求下列各不等式的解集！"
+        },
+        "q5": {
+          "instruction": "对于<cacah/>、<bulat/>和<rasional/>，求下列各不等式的解集！",
+          "cacah": "自然数",
+          "bulat": "整数",
+          "rasional": "有理数"
+        }
+      },
+      "modelMatematikaPtLSV": {
+        "title1": "不等式的",
+        "title2": "数学模型与",
+        "title3": "应用题",
+        "badge": "22道题",
+        "grade": "七年级",
+        "backTo": "返回 PLSV 与 PtLSV",
+        "tags": {
+          "soalA": "建立不等式模型",
+          "soalB": "不等式应用题",
+          "soalC": "模型与进阶应用"
+        },
+        "qA": {
+          "instruction": "第1至10题，请建立<a>不等式模型</a>！"
+        },
+        "qB": {
+          "instruction": "解答下列题目，并<a>解释结果</a>！"
+        },
+        "qC": {
+          "instruction1": "第13至17题，请建立<a>不等式模型</a>！",
+          "instruction2": "下列题目请给出<a>完整解答</a>！"
+        },
+        "q1": {
+          "text": "一个数的两倍减去<a>7</a>小于<a>13</a>。",
+          "hintPre": "（设这个数为",
+          "hintPost": "。）"
+        },
+        "q2": {
+          "text": "一个数的五倍加<a>9</a>不小于<a>44</a>。",
+          "hintPre": "（设这个数为",
+          "hintPost": "。）"
+        },
+        "q3": {
+          "text": "<a>Dino</a>今年的年龄最多比弟弟年龄的三倍多<a>6岁</a>。弟弟今年<a>4岁</a>。",
+          "hintPre": "（设Dino今年的年龄为",
+          "hintPost": "岁。）"
+        },
+        "q4": {
+          "text": "一个<a>等腰三角形</a>的周长不超过<a>54 cm</a>。腰比底边<a>长5 cm</a>。",
+          "hintPre": "（设底边长度为",
+          "hintPost": " cm。）"
+        },
+        "q5": {
+          "text": "一名学生连续四次考试的分数是<a>70、75、80和72</a>。第五次考试后，他希望平均分<a>不低于75</a>。",
+          "hintPre": "（设第五次考试分数为",
+          "hintPost": "。）"
+        },
+        "q6": {
+          "text": "一名跑步者希望4天内训练<a>至少40 km</a>。第一天跑了<a>9 km</a>，第二天跑了<a>11 km</a>，第三天跑了<a>8 km</a>。第四天至少要跑多少km？"
+        },
+        "q7": {
+          "text": "一本<a>笔记本售价$6</a>。Andi有<a>$50</a>，并希望至少保留<a>$8</a>。最多可以买多少本笔记本？"
+        },
+        "q8": {
+          "text": "商店消费<a>超过$250</a>可享受折扣。Hera已经选购了<a>$95</a>和<a>$72</a>的商品。她至少还需消费多少才能享受折扣？"
+        },
+        "q9": {
+          "text": "一位母亲今年<a>45岁</a>，女儿今年<a>15岁</a>。从现在起多少年后女儿的年龄会<a>超过母亲年龄的一半</a>？"
+        },
+        "q10": {
+          "text": "Rini买了<a>3本笔记本</a>，每本$8；还买了一些<a>铅笔</a>，每支$3.50。她只有<a>$50</a>。最多能买多少支铅笔？"
+        },
+        "q11": {
+          "text": "一个<a>矩形</a>的长为<m1/> cm，宽为<m2/> cm，周长不超过<a>64 cm</a>。",
+          "subA": "求x可能的值！",
+          "subB": "求矩形的最大面积！"
+        },
+        "q12": {
+          "text": "<a>Bagas</a>的父亲年龄是<a>Rio</a>的<a>5倍</a>。Bagas和Rio的年龄之和<a>少于180岁</a>。"
+        },
+        "q15": {
+          "text": "三个连续的<a>3的倍数</a>之和<a>不超过81</a>。",
+          "hintPre": "（设最小的数为",
+          "hintPost": "。）"
+        },
+        "q17": {
+          "text": "一个<a>长方形</a>的长比宽的两倍多<a>5 cm</a>，周长<a>不超过46 cm</a>。",
+          "hintPre": "（设宽为",
+          "hintPost": " cm。）"
+        },
+        "q19": {
+          "text": "一个<a>长方形</a>的长为<m1/> cm，宽为<m2/> cm，周长<a>不超过54 cm</a>。",
+          "subA": "列出表示周长的不等式并求解！",
+          "subB": "若x属于自然数，求长方形的长、宽及最大面积！"
+        },
+        "q20": {
+          "text": "在一个圆中，<a1>PQ弧</a1>的长度为<m1/> cm，<a2>PQ弦</a2>的长度为<m2/> cm。由于弧长总大于弦长，请列出关于<m3/>的不等式并求解！"
+        },
+        "q22": {
+          "text": "一个<a>长方形花园</a>的长比宽的两倍多<a>3 m</a>。若花园宽为<m1/> m，周长<a>不超过48 m</a>，请列出关于<m2/>的不等式并求解，再求最大面积！"
+        },
+        "q13": {
+          "text": "一个<a>包</a>比一个<a>钱包</a>贵$8。2个包和4个钱包的总价不超过<a>$80</a>。",
+          "hintPre": "（设一个钱包的价格为",
+          "hintPost": "美元。）"
+        },
+        "q14": {
+          "text": "Toko P和Toko Q的总利润不低于<a>$160</a>。Toko P的利润比Toko Q利润的3倍多$20。",
+          "hintPre": "（设Toko Q的利润为",
+          "hintPost": "美元。）"
+        },
+        "q16": {
+          "text": "一个长方形的长比宽的两倍多<a>5 cm</a>，周长不超过<a>46 cm</a>。",
+          "hintPre": "（设宽为",
+          "hintPost": " cm。）"
+        },
+        "q18": {
+          "text": "一个正方形的边长为<m/> cm。",
+          "subA": "用m表示正方形的周长！",
+          "subB": "如果周长不超过72 cm，列出并求解关于m的不等式！",
+          "subC": "如果m只能取1、2、3、4、5或6，求可能的m值！"
+        },
+        "q21": {
+          "text": "两个正整数之和不小于<a>85</a>。较大的数是较小的数的<a>4倍</a>减去<a>5</a>。求两个整数的范围！"
         }
       }
     },
@@ -1227,137 +1754,6 @@
       }
     },
     "himpunan": {
-      "menyatakanHimpunan": {
-        "title": "集合的表示",
-        "grade": "七年级",
-        "topicName": "集合",
-        "backBtn": "返回集合",
-        "tipTitle": "集合的表示方法",
-        "tipM1": "列举法",
-        "tipM2": "描述法",
-        "tipM3": "文字定义",
-        "tipM3Desc": "用文字描述",
-        "tipOr": "或",
-        "tipEmpty": "表示空集",
-        "emptySetTitle": "空集",
-        "universalSetTitle": "全集",
-        "diagramUniverse": "自然数 ≤ 10}",
-        "sectionA": "列举集合",
-        "sectionB": "空集与全集",
-        "sectionC": "基数与集合的补集",
-        "q1": {
-          "badge": "表示方法",
-          "introPre": "列举集合",
-          "introMid": "中所有从",
-          "introMid2": "到",
-          "introMid3": "的整数，用",
-          "bold": "花括号表示",
-          "introEnd": "！"
-        },
-        "q2": {
-          "badge": "花括号",
-          "instrPre": "用描述法写出下列具体集合：",
-          "bold": "",
-          "instrEnd": "",
-          "textA": "是小于30的5的倍数",
-          "textB": "是50的因数",
-          "textC": "是介于6和36之间的6的倍数"
-        },
-        "q3": {
-          "badge": "记号",
-          "instrPre": "用文字或描述法表示以下集合：",
-          "bold": "描述表示",
-          "instrEnd": "："
-        },
-        "q4": {
-          "badge": "基数",
-          "instrPre": "集合",
-          "instrMid": "下列哪项陈述是",
-          "bold": "正确",
-          "instrEnd": "的？"
-        },
-        "q5": {
-          "badge": "全集",
-          "instrPre": "若",
-          "days": "星期一, 星期二, 星期三, 星期四, 星期五, 星期六, 星期日",
-          "instrMid": "且",
-          "instrEnd": "，求 n(S)！"
-        },
-        "q6": {
-          "badge": "空集",
-          "instrPre": "下列哪个是",
-          "bold": "空集",
-          "instrEnd": "？请说明。",
-          "textA": "偶数中的素数",
-          "textD": "大于100的偶数"
-        },
-        "q7": {
-          "badge": "成员",
-          "instruction": "列举下列集合的所有元素。",
-          "itemBColors": "红色, 蓝色, 黄色",
-          "itemCAnimals": "猫, 狗, 兔子"
-        },
-        "q8": {
-          "badge": "补集",
-          "instrPre": "已知",
-          "instrMid": "，",
-          "instrMid2": "且",
-          "instrMid3": "是",
-          "instrEnd": "。求补集 A。"
-        },
-        "q9": {
-          "badge": "判断",
-          "instrPre": "区分",
-          "boldA": "空集",
-          "instrMid": "与",
-          "boldB": "含有零的集合",
-          "instrEnd": "。判断下列各项：",
-          "itemAPre": "空集不含任何元素，而",
-          "itemC": "空集是任何集合的子集。",
-          "itemDPost": "不是空集。"
-        },
-        "q10": {
-          "badge": "应用",
-          "pre": "已知",
-          "diketahui": "。已知",
-          "aDef": "偶数集合",
-          "dan": "且",
-          "bDef": "3的倍数集合。",
-          "post": "求：",
-          "komplemen": "补集"
-        },
-        "q11": {
-          "badge": "补集",
-          "instruction": "已知 S = {1,2,3,4,5,6,7,8}，A = {2,4,6,8}，求 Aᶜ。"
-        },
-        "q12": {
-          "badge": "计算",
-          "diketahui": "已知",
-          "tentukan": "求",
-          "textA": "是3的倍数",
-          "textB": "是4的倍数"
-        },
-        "q13": {
-          "badge": "关系",
-          "introPre": "已知",
-          "dan": "和",
-          "instrMid": "能否用函数关系表示",
-          "instrEnd": "？请说明。"
-        },
-        "q14": {
-          "badge": "反思",
-          "instruction": "举一个生活中的空集例子和一个全集例子。"
-        },
-        "q15": {
-          "badge": "挑战",
-          "instrPre": "已知",
-          "instrMid": "求：",
-          "textBulat": "整数",
-          "textGanjilGenap": "奇数"
-        }
-      }
-    },
-    "himpunan": {
       "title": "集合",
       "grade": "七年级",
       "examSummary": "共 75 题 · UN / TKA / ANBK",
@@ -1449,7 +1845,7 @@
           "pre": "已知",
           "instrPre": "求",
           "instrMid": "并验证",
-          "instrPost": ""
+          "instrPost": "始终成立"
         },
         "q10": {
           "badge": "德摩根定律",
@@ -1458,6 +1854,9 @@
         },
         "title": "集合运算",
         "grade": "七年级",
+        "tagNationalExam": "全国考试",
+        "tagAcademicTest": "学业能力测试",
+        "tagComputerAssessment": "全国计算机化评估",
         "topicName": "集合",
         "backBtn": "返回集合",
         "sectionC": "C部分 · 应用题与高阶思维",
@@ -1926,7 +2325,12 @@
           "midPre": "则",
           "midPost": "与之间有什么关系？"
         },
-        "q8": { "badge": "符号", "pre": "填写", "or": "或", "end": "：" },
+        "q8": {
+          "badge": "符号",
+          "pre": "填写",
+          "or": "或",
+          "end": "："
+        },
         "q9": {
           "badge": "子集个数",
           "pre": "若",
@@ -2327,8 +2731,12 @@
           "instructionMid": "和",
           "instructionPost": "！"
         },
-        "q2": { "instruction": "计算下列小数的积！" },
-        "q3": { "instruction": "求下列混合数的积！" },
+        "q2": {
+          "instruction": "计算下列小数的积！"
+        },
+        "q3": {
+          "instruction": "求下列混合数的积！"
+        },
         "q4": {
           "instruction": "根据下列边长计算每个正方形的面积！",
           "sideLabel": "边长 ="
@@ -2371,23 +2779,38 @@
           "q7": "除法估算",
           "q8": "面积估算"
         },
-        "q1": { "instruction": "将下列每个数四舍五入到<s>一位小数</s>！" },
-        "q2": { "instruction": "将下列每个数四舍五入到<s>两位小数</s>！" },
+        "q1": {
+          "instruction": "将下列每个数四舍五入到<s>一位小数</s>！"
+        },
+        "q2": {
+          "instruction": "将下列每个数四舍五入到<s>两位小数</s>！"
+        },
         "q3": {
           "instructionPre": "将数字",
           "instructionPost": "四舍五入到：",
-          "items": { "three": "三位小数", "two": "两位小数", "one": "一位小数" }
+          "items": {
+            "three": "三位小数",
+            "two": "两位小数",
+            "one": "一位小数"
+          }
         },
         "q4": {
           "instructionPre": "将",
           "instructionPost": "表示为小数，并保留：",
-          "items": { "two": "两位小数", "three": "三位小数" }
+          "items": {
+            "two": "两位小数",
+            "three": "三位小数"
+          }
         },
-        "q5": { "instruction": "将下列各数四舍五入到<s>最接近的整数</s>！" },
+        "q5": {
+          "instruction": "将下列各数四舍五入到<s>最接近的整数</s>！"
+        },
         "q6": {
           "instruction": "先把每个因数四舍五入到最接近的整数，再求下列乘积的<s>估算值</s>！"
         },
-        "q7": { "instruction": "求下列除法的<s>估算值</s>！" },
+        "q7": {
+          "instruction": "求下列除法的<s>估算值</s>！"
+        },
         "q8": {
           "instruction": "一块长方形场地，长<m1/>，宽<m2/>。将长和宽都四舍五入到最接近的整数，再求场地的<s>估算面积</s>！",
           "lengthLabel": "长",
@@ -2420,7 +2843,9 @@
           "instructionMid2": "和",
           "instructionPost": "求商！"
         },
-        "q3": { "instruction": "求下列混合运算的结果！" },
+        "q3": {
+          "instruction": "求下列混合运算的结果！"
+        },
         "q4": {
           "instruction": "两个小数的积为<s>32.856</s>。如果第一个数是<m/>，第二个数是多少？"
         },
@@ -2537,31 +2962,81 @@
         "headline": "题库与解析",
         "subheadline": "主题：整数（初中）"
       },
-      "rationalNumbers": { "label": "有理数" },
-      "algebra": { "label": "代数" },
-      "linearEquationsInequalities": { "label": "一元一次方程与不等式" },
-      "ratio": { "label": "比" },
-      "socialArithmetic": { "label": "生活中的算术" },
-      "linesAngles": { "label": "直线与角" },
-      "trianglesQuadrilaterals": { "label": "三角形与四边形" },
-      "sets": { "label": "集合" },
-      "numberPatterns": { "label": "数列规律" },
-      "cartesianCoordinates": { "label": "笛卡尔坐标系" },
-      "relationsFunctions": { "label": "关系与函数" },
-      "linearSystemsTwoVariables": { "label": "二元一次方程组" },
-      "straightLineEquations": { "label": "直线方程" },
-      "pythagoreanTheorem": { "label": "勾股定理" },
-      "circle": { "label": "圆" },
-      "circleTangents": { "label": "圆的切线（拓展）" },
-      "polyhedra": { "label": "多面体" },
-      "exponents": { "label": "指数" },
-      "similarityCongruence": { "label": "相似与全等" },
-      "geometricTransformations": { "label": "图形变换" },
-      "curvedSurfaceSolids": { "label": "曲面立体" },
-      "statistics": { "label": "统计学" },
-      "probability": { "label": "概率" },
-      "quadraticEquations": { "label": "一元二次方程（拓展）" },
-      "quadraticFunctions": { "label": "二次函数（拓展）" }
+      "rationalNumbers": {
+        "label": "有理数"
+      },
+      "algebra": {
+        "label": "代数"
+      },
+      "linearEquationsInequalities": {
+        "label": "一元一次方程与不等式"
+      },
+      "ratio": {
+        "label": "比"
+      },
+      "socialArithmetic": {
+        "label": "生活中的算术"
+      },
+      "linesAngles": {
+        "label": "直线与角"
+      },
+      "trianglesQuadrilaterals": {
+        "label": "三角形与四边形"
+      },
+      "sets": {
+        "label": "集合"
+      },
+      "numberPatterns": {
+        "label": "数列规律"
+      },
+      "cartesianCoordinates": {
+        "label": "笛卡尔坐标系"
+      },
+      "relationsFunctions": {
+        "label": "关系与函数"
+      },
+      "linearSystemsTwoVariables": {
+        "label": "二元一次方程组"
+      },
+      "straightLineEquations": {
+        "label": "直线方程"
+      },
+      "pythagoreanTheorem": {
+        "label": "勾股定理"
+      },
+      "circle": {
+        "label": "圆"
+      },
+      "circleTangents": {
+        "label": "圆的切线（拓展）"
+      },
+      "polyhedra": {
+        "label": "多面体"
+      },
+      "exponents": {
+        "label": "指数"
+      },
+      "similarityCongruence": {
+        "label": "相似与全等"
+      },
+      "geometricTransformations": {
+        "label": "图形变换"
+      },
+      "curvedSurfaceSolids": {
+        "label": "曲面立体"
+      },
+      "statistics": {
+        "label": "统计学"
+      },
+      "probability": {
+        "label": "概率"
+      },
+      "quadraticEquations": {
+        "label": "一元二次方程（拓展）"
+      },
+      "quadraticFunctions": {
+        "label": "二次函数（拓展）"
+      }
     }
   },
   "tentang": {

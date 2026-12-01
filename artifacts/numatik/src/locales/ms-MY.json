@@ -560,17 +560,26 @@
       "label": "BANK SOALAN",
       "desc": "Koleksi lengkap soalan matematik"
     },
-    "settings": { "label": "TETAPAN", "desc": "Laraskan mod gelap atau cerah" },
+    "settings": {
+      "label": "TETAPAN",
+      "desc": "Laraskan mod gelap atau cerah"
+    },
     "donate": {
       "label": "SUMBANGAN",
       "desc": "Sokong perkembangan aplikasi ini"
     },
-    "biography": { "label": "BIOGRAFI", "desc": "Maklumat pencipta aplikasi" },
+    "biography": {
+      "label": "BIOGRAFI",
+      "desc": "Maklumat pencipta aplikasi"
+    },
     "gratitude": {
       "label": "PENGHARGAAN",
       "desc": "Penghargaan kepada guru dan inspirasi NUMATIK"
     },
-    "reference": { "label": "SUMBER RUJUKAN", "desc": "Senarai bibliografi" },
+    "reference": {
+      "label": "SUMBER RUJUKAN",
+      "desc": "Senarai bibliografi"
+    },
     "about": {
       "label": "TENTANG APLIKASI",
       "desc": "Maklumat tentang aplikasi"
@@ -634,7 +643,9 @@
           "tag": "Perimeter Bentuk",
           "instruction": "Tentukan perimeter setiap bentuk berikut dalam bentuk ungkapan algebra!",
           "shapeA": "segi tiga sama kaki",
-          "shapeB": "segi empat tepat"
+          "shapeB": "segi empat tepat",
+          "svgLabelA": "Segi tiga sama kaki dengan dua sisi 3x+2 cm dan tapak 5x−1 cm",
+          "svgLabelB": "Segi empat tepat dengan panjang 4y+3 cm dan lebar 2y−1 cm"
         },
         "q3": {
           "tag": "Penambahan",
@@ -680,6 +691,8 @@
           "instruction": "Tentukan perimeter setiap bentuk berikut!",
           "shapeA": "segi empat tepat",
           "shapeB": "trapezium sama kaki",
+          "svgLabelA": "Segi empat tepat dengan panjang 4x + 3 dan lebar 2x − 1",
+          "svgLabelB": "Trapezium sama kaki dengan sisi atas 3x, sisi bawah 5x + 2 dan kaki 2y",
           "tag": "Perimeter Bentuk"
         },
         "q4": {
@@ -692,6 +705,7 @@
         },
         "q6": {
           "instruction": "Tentukan luas segi empat tepat berikut dalam bentuk ungkapan algebra yang dipermudahkan!",
+          "svgLabel": "Segi empat tepat dengan panjang p = 3x + 5 cm dan lebar l = 2x − 1 cm",
           "itemA": "Tuliskan luas segi empat tepat itu sebagai hasil darab dua binomial!",
           "itemB": "Kembangkan dan ringkaskan hasil darabnya!",
           "itemC": "Jika x = 4, hitung luas segi empat tepat itu dalam unit cm²!",
@@ -703,6 +717,7 @@
           "tag": "Pola Khas"
         },
         "q8": {
+          "svgLabel": "Kebun berbentuk segi empat tepat dengan panjang 3n + 4 meter dan lebar n + 6 meter",
           "introPre": "Sebuah kebun berbentuk segi empat tepat. Panjangnya ",
           "introBetween": " meter dan lebarnya ",
           "introEnd": " meter.",
@@ -741,6 +756,7 @@
         },
         "q6": {
           "instruction": "Luas sebuah segi empat tepat dinyatakan dalam bentuk ungkapan algebra. Tentukan panjangnya!",
+          "svgLabel": "Segi empat tepat dengan luas 6x² + 11x − 10 cm² dan lebar 2x + 5 cm",
           "itemA": "Tuliskan operasi bahagi untuk mencari panjang segi empat tepat itu!",
           "itemB": "Tentukan panjangnya dalam bentuk ungkapan algebra yang dipermudahkan!",
           "itemC": "Jika x = 3, hitung panjang dan luas segi empat tepat dalam unit cm!",
@@ -755,6 +771,7 @@
           "tag": "Pecahan Algebra"
         },
         "q8": {
+          "svgLabel": "Petak kebun berbentuk segi empat tepat dengan luas 2n² + 9n + 4 meter persegi dan lebar n + 4 meter",
           "introPre": "Luas sebuah petak kebun berbentuk segi empat tepat ialah ",
           "introMid": " meter persegi. Jika lebarnya ",
           "introEnd": " meter, tentukan:",
@@ -790,6 +807,7 @@
         },
         "q4": {
           "instruction": "Perhatikan segi empat tepat berikut!",
+          "svgLabel": "Segi empat tepat dengan panjang 3x + 1 dan lebar 2y − 3",
           "a": "Nyatakan perimeter dan luas segi empat tepat di atas dalam sebutan x dan y!",
           "b": "Hitung perimeter dan luas segi empat tepat itu jika x = 3 dan y = 4!"
         },
@@ -851,6 +869,7 @@
         },
         "q3": {
           "instruction": "Perhatikan pola pekali Segi Tiga Pascal, kemudian gunakannya untuk mengembangkan ungkapan berikut!",
+          "svgLabel": "Segi Tiga Pascal hingga baris pekali 1, 4, 6, 4, 1",
           "tag": "Segi Tiga Pascal"
         },
         "q4": {
@@ -867,6 +886,7 @@
         },
         "q7": {
           "instruction": "Tentukan luas segi empat sama berikut dalam bentuk ungkapan algebra yang dipermudahkan!",
+          "svgLabel": "Segi empat sama dengan panjang sisi 3x + 2 cm",
           "shapeLabel": "Segi empat sama",
           "itemA": "Tuliskan luas segi empat sama itu sebagai kuasa dua binomial!",
           "itemB": "Kembangkan dan permudahkan bentuk kuasa duanya!",
@@ -874,6 +894,7 @@
           "tag": "Luas Bentuk"
         },
         "q8": {
+          "svgLabel": "Akuarium berbentuk kubus dengan panjang tepi 2k + 3 cm",
           "introPre": "Sebuah akuarium berbentuk kubus mempunyai panjang tepi ",
           "introEnd": " cm.",
           "itemA": "Nyatakan isi padu akuarium dalam bentuk ungkapan algebra (petunjuk: gunakan (a+b)³)!",
@@ -962,6 +983,461 @@
           "itemCPre": "Buktikan bahawa beza kuasa dua dua integer berturutan sentiasa sama dengan hasil tambah kedua-dua integer itu! (Petunjuk: gunakan",
           "itemCMid": "dan",
           "itemCEnd": ")"
+        }
+      }
+    },
+    "plsvPtlsv": {
+      "kalimatTerbukaTertutup": {
+        "title": "AYAT TERBUKA, AYAT TERTUTUP (PERNYATAAN) DAN PENGERTIAN PERSAMAAN LINEAR SATU PEMBOLEH UBAH",
+        "subtitle": "(Pernyataan)",
+        "badge": "8 Soalan Esei",
+        "grade": "Tingkatan 1",
+        "backTo": "Kembali ke PLSV & PtLSV",
+        "tags": {
+          "q1": "Jadual Ayat",
+          "q2": "Pengenalpastian Ayat",
+          "q3": "Penggantian Pemboleh Ubah",
+          "q4": "Set {3, 4, 9, 15, 20}",
+          "q5": "Set {1, 2, …, 12}"
+        },
+        "q1": {
+          "instruction": "Salin jadual berikut, kemudian lengkapkan kandungannya!",
+          "colOpen": "Ayat terbuka",
+          "colTrue": "Ayat benar",
+          "colFalse": "Ayat salah",
+          "colVar": "Pengganti pemboleh ubah",
+          "rowDSuffix": "ialah faktor bagi 24"
+        },
+        "q2": {
+          "instruction": "Antara ayat berikut, yang manakah merupakan <a>ayat terbuka</a>, <b>ayat benar</b>, dan <c>ayat salah</c>?",
+          "itemA": "ialah nombor perdana antara 15 dan 30.",
+          "itemB": "Bilangan hari dalam bulan November ialah 30 hari.",
+          "itemC": "Hasil darab dua nombor positif sentiasa positif.",
+          "itemDPre": "Jika sebuah kedai dibuka selama ",
+          "itemDMid": " jam sehari, jumlah masa buka dalam seminggu ialah ",
+          "itemDEnd": ".",
+          "itemEPre": "Luas segi empat sama dengan sisi ",
+          "itemEMid": " ialah ",
+          "itemEEnd": ".",
+          "itemG": "ialah gandaan 6 yang kurang daripada 40.",
+          "itemHPre": "Jika ",
+          "itemHMid": ", maka nilai ",
+          "itemHEnd": ".",
+          "itemIPre": "Jika ",
+          "itemIMid": ", maka ",
+          "itemISuffix": " ialah nombor ganjil."
+        },
+        "q3": {
+          "instruction": "Tentukan pengganti pemboleh ubah berikut supaya ayat menjadi benar!",
+          "itemAPre": "Satu tahun mempunyai ",
+          "itemASuffix": " bulan.",
+          "itemBSuffix": "ialah gandaan ganjil 5 yang kurang daripada 30.",
+          "itemCSuffix": "ialah integer antara 18 dan 32 yang boleh dibahagi tepat dengan 5.",
+          "itemDSuffix": "ialah faktor bagi 18.",
+          "itemEMid": ", ",
+          "itemESuffix": " ialah integer.",
+          "itemFSuffix": "ialah nombor perdana genap."
+        },
+        "q4": {
+          "instrPre": "Tentukan penyelesaian setiap ayat terbuka berikut dengan pemboleh ubah daripada nombor ",
+          "instrSuffix": "!",
+          "itemASuffix": " lebih daripada 12.",
+          "itemBSuffix": " tidak lebih daripada 8.",
+          "itemCSuffix": " lebih daripada 2.",
+          "itemDSuffix": " ialah kuasa dua sempurna."
+        },
+        "q5": {
+          "instrPre": "Tentukan penyelesaian setiap ayat terbuka berikut dengan pemboleh ubah daripada nombor ",
+          "instrSuffix": "!",
+          "itemAMid": ", ",
+          "itemASuffix": " faktor bagi 20."
+        }
+      },
+      "pengertianPLSV": {
+        "title1": "PENGERTIAN PLSV, KEKONGRUENAN",
+        "title2": "DAN PENYATAAN SETARA",
+        "badge": "3 Soalan Esei",
+        "grade": "Tingkatan 1",
+        "backTo": "Kembali ke PLSV & PtLSV",
+        "tags": {
+          "q1": "Pengenalpastian PLSV",
+          "q2": "Persamaan atau Kesamaan",
+          "q3": "Setara atau Tidak"
+        },
+        "q1": {
+          "instruction": "Antara ayat terbuka berikut, yang manakah merupakan <a>persamaan linear satu pemboleh ubah (PLSV)</a>?"
+        },
+        "q2": {
+          "instruction": "Antara ayat berikut, yang manakah merupakan <a>persamaan</a> dan yang manakah merupakan <b>kesamaan</b>?",
+          "itemHint": "persamaan / kesamaan?"
+        },
+        "q3": {
+          "instruction": "Nyatakan sama ada setiap pasangan persamaan berikut <a>“setara”</a> atau <b>“tidak setara”</b>!",
+          "connector": "dan"
+        }
+      },
+      "penyelesaianPLSV": {
+        "title1": "PENYELESAIAN PERSAMAAN",
+        "title2": "LINEAR SATU PEMBOLEH UBAH",
+        "grade": "Tingkatan 1",
+        "backTo": "Kembali ke PLSV & PtLSV",
+        "tags": {
+          "q1": "Cara Penggantian",
+          "q2": "Penambahan / Penolakan Kedua-dua Ruas",
+          "q3": "Penyelesaian Persamaan",
+          "q4": "Persamaan Lanjutan & Ujian Nilai",
+          "q5": "Pendaraban/Pembahagian, Taburan & Soalan Cerita",
+          "q6": "Persamaan Pecahan dengan GSTK"
+        },
+        "q1": {
+          "instruction": "Ambil pemboleh ubah daripada integer dan tentukan penyelesaian persamaan berikut menggunakan <a>kaedah penggantian</a>!"
+        },
+        "q2": {
+          "instruction": "Dengan <a>menambah atau menolak kedua-dua ruas</a> persamaan menggunakan nombor yang sama, tentukan penyelesaian persamaan berikut!"
+        },
+        "q3": {
+          "instruction": "Tentukan penyelesaian persamaan-persamaan berikut!"
+        },
+        "q4": {
+          "q37": {
+            "introPre": "Untuk persamaan ",
+            "introPost": ", tentukan nilai-nilai berikut!"
+          }
+        },
+        "q5": {
+          "qA": {
+            "instruction": "Tentukan penyelesaian setiap persamaan berikut! Gunakan cara <a>mendarab atau membahagi kedua-dua ruas</a> dengan nombor yang sama!"
+          },
+          "qB": {
+            "instruction": "Tentukan penyelesaian persamaan berikut!"
+          },
+          "ujiNilai": {
+            "introPre": "Untuk persamaan ",
+            "introPost": ", tentukan nilai-nilai berikut!"
+          },
+          "qD": {
+            "instruction": "Tentukan penyelesaian setiap persamaan berikut!"
+          },
+          "q68": {
+            "text": "Dua segi empat tepat dalam gambar mempunyai luas yang sama. Tentukan luas setiap segi empat tepat!",
+            "captionLine1": "Segi empat tepat pertama: panjang <m/> cm, lebar 12 cm.",
+            "captionLine2": "Segi empat tepat kedua: panjang 16 cm, lebar <m/> cm."
+          }
+        },
+        "q6": {
+          "qA": {
+            "instruction": "Gunakan cara <a>mendarab kedua-dua ruas dengan GSTK penyebut</a> untuk menentukan penyelesaian setiap persamaan berikut!"
+          }
+        }
+      },
+      "modelMatematikaPLSV": {
+        "title1": "MODEL MATEMATIK DAN",
+        "title2": "PENERAPAN PERSAMAAN",
+        "title3": "DALAM SOALAN BERAYAT",
+        "badge": "13 Soalan",
+        "grade": "Tingkatan 1",
+        "backTo": "Kembali ke PLSV & PtLSV",
+        "tags": {
+          "soalA": "Membina Model Matematik",
+          "soalB": "Penerapan Persamaan dalam Soalan Berayat"
+        },
+        "qA": {
+          "instruction": "Untuk soalan 1 hingga 4, buatlah <a>model matematik</a>!"
+        },
+        "qB": {
+          "instruction": "Untuk soalan berikut, jawab dengan <a>lengkap</a>!"
+        },
+        "q1": {
+          "text": "Jumlah tiga integer <a>genap</a> berturutan ialah <a>72</a>.",
+          "hintPre": "(Misalkan integer genap pertama ialah ",
+          "hintPost": ")."
+        },
+        "q2": {
+          "text": "Harga sebuah <a>pembaris</a> adalah <a>RM3.000</a> lebih murah daripada sebuah <a>buku lukisan</a>. Harga 5 pembaris dan 2 buku lukisan ialah <a>RM33.000</a>.",
+          "hintPre": "(Misalkan harga sebuah buku lukisan = ",
+          "hintPost": " rupiah)."
+        },
+        "q3": {
+          "text": "Uang <a>Abang/Kakak</a> ialah <a>5 kali</a> uang <a>Adik</a>. Jumlah wang mereka ialah <a>RM180.000</a>.",
+          "hintPre": "(Misalkan wang Adik = ",
+          "hintPost": " rupiah)."
+        },
+        "q4": {
+          "text": "Panjang sebuah <a>segi empat tepat</a> adalah <a>8 cm</a> lebih daripada tiga kali lebarnya. Perimeter segi empat tepat itu ialah <a>64 cm</a>.",
+          "hintPre": "(Misalkan lebar segi empat tepat = ",
+          "hintPost": " cm)."
+        },
+        "q5": {
+          "text": "Jumlah tiga integer <a>ganjil</a> berturutan ialah <a>99</a>.",
+          "subA": "Jika nombor pertama ialah n, nyatakan nombor kedua dan ketiga dalam sebutan n!",
+          "subB": "Tentukan ketiga-tiga nombor itu!"
+        },
+        "q6": {
+          "text": "Harga sebuah <a>tablet</a> ialah <a>4 kali</a> harga sebuah <a>speaker</a>. Harga 3 speaker dan 2 tablet ialah <a>RM6.600.000</a>.",
+          "hintPre": "(Misalkan harga sebuah speaker = ",
+          "hintPost": " rupiah.)",
+          "question": "Berapakah harga sebuah tablet?"
+        },
+        "q7": {
+          "text": "Jumlah tiga integer ialah <a>84</a>. Nombor pertama ialah <a>2 kali</a> nombor kedua, dan nombor kedua adalah <a>5 lebih</a> daripada nombor ketiga. Tentukan ketiga-tiga nombor itu!"
+        },
+        "q8": {
+          "text": "Harga sebuah <a>penanda</a> ialah <a>RM4.000</a> lebih mahal daripada sebuah <a>pen mata bola</a>. Harga 3 penanda dan 5 pen mata bola ialah <a>RM48.000</a>. Berapakah harga 2 penanda?"
+        },
+        "q9": {
+          "text": "Sekeping papan <a>segi empat tepat</a> berukuran <a>40 cm × 25 cm</a>. Bahagian tepi papan dipotong selebar <m/> cm pada setiap sisi. Jika perimeter papan yang tersisa ialah <a>88 cm</a>, tentukan lebar potongan!"
+        },
+        "q10": {
+          "text": "<a>Dani</a>, <a>Eka</a>, dan <a>Fani</a> mengumpulkan guli. Eka mengumpulkan <a>3 kali</a> guli Fani. Jumlah guli Dani dan Eka ialah <a>5 kali</a> guli Fani. Siapakah yang mengumpulkan guli paling banyak?"
+        },
+        "q11": {
+          "text": "Sebuah <a>kolam renang</a> berbentuk segi empat tepat, lebarnya <a>8 m kurang</a> daripada panjangnya. Perimeter kolam ialah <a>48 m</a>.",
+          "subA": "Tentukan panjang dan lebar kolam renang!",
+          "subB": "Tentukan luas kolam renang!"
+        },
+        "q12": {
+          "text": "Umur <a>Rian</a> sekarang <a>25 tahun lebih muda</a> daripada umur <a>Pak Ciknya</a>. Sepuluh tahun akan datang, jumlah umur mereka ialah <a>65 tahun</a>. Berapakah umur Pak Cik dan Rian sekarang?"
+        },
+        "q13": {
+          "text": "Seorang peniaga mempunyai <a>24 keping</a> syiling <a>RM1.000</a> dan <a>RM2.000</a>. Nilai seluruh syiling ialah <a>RM37.000</a>. Tentukan bilangan setiap jenis syiling!"
+        }
+      },
+      "pengertianPtLSV": {
+        "title1": "PENGERTIAN KETAKSAMAAN,",
+        "title2": "PERTIDAKSAMAAN DAN PtLSV",
+        "badge": "13 Soalan",
+        "grade": "Tingkatan 1",
+        "backTo": "Kembali ke PLSV & PtLSV",
+        "tags": {
+          "mudah": "Mudah",
+          "sedang": "Sederhana",
+          "sulit": "Sukar",
+          "c1": "Baca & Tulis Simbol Ketaksamaan",
+          "c2": "Ketaksamaan Benar atau Salah",
+          "c3": "Isi Simbol yang Tepat",
+          "c4": "Kenal Pasti PtLSV",
+          "c5": "Tukar Ayat kepada Simbol",
+          "c6": "Uji Penyelesaian PtLSV",
+          "c7": "Set Penyelesaian & Garis Nombor",
+          "c8": "Bina Model Matematik PtLSV",
+          "c9": "Padankan PtLSV dengan Deskripsi",
+          "c10": "PtLSV dengan Pecahan"
+        },
+        "q1": {
+          "instruction": "Tuliskan maksud setiap simbol ketaksamaan dalam perkataan, kemudian berikan <a>satu contoh nombor</a> yang memenuhinya!",
+          "thSimbol": "Simbol",
+          "thDibaca": "Cara dibaca",
+          "thContoh": "Contoh (x = …)",
+          "thDaerah": "Kawasan penyelesaian pada garis nombor",
+          "svgLabel": "Kawasan penyelesaian x kurang daripada 5, dilorek ke kiri dari bulatan terbuka pada 5"
+        },
+        "q2": {
+          "instruction": "Tentukan sama ada ketaksamaan berikut <b>BENAR</b> atau <s>SALAH</s>!",
+          "benarSalah": "Benar / Salah?"
+        },
+        "q3": {
+          "instruction": "Isikan <box>□</box> dengan simbol yang tepat: <m1/> atau <m2/>!"
+        },
+        "q4": {
+          "instruction": "Antara ungkapan berikut, yang manakah merupakan <a>Pertidaksamaan Linear Satu Pemboleh Ubah (PtLSV)</a>? Terangkan alasan anda!",
+          "hint": "PtLSV sah: a, b, e, f, j"
+        },
+        "q5": {
+          "instruction": "Tuliskan ayat berikut menggunakan <a>simbol ketaksamaan</a>!",
+          "a": "x lebih daripada 10",
+          "b": "y kurang daripada atau sama dengan −4",
+          "c": "n tidak kurang daripada 7",
+          "d": "Dua kali nombor m tidak melebihi 14",
+          "e": "Beza p dan 3 lebih daripada 8",
+          "f": "Integer k terletak antara −2 dan 5 (tidak termasuk)"
+        },
+        "q6": {
+          "instruction": "Selidik sama ada nilai pemboleh ubah yang diberi <a>memenuhi</a> atau <b>tidak memenuhi</b> setiap PtLSV berikut!",
+          "thPtLSV": "PtLSV",
+          "thNilai": "Nilai",
+          "thMemenuhi": "Memenuhi?"
+        },
+        "q7": {
+          "instruction": "Diberi <z/> (integer). Tentukan <hp>Set Penyelesaian (SP)</hp> bagi setiap PtLSV berikut, kemudian lukiskan pada garis nombor!",
+          "hp": "SP =",
+          "garisLabel": "Garis nombor:"
+        },
+        "q8": {
+          "instruction": "Tukar setiap pernyataan berikut kepada <a>model matematik PtLSV</a>, kemudian nyatakan pemboleh ubahnya!",
+          "modelLabel": "Model:",
+          "a": "Tiga kali suatu nombor ditolak 4 hasilnya kurang daripada 11.",
+          "b": "Setengah suatu nombor ditambah 2 tidak melebihi 9.",
+          "c": "Lima kali suatu nombor ditambah 6 lebih daripada 21.",
+          "d": "Suatu nombor ditolak 8, hasilnya tidak kurang daripada −3.",
+          "e": "Empat kali setengah suatu nombor adalah selebih-lebihnya 10."
+        },
+        "q9": {
+          "instruction": "Padankan setiap <a>PtLSV</a> di lajur kiri dengan <a>deskripsi yang betul</a> di lajur kanan!",
+          "colPtLSV": "PtLSV",
+          "colDesc": "Deskripsi",
+          "descP": "x lebih daripada 3",
+          "descQ": "x sekurang-kurangnya 3",
+          "descR": "x kurang daripada −2",
+          "descS": "x tidak lebih daripada −2",
+          "descT": "x tidak kurang daripada 2",
+          "jawabanLabel": "Jawapan:"
+        },
+        "q13": {
+          "instruction": "Selidik sama ada nilai berikut merupakan <a>penyelesaian</a> bagi setiap PtLSV! Tunjukkan langkah penggantian secara lengkap."
+        },
+        "legend": {
+          "descMudah": "Soalan 1–5: konsep asas simbol & pengenalpastian",
+          "descSedang": "Soalan 6–9: penggantian, SP, model matematik",
+          "descSulit": "Soalan 10: PtLSV dengan pecahan"
+        }
+      },
+      "penyelesaianPtLSV": {
+        "title1": "PENYELESAIAN",
+        "title2": "PERTIDAKSAMAAN LINEAR SATU PEMBOLEH UBAH",
+        "badge": "75 Soalan",
+        "kelasLabel": "✦ Tingkatan 1",
+        "grade": "Tingkatan 1",
+        "backTo": "Kembali ke PLSV & PtLSV",
+        "tags": {
+          "q1": "Pertidaksamaan Ringkas",
+          "q2": "Pertidaksamaan Campuran & Taburan",
+          "q3": "Pertidaksamaan Berganda",
+          "q4": "Pertidaksamaan Pecahan",
+          "q5": "Set Penyelesaian (B / C / Q)"
+        },
+        "q1": {
+          "instruction": "Tentukan set penyelesaian setiap pertidaksamaan berikut dengan <a>pemboleh ubah pada integer</a>!"
+        },
+        "q2": {
+          "instruction": "Tentukan set penyelesaian setiap pertidaksamaan berikut dengan <a>pemboleh ubah pada integer</a>!"
+        },
+        "q3": {
+          "instruction": "Tentukan set penyelesaian setiap <a>pertidaksamaan berganda</a> berikut dengan pemboleh ubah pada integer!"
+        },
+        "q4": {
+          "instruction": "Tentukan set penyelesaian setiap pertidaksamaan berikut dengan <a>pemboleh ubah pada integer</a>!"
+        },
+        "q5": {
+          "instruction": "Untuk <cacah/>, <bulat/>, dan <rasional/>, tentukan set penyelesaian setiap pertidaksamaan berikut!",
+          "cacah": "nombor bulat",
+          "bulat": "integer",
+          "rasional": "nombor nisbah"
+        }
+      },
+      "modelMatematikaPtLSV": {
+        "title1": "MODEL MATEMATIK DAN",
+        "title2": "PENERAPAN PERTIDAKSAMAAN",
+        "title3": "DALAM SOALAN BERAYAT",
+        "badge": "22 Soalan",
+        "grade": "Tingkatan 1",
+        "backTo": "Kembali ke PLSV & PtLSV",
+        "tags": {
+          "soalA": "Membina Model Pertidaksamaan",
+          "soalB": "Penerapan Pertidaksamaan dalam Soalan Berayat",
+          "soalC": "Model & Penerapan Lanjutan"
+        },
+        "qA": {
+          "instruction": "Untuk soalan 1 hingga 10, bina <a>model pertidaksamaan</a>!"
+        },
+        "qB": {
+          "instruction": "Untuk soalan berikut, selesaikan dan <a>tafsirkan hasilnya</a>!"
+        },
+        "qC": {
+          "instruction1": "Untuk soalan 13 hingga 17, bina <a>model pertidaksamaan</a>!",
+          "instruction2": "Untuk soalan berikut, jawab dengan <a>lengkap</a>!"
+        },
+        "q1": {
+          "text": "Dua kali suatu nombor ditolak <a>7</a> hasilnya kurang daripada <a>13</a>.",
+          "hintPre": "(Misalkan nombor itu ialah ",
+          "hintPost": ")."
+        },
+        "q2": {
+          "text": "Lima kali suatu nombor ditambah <a>9</a> hasilnya tidak kurang daripada <a>44</a>.",
+          "hintPre": "(Misalkan nombor itu ialah ",
+          "hintPost": ")."
+        },
+        "q3": {
+          "text": "Umur <a>Dino</a> sekarang selebih-lebihnya <a>6 tahun lebih</a> daripada tiga kali umur adiknya. Adiknya sekarang berumur <a>4 tahun</a>.",
+          "hintPre": "(Misalkan umur Dino sekarang = ",
+          "hintPost": " tahun)."
+        },
+        "q4": {
+          "text": "Perimeter sebuah <a>segi tiga sama kaki</a> tidak melebihi <a>54 cm</a>. Setiap kaki segi tiga ialah <a>5 cm lebih panjang</a> daripada tapaknya.",
+          "hintPre": "(Misalkan panjang tapak = ",
+          "hintPost": " cm)."
+        },
+        "q5": {
+          "text": "Skor empat ujian berturut-turut seorang murid ialah <a>70, 75, 80 dan 72</a>. Murid itu ingin memperoleh purata <a>sekurang-kurangnya 75</a> selepas ujian kelima.",
+          "hintPre": "(Misalkan skor ujian kelima = ",
+          "hintPost": ")."
+        },
+        "q6": {
+          "text": "Seorang pelari ingin menyelesaikan latihan <a>sekurang-kurangnya 40 km</a> dalam 4 hari. Hari pertama beliau berlari <a>9 km</a>, hari kedua <a>11 km</a>, dan hari ketiga <a>8 km</a>. Sekurang-kurangnya berapa km perlu beliau lari pada hari keempat?"
+        },
+        "q7": {
+          "text": "Harga sebuah <a>buku tulis ialah $6</a>. Andi ingin membeli beberapa buku dengan <a>$50</a> dan mahu menyimpan <a>sekurang-kurangnya $8</a>. Berapakah bilangan maksimum buku yang boleh dibeli Andi?"
+        },
+        "q8": {
+          "text": "Sebuah kedai memberi diskaun jika jumlah belanja <a>melebihi $250</a>. Hera telah memilih barangan berharga <a>$95</a> dan <a>$72</a>. Berapakah jumlah minimum tambahan yang perlu dibelanjakan Hera untuk mendapat diskaun?"
+        },
+        "q9": {
+          "text": "Umur seorang ibu sekarang ialah <a>45 tahun</a>. Anak perempuannya berumur <a>15 tahun</a>. Berapa tahun lagi umur anak itu akan <a>melebihi separuh</a> umur ibunya?"
+        },
+        "q10": {
+          "text": "Rini membeli <a>3 buku tulis</a> pada harga $8 setiap satu dan beberapa <a>pensel</a> pada harga $3.50 setiap satu. Beliau hanya mempunyai <a>$50</a>. Berapakah bilangan maksimum pensel yang boleh dibeli Rini?"
+        },
+        "q11": {
+          "text": "Sebuah <a>segi empat tepat</a> mempunyai panjang <m1/> cm dan lebar <m2/> cm. Kelilingnya tidak melebihi <a>64 cm</a>.",
+          "subA": "Tentukan nilai x yang mungkin!",
+          "subB": "Tentukan luas maksimum segi empat tepat itu!"
+        },
+        "q12": {
+          "text": "Umur ayah <a>Bagas</a> ialah <a>5 kali</a> umur <a>Rio</a>. Jumlah umur Bagas dan Rio <a>kurang daripada 180 tahun</a>."
+        },
+        "q15": {
+          "text": "Jumlah tiga nombor berturut-turut yang merupakan <a>gandaan tiga</a> <a>tidak melebihi 81</a>.",
+          "hintPre": "(Misalkan nombor terkecil ialah ",
+          "hintPost": ")."
+        },
+        "q17": {
+          "text": "Panjang sebuah <a>segi empat tepat</a> ialah <a>5 cm lebih</a> daripada dua kali lebarnya. Perimeternya <a>tidak melebihi 46 cm</a>.",
+          "hintPre": "(Misalkan lebar = ",
+          "hintPost": " cm)."
+        },
+        "q19": {
+          "text": "Sebuah <a>segi empat tepat</a> mempunyai panjang <m1/> cm dan lebar <m2/> cm. Perimeternya <a>tidak melebihi 54 cm</a>.",
+          "subA": "Susun pertidaksamaan untuk perimeter itu, kemudian selesaikan!",
+          "subB": "Tentukan panjang, lebar dan luas maksimum segi empat tepat jika x ialah nombor bulat!"
+        },
+        "q20": {
+          "text": "Pada suatu bulatan, panjang <a1>lengkok PQ</a1> ialah <m1/> cm dan panjang <a2>perentas PQ</a2> ialah <m2/> cm. Oleh sebab panjang lengkok sentiasa lebih besar daripada panjang perentas, susun pertidaksamaan dalam <m3/>, kemudian selesaikan!"
+        },
+        "q22": {
+          "text": "Sebuah <a>taman berbentuk segi empat tepat</a> mempunyai panjang <a>3 m lebih</a> daripada dua kali lebarnya. Jika lebar taman ialah <m1/> m dan perimeternya <a>tidak melebihi 48 m</a>, susun pertidaksamaan dalam <m2/>, selesaikan dan tentukan luas maksimum taman!"
+        },
+        "q13": {
+          "text": "Harga sebuah <a>beg</a> ialah $8 lebih mahal daripada sebuah <a>dompet</a>. Harga 2 beg dan 4 dompet tidak melebihi <a>$80</a>.",
+          "hintPre": "(Misalkan harga sebuah dompet = ",
+          "hintPost": " dolar)."
+        },
+        "q14": {
+          "text": "Jumlah keuntungan Toko P dan Toko Q tidak kurang daripada <a>$160</a>. Keuntungan Toko P lebih $20 daripada tiga kali keuntungan Toko Q.",
+          "hintPre": "(Misalkan keuntungan Toko Q = ",
+          "hintPost": " dolar)."
+        },
+        "q16": {
+          "text": "Panjang sebuah segi empat tepat melebihi <a>5 cm</a> daripada dua kali lebarnya. Kelilingnya tidak melebihi <a>46 cm</a>.",
+          "hintPre": "(Misalkan lebar = ",
+          "hintPost": " cm)."
+        },
+        "q18": {
+          "text": "Sebuah persegi mempunyai sisi <m/> cm.",
+          "subA": "Nyatakan perimeter persegi itu dalam m!",
+          "subB": "Jika perimeter tidak melebihi 72 cm, bentuk pertidaksamaan dalam m dan selesaikan!",
+          "subC": "Tentukan nilai m yang mungkin jika m ialah 1, 2, 3, 4, 5 atau 6!"
+        },
+        "q21": {
+          "text": "Jumlah dua integer positif tidak kurang daripada <a>85</a>. Integer yang lebih besar ialah <a>4 kali</a> integer yang lebih kecil ditolak <a>5</a>. Tentukan julat kedua-dua integer itu!"
         }
       }
     },
@@ -1278,137 +1754,6 @@
       }
     },
     "himpunan": {
-      "menyatakanHimpunan": {
-        "title": "MENYATAKAN HIMPUNAN",
-        "grade": "Tingkatan 1",
-        "topicName": "Himpunan",
-        "backBtn": "Kembali ke Himpunan",
-        "tipTitle": "Cara menyatakan himpunan",
-        "tipM1": "Penerangan dengan kurungan",
-        "tipM2": "Notasi pembina himpunan",
-        "tipM3": "Definisi perkataan",
-        "tipM3Desc": "Penerangan dalam ayat",
-        "tipOr": "atau",
-        "tipEmpty": "menyatakan himpunan kosong",
-        "emptySetTitle": "Himpunan Kosong",
-        "universalSetTitle": "Himpunan Semesta",
-        "diagramUniverse": "bilangan asli ≤ 10}",
-        "sectionA": "Menulis Himpunan",
-        "sectionB": "Himpunan Kosong dan Semesta",
-        "sectionC": "Kardinaliti dan Himpunan Pelengkap",
-        "q1": {
-          "badge": "PENYATAAN",
-          "introPre": "Nyatakan dengan menyenaraikan anggota bagi",
-          "introMid": "mengandungi semua bilangan bulat dari",
-          "introMid2": "hingga",
-          "introMid3": ".",
-          "bold": "dalam kurungan",
-          "introEnd": "!"
-        },
-        "q2": {
-          "badge": "KURUNGAN",
-          "instrPre": "Tuliskan dalam bentuk notasi pembina himpunan bagi",
-          "bold": "konkrit",
-          "instrEnd": ":",
-          "textA": "merupakan gandaan 5 kurang daripada 30",
-          "textB": "merupakan faktor bagi 50",
-          "textC": "merupakan gandaan 6 antara 6 dan 36"
-        },
-        "q3": {
-          "badge": "NOTASI",
-          "instrPre": "Tulis dengan perkataan atau notasi pembina himpunan bagi",
-          "bold": "pendekatan deskriptif",
-          "instrEnd": ":"
-        },
-        "q4": {
-          "badge": "KARDINALITI",
-          "instrPre": "Himpunan",
-          "instrMid": "Pernyataan berikut yang",
-          "bold": "benar",
-          "instrEnd": "ialah …"
-        },
-        "q5": {
-          "badge": "HIMPUNAN SEMESTA",
-          "instrPre": "Jika",
-          "days": "Isnin, Selasa, Rabu, Khamis, Jumaat, Sabtu, Ahad",
-          "instrMid": "dan",
-          "instrEnd": ", tentukan n(S)!"
-        },
-        "q6": {
-          "badge": "HIMPUNAN KOSONG",
-          "instrPre": "Himpunan manakah yang merupakan",
-          "bold": "himpunan kosong",
-          "instrEnd": "? Jelaskan jawapan anda.",
-          "textA": "nombor perdana genap",
-          "textD": "nombor genap lebih daripada 100"
-        },
-        "q7": {
-          "badge": "AHLI HIMpunan",
-          "instruction": "Senaraikan semua anggota bagi setiap himpunan berikut:",
-          "itemBColors": "merah, biru, kuning",
-          "itemCAnimals": "kucing, anjing, arnab"
-        },
-        "q8": {
-          "badge": "PELENGKAP",
-          "instrPre": "Diberi",
-          "instrMid": ",",
-          "instrMid2": "dan",
-          "instrMid3": "ialah",
-          "instrEnd": ". Nyatakan nilai A."
-        },
-        "q9": {
-          "badge": "BENAR/Salah",
-          "instrPre": "Diberi perbezaan antara",
-          "boldA": "himpunan kosong",
-          "instrMid": "dan",
-          "boldB": "himpunan yang mengandungi sifar",
-          "instrEnd": ". Tentukan benar atau salah:",
-          "itemAPre": "Himpunan kosong tidak mengandungi sebarang anggota, sementara",
-          "itemC": "Himpunan kosong ialah subset bagi setiap himpunan.",
-          "itemDPost": "bukan himpunan kosong."
-        },
-        "q10": {
-          "badge": "APLIKASI",
-          "pre": "Diberi",
-          "diketahui": ". Diketahui",
-          "aDef": "himpunan nombor genap",
-          "dan": "dan",
-          "bDef": "himpunan gandaan 3.",
-          "post": "Nyatakan:",
-          "komplemen": "pelengkap"
-        },
-        "q11": {
-          "badge": "KOMPLEMEN",
-          "instruction": "Diberi S = {1,2,3,4,5,6,7,8} dan A = {2,4,6,8}. Tentukan Aᶜ."
-        },
-        "q12": {
-          "badge": "KOMPUTASI",
-          "diketahui": "Diberi",
-          "tentukan": "Tentukan",
-          "textA": "merupakan gandaan 3",
-          "textB": "merupakan gandaan 4"
-        },
-        "q13": {
-          "badge": "HUBUNGAN",
-          "introPre": "Diberi",
-          "dan": "dan",
-          "instrMid": "Adakah",
-          "instrEnd": "boleh diwakili oleh hubungan fungsi? Jelaskan."
-        },
-        "q14": {
-          "badge": "REFLEKSI",
-          "instruction": "Berikan satu contoh himpunan kosong dalam kehidupan seharian dan satu contoh himpunan semesta."
-        },
-        "q15": {
-          "badge": "CABARAN",
-          "instrPre": "Diberi",
-          "instrMid": "Tentukan anggota bagi:",
-          "textBulat": "bulat",
-          "textGanjilGenap": "ganjil"
-        }
-      }
-    },
-    "himpunan": {
       "title": "HIMPUNAN",
       "grade": "Tingkatan 1",
       "examSummary": "Jumlah 75 soalan · UN / TKA / ANBK",
@@ -1500,7 +1845,7 @@
           "pre": "Diberi",
           "instrPre": "Tentukan",
           "instrMid": "dan sahkan bahawa",
-          "instrPost": ""
+          "instrPost": " sentiasa benar"
         },
         "q10": {
           "badge": "Hukum De Morgan",
@@ -1509,6 +1854,9 @@
         },
         "title": "OPERASI SET",
         "grade": "Tingkatan 1",
+        "tagNationalExam": "Peperiksaan Kebangsaan",
+        "tagAcademicTest": "Ujian Kompetensi Akademik",
+        "tagComputerAssessment": "Pentaksiran Nasional Berasaskan Komputer",
         "topicName": "Set",
         "backBtn": "Kembali ke Set",
         "sectionC": "Bahagian C · Soalan Berayat dan Kemahiran Berfikir Aras Tinggi",
@@ -2386,7 +2734,9 @@
         "q2": {
           "instruction": "Hitung hasil darab nombor perpuluhan berikut!"
         },
-        "q3": { "instruction": "Cari hasil darab nombor bercampur berikut!" },
+        "q3": {
+          "instruction": "Cari hasil darab nombor bercampur berikut!"
+        },
         "q4": {
           "instruction": "Hitung luas setiap segi empat sama dengan panjang sisi berikut!",
           "sideLabel": "sisi ="
@@ -2458,7 +2808,9 @@
         "q6": {
           "instruction": "Cari <s>anggaran</s> hasil darab berikut dengan membundarkan setiap faktor kepada nombor bulat terdekat dahulu!"
         },
-        "q7": { "instruction": "Cari <s>anggaran</s> hasil bahagi berikut!" },
+        "q7": {
+          "instruction": "Cari <s>anggaran</s> hasil bahagi berikut!"
+        },
         "q8": {
           "instruction": "Sebidang tanah berbentuk segi empat tepat berukuran panjang <m1/> dan lebar <m2/>. Cari <s>anggaran luas</s> tanah itu dengan membundarkan panjang dan lebar kepada nombor bulat terdekat!",
           "lengthLabel": "p",
@@ -2491,7 +2843,9 @@
           "instructionMid2": "dan",
           "instructionPost": "!"
         },
-        "q3": { "instruction": "Cari hasil setiap operasi campuran berikut!" },
+        "q3": {
+          "instruction": "Cari hasil setiap operasi campuran berikut!"
+        },
         "q4": {
           "instruction": "Hasil darab dua nombor perpuluhan ialah <s>32.856</s>. Jika nombor pertama ialah <m/>, apakah nombor kedua?"
         },
@@ -2608,37 +2962,81 @@
         "headline": "BANK SOAL & PENYELESAIAN",
         "subheadline": "Topik: Integer (Sekolah Menengah Rendah)"
       },
-      "rationalNumbers": { "label": "NOMBOR NISBAH" },
-      "algebra": { "label": "ALGEBRA" },
+      "rationalNumbers": {
+        "label": "NOMBOR NISBAH"
+      },
+      "algebra": {
+        "label": "ALGEBRA"
+      },
       "linearEquationsInequalities": {
         "label": "PERSAMAAN DAN KETAKSAMAAN LINEAR SATU PEMBOLEH UBAH"
       },
-      "ratio": { "label": "NISBAH" },
-      "socialArithmetic": { "label": "ARITMETIK SOSIAL" },
-      "linesAngles": { "label": "GARIS DAN SUDUT" },
-      "trianglesQuadrilaterals": { "label": "SEGI TIGA DAN SEGI EMPAT" },
-      "sets": { "label": "HIMPUNAN" },
-      "numberPatterns": { "label": "POLA NOMBOR" },
-      "cartesianCoordinates": { "label": "KOORDINAT CARTES" },
-      "relationsFunctions": { "label": "HUBUNGAN DAN FUNGSI" },
+      "ratio": {
+        "label": "NISBAH"
+      },
+      "socialArithmetic": {
+        "label": "ARITMETIK SOSIAL"
+      },
+      "linesAngles": {
+        "label": "GARIS DAN SUDUT"
+      },
+      "trianglesQuadrilaterals": {
+        "label": "SEGI TIGA DAN SEGI EMPAT"
+      },
+      "sets": {
+        "label": "HIMPUNAN"
+      },
+      "numberPatterns": {
+        "label": "POLA NOMBOR"
+      },
+      "cartesianCoordinates": {
+        "label": "KOORDINAT CARTES"
+      },
+      "relationsFunctions": {
+        "label": "HUBUNGAN DAN FUNGSI"
+      },
       "linearSystemsTwoVariables": {
         "label": "SISTEM PERSAMAAN LINEAR DUA PEMBOLEH UBAH"
       },
-      "straightLineEquations": { "label": "PERSAMAAN GARIS LURUS" },
-      "pythagoreanTheorem": { "label": "TEOREM PYTHAGORAS" },
-      "circle": { "label": "BULATAN" },
-      "circleTangents": { "label": "GARIS SINGGUNG BULATAN (PENGAYAAN)" },
-      "polyhedra": { "label": "BENTUK TIGA DIMENSI SISI RATA" },
-      "exponents": { "label": "INDEKS" },
-      "similarityCongruence": { "label": "KESERUPAAN DAN KEKONGRUENAN" },
-      "geometricTransformations": { "label": "PENJELMAAN GEOMETRI" },
+      "straightLineEquations": {
+        "label": "PERSAMAAN GARIS LURUS"
+      },
+      "pythagoreanTheorem": {
+        "label": "TEOREM PYTHAGORAS"
+      },
+      "circle": {
+        "label": "BULATAN"
+      },
+      "circleTangents": {
+        "label": "GARIS SINGGUNG BULATAN (PENGAYAAN)"
+      },
+      "polyhedra": {
+        "label": "BENTUK TIGA DIMENSI SISI RATA"
+      },
+      "exponents": {
+        "label": "INDEKS"
+      },
+      "similarityCongruence": {
+        "label": "KESERUPAAN DAN KEKONGRUENAN"
+      },
+      "geometricTransformations": {
+        "label": "PENJELMAAN GEOMETRI"
+      },
       "curvedSurfaceSolids": {
         "label": "BENTUK TIGA DIMENSI PERMUKAAN MELENGKUNG"
       },
-      "statistics": { "label": "STATISTIK" },
-      "probability": { "label": "KEBARANGKALIAN" },
-      "quadraticEquations": { "label": "PERSAMAAN KUADRATIK (PENGAYAAN)" },
-      "quadraticFunctions": { "label": "FUNGSI KUADRATIK (PENGAYAAN)" }
+      "statistics": {
+        "label": "STATISTIK"
+      },
+      "probability": {
+        "label": "KEBARANGKALIAN"
+      },
+      "quadraticEquations": {
+        "label": "PERSAMAAN KUADRATIK (PENGAYAAN)"
+      },
+      "quadraticFunctions": {
+        "label": "FUNGSI KUADRATIK (PENGAYAAN)"
+      }
     }
   },
   "tentang": {

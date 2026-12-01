@@ -123,7 +123,7 @@ const SoalEmpat = () => {
         {t('practice.aljabar.substitusi.q4.instruction')}
       </p>
       <div className="flex justify-center pl-1">
-        <svg width="200" height="110" viewBox="0 0 200 110">
+        <svg width="200" height="110" viewBox="0 0 200 110" role="img" aria-label={t('practice.aljabar.substitusi.q4.svgLabel')}>
           <rect x={12} y={14} width={176} height={78} rx={6}
             fill="#38bdf8" fillOpacity={0.07} stroke="#38bdf8" strokeWidth={1.6} />
           {Array.from({ length: 10 }, (_, i) => (
@@ -187,7 +187,7 @@ const SoalEnam = () => {
           </p>
         </div>
         <div className="shrink-0">
-          <svg width="60" height="90" viewBox="0 0 60 90">
+          <svg width="60" height="90" viewBox="0 0 60 90" role="img" aria-label={t('practice.aljabar.substitusi.q6.svgLabel')}>
             <rect x={22} y={40} width={16} height={45} rx={2}
               fill="#6366f1" fillOpacity={0.25} stroke="#818cf8" strokeWidth={1} />
             <rect x={10} y={30} width={40} height={12} rx={2}
@@ -232,7 +232,7 @@ const SoalTujuh = () => {
           </div>
         </div>
         <div className="shrink-0">
-          <svg width="80" height="60" viewBox="0 0 80 60">
+          <svg width="80" height="60" viewBox="0 0 80 60" role="img" aria-label={t('practice.aljabar.substitusi.q7.svgLabel')}>
             <rect x={5} y={28} width={70} height={24} rx={3}
               fill="#059669" fillOpacity={0.2} stroke="#34d399" strokeWidth={1.2} />
             <polygon points="5,52 10,58 70,58 75,52"

@@ -1195,7 +1195,9 @@
           "tag": "Keliling Bangun",
           "instruction": "Tentukan keliling setiap bangun berikut dalam bentuk aljabar!",
           "shapeA": "segitiga sama kaki",
-          "shapeB": "persegi panjang"
+          "shapeB": "persegi panjang",
+          "svgLabelA": "Segitiga sama kaki dengan dua sisi 3x+2 cm dan alas 5x−1 cm",
+          "svgLabelB": "Persegi panjang dengan panjang 4y+3 cm dan lebar 2y−1 cm"
         },
         "q3": {
           "tag": "Penjumlahan",
@@ -1241,6 +1243,8 @@
           "instruction": "Tentukan keliling bangun-bangun berikut!",
           "shapeA": "persegi panjang",
           "shapeB": "trapesium sama kaki",
+          "svgLabelA": "Persegi panjang dengan panjang 4x + 3 dan lebar 2x − 1",
+          "svgLabelB": "Trapesium sama kaki dengan sisi atas 3x, sisi bawah 5x + 2, dan sisi miring 2y",
           "tag": "Keliling Bangun"
         },
         "q4": {
@@ -1253,6 +1257,7 @@
         },
         "q6": {
           "instruction": "Tentukan luas persegi panjang berikut dalam bentuk aljabar yang sudah disederhanakan!",
+          "svgLabel": "Persegi panjang dengan panjang p = 3x + 5 cm dan lebar l = 2x − 1 cm",
           "itemA": "Tuliskan luas persegi panjang tersebut sebagai perkalian dua binomial!",
           "itemB": "Jabarkan dan sederhanakan hasil perkaliannya!",
           "itemC": "Jika x = 4, hitunglah luas persegi panjang itu dalam satuan cm²!",
@@ -1264,6 +1269,7 @@
           "tag": "Pola Khusus"
         },
         "q8": {
+          "svgLabel": "Kebun persegi panjang dengan panjang 3n + 4 meter dan lebar n + 6 meter",
           "introPre": "Sebuah kebun berbentuk persegi panjang. Panjangnya ",
           "introBetween": " meter dan lebarnya ",
           "introEnd": " meter.",
@@ -1302,6 +1308,7 @@
         },
         "q6": {
           "instruction": "Luas sebuah persegi panjang dinyatakan dalam bentuk aljabar. Tentukan panjangnya!",
+          "svgLabel": "Persegi panjang dengan luas 6x² + 11x − 10 cm² dan lebar 2x + 5 cm",
           "itemA": "Tuliskan operasi pembagian untuk mencari panjang persegi panjang tersebut!",
           "itemB": "Tentukan panjangnya dalam bentuk aljabar yang sudah disederhanakan!",
           "itemC": "Jika x = 3, hitunglah panjang dan luas persegi panjang dalam satuan cm!",
@@ -1316,6 +1323,7 @@
           "tag": "Pecahan Aljabar"
         },
         "q8": {
+          "svgLabel": "Petak kebun persegi panjang dengan luas 2n² + 9n + 4 meter persegi dan lebar n + 4 meter",
           "introPre": "Luas sebuah petak kebun berbentuk persegi panjang adalah ",
           "introMid": " meter persegi. Jika lebarnya ",
           "introEnd": " meter, tentukan:",
@@ -1342,6 +1350,7 @@
         },
         "q3": {
           "instruction": "Perhatikan pola koefisien Segitiga Pascal, lalu gunakan untuk menjabarkan bentuk berikut!",
+          "svgLabel": "Segitiga Pascal sampai baris koefisien 1, 4, 6, 4, 1",
           "tag": "Segitiga Pascal"
         },
         "q4": {
@@ -1358,6 +1367,7 @@
         },
         "q7": {
           "instruction": "Tentukan luas persegi berikut dalam bentuk aljabar yang sudah disederhanakan!",
+          "svgLabel": "Persegi dengan panjang sisi 3x + 2 cm",
           "shapeLabel": "Persegi",
           "itemA": "Tuliskan luas persegi tersebut sebagai kuadrat binomial!",
           "itemB": "Jabarkan dan sederhanakan bentuk kuadratnya!",
@@ -1365,6 +1375,7 @@
           "tag": "Luas Bangun"
         },
         "q8": {
+          "svgLabel": "Akuarium berbentuk kubus dengan panjang rusuk 2k + 3 cm",
           "introPre": "Sebuah akuarium berbentuk kubus memiliki panjang rusuk ",
           "introEnd": " cm.",
           "itemA": "Nyatakan volume akuarium tersebut dalam bentuk aljabar (petunjuk: gunakan (a+b)³)!",
@@ -1399,6 +1410,7 @@
         },
         "q4": {
           "instruction": "Perhatikan persegi panjang berikut!",
+          "svgLabel": "Persegi panjang dengan panjang 3x + 1 dan lebar 2y − 3",
           "a": "Tentukan keliling dan luas persegi panjang di atas dinyatakan dalam x dan y!",
           "b": "Hitunglah keliling dan luas persegi panjang tersebut jika x = 3 dan y = 4!"
         },
@@ -1531,6 +1543,8 @@
         "title": "KALIMAT TERBUKA, TERTUTUP (PERNYATAAN) DAN PENGERTIAN PERSAMAAN LINEAR SATU VARIABEL",
         "subtitle": "(Pernyataan)",
         "badge": "8 Soal Essay",
+        "grade": "Kelas 7",
+        "backTo": "Kembali ke PLSV & PtLSV",
         "tags": {
           "q1": "Tabel Kalimat",
           "q2": "Identifikasi Kalimat",
@@ -1595,6 +1609,8 @@
         "title1": "PENGERTIAN PLSV, KESAMAAN,",
         "title2": "DAN PERNYATAAN EKUIVALEN",
         "badge": "3 Soal Essay",
+        "grade": "Kelas 7",
+        "backTo": "Kembali ke PLSV & PtLSV",
         "tags": {
           "q1": "Identifikasi PLSV",
           "q2": "Persamaan atau Kesamaan",
@@ -1615,6 +1631,8 @@
       "penyelesaianPLSV": {
         "title1": "PENYELESAIAN PERSAMAAN",
         "title2": "LINEAR SATU VARIABEL",
+        "grade": "Kelas 7",
+        "backTo": "Kembali ke PLSV & PtLSV",
         "tags": {
           "q1": "Cara Substitusi",
           "q2": "Penjumlahan / Pengurangan Kedua Ruas",
@@ -1669,6 +1687,8 @@
         "title2": "PENERAPAN PERSAMAAN",
         "title3": "PADA SOAL CERITA",
         "badge": "13 Soal",
+        "grade": "Kelas 7",
+        "backTo": "Kembali ke PLSV & PtLSV",
         "tags": {
           "soalA": "Membuat Model Matematika",
           "soalB": "Penerapan Persamaan pada Soal Cerita"
@@ -1739,6 +1759,8 @@
         "title2": "PENERAPAN PERTIDAKSAMAAN",
         "title3": "PADA SOAL CERITA",
         "badge": "22 Soal",
+        "grade": "Kelas 7",
+        "backTo": "Kembali ke PLSV & PtLSV",
         "tags": {
           "soalA": "Membuat Model Pertidaksamaan",
           "soalB": "Penerapan Pertidaksamaan pada Soal Cerita",
@@ -1852,6 +1874,8 @@
         "title1": "PENGERTIAN KETIDAKSAMAAN,",
         "title2": "PERTIDAKSAMAAN DAN PtLSV",
         "badge": "13 Soal",
+        "grade": "Kelas 7",
+        "backTo": "Kembali ke PLSV & PtLSV",
         "tags": {
           "mudah": "Mudah",
           "sedang": "Sedang",
@@ -1871,7 +1895,9 @@
           "instruction": "Tuliskan dalam kalimat (kata-kata) arti dari setiap simbol ketidaksamaan berikut, kemudian berikan <a>satu contoh bilangan</a> yang memenuhinya!",
           "thSimbol": "Simbol",
           "thDibaca": "Dibaca",
-          "thContoh": "Contoh (x = …)"
+          "thContoh": "Contoh (x = …)",
+          "thDaerah": "Daerah Penyelesaian dalam garis bilangan",
+          "svgLabel": "Daerah penyelesaian x kurang dari 5, diarsir ke kiri dari lingkaran terbuka di 5"
         },
         "q2": {
           "instruction": "Tentukan apakah kalimat ketidaksamaan berikut <b>BENAR</b> atau <s>SALAH</s>!",
@@ -1938,6 +1964,8 @@
         "title2": "LINEAR SATU VARIABEL",
         "badge": "75 Soal",
         "kelasLabel": "✦ Kelas 7",
+        "grade": "Kelas 7",
+        "backTo": "Kembali ke PLSV & PtLSV",
         "tags": {
           "q1": "Pertidaksamaan Sederhana",
           "q2": "Pertidaksamaan Campuran & Distributif",
@@ -4049,7 +4077,7 @@
           "pre": "Diketahui",
           "instrPre": "Tentukan",
           "instrMid": "dan verifikasi bahwa",
-          "instrPost": ""
+          "instrPost": " selalu berlaku"
         },
         "q10": {
           "badge": "Hukum De Morgan",
@@ -4058,6 +4086,9 @@
         },
         "title": "OPERASI HIMPUNAN",
         "grade": "Kelas 7",
+        "tagNationalExam": "Ujian Nasional",
+        "tagAcademicTest": "Tes Kompetensi Akademik",
+        "tagComputerAssessment": "Asesmen Nasional Berbasis Komputer",
         "topicName": "Himpunan",
         "backBtn": "Kembali ke Himpunan",
         "sectionC": "Bagian C · Soal Cerita & HOTS",
