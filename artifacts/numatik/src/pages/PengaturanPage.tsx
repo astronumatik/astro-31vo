@@ -99,7 +99,7 @@ type LangOption = {
   id: Language;
   flag: string;
   native: string;
-  sub: string;
+  subKey: string;
   ring: string;
 };
 
@@ -108,42 +108,42 @@ const LANG_OPTIONS: LangOption[] = [
     id: "id",
     flag: "🇮🇩",
     native: "Bahasa Indonesia",
-    sub: "Bahasa resmi aplikasi",
+    subKey: "settings.languageOptions.id",
     ring: "ring-red-400 shadow-[0_0_14px_rgba(220,38,38,0.45)]",
   },
   {
     id: "en",
     flag: "🇬🇧",
     native: "English",
-    sub: "International language",
+    subKey: "settings.languageOptions.en",
     ring: "ring-blue-400 shadow-[0_0_14px_rgba(29,78,216,0.45)]",
   },
   {
     id: "ms-MY",
     flag: "🇲🇾",
     native: "Bahasa Melayu (Malaysia)",
-    sub: "Terjemahan menu menyusul",
+    subKey: "settings.languageOptions.ms-MY",
     ring: "ring-blue-400 shadow-[0_0_14px_rgba(29,78,216,0.45)]",
   },
   {
     id: "ja",
     flag: "🇯🇵",
     native: "日本語",
-    sub: "にほんご",
+    subKey: "settings.languageOptions.ja",
     ring: "ring-rose-400 shadow-[0_0_14px_rgba(244,63,94,0.45)]",
   },
   {
     id: "zh-CN",
     flag: "🇨🇳",
     native: "简体中文",
-    sub: "Menu translations will follow",
+    subKey: "settings.languageOptions.zh-CN",
     ring: "ring-red-400 shadow-[0_0_14px_rgba(220,38,38,0.45)]",
   },
   {
     id: "ru",
     flag: "🇷🇺",
     native: "Русский",
-    sub: "Перевод меню будет добавлен позже",
+    subKey: "settings.languageOptions.ru",
     ring: "ring-blue-400 shadow-[0_0_14px_rgba(37,99,235,0.45)]",
   },
 ];
@@ -428,7 +428,7 @@ const PengaturanPage = () => {
                           {lang.native}
                         </p>
                         <p className={`font-body text-[11px] mt-0.5 ${isDark ? "text-white/45" : "text-gray-400"}`}>
-                          {lang.sub}
+                          {t(lang.subKey)}
                         </p>
                       </div>
                       {isActive && (

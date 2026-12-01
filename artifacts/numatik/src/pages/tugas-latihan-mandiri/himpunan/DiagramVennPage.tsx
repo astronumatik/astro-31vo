@@ -10,10 +10,22 @@ import "katex/dist/katex.min.css";
 /* ─── SVG DIAGRAMS ─── */
 
 /* Two-set Venn diagram */
+type VennDuaProps = {
+  labelA?: string;
+  labelB?: string;
+  colorA?: string;
+  colorB?: string;
+  itemsLeft?: string[];
+  itemsMiddle?: string[];
+  itemsRight?: string[];
+  sLabel?: string;
+  ariaLabel: string;
+};
+
 const VennDua = ({ labelA = "A", labelB = "B", colorA = "#60a5fa", colorB = "#a78bfa",
   itemsLeft = ["2","4"], itemsMiddle = ["6"], itemsRight = ["8","10"],
-  sLabel = "S" }) => (
-  <svg viewBox="0 0 380 220" className="w-full max-w-sm mx-auto my-3" aria-label="Diagram Venn dua himpunan">
+  sLabel = "S", ariaLabel }: VennDuaProps) => (
+  <svg viewBox="0 0 380 220" className="w-full max-w-sm mx-auto my-3" aria-label={ariaLabel}>
     <rect x="5" y="5" width="370" height="210" rx="10" fill="none" stroke="#ffffff30" strokeWidth="1.5" />
     <text x="14" y="24" fill="#e2e8f0" fontSize="13" fontFamily="monospace" fontWeight="bold">{sLabel}</text>
     <ellipse cx="145" cy="110" rx="100" ry="75" fill={colorA + "20"} stroke={colorA} strokeWidth="2" />
@@ -27,8 +39,10 @@ const VennDua = ({ labelA = "A", labelB = "B", colorA = "#60a5fa", colorB = "#a7
 );
 
 /* Three-set Venn diagram */
-const VennTiga = () => (
-  <svg viewBox="0 0 380 270" className="w-full max-w-sm mx-auto my-3" aria-label="Diagram Venn tiga himpunan">
+type VennTigaProps = { ariaLabel: string; onlyA: string; onlyB: string; onlyC: string };
+
+const VennTiga = ({ ariaLabel, onlyA, onlyB, onlyC }: VennTigaProps) => (
+  <svg viewBox="0 0 380 270" className="w-full max-w-sm mx-auto my-3" aria-label={ariaLabel}>
     <rect x="5" y="5" width="370" height="260" rx="10" fill="none" stroke="#ffffff30" strokeWidth="1.5" />
     <text x="14" y="24" fill="#e2e8f0" fontSize="13" fontFamily="monospace" fontWeight="bold">S</text>
     <ellipse cx="155" cy="105" rx="95" ry="70" fill="rgba(96,165,250,0.15)" stroke="#60a5fa" strokeWidth="2" />
@@ -37,10 +51,9 @@ const VennTiga = () => (
     <text x="110" y="65"  fill="#60a5fa"  fontSize="14" fontFamily="monospace" fontWeight="bold">A</text>
     <text x="270" y="65"  fill="#a78bfa"  fontSize="14" fontFamily="monospace" fontWeight="bold">B</text>
     <text x="190" y="260" fill="#4ade80"  fontSize="14" fontFamily="monospace" textAnchor="middle" fontWeight="bold">C</text>
-    {/* region labels — SVG text intentionally kept as hardcoded Indonesian per project rules */}
-    <text x="115" y="105"  fill="#e2e8f0" fontSize="12" fontFamily="monospace" textAnchor="middle">hanya A</text>
-    <text x="268" y="105"  fill="#e2e8f0" fontSize="12" fontFamily="monospace" textAnchor="middle">hanya B</text>
-    <text x="190" y="235"  fill="#e2e8f0" fontSize="12" fontFamily="monospace" textAnchor="middle">hanya C</text>
+    <text x="115" y="105"  fill="#e2e8f0" fontSize="12" fontFamily="monospace" textAnchor="middle">{onlyA}</text>
+    <text x="268" y="105"  fill="#e2e8f0" fontSize="12" fontFamily="monospace" textAnchor="middle">{onlyB}</text>
+    <text x="190" y="235"  fill="#e2e8f0" fontSize="12" fontFamily="monospace" textAnchor="middle">{onlyC}</text>
     <text x="190" y="95"   fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">A∩B</text>
     <text x="148" y="165"  fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">A∩C</text>
     <text x="232" y="165"  fill="#facc15" fontSize="11" fontFamily="monospace" textAnchor="middle">B∩C</text>
@@ -49,14 +62,16 @@ const VennTiga = () => (
 );
 
 /* Venn for survey problem */
-const VennSurvei = () => (
-  <svg viewBox="0 0 380 200" className="w-full max-w-sm mx-auto my-3" aria-label="Diagram Venn survei">
+type VennSurveiProps = { ariaLabel: string; universalLabel: string; mathLabel: string; scienceLabel: string };
+
+const VennSurvei = ({ ariaLabel, universalLabel, mathLabel, scienceLabel }: VennSurveiProps) => (
+  <svg viewBox="0 0 380 200" className="w-full max-w-sm mx-auto my-3" aria-label={ariaLabel}>
     <rect x="5" y="5" width="370" height="190" rx="10" fill="none" stroke="#ffffff30" strokeWidth="1.5" />
-    <text x="14" y="22" fill="#e2e8f0" fontSize="12" fontFamily="monospace" fontWeight="bold">S (40 siswa)</text>
+    <text x="14" y="22" fill="#e2e8f0" fontSize="12" fontFamily="monospace" fontWeight="bold">{universalLabel}</text>
     <ellipse cx="145" cy="100" rx="100" ry="68" fill="rgba(251,146,60,0.15)" stroke="#fb923c" strokeWidth="2" />
     <ellipse cx="235" cy="100" rx="100" ry="68" fill="rgba(248,113,113,0.15)" stroke="#f87171" strokeWidth="2" />
-    <text x="80"  y="35" fill="#fb923c" fontSize="13" fontFamily="monospace" fontWeight="bold">Mtk</text>
-    <text x="270" y="35" fill="#f87171" fontSize="13" fontFamily="monospace" fontWeight="bold">IPA</text>
+    <text x="80"  y="35" fill="#fb923c" fontSize="13" fontFamily="monospace" fontWeight="bold">{mathLabel}</text>
+    <text x="270" y="35" fill="#f87171" fontSize="13" fontFamily="monospace" fontWeight="bold">{scienceLabel}</text>
     <text x="82"  y="105" fill="#facc15" fontSize="14" fontFamily="monospace" textAnchor="middle">?</text>
     <text x="190" y="105" fill="#facc15" fontSize="14" fontFamily="monospace" textAnchor="middle">8</text>
     <text x="298" y="105" fill="#facc15" fontSize="14" fontFamily="monospace" textAnchor="middle">?</text>
@@ -111,10 +126,10 @@ const DiagramVennLatihanPage = () => {
           <h1 className="font-display text-xl md:text-2xl font-bold text-primary text-glow-cyan mb-1">
             {t(`${p}.title`)}
           </h1>
-          <p className="text-white/50 text-xs font-body">Kelas 7 · {t('practice.breadcrumb')} · {t(`${p}.topic`)}</p>
+          <p className="text-white/50 text-xs font-body">{t(`${p}.grade`)} · {t('practice.breadcrumb')} · {t(`${p}.topic`)}</p>
           <div className="mt-3 flex justify-center gap-2 flex-wrap">
-            {["UN", "TKA", "ANBK"].map(tag => (
-              <span key={tag} className="text-xs font-bold px-3 py-1 rounded-full bg-yellow-400/15 text-yellow-300 border border-yellow-400/30">{tag}</span>
+            {["tagNationalExam", "tagAcademicTest", "tagComputerAssessment"].map(tag => (
+              <span key={tag} className="text-xs font-bold px-3 py-1 rounded-full bg-yellow-400/15 text-yellow-300 border border-yellow-400/30">{t(`${p}.${tag}`)}</span>
             ))}
           </div>
         </div>
@@ -150,6 +165,7 @@ const DiagramVennLatihanPage = () => {
 
             <Q no={2} badge={t(`${p}.q2.badge`)} badgeColor="#60a5fa"
               diagram={<VennDua labelA="A" labelB="B" colorA="#60a5fa" colorB="#a78bfa"
+                ariaLabel={t(`${p}.diagramTwoSetsLabel`)}
                 itemsLeft={["2","4","8"]} itemsMiddle={["6","12"]} itemsRight={["3","9","15"]} sLabel="S" />}>
               <p>
                 {t(`${p}.q2.pre`)}
@@ -198,14 +214,20 @@ const DiagramVennLatihanPage = () => {
                 <li>(a) <InlineMath math="A \cap B" /></li>
                 <li>(b) <InlineMath math="A \cup B" /></li>
                 <li>(c) <InlineMath math="A - B" /></li>
-                <li>(d) {t(`${p}.q5.itemD`)}{' '}<InlineMath math="A \cup B" /></li>
+                <li>(d) {t(`${p}.q5.itemDPre`)}{' '}<InlineMath math="A \cup B" />{t(`${p}.q5.itemDPost`)}</li>
               </ul>
             </Q>
           </Section>
 
           <Section title={t(`${p}.sectionB`)} color="#4ade80">
 
-            <Q no={6} badge={t(`${p}.q6.badge`)} badgeColor="#4ade80" diagram={<VennSurvei />}>
+            <Q no={6} badge={t(`${p}.q6.badge`)} badgeColor="#4ade80"
+              diagram={<VennSurvei
+                ariaLabel={t(`${p}.diagramSurveyLabel`)}
+                universalLabel={t(`${p}.surveyUniversalLabel`)}
+                mathLabel={t(`${p}.surveyMathLabel`)}
+                scienceLabel={t(`${p}.surveyScienceLabel`)}
+              />}>
               <p>
                 <Trans i18nKey={`${p}.q6.instruction`} components={{ strong: <strong className="text-green-300" /> }} />
               </p>

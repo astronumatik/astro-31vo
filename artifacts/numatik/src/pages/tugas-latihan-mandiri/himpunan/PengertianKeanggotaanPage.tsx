@@ -39,8 +39,6 @@ const PengertianKeanggotaanLatihanPage = () => {
   const { t } = useTranslation();
   const p = "practice.himpunan.pengertianKeanggotaan";
 
-  const q5desc = t(`${p}.q5.textDesc`);
-
   return (
     <div className="relative min-h-screen flex flex-col items-center gradient-space overflow-hidden">
       <Starfield />
@@ -55,10 +53,10 @@ const PengertianKeanggotaanLatihanPage = () => {
           <h1 className="font-display text-xl md:text-2xl font-bold text-primary text-glow-cyan mb-1">
             {t(`${p}.title`)}
           </h1>
-          <p className="text-white/50 text-xs font-body">Kelas 7 · {t('practice.breadcrumb')} · {t(`${p}.topic`)}</p>
+          <p className="text-white/50 text-xs font-body">{t(`${p}.grade`)} · {t('practice.breadcrumb')} · {t(`${p}.topic`)}</p>
           <div className="mt-3 flex justify-center gap-2 flex-wrap">
-            {["UN", "TKA", "ANBK"].map(tag => (
-              <span key={tag} className="text-xs font-bold px-3 py-1 rounded-full bg-yellow-400/15 text-yellow-300 border border-yellow-400/30">{tag}</span>
+            {["tagNationalExam", "tagAcademicTest", "tagComputerAssessment"].map(tag => (
+              <span key={tag} className="text-xs font-bold px-3 py-1 rounded-full bg-yellow-400/15 text-yellow-300 border border-yellow-400/30">{t(`${p}.${tag}`)}</span>
             ))}
           </div>
         </div>
@@ -119,7 +117,7 @@ const PengertianKeanggotaanLatihanPage = () => {
 
             <Q no={5} badge={t(`${p}.q5.badge`)} badgeColor="#60a5fa">
               <p>
-                {t(`${p}.q5.pre`)}{' '}<InlineMath math={`K = \\{x \\mid x \\text{ ${q5desc}}\\}`} />.{' '}
+                {t(`${p}.q5.pre`)}{' '}<InlineMath math="K = \\{x \\in \\mathbb{N} \\mid 3 \\mid x,\\; x < 20\\}" />.{' '}
                 {t(`${p}.q5.midPre`)}{' '}<InlineMath math="K" />{' '}{t(`${p}.q5.midPost`)}
               </p>
             </Q>

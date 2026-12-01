@@ -299,7 +299,9 @@ const SoalLima = () => {
           <rect x="718" y="186" width="13" height="18" rx="4" fill="#fef08a" />
           <path d="M695 97 L711 88 L721 93" fill="none" stroke="#cbd5e1" strokeWidth="3" strokeLinecap="round" />
           <rect x="642" y="70" width="48" height="17" rx="4" fill="#082f49" stroke="#67e8f9" strokeOpacity="0.6" />
-          <text x="666" y="82" textAnchor="middle" fill="#fef3c7" fontSize="9" fontWeight="700" fontFamily="sans-serif">BUS</text>
+          <text x="666" y="82" textAnchor="middle" fill="#fef3c7" fontSize="9" fontWeight="700" fontFamily="sans-serif">
+            {t('practice.aljabar.penjumlahanPengurangan.q5.busSign')}
+          </text>
           {[174, 655].map((wheelX) => (
             <g key={`wheel-rim-${wheelX}`}>
               <circle cx={wheelX} cy="250" r="19" fill="#475569" stroke="#cbd5e1" strokeWidth="2" />
@@ -431,10 +433,16 @@ const PenjumlahanPenguranganAljabarPage = () => {
               {t('practice.aljabar.penjumlahanPengurangan.pageTitle2')}
             </span>
           </h1>
-          <p className="text-white/40 text-xs text-center font-body mt-2">Kelas 7 · Aljabar · {t('practice.breadcrumb')}</p>
+          <p className="text-white/40 text-xs text-center font-body mt-2">
+            {t('practice.aljabar.penjumlahanPengurangan.grade')} · {t('practice.aljabar.penjumlahanPengurangan.subject')} · {t('practice.aljabar.penjumlahanPengurangan.breadcrumb')}
+          </p>
           <div className="flex items-center gap-2 mt-3">
-            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white/50 font-body">5 Soal Essay</span>
-            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-purple-500/10 border border-purple-400/20 text-purple-400 font-body">✦ Kelas 7</span>
+            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white/50 font-body">
+              {t('practice.aljabar.penjumlahanPengurangan.essayCount')}
+            </span>
+            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-purple-500/10 border border-purple-400/20 text-purple-400 font-body">
+              ✦ {t('practice.aljabar.penjumlahanPengurangan.grade')}
+            </span>
           </div>
         </div>
 
@@ -471,7 +479,7 @@ const PenjumlahanPenguranganAljabarPage = () => {
             onClick={() => { playPopSound(); navigate("/tugas-latihan-mandiri/aljabar"); }}
             className="text-sm text-white/30 hover:text-purple-400 transition-colors cursor-pointer font-body"
           >
-            {t('practice.backTo')} Aljabar
+            {t('practice.aljabar.penjumlahanPengurangan.backTo')}
           </button>
         </div>
       </div>

@@ -254,6 +254,12 @@ const SmaPeluangRuangSampelDistribusiPage = lazy(() => import("./pages/ruang-unt
 const SmaPeluangFrekuensiHarapanKomplemenPage = lazy(() => import("./pages/ruang-untuk-guru/SmaPeluangFrekuensiHarapanKomplemenPage"));
 const SmaPeluangKejadianMajemukPage = lazy(() => import("./pages/ruang-untuk-guru/SmaPeluangKejadianMajemukPage"));
 const SmaEksponenLogaritmaPage = lazy(() => import("./pages/ruang-untuk-guru/SmaEksponenLogaritmaPage"));
+const SmaKonsepIntegralTakTentuPage = lazy(() => import("./pages/ruang-untuk-guru/SmaKonsepIntegralTakTentuPage"));
+const SmaIntegralSubstitusiPage = lazy(() => import("./pages/ruang-untuk-guru/SmaIntegralSubstitusiPage"));
+const SmaIntegralParsialPage = lazy(() => import("./pages/ruang-untuk-guru/SmaIntegralParsialPage"));
+const SmaIntegralTentuFungsiAljabarPage = lazy(() => import("./pages/ruang-untuk-guru/SmaIntegralTentuFungsiAljabarPage"));
+const SmaPenerapanIntegralLuasDaerahPage = lazy(() => import("./pages/ruang-untuk-guru/SmaPenerapanIntegralLuasDaerahPage"));
+const SmaPenerapanIntegralVolumeBendaPutarPage = lazy(() => import("./pages/ruang-untuk-guru/SmaPenerapanIntegralVolumeBendaPutarPage"));
 const SmaEksponenLogaritmaLatihanPage = lazy(() => import("./pages/ruang-untuk-guru/SmaEksponenLogaritmaLatihanPage"));
 const SmaPersamaanEksponenLatihanPage = lazy(() => import("./pages/ruang-untuk-guru/SmaPersamaanEksponenLatihanPage"));
 const SmaLogaritmaPage = lazy(() => import("./pages/ruang-untuk-guru/SmaLogaritmaPage"));
@@ -1359,6 +1365,30 @@ const AppInner = () => {
             <Route
               path="/ruang-untuk-guru/sma/buku-animasi/eksponen-dan-logaritma/sifat-sifat-eksponen"
               element={<SmaEksponenLogaritmaPage />}
+            />
+            <Route
+              path="/ruang-untuk-guru/sma/buku-animasi/integral-fungsi/konsep-integral-tak-tentu"
+              element={<SmaKonsepIntegralTakTentuPage />}
+            />
+            <Route
+              path="/ruang-untuk-guru/sma/buku-animasi/integral-fungsi/integral-substitusi"
+              element={<SmaIntegralSubstitusiPage />}
+            />
+            <Route
+              path="/ruang-untuk-guru/sma/buku-animasi/integral-fungsi/integral-parsial"
+              element={<SmaIntegralParsialPage />}
+            />
+            <Route
+              path="/ruang-untuk-guru/sma/buku-animasi/integral-fungsi/integral-tentu-fungsi-aljabar"
+              element={<SmaIntegralTentuFungsiAljabarPage />}
+            />
+            <Route
+              path="/ruang-untuk-guru/sma/buku-animasi/integral-fungsi/penerapan-integral-luas-daerah"
+              element={<SmaPenerapanIntegralLuasDaerahPage />}
+            />
+            <Route
+              path="/ruang-untuk-guru/sma/buku-animasi/integral-fungsi/penerapan-integral-volume-benda-putar"
+              element={<SmaPenerapanIntegralVolumeBendaPutarPage />}
             />
             <Route
               path="/ruang-untuk-guru/sma/tugas-tugas-latihan-mandiri/eksponen-dan-logaritma/sifat-sifat-eksponen"

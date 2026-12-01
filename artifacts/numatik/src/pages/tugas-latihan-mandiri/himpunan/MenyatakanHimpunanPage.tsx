@@ -34,15 +34,15 @@ const Q = ({ no, children, badge, badgeColor = "#a78bfa" }: QProps) => (
 );
 
 /* ─── SVG: empty set symbol diagram ─── */
-const EmptySetDiagram = () => (
-  <svg viewBox="0 0 260 120" className="w-full max-w-xs mx-auto my-3" aria-label="Himpunan kosong">
+const EmptySetDiagram = ({ diagramLabel, emptyTitle, universalTitle }: { diagramLabel: string; emptyTitle: string; universalTitle: string }) => (
+  <svg viewBox="0 0 260 120" className="w-full max-w-xs mx-auto my-3" role="img" aria-label={diagramLabel}>
     <rect x="10" y="15" width="110" height="90" rx="12" fill="rgba(96,165,250,0.10)" stroke="#60a5fa" strokeWidth="1.5" />
     <text x="65" y="70" fill="#60a5fa" fontSize="28" fontFamily="monospace" textAnchor="middle">∅</text>
-    <text x="65" y="105" fill="#e2e8f0" fontSize="11" fontFamily="monospace" textAnchor="middle">Himpunan Kosong</text>
+    <text x="65" y="105" fill="#e2e8f0" fontSize="11" fontFamily="monospace" textAnchor="middle">{emptyTitle}</text>
     <rect x="140" y="15" width="110" height="90" rx="12" fill="rgba(74,222,128,0.10)" stroke="#4ade80" strokeWidth="1.5" />
-    <text x="195" y="55" fill="#4ade80" fontSize="11" fontFamily="monospace" textAnchor="middle">S = {"{bilangan"}</text>
-    <text x="195" y="72" fill="#4ade80" fontSize="11" fontFamily="monospace" textAnchor="middle">asli ≤ 10{"}"}</text>
-    <text x="195" y="105" fill="#e2e8f0" fontSize="11" fontFamily="monospace" textAnchor="middle">Himpunan Semesta</text>
+    <text x="195" y="52" fill="#4ade80" fontSize="11" fontFamily="monospace" textAnchor="middle">S = {"{x ∈ ℕ |"}</text>
+    <text x="195" y="69" fill="#4ade80" fontSize="11" fontFamily="monospace" textAnchor="middle">x ≤ 10{"}"}</text>
+    <text x="195" y="105" fill="#e2e8f0" fontSize="11" fontFamily="monospace" textAnchor="middle">{universalTitle}</text>
   </svg>
 );
 
@@ -52,7 +52,7 @@ const MenyatakanHimpunanLatihanPage = () => {
   const { t } = useTranslation();
   const p = "practice.himpunan.menyatakanHimpunan";
 
-  /* \text{} interpolation vars — computed once, used inside InlineMath template literals */
+  /* Set descriptions are rendered as localized text outside mathematical notation. */
   const q2textA       = t(`${p}.q2.textA`);
   const q2textB       = t(`${p}.q2.textB`);
   const q2textC       = t(`${p}.q2.textC`);
@@ -83,8 +83,8 @@ const MenyatakanHimpunanLatihanPage = () => {
           </h1>
           <p className="text-white/50 text-xs font-body">{t(`${p}.grade`)} · {t('practice.breadcrumb')} · {t(`${p}.topicName`)}</p>
           <div className="mt-3 flex justify-center gap-2 flex-wrap">
-            {["UN", "TKA", "ANBK"].map(tag => (
-              <span key={tag} className="text-xs font-bold px-3 py-1 rounded-full bg-yellow-400/15 text-yellow-300 border border-yellow-400/30">{tag}</span>
+            {["tagNationalExam", "tagAcademicTest", "tagComputerAssessment"].map(tag => (
+              <span key={tag} className="text-xs font-bold px-3 py-1 rounded-full bg-yellow-400/15 text-yellow-300 border border-yellow-400/30">{t(`${p}.${tag}`)}</span>
             ))}
           </div>
         </div>
@@ -113,7 +113,11 @@ const MenyatakanHimpunanLatihanPage = () => {
           </div>
         </div>
 
-        <EmptySetDiagram />
+        <EmptySetDiagram
+          diagramLabel={t(`${p}.diagramLabel`)}
+          emptyTitle={t(`${p}.emptySetTitle`)}
+          universalTitle={t(`${p}.universalSetTitle`)}
+        />
 
         <div className="space-y-5 animate-slide-up">
           {/* ══ BAGIAN A ══ */}
@@ -133,9 +137,9 @@ const MenyatakanHimpunanLatihanPage = () => {
                 {t(`${p}.q2.instrPre`)} <strong className="text-violet-300">{t(`${p}.q2.bold`)}</strong>{t(`${p}.q2.instrEnd`)}
               </p>
               <ul className="list-none mt-2 space-y-1 text-white/75 text-xs">
-                <li>(a) <InlineMath math={`P = \\{x \\mid x \\text{ ${q2textA}}\\}`} /></li>
-                <li>(b) <InlineMath math={`Q = \\{x \\mid x \\text{ ${q2textB}},\\, x \\leq 50\\}`} /></li>
-                <li>(c) <InlineMath math={`R = \\{x \\mid x \\text{ ${q2textC}},\\, 6 \\leq x \\leq 36\\}`} /></li>
+                <li>(a) <InlineMath math="P = \{x \mid x" /> {q2textA}<InlineMath math="\}" /></li>
+                <li>(b) <InlineMath math="Q = \{x \mid x" /> {q2textB}<InlineMath math=",\, x \leq 50\}" /></li>
+                <li>(c) <InlineMath math="R = \{x \mid x" /> {q2textC}<InlineMath math=",\, 6 \leq x \leq 36\}" /></li>
               </ul>
             </Q>
 
@@ -180,10 +184,10 @@ const MenyatakanHimpunanLatihanPage = () => {
                 {t(`${p}.q6.instrPre`)} <strong className="text-green-300">{t(`${p}.q6.bold`)}</strong>{t(`${p}.q6.instrEnd`)}
               </p>
               <ul className="list-none mt-2 space-y-1 text-white/75 text-xs">
-                <li>(a) <InlineMath math={`A = \\{x \\mid x \\text{ ${q6textA}}\\}`} /></li>
+                <li>(a) <InlineMath math="A = \{x \mid x" /> {q6textA}<InlineMath math="\}" /></li>
                 <li>(b) <InlineMath math="B = \{x \mid x^2 = -4,\; x \in \mathbb{R}\}" /></li>
                 <li>(c) <InlineMath math="C = \{x \mid x + 5 = 5,\; x \in \mathbb{Z}\}" /></li>
-                <li>(d) <InlineMath math={`D = \\{x \\mid x \\text{ ${q6textD}}\\}`} /></li>
+                <li>(d) <InlineMath math="D = \{x \mid x" /> {q6textD}<InlineMath math="\}" /></li>
               </ul>
             </Q>
 
@@ -192,8 +196,8 @@ const MenyatakanHimpunanLatihanPage = () => {
               <p>{t(`${p}.q7.instruction`)}</p>
               <ul className="list-none mt-2 space-y-1 text-white/75 text-xs">
                 <li>(a) <InlineMath math="A = \{2, 4, 6, 8, 10\}" /></li>
-                <li>(b) <InlineMath math={`B = \\{${q7colors}\\}`} /></li>
-                <li>(c) <InlineMath math={`C = \\{${q7animals}\\}`} /></li>
+                <li>(b) <InlineMath math="B =" /> {"{"}{q7colors}{"}"}</li>
+                <li>(c) <InlineMath math="C =" /> {"{"}{q7animals}{"}"}</li>
               </ul>
             </Q>
 
@@ -242,12 +246,12 @@ const MenyatakanHimpunanLatihanPage = () => {
               <p>{t(`${p}.q11.instruction`)}</p>
             </Q>
 
-            {/* Q12 — \text{} interpolation: q12textA, q12textB */}
+            {/* Q12 — predicate text is rendered outside KaTeX. */}
             <Q no={12} badge={t(`${p}.q12.badge`)} badgeColor="#fb923c">
               <p>
                 {t(`${p}.q12.diketahui`)} <InlineMath math="S = \{1, 2, 3, \ldots, 12\}" />,{" "}
-                <InlineMath math={`\\; A = \\{x \\mid x \\text{ ${q12textA}}\\}`} />,{" "}
-                <InlineMath math={`\\; B = \\{x \\mid x \\text{ ${q12textB}}\\}`} />.{" "}
+                <InlineMath math="A = \{x \mid x" /> {q12textA}<InlineMath math="\}" />,{" "}
+                <InlineMath math="B = \{x \mid x" /> {q12textB}<InlineMath math="\}" />.{" "}
                 {t(`${p}.q12.tentukan`)} (a) <InlineMath math="A" />, (b) <InlineMath math="B" />, (c) <InlineMath math="A^c" />
               </p>
             </Q>
@@ -265,16 +269,16 @@ const MenyatakanHimpunanLatihanPage = () => {
               <p>{t(`${p}.q14.instruction`)}</p>
             </Q>
 
-            {/* Q15 — \text{} interpolation: q15textBulat, q15textGanjil */}
+            {/* Q15 — predicate text is rendered outside KaTeX. */}
             <Q no={15} badge={t(`${p}.q15.badge`)} badgeColor="#fb923c">
               <p>
-                {t(`${p}.q15.instrPre`)} <InlineMath math={`S = \\{x \\mid x \\text{ ${q15textBulat}}, -5 \\leq x \\leq 5\\}`} />.{" "}
+                {t(`${p}.q15.instrPre`)} <InlineMath math="S = \{x \mid x" /> {q15textBulat}<InlineMath math=", -5 \leq x \leq 5\}" />.{" "}
                 {t(`${p}.q15.instrMid`)}
               </p>
               <ul className="list-none mt-2 space-y-1 text-white/75 text-xs">
                 <li>(a) <InlineMath math="A = \{x \mid x^2 = 4\}" /></li>
                 <li>(b) <InlineMath math="B = \{x \mid x < -5\}" /></li>
-                <li>(c) <InlineMath math={`C = \\{x \\mid x \\text{ ${q15textGanjil}}\\}`} /></li>
+                <li>(c) <InlineMath math="C = \{x \mid x" /> {q15textGanjil}<InlineMath math="\}" /></li>
                 <li>(d) <InlineMath math="D = \{x \mid |x| \leq 2\}" /></li>
               </ul>
             </Q>

@@ -9,15 +9,6 @@ import { useTheme } from "@/contexts/ThemeContext";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useTranslation } from "react-i18next";
 
-const QUICK_TOPICS = [
-  { label: "Bilangan Pecahan 🍕", prompt: "Tolong jelaskan cara menjumlahkan bilangan pecahan dengan penyebut berbeda!" },
-  { label: "Persamaan Linear 📐", prompt: "Bagaimana cara menyelesaikan persamaan linear satu variabel?" },
-  { label: "Pythagoras 📏", prompt: "Jelaskan teorema Pythagoras dan contoh soalnya!" },
-  { label: "Luas Bangun Datar 📦", prompt: "Apa saja rumus luas bangun datar yang perlu aku hafal?" },
-  { label: "Statistika 📊", prompt: "Cara menghitung mean, median, dan modus dari data yang diberikan?" },
-  { label: "Perkalian Cepat ⚡", prompt: "Ada trik khusus untuk perkalian bilangan besar yang cepat?" },
-];
-
 type Message = {
   role: "user" | "model";
   text: string;
@@ -68,6 +59,7 @@ const ChatAIPage = () => {
   const recognitionRef = useRef<any>(null);
 
   const hasUserMessages = messages.some(m => m.role === "user");
+  const quickTopics = t("chatAI.quickTopics", { returnObjects: true }) as Array<{ label: string; prompt: string }> | null;
 
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: "smooth" });
@@ -111,7 +103,7 @@ const ChatAIPage = () => {
     }
 
     const recognition = new SpeechRecognition();
-    recognition.lang = "id-ID";
+    recognition.lang = language === "ms-MY" ? "ms-MY" : language === "zh-CN" ? "zh-CN" : language === "ru" ? "ru-RU" : language === "ja" ? "ja-JP" : language === "en" ? "en-US" : "id-ID";
     recognition.continuous = false;
     recognition.interimResults = false;
 
@@ -303,7 +295,7 @@ const ChatAIPage = () => {
                   {t("chatAI.popularTopics")}
                 </p>
                 <div className="grid grid-cols-2 gap-2">
-                  {QUICK_TOPICS.map((topic) => (
+                  {(quickTopics ?? []).map((topic) => (
                     <button
                       key={topic.label}
                       onClick={() => sendMessage(topic.prompt)}
@@ -365,7 +357,7 @@ const ChatAIPage = () => {
 
               {msg.imageUrl && (
                 <div className="rounded-xl overflow-hidden border border-violet-400/30 shadow-lg mb-1">
-                  <img src={msg.imageUrl} alt="Lampiran" className="max-w-[200px] max-h-[200px] object-cover" />
+                  <img src={msg.imageUrl} alt={t("chatAI.attachment")} className="max-w-[200px] max-h-[200px] object-cover" />
                 </div>
               )}
 

@@ -31,8 +31,8 @@ const AplikasiKontekstualPage = () => {
         size: 260, range: 6, lightBg: true,
         segs: [{ x1: 0, y1: 1, x2: 5, y2: 6, color: "#2563eb", label: t(`${p}.q1.segTarif`) }],
         pts: [
-          { x: 0, y: 1, label: "(0,10rb)", color: "#2563eb", labelPos: "tr" },
-          { x: 5, y: 6, label: "(5km,60rb)", color: "#2563eb", labelPos: "tr" },
+          { x: 0, y: 1, label: "(0,10)", color: "#2563eb", labelPos: "tr" },
+          { x: 5, y: 6, label: "(5 km,60)", color: "#2563eb", labelPos: "tr" },
         ],
         extraTexts: [
           { x: 1, y: 5, text: t(`${p}.q1.extX`), color: "rgba(0,0,0,0.45)", size: 8 },
@@ -54,8 +54,8 @@ const AplikasiKontekstualPage = () => {
         size: 260, range: 6, lightBg: true,
         segs: [{ x1: 0, y1: 1, x2: 5, y2: 6, color: "#0ea5e9", label: t(`${p}.q2.segHarga`) }],
         pts: [
-          { x: 0, y: 1, label: "(0GB,3rb)", color: "#0ea5e9", labelPos: "tl" },
-          { x: 5, y: 6, label: "(5GB,28rb)", color: "#0ea5e9", labelPos: "tr" },
+          { x: 0, y: 1, label: "(0 GB,3)", color: "#0ea5e9", labelPos: "tl" },
+          { x: 5, y: 6, label: "(5 GB,28)", color: "#0ea5e9", labelPos: "tr" },
         ],
         extraTexts: [
           { x: 1, y: 5, text: t(`${p}.q2.extX`), color: "rgba(0,0,0,0.45)", size: 8 },
@@ -78,8 +78,8 @@ const AplikasiKontekstualPage = () => {
         size: 260, range: 6, lightBg: true,
         segs: [{ x1: 0, y1: 1, x2: 5, y2: 5.5, color: "#64748b", label: t(`${p}.q3.segBiaya`) }],
         pts: [
-          { x: 0, y: 1, label: "(0,200rb)", color: "#64748b", labelPos: "tl" },
-          { x: 5, y: 5.5, label: "(100,700rb)", color: "#64748b", labelPos: "tr" },
+          { x: 0, y: 1, label: "(0,200)", color: "#64748b", labelPos: "tl" },
+          { x: 5, y: 5.5, label: "(100,700)", color: "#64748b", labelPos: "tr" },
         ],
         extraTexts: [
           { x: 1, y: 5, text: t(`${p}.q3.extX`), color: "rgba(0,0,0,0.45)", size: 8 },
@@ -102,8 +102,8 @@ const AplikasiKontekstualPage = () => {
         size: 260, range: 6, lightBg: true,
         segs: [{ x1: 0, y1: 1, x2: 5, y2: 6, color: "#ca8a04", label: t(`${p}.q4.segTabungan`) }],
         pts: [
-          { x: 0, y: 1, label: "(0, 50rb)", color: "#ca8a04", labelPos: "tr" },
-          { x: 4, y: 5, label: "(4bln, 250rb)", color: "#ca8a04", labelPos: "tr" },
+          { x: 0, y: 1, label: "(0,50)", color: "#ca8a04", labelPos: "tr" },
+          { x: 4, y: 5, label: "(4,250)", color: "#ca8a04", labelPos: "tr" },
         ],
       },
       content: t(`${p}.q4.content`),
@@ -121,8 +121,8 @@ const AplikasiKontekstualPage = () => {
         size: 260, range: 8, lightBg: true,
         segs: [{ x1: 0, y1: 8, x2: 6, y2: 2, color: "#dc2626", label: t(`${p}.q5.segNilai`) }],
         pts: [
-          { x: 0, y: 8, label: "(0,8jt)", color: "#dc2626", labelPos: "tl" },
-          { x: 6, y: 2, label: "(6th,2jt)", color: "#dc2626", labelPos: "br" },
+          { x: 0, y: 8, label: "(0,8)", color: "#dc2626", labelPos: "tl" },
+          { x: 6, y: 2, label: "(6,2)", color: "#dc2626", labelPos: "br" },
         ],
         extraTexts: [
           { x: 2, y: -6, text: t(`${p}.q5.extX`), color: "rgba(0,0,0,0.45)", size: 8 },
@@ -145,7 +145,7 @@ const AplikasiKontekstualPage = () => {
         size: 260, range: 6, lightBg: true,
         segs: [{ x1: 0, y1: 6, x2: 6, y2: 0, color: "#db2777", label: t(`${p}.q6.segBBM`) }],
         pts: [
-          { x: 0, y: 6, label: "(0, 60L)", color: "#db2777", labelPos: "tr" },
+          { x: 0, y: 6, label: "(0,60 L)", color: "#db2777", labelPos: "tr" },
           { x: 6, y: 0, label: "(600km, 0)", color: "#db2777", labelPos: "top" },
         ],
       },
@@ -187,8 +187,8 @@ const AplikasiKontekstualPage = () => {
         size: 260, range: 8, lightBg: true,
         segs: [{ x1: 0, y1: 2, x2: 5, y2: 7, color: "#d97706", label: t(`${p}.q8.segBiaya`) }],
         pts: [
-          { x: 0, y: 2, label: "(0,10rb)", color: "#d97706", labelPos: "tl" },
-          { x: 5, y: 7, label: "(5org,35rb)", color: "#d97706", labelPos: "tr" },
+          { x: 0, y: 2, label: "(0,10)", color: "#d97706", labelPos: "tl" },
+          { x: 5, y: 7, label: "(5,35)", color: "#d97706", labelPos: "tr" },
         ],
         extraTexts: [
           { x: 1, y: -6, text: t(`${p}.q8.extX`), color: "rgba(0,0,0,0.45)", size: 8 },
@@ -208,10 +208,10 @@ const AplikasiKontekstualPage = () => {
       type: "mixed",
       diagram: {
         size: 260, range: 12, lightBg: true,
-        segs: [{ x1: 0, y1: 10, x2: 10, y2: 5, color: "#0284c7", label: "Volume" }],
+        segs: [{ x1: 0, y1: 10, x2: 10, y2: 5, color: "#0284c7", label: t(`${p}.q9.segVolume`) }],
         pts: [
-          { x: 0, y: 10, label: "(0,500L)", color: "#0284c7", labelPos: "tl" },
-          { x: 10, y: 5, label: "(10mnt,250L)", color: "#0284c7", labelPos: "br" },
+          { x: 0, y: 10, label: "(0,500 L)", color: "#0284c7", labelPos: "tl" },
+          { x: 10, y: 5, label: "(10,250 L)", color: "#0284c7", labelPos: "br" },
         ],
         extraTexts: [
           { x: 3, y: -9, text: t(`${p}.q9.extX`), color: "rgba(0,0,0,0.45)", size: 8 },
@@ -253,8 +253,8 @@ const AplikasiKontekstualPage = () => {
         size: 260, range: 8, lightBg: true,
         segs: [{ x1: 0, y1: 4, x2: 6, y2: 7, color: "#059669", label: t(`${p}.q11.segGaji`) }],
         pts: [
-          { x: 0, y: 4, label: "(0,2jt)", color: "#059669", labelPos: "tl" },
-          { x: 6, y: 7, label: "(30unit,3.5jt)", color: "#059669", labelPos: "tr" },
+          { x: 0, y: 4, label: "(0,2)", color: "#059669", labelPos: "tl" },
+          { x: 6, y: 7, label: "(30,3.5)", color: "#059669", labelPos: "tr" },
         ],
         extraTexts: [
           { x: 1, y: -6, text: t(`${p}.q11.extX`), color: "rgba(0,0,0,0.45)", size: 8 },
@@ -276,8 +276,8 @@ const AplikasiKontekstualPage = () => {
         size: 260, range: 12, lightBg: true,
         segs: [{ x1: 0, y1: 8, x2: 3, y2: 11, color: "#65a30d", label: t(`${p}.q12.segLuasPanen`) }],
         pts: [
-          { x: 0, y: 8, label: "(2019,400ha)", color: "#65a30d", labelPos: "tl" },
-          { x: 3, y: 11, label: "(2022,550ha)", color: "#65a30d", labelPos: "tr" },
+          { x: 0, y: 8, label: "(2019,400)", color: "#65a30d", labelPos: "tl" },
+          { x: 3, y: 11, label: "(2022,550)", color: "#65a30d", labelPos: "tr" },
         ],
         extraTexts: [
           { x: 1, y: -9, text: t(`${p}.q12.extX`), color: "rgba(0,0,0,0.45)", size: 8 },
@@ -302,8 +302,8 @@ const AplikasiKontekstualPage = () => {
           { x1: 2, y1: 5, x2: 5, y2: 9.5, color: "#f97316", label: t(`${p}.q13.segGt10mnt`) },
         ],
         pts: [
-          { x: 2, y: 5, label: "(10mnt,5rb)", color: "#7c3aed", labelPos: "tl" },
-          { x: 5, y: 9.5, label: "(25mnt,9.5rb)", color: "#f97316", labelPos: "tr" },
+          { x: 2, y: 5, label: "(10,5)", color: "#7c3aed", labelPos: "tl" },
+          { x: 5, y: 9.5, label: "(25,9.5)", color: "#f97316", labelPos: "tr" },
         ],
         extraTexts: [
           { x: 1, y: -8, text: t(`${p}.q13.extX`), color: "rgba(0,0,0,0.45)", size: 8 },

@@ -10,8 +10,10 @@ import "katex/dist/katex.min.css";
 /* ─── SVG diagrams for operations ─── */
 
 /* Union */
-const VennUnion = () => (
-  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" aria-label="Irisan / Gabungan">
+type VennDiagramProps = { label: string };
+
+const VennUnion = ({ label }: VennDiagramProps) => (
+  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" aria-label={label}>
     <rect x="5" y="5" width="310" height="150" rx="10" fill="none" stroke="#ffffff30" strokeWidth="1.5" />
     {/* A ∪ B shaded */}
     <ellipse cx="120" cy="80" rx="90" ry="60" fill="rgba(96,165,250,0.30)" stroke="#60a5fa" strokeWidth="2" />
@@ -23,8 +25,8 @@ const VennUnion = () => (
 );
 
 /* Intersection */
-const VennIntersection = () => (
-  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" aria-label="Irisan">
+const VennIntersection = ({ label }: VennDiagramProps) => (
+  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" aria-label={label}>
     <rect x="5" y="5" width="310" height="150" rx="10" fill="none" stroke="#ffffff30" strokeWidth="1.5" />
     <ellipse cx="120" cy="80" rx="90" ry="60" fill="rgba(96,165,250,0.12)" stroke="#60a5fa" strokeWidth="2" />
     <ellipse cx="200" cy="80" rx="90" ry="60" fill="rgba(167,139,250,0.12)" stroke="#a78bfa" strokeWidth="2" />
@@ -37,8 +39,8 @@ const VennIntersection = () => (
 );
 
 /* Difference A - B */
-const VennDifference = () => (
-  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" aria-label="Selisih A minus B">
+const VennDifference = ({ label }: VennDiagramProps) => (
+  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" aria-label={label}>
     <rect x="5" y="5" width="310" height="150" rx="10" fill="none" stroke="#ffffff30" strokeWidth="1.5" />
     <ellipse cx="120" cy="80" rx="90" ry="60" fill="rgba(251,146,60,0.30)" stroke="#fb923c" strokeWidth="2" />
     <ellipse cx="200" cy="80" rx="90" ry="60" fill="rgba(167,139,250,0.10)" stroke="#a78bfa" strokeWidth="2" />
@@ -51,8 +53,8 @@ const VennDifference = () => (
 );
 
 /* Complement */
-const VennComplement = () => (
-  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" aria-label="Komplemen A">
+const VennComplement = ({ label }: VennDiagramProps) => (
+  <svg viewBox="0 0 320 160" className="w-full max-w-xs mx-auto my-2" aria-label={label}>
     <rect x="5" y="5" width="310" height="150" rx="10" fill="rgba(74,222,128,0.15)" stroke="#4ade80" strokeWidth="1.5" />
     <ellipse cx="160" cy="80" rx="90" ry="60" fill="rgba(10,10,30,0.60)" stroke="#60a5fa" strokeWidth="2" />
     <text x="18"  y="30" fill="#4ade80" fontSize="13" fontFamily="monospace" fontWeight="bold">S</text>
@@ -95,12 +97,8 @@ const OperasiHimpunanLatihanPage = () => {
   const { t } = useTranslation();
   const p = "practice.himpunan.operasiHimpunan";
 
-  /* ── Interpolation vars for \text{} inside InlineMath ── */
-  const tipIrisanText   = t(`${p}.tipIrisanText`);   // "dan" / "and" / "かつ"
-  const tipGabunganText = t(`${p}.tipGabunganText`); // "atau" / "or" / "または"
-  const tipSelisihText  = t(`${p}.tipSelisihText`);  // "dan" / "and" / "かつ"
-  const q2Prima  = t(`${p}.q2.primaDef`);  // "bilangan prima" / "prime number" / "素数"
-  const q2Ganjil = t(`${p}.q2.ganjilDef`); // "bilangan ganjil" / "odd number" / "奇数"
+  const q2Prima = t(`${p}.q2.primaDef`);
+  const q2Ganjil = t(`${p}.q2.ganjilDef`);
 
   return (
     <div className="relative min-h-screen flex flex-col items-center gradient-space overflow-hidden">
@@ -116,7 +114,7 @@ const OperasiHimpunanLatihanPage = () => {
           <h1 className="font-display text-xl md:text-2xl font-bold text-primary text-glow-cyan mb-1">
             {t(`${p}.title`)}
           </h1>
-          <p className="text-white/50 text-xs font-body">Kelas 7 · {t('practice.breadcrumb')} · {t(`${p}.topicName`)}</p>
+          <p className="text-white/50 text-xs font-body">{t(`${p}.grade`)} · {t('practice.breadcrumb')} · {t(`${p}.topicName`)}</p>
           <div className="mt-3 flex justify-center gap-2 flex-wrap">
             {["UN", "TKA", "ANBK"].map(tag => (
               <span key={tag} className="text-xs font-bold px-3 py-1 rounded-full bg-yellow-400/15 text-yellow-300 border border-yellow-400/30">{tag}</span>
@@ -130,29 +128,29 @@ const OperasiHimpunanLatihanPage = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-white/70">
             <div>
               <span className="text-yellow-300 font-bold">{t(`${p}.tipIrisan`)}</span><br/>
-              <InlineMath math={`A \\cap B = \\{x \\mid x \\in A \\text{ ${tipIrisanText} } x \\in B\\}`} />
+              <InlineMath math={`A \\cap B = \\{x \\mid x \\in A \\land x \\in B\\}`} />
             </div>
             <div>
               <span className="text-yellow-300 font-bold">{t(`${p}.tipGabungan`)}</span><br/>
-              <InlineMath math={`A \\cup B = \\{x \\mid x \\in A \\text{ ${tipGabunganText} } x \\in B\\}`} />
+              <InlineMath math={`A \\cup B = \\{x \\mid x \\in A \\lor x \\in B\\}`} />
             </div>
             <div>
               <span className="text-yellow-300 font-bold">{t(`${p}.tipSelisih`)}</span><br/>
-              <InlineMath math={`A \\setminus B = \\{x \\mid x \\in A \\text{ ${tipSelisihText} } x \\notin B\\}`} />
+              <InlineMath math={`A \\setminus B = \\{x \\mid x \\in A \\land x \\notin B\\}`} />
             </div>
             <div>
               <span className="text-yellow-300 font-bold">{t(`${p}.tipKomplemen`)}</span><br/>
-              <InlineMath math="A^c = \{x \mid x \in S, x \notin A\}" />
+              <InlineMath math={`A^c = \\{x \\mid x \\in S, x \\notin A\\}`} />
             </div>
           </div>
         </div>
 
         {/* 4 operasi mini diagrams */}
         <div className="grid grid-cols-2 gap-3 mb-4">
-          <div className="rounded-xl bg-white/5 p-2"><VennUnion /><p className="text-center text-xs text-blue-300 font-mono mt-1">{t(`${p}.captionGabungan`)}</p></div>
-          <div className="rounded-xl bg-white/5 p-2"><VennIntersection /><p className="text-center text-xs text-yellow-300 font-mono mt-1">{t(`${p}.captionIrisan`)}</p></div>
-          <div className="rounded-xl bg-white/5 p-2"><VennDifference /><p className="text-center text-xs text-orange-300 font-mono mt-1">{t(`${p}.captionSelisih`)}</p></div>
-          <div className="rounded-xl bg-white/5 p-2"><VennComplement /><p className="text-center text-xs text-green-300 font-mono mt-1">{t(`${p}.captionKomplemen`)}</p></div>
+          <div className="rounded-xl bg-white/5 p-2"><VennUnion label={t(`${p}.diagramUnionLabel`)} /><p className="text-center text-xs text-blue-300 font-mono mt-1">{t(`${p}.captionGabungan`)}</p></div>
+          <div className="rounded-xl bg-white/5 p-2"><VennIntersection label={t(`${p}.diagramIntersectionLabel`)} /><p className="text-center text-xs text-yellow-300 font-mono mt-1">{t(`${p}.captionIrisan`)}</p></div>
+          <div className="rounded-xl bg-white/5 p-2"><VennDifference label={t(`${p}.diagramDifferenceLabel`)} /><p className="text-center text-xs text-orange-300 font-mono mt-1">{t(`${p}.captionSelisih`)}</p></div>
+          <div className="rounded-xl bg-white/5 p-2"><VennComplement label={t(`${p}.diagramComplementLabel`)} /><p className="text-center text-xs text-green-300 font-mono mt-1">{t(`${p}.captionKomplemen`)}</p></div>
         </div>
 
         <div className="space-y-5 animate-slide-up">
@@ -171,8 +169,8 @@ const OperasiHimpunanLatihanPage = () => {
 
             <Q no={2} badge={t(`${p}.q2.badge`)} badgeColor="#60a5fa">
               <p>
-                {t(`${p}.q2.pre`)}{' '}<InlineMath math={`P = \\{x \\mid x \\text{ ${q2Prima}} \\leq 15\\}`} />{' '}{t(`${p}.q2.dan`)}{' '}
-                <InlineMath math={`Q = \\{x \\mid x \\text{ ${q2Ganjil}} \\leq 10\\}`} />.{' '}
+                {t(`${p}.q2.pre`)}{' '}<InlineMath math={`P = \\{x \\mid x \\leq 15\\}`} /> ({q2Prima}){' '}{t(`${p}.q2.dan`)}{' '}
+                <InlineMath math={`Q = \\{x \\mid x \\leq 10\\}`} /> ({q2Ganjil}).{' '}
                 {t(`${p}.q2.instrPre`)}{' '}<InlineMath math="P \cap Q" />{' '}{t(`${p}.q2.instrDan`)}{' '}<InlineMath math="P \cup Q" />!
               </p>
             </Q>
@@ -185,7 +183,7 @@ const OperasiHimpunanLatihanPage = () => {
               </p>
             </Q>
 
-            <Q no={4} badge="UN Style" badgeColor="#60a5fa">
+            <Q no={4} badge={t(`${p}.q4.badge`)} badgeColor="#60a5fa">
               <p>
                 {t(`${p}.q4.pre`)}{' '}<InlineMath math="n(A \cup B) = 40" />,{' '}<InlineMath math="n(A) = 25" />,{' '}
                 <InlineMath math="\; n(A \cap B) = 10" />.{' '}
@@ -222,7 +220,7 @@ const OperasiHimpunanLatihanPage = () => {
               </p>
             </Q>
 
-            <Q no={8} badge="ANBK" badgeColor="#f87171">
+            <Q no={8} badge={t(`${p}.q8.badge`)} badgeColor="#f87171">
               <p>
                 {t(`${p}.q8.pre`)}{' '}<InlineMath math="S = \{a,b,c,d,e,f,g,h\}" />,{' '}<InlineMath math="A = \{a,c,e,g\}" />,{' '}<InlineMath math="B = \{b,c,d,e\}" />.{' '}
                 {t(`${p}.q8.instruction`)}
@@ -235,7 +233,7 @@ const OperasiHimpunanLatihanPage = () => {
               </ul>
             </Q>
 
-            <Q no={9} badge="TKA" badgeColor="#f87171">
+            <Q no={9} badge={t(`${p}.q9.badge`)} badgeColor="#f87171">
               <p>
                 {t(`${p}.q9.pre`)}{' '}<InlineMath math="n(S) = 50" />,{' '}<InlineMath math="n(A) = 30" />.{' '}
                 {t(`${p}.q9.instrPre`)}{' '}<InlineMath math="n(A^c)" />{' '}{t(`${p}.q9.instrMid`)}{' '}<InlineMath math="n(A) + n(A^c) = n(S)" />{t(`${p}.q9.instrPost`)}!
@@ -263,7 +261,7 @@ const OperasiHimpunanLatihanPage = () => {
               </p>
             </Q>
 
-            <Q no={12} badge="UN 2021" badgeColor="#4ade80">
+            <Q no={12} badge={t(`${p}.q12.badge`)} badgeColor="#4ade80">
               <p>
                 {t(`${p}.q12.intro`)}{' '}
                 <Trans i18nKey={`${p}.q12.question`} components={{ a: <strong className="text-green-300" /> }} />
@@ -290,7 +288,7 @@ const OperasiHimpunanLatihanPage = () => {
               </p>
             </Q>
 
-            <Q no={15} badge="HOTS" badgeColor="#4ade80">
+            <Q no={15} badge={t(`${p}.q15.badge`)} badgeColor="#4ade80">
               <p>{t(`${p}.q15.intro`)}</p>
               <ul className="list-none mt-1 space-y-0.5 text-white/75 text-xs">
                 <li>• {t(`${p}.q15.b1`)}</li>

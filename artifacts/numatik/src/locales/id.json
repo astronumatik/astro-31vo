@@ -469,9 +469,36 @@
     "noVoiceSupport": "Browser kamu belum mendukung fitur suara. Coba Chrome ya! 🎤",
     "analyzeImage": "Tolong analisis gambar ini:",
     "fileAttached": "File terlampir:",
+    "attachment": "Lampiran",
     "noResponse": "Maaf, tidak ada respons dari server.",
     "errorMsg": "Oops! 😅 Terjadi kesalahan koneksi ke sistem galaksi. Coba lagi ya, Sobat Numatik! 🚀",
-    "welcomeMsg": "Halo, Sobat Numatik! 🚀 Aku NUMATIK AI, asisten matematika pintarmu di galaksi ini! ✨\n\nAku siap membantu kamu belajar matematika dengan cara yang seru dan mudah dipahami. Mau tanya apa hari ini? 😊"
+    "welcomeMsg": "Halo, Sobat Numatik! 🚀 Aku NUMATIK AI, asisten matematika pintarmu di galaksi ini! ✨\n\nAku siap membantu kamu belajar matematika dengan cara yang seru dan mudah dipahami. Mau tanya apa hari ini? 😊",
+    "quickTopics": [
+      {
+        "label": "Bilangan Pecahan 🍕",
+        "prompt": "Tolong jelaskan cara menjumlahkan bilangan pecahan dengan penyebut berbeda!"
+      },
+      {
+        "label": "Persamaan Linear 📐",
+        "prompt": "Bagaimana cara menyelesaikan persamaan linear satu variabel?"
+      },
+      {
+        "label": "Pythagoras 📏",
+        "prompt": "Jelaskan teorema Pythagoras dan contoh soalnya!"
+      },
+      {
+        "label": "Luas Bangun Datar 📦",
+        "prompt": "Apa saja rumus luas bangun datar yang perlu aku hafal?"
+      },
+      {
+        "label": "Statistika 📊",
+        "prompt": "Cara menghitung mean, median, dan modus dari data yang diberikan?"
+      },
+      {
+        "label": "Perkalian Cepat ⚡",
+        "prompt": "Ada trik khusus untuk perkalian bilangan besar yang cepat?"
+      }
+    ]
   },
   "practice": {
     "title": "TUGAS-LATIHAN MANDIRI",
@@ -1155,6 +1182,11 @@
       "penjumlahanPengurangan": {
         "pageTitle1": "PENJUMLAHAN DAN PENGURANGAN",
         "pageTitle2": "BENTUK ALJABAR",
+        "grade": "Kelas 7",
+        "subject": "Aljabar",
+        "breadcrumb": "Tugas-Latihan Mandiri",
+        "essayCount": "5 Soal Esai",
+        "backTo": "← Kembali ke Aljabar",
         "q1": {
           "tag": "Sederhanakan",
           "instruction": "Sederhanakanlah bentuk-bentuk aljabar berikut!"
@@ -1184,6 +1216,7 @@
           "sentence2Pre": "Angkot itu juga memuat bagasi seberat ",
           "sentence2Post": " kg.",
           "svgLabel": "12 penumpang · 1 sopir · 1 kenek",
+          "busSign": "ANGKOT",
           "svgBagLabel": "Tas sedang dimasukkan ke ruang bagasi",
           "itemA": "Nyatakan total berat muatan angkot seluruhnya (penumpang + bagasi) dalam bentuk aljabar yang sederhana!",
           "itemB": "Jika k = 55, berapa kg total berat muatan angkot tersebut?"
@@ -1191,6 +1224,11 @@
       },
       "perkalian": {
         "pageTitle": "PERKALIAN BENTUK ALJABAR",
+        "grade": "Kelas 7",
+        "subject": "Aljabar",
+        "breadcrumb": "Tugas-Latihan Mandiri",
+        "essayCount": "8 Soal Esai",
+        "backTo": "← Kembali ke Aljabar",
         "q1": {
           "instruction": "Tentukan hasil perkalian suku-suku berikut!",
           "tag": "Monomial × Monomial"
@@ -1237,6 +1275,11 @@
       },
       "pembagian": {
         "pageTitle": "PEMBAGIAN BENTUK ALJABAR",
+        "grade": "Kelas 7",
+        "subject": "Aljabar",
+        "breadcrumb": "Tugas-Latihan Mandiri",
+        "essayCount": "8 Soal Esai",
+        "backTo": "← Kembali ke Aljabar",
         "q1": {
           "instruction": "Tentukan hasil pembagian suku-suku berikut!",
           "tag": "Monomial ÷ Monomial"
@@ -1254,6 +1297,7 @@
           "tag": "Polinomial ÷ Binomial"
         },
         "q5": {
+          "instruction": "Tentukan hasil pembagian suku banyak berikut!",
           "tag": "Suku Banyak Lanjutan"
         },
         "q6": {
@@ -1283,6 +1327,11 @@
       },
       "pemangkatan": {
         "pageTitle": "PEMANGKATAN BENTUK ALJABAR",
+        "grade": "Kelas 7",
+        "subject": "Aljabar",
+        "breadcrumb": "Tugas-Latihan Mandiri",
+        "essayCount": "8 Soal Esai",
+        "backTo": "← Kembali ke Aljabar",
         "q1": {
           "instruction": "Tentukan hasil pemangkatan suku-suku berikut!",
           "tag": "Monomial Berpangkat"
@@ -1326,6 +1375,10 @@
       },
       "substitusi": {
         "pageTitle": "SUBSTITUSI BILANGAN PADA BENTUK ALJABAR",
+        "grade": "Kelas 7",
+        "subject": "Aljabar",
+        "breadcrumb": "Tugas-Latihan Mandiri",
+        "backTo": "← Kembali ke Aljabar",
         "badgeSoal": "8 Soal Essay",
         "q1": {
           "introPre": "Tentukan nilai masing-masing bentuk aljabar berikut jika ",
@@ -1392,6 +1445,10 @@
       },
       "faktorisasi": {
         "pageTitle": "FAKTORISASI BENTUK ALJABAR",
+        "grade": "Kelas 7",
+        "subject": "Aljabar",
+        "breadcrumb": "Tugas-Latihan Mandiri",
+        "backTo": "← Kembali ke Aljabar",
         "soalTotal": "8 Soal Essay",
         "tags": {
           "gcf": "GCF / Distributif",
@@ -1444,6 +1501,10 @@
       },
       "menyederhanakanPecahan": {
         "pageTitle": "MENYEDERHANAKAN PECAHAN ALJABAR",
+        "grade": "Kelas 7",
+        "subject": "Aljabar",
+        "breadcrumb": "Tugas-Latihan Mandiri",
+        "backTo": "← Kembali ke Aljabar",
         "soalTotal": "20 Soal Essay",
         "tags": {
           "monomial": "Monomial & GCF  (1–6)",
@@ -3537,6 +3598,8 @@
     },
     "himpunan": {
       "title": "HIMPUNAN",
+      "grade": "Kelas 7",
+      "examSummary": "Total 75 soal · UN / TKA / ANBK",
       "enrichmentNoteDesc": "Soal himpunan dari konsep keanggotaan, diagram Venn, hingga operasi himpunan dan soal cerita HOTS sesuai kisi-kisi UN, TKA, dan ANBK.",
       "subtopics": {
         "pengertianKeanggotaan": {
@@ -3548,6 +3611,12 @@
           "desc": "Notasi pembentuk himpunan, mendaftar anggota, himpunan kosong (∅), semesta (S)"
         },
         "himpunanBagian": {
+          "diagramLabel": "Diagram himpunan bagian",
+          "title": "HIMPUNAN BAGIAN",
+          "grade": "Kelas 7",
+          "topic": "Himpunan",
+          "backBtn": "Kembali ke Himpunan",
+          "diagramLabel": "Diagram himpunan bagian",
           "label": "HIMPUNAN BAGIAN",
           "desc": "Notasi ⊂ dan ⊄, menentukan himpunan bagian, banyak himpunan bagian = 2ⁿ"
         },
@@ -3558,6 +3627,10 @@
       },
       "pengertianKeanggotaan": {
         "title": "PENGERTIAN DAN KEANGGOTAAN HIMPUNAN",
+        "grade": "Kelas 7",
+        "tagNationalExam": "Ujian Nasional",
+        "tagAcademicTest": "Tes Kompetensi Akademik",
+        "tagComputerAssessment": "Asesmen Nasional Berbasis Komputer",
         "topic": "Himpunan",
         "backBtn": "Kembali ke Himpunan",
         "notasiTitle": "Notasi Penting",
@@ -3594,9 +3667,8 @@
           "itemC": "= himpunan huruf konsonan pada kata “HIMPUNAN”"
         },
         "q5": {
-          "badge": "UN Style",
+          "badge": "Gaya Ujian Nasional",
           "pre": "Diketahui",
-          "textDesc": "adalah bilangan asli kelipatan 3 yang kurang dari 20",
           "midPre": "Anggota himpunan",
           "midPost": "adalah …"
         },
@@ -3614,7 +3686,7 @@
         "q8": {
           "badge": "ANBK",
           "pre": "Perhatikan himpunan",
-          "mid": "(huruf penyusun kata “PELAJAR” tanpa pengulangan).",
+          "mid": "(huruf penyusun kata “PLANET” tanpa pengulangan).",
           "post": "Manakah pernyataan yang BENAR?"
         },
         "q9": {
@@ -3624,7 +3696,7 @@
           "itemB": "= himpunan faktor persekutuan dari 24 dan 36"
         },
         "q10": {
-          "badge": "TKA",
+          "badge": "Tes Kompetensi Akademik",
           "pre": "Diketahui",
           "post1": "Tentukan anggota himpunan",
           "post2": "dan nilai"
@@ -3645,8 +3717,8 @@
           "itemC": "Kelipatan 2 sekaligus kelipatan 3"
         },
         "q13": {
-          "badge": "UN 2020",
-          "instruction": "Dari 40 siswa, diketahui 25 siswa suka matematika, 20 siswa suka IPA, dan 10 siswa suka keduanya. Berapa banyak siswa yang <strong>tidak suka keduanya</strong>?"
+          "badge": "Ujian Nasional 2020",
+          "instruction": "Dari 40 siswa, diketahui 25 siswa suka matematika, 20 siswa suka IPA, dan 10 siswa suka keduanya. Berapa banyak siswa yang <strong>tidak menyukai matematika maupun IPA</strong>?"
         },
         "q14": {
           "badge": "Penalaran",
@@ -3656,7 +3728,7 @@
           "berapakah": "berapakah kemungkinan nilai"
         },
         "q15": {
-          "badge": "HOTS",
+          "badge": "Penalaran Tingkat Tinggi",
           "intro": "Dalam sebuah survei terhadap 50 pengunjung toko buku, diperoleh data:",
           "bullet1": "30 orang membeli buku matematika",
           "bullet2": "25 orang membeli buku IPA",
@@ -3668,6 +3740,11 @@
         }
       },
       "himpunanBagian": {
+        "diagramLabel": "Diagram himpunan bagian",
+        "title": "HIMPUNAN BAGIAN",
+        "grade": "Kelas 7",
+        "topic": "Himpunan",
+        "backBtn": "Kembali ke Himpunan",
         "sectionA": "Bagian A · Menentukan Himpunan Bagian",
         "sectionB": "Bagian B · Relasi Antar Himpunan",
         "q1": {
@@ -3703,7 +3780,7 @@
           "post": "Tentukan apakah"
         },
         "q7": {
-          "badge": "ANBK",
+          "badge": "Asesmen Nasional Berbasis Komputer",
           "pre": "Diketahui",
           "and": "dan",
           "midPre": "Apa yang dapat disimpulkan tentang hubungan",
@@ -3716,7 +3793,7 @@
           "end": "!"
         },
         "q9": {
-          "badge": "TKA",
+          "badge": "Tes Kompetensi Akademik",
           "pre": "Jika",
           "mid": ", berapakah banyak himpunan bagian",
           "end": "yang:",
@@ -3754,7 +3831,7 @@
           "end": "!"
         },
         "q12": {
-          "badge": "UN 2020",
+          "badge": "Ujian Nasional 2020",
           "pre": "Himpunan",
           "post": "Tentukan banyaknya himpunan bagian",
           "end": "yang memiliki anggota lebih dari 2!"
@@ -3764,9 +3841,7 @@
           "instruction": "Perhatikan pernyataan berikut. Tentukan mana yang BENAR!",
           "itemA": "Setiap himpunan adalah himpunan bagian dari dirinya sendiri",
           "itemB": "Himpunan kosong bukan himpunan bagian dari semua himpunan",
-          "itemCPre": "Jika",
-          "itemCMid": ", banyak himpunan bagian",
-          "itemCEnd": "adalah 6",
+          "itemC": "Jika n(A)=3, maka A memiliki 6 himpunan bagian",
           "itemD": "Himpunan kosong tidak memiliki himpunan bagian"
         },
         "q14": {
@@ -3784,6 +3859,19 @@
         }
       },
       "diagramVenn": {
+        "grade": "Kelas 7",
+        "tagNationalExam": "Ujian Nasional",
+        "tagAcademicTest": "Tes Kompetensi Akademik",
+        "tagComputerAssessment": "Asesmen Nasional Berbasis Komputer",
+        "diagramTwoSetsLabel": "Diagram Venn dua himpunan",
+        "diagramThreeSetsLabel": "Diagram Venn tiga himpunan",
+        "diagramSurveyLabel": "Diagram Venn untuk hasil survei",
+        "onlyA": "Hanya A",
+        "onlyB": "Hanya B",
+        "onlyC": "Hanya C",
+        "surveyUniversalLabel": "S (40 siswa)",
+        "surveyMathLabel": "Mat.",
+        "surveyScienceLabel": "IPA",
         "title": "DIAGRAM VENN",
         "topic": "Himpunan",
         "backBtn": "Kembali ke Himpunan",
@@ -3806,7 +3894,7 @@
           "itemG": "anggota S yang tidak ada di A maupun B"
         },
         "q3": {
-          "badge": "UN Style",
+          "badge": "Gaya Ujian Nasional",
           "diketahui": "Diketahui",
           "post": "Gambarkan diagram Venn-nya dan tentukan"
         },
@@ -3826,14 +3914,15 @@
           "setA": "= himpunan bilangan prima kurang dari 15",
           "setB": "= himpunan bilangan ganjil kurang dari 12",
           "tentukan": "Tentukan:",
-          "itemD": "banyak anggota S yang tidak masuk"
+          "itemDPre": "banyak anggota S yang tidak masuk",
+          "itemDPost": ""
         },
         "q6": {
           "badge": "Survei",
-          "instruction": "Dari 40 siswa, 25 suka Matematika, 20 suka IPA, dan 8 suka keduanya. Lengkapi diagram Venn di atas dan tentukan berapa siswa yang <strong>tidak suka keduanya</strong>!"
+          "instruction": "Dari 40 siswa, 25 suka Matematika, 20 suka IPA, dan 8 suka keduanya. Lengkapi diagram Venn di atas dan tentukan berapa siswa yang <strong>tidak menyukai Matematika maupun IPA</strong>!"
         },
         "q7": {
-          "badge": "ANBK",
+          "badge": "Asesmen Nasional Berbasis Komputer",
           "pre": "Dalam satu keluarga terdapat 50 orang. Dari mereka 30 orang punya HP Android, 25 orang punya HP iPhone, dan 10 orang punya keduanya. Buat diagram Venn dan tentukan:",
           "subA": "Berapa orang yang hanya punya Android?",
           "subB": "Berapa orang yang tidak punya HP sama sekali?"
@@ -3847,12 +3936,12 @@
           "itemC": "tidak ikut satupun lomba"
         },
         "q9": {
-          "badge": "UN 2021",
+          "badge": "Ujian Nasional 2021",
           "pre": "Dari diagram Venn diketahui",
           "post": "Tentukan"
         },
         "q10": {
-          "badge": "TKA",
+          "badge": "Tes Kompetensi Akademik",
           "instruction": "Diketahui dari survei 100 responden: 60 suka kopi, 50 suka teh, dan 20 suka keduanya. Berapa persen responden yang tidak suka kopi maupun teh?"
         },
         "q11": {
@@ -3862,7 +3951,7 @@
           "subB": "Berapa yang tidak lulus keduanya?"
         },
         "q12": {
-          "badge": "HOTS",
+          "badge": "Penalaran Tingkat Tinggi",
           "instruction": "Dari 80 pengunjung pameran: 45 melihat lukisan, 40 melihat patung, dan 25 melihat keduanya. Seorang pengunjung dipilih secara acak. Berapa persen kemungkinan pengunjung tersebut <strong>hanya melihat patung</strong>?"
         },
         "q13": {
@@ -3872,13 +3961,13 @@
           "post": "Tentukan"
         },
         "q14": {
-          "badge": "UN 2022",
+          "badge": "Ujian Nasional 2022",
           "pre": "Terdapat 45 siswa di kelas 7C. Setelah didata: 30 suka olahraga, 28 suka seni, dan",
           "mid": "orang suka keduanya. Jika ada 5 siswa yang tidak menyukai keduanya, tentukan nilai",
           "end": "!"
         },
         "q15": {
-          "badge": "HOTS 3 Himpunan",
+          "badge": "Penalaran Tingkat Tinggi · 3 Himpunan",
           "intro": "Dari 100 siswa SMP:",
           "b1": "55 suka musik",
           "b2": "48 suka olahraga",
@@ -3893,13 +3982,14 @@
       },
       "operasiHimpunan": {
         "tipTitle": "Jenis Operasi Himpunan",
+        "diagramUnionLabel": "Diagram gabungan A dan B",
+        "diagramIntersectionLabel": "Diagram irisan A dan B",
+        "diagramDifferenceLabel": "Diagram selisih A dengan B",
+        "diagramComplementLabel": "Diagram komplemen A",
         "tipIrisan": "Irisan (∩)",
         "tipGabungan": "Gabungan (∪)",
         "tipSelisih": "Selisih (\\)",
         "tipKomplemen": "Komplemen (ᶜ)",
-        "tipIrisanText": "dan",
-        "tipGabunganText": "atau",
-        "tipSelisihText": "dan",
         "captionGabungan": "Gabungan A∪B",
         "captionIrisan": "Irisan A∩B",
         "captionSelisih": "Selisih A\\B",
@@ -3916,8 +4006,8 @@
           "badge": "Notasi Pembentuk",
           "pre": "Diketahui",
           "dan": "dan",
-          "primaDef": "bilangan prima",
-          "ganjilDef": "bilangan ganjil",
+          "primaDef": "dengan x bilangan prima",
+          "ganjilDef": "dengan x bilangan ganjil",
           "instrPre": "Tentukan",
           "instrDan": "dan"
         },
@@ -3928,6 +4018,7 @@
           "instrMid": "untuk mencari"
         },
         "q4": {
+          "badge": "Gaya UN",
           "pre": "Diketahui",
           "instrPre": "Nilai ",
           "instrPost": " adalah …"
@@ -3949,10 +4040,12 @@
           "instruction": "Tentukan:"
         },
         "q8": {
+          "badge": "Asesmen Nasional Berbasis Komputer",
           "pre": "Diketahui",
           "instruction": "Tentukan:"
         },
         "q9": {
+          "badge": "Tes Kompetensi Akademik",
           "pre": "Diketahui",
           "instrPre": "Tentukan",
           "instrMid": "dan verifikasi bahwa",
@@ -3964,6 +4057,7 @@
           "instruction": "Verifikasi Hukum De Morgan:"
         },
         "title": "OPERASI HIMPUNAN",
+        "grade": "Kelas 7",
         "topicName": "Himpunan",
         "backBtn": "Kembali ke Himpunan",
         "sectionC": "Bagian C · Soal Cerita & HOTS",
@@ -3976,6 +4070,7 @@
           "itemD": "(d) Buat diagram Venn situasi ini!"
         },
         "q12": {
+          "badge": "UN 2021",
           "intro": "Dari 50 orang penduduk, 30 punya motor, 28 punya mobil, 12 punya keduanya.",
           "question": "Berapa orang yang <a>tidak punya motor maupun mobil</a>?"
         },
@@ -3993,6 +4088,7 @@
           "instruction": "Tentukan:"
         },
         "q15": {
+          "badge": "Kemampuan Berpikir Tingkat Tinggi",
           "intro": "Dalam sebuah kota, 1000 warga disurvei tentang konsumsi buah:",
           "b1": "600 makan apel",
           "b2": "500 makan jeruk",
@@ -4016,6 +4112,9 @@
         "tipM3Desc": "A = himpunan bilangan asli 1–5",
         "tipOr": "atau",
         "tipEmpty": "= Himpunan kosong (tidak ada anggota)",
+        "emptySetTitle": "Himpunan Kosong",
+        "universalSetTitle": "Himpunan Semesta",
+        "diagramLabel": "Diagram himpunan kosong dan himpunan semesta",
         "q1": {
           "badge": "3 Cara",
           "introPre": "Nyatakan himpunan",
@@ -4041,7 +4140,7 @@
           "instrEnd": "!"
         },
         "q4": {
-          "badge": "UN Style",
+          "badge": "Gaya Ujian Nasional",
           "instrPre": "Himpunan",
           "instrMid": "Pernyataan berikut yang",
           "bold": "benar",
@@ -4059,7 +4158,7 @@
           "instrPre": "Tentukan manakah dari berikut yang merupakan",
           "bold": "himpunan kosong",
           "instrEnd": "!",
-          "textA": "bilangan prima genap yang lebih dari 5",
+          "textA": "adalah bilangan prima genap yang lebih dari 5",
           "textD": "adalah bulan yang memiliki 32 hari"
         },
         "q7": {
@@ -4069,7 +4168,7 @@
           "itemCAnimals": "anjing, kucing, sapi, kambing"
         },
         "q8": {
-          "badge": "ANBK",
+          "badge": "Asesmen Nasional Berbasis Komputer",
           "instrPre": "Diketahui semesta",
           "instrMid": "dan himpunan",
           "instrMid2": "Tentukan komplemen dari",
@@ -4088,7 +4187,7 @@
           "itemDPost": "adalah himpunan kosong"
         },
         "q10": {
-          "badge": "TKA",
+          "badge": "Tes Kompetensi Akademik",
           "pre": "Dari semesta",
           "diketahui": ", diketahui",
           "aDef": "= himpunan bilangan prima,",
@@ -4099,6 +4198,9 @@
         },
         "title": "MENYATAKAN HIMPUNAN, HIMPUNAN KOSONG & SEMESTA",
         "grade": "Kelas 7",
+        "tagNationalExam": "Ujian Nasional",
+        "tagAcademicTest": "Tes Kompetensi Akademik",
+        "tagComputerAssessment": "Asesmen Nasional Berbasis Komputer",
         "topicName": "Himpunan",
         "backBtn": "Kembali ke Himpunan",
         "sectionC": "Bagian C · Aplikasi & Pemecahan Masalah",
@@ -4107,10 +4209,10 @@
           "instruction": "Dalam sebuah kelas, guru meminta siswa menyebutkan bulan kelahiran mereka. Nyatakan himpunan semesta yang tepat dan tentukan himpunan kosong dari konteks ini (contoh: himpunan siswa yang lahir di bulan ke-13)!"
         },
         "q12": {
-          "badge": "UN 2019",
+          "badge": "Ujian Nasional 2019",
           "diketahui": "Diketahui",
-          "textA": "faktor dari 12",
-          "textB": "bilangan genap",
+          "textA": "adalah faktor dari 12",
+          "textB": "adalah bilangan genap",
           "tentukan": "Tentukan:"
         },
         "q13": {
@@ -4122,14 +4224,14 @@
         },
         "q14": {
           "badge": "Membuat Himpunan",
-          "instruction": "Budi mendapat tugas membuat 3 himpunan berbeda dari topik mata pelajaran di sekolah. Buatlah 3 contoh himpunan tersebut menggunakan notasi pembentuk himpunan, dan nyatakan himpunan semestanya!"
+          "instruction": "Alex mendapat tugas membuat 3 himpunan berbeda dari topik mata pelajaran di sekolah. Buatlah 3 contoh himpunan tersebut menggunakan notasi pembentuk himpunan, dan nyatakan himpunan semestanya!"
         },
         "q15": {
-          "badge": "HOTS",
+          "badge": "Penalaran Tingkat Tinggi",
           "instrPre": "Diketahui semesta",
           "instrMid": "Tentukan himpunan-himpunan berikut dan sebutkan mana yang merupakan himpunan kosong!",
-          "textBulat": "bilangan bulat",
-          "textGanjilGenap": "ganjil dan genap sekaligus"
+          "textBulat": "adalah bilangan bulat",
+          "textGanjilGenap": "adalah ganjil dan genap sekaligus"
         }
       }
     },
@@ -5686,6 +5788,7 @@
           "pB": "Berapa volume setelah 10 menit?",
           "pC": "Kapan bak kosong?",
           "pD": "Gambarkan grafik volume vs waktu. Apa jenis gradiennya?",
+          "segVolume": "Volume",
           "extX": "sumbu-x: waktu (menit)",
           "extY": "sumbu-y: volume (×50L)"
         },
@@ -6482,6 +6585,14 @@
     "volumeSound": "🔉 Volume Efek Suara",
     "chooseMusic": "🎵 Pilih Musik",
     "soundVariant": "🎛️ Variasi Suara Tombol",
+    "languageOptions": {
+      "id": "Bahasa resmi aplikasi",
+      "en": "Bahasa internasional",
+      "ms-MY": "Bahasa Melayu Malaysia",
+      "ja": "Bahasa Jepang",
+      "zh-CN": "Bahasa Mandarin sederhana",
+      "ru": "Bahasa Rusia"
+    },
     "footerDark": "✨ Mode Luar Angkasa — bintang menemanimu belajar",
     "footerLight": "🌟 Semangat belajar hari ini!"
   },
@@ -6599,12 +6710,13 @@
     "desc2": "Diluncurkan pertama kali pada tahun <boldPrimary>2026</boldPrimary>, Numatik dikembangkan sepenuhnya selaras dengan <boldAccent>Kurikulum Merdeka</boldAccent>. Aplikasi ini mengintegrasikan pendekatan <boldSecondary>Deep Learning</boldSecondary> untuk memastikan siswa tidak sekadar menghafal rumus, melainkan memahami konsep secara mendalam, kritis, dan kontekstual.",
     "desc3": "Numatik dipersiapkan untuk menjadi sahabat belajar bagi siswa SD, SMP, dan SMA di seluruh dunia.",
     "versionLabel": "Versi Aplikasi",
+    "versionText": "Numatik v2.6",
     "versionUpdateNote": "Pembaruan konten, fitur, dan tampilan antarmuka",
     "versionBadge": "TERBARU",
     "desktopLabel": "Versi Desktop",
     "desktopTitle": "Juga Tersedia di Browser! 🌐",
     "desktopDesc": "Buka <link>www.numatik.app</link> di laptop atau PC untuk tampilan yang lebih luas dan pengalaman belajar yang lebih maksimal.",
-    "copyright": "Edisi Ketigabelas · © 2026 NUMATIK. All rights reserved.",
+    "copyright": "Edisi Ketujuhbelas · © 2026 NUMATIK. All rights reserved.",
     "backToMenu": "← Kembali ke Menu"
   },
   "kritikSaran": {
@@ -6624,7 +6736,8 @@
     "ideaExperience": "Pengalaman belajar yang ingin dibuat lebih baik",
     "ideaIssue": "Kendala atau bagian yang membingungkan",
     "ideaFeature": "Ide fitur, materi, dan aktivitas baru",
-    "thankYou": "Terima kasih sudah ikut membuat NUMATIK lebih baik."
+    "thankYou": "Terima kasih sudah ikut membuat NUMATIK lebih baik.",
+    "emailSubject": "Kritik & Saran NUMATIK"
   },
   "biografi": {
     "pageTitle": "BIOGRAFI PEMBUAT",
@@ -6633,6 +6746,7 @@
     "labelWebsite": "WEBSITE",
     "labelSosmed": "Follow My Medsos :",
     "labelPesan": "PESAN DARI PEMBUAT",
+    "country": "Indonesia",
     "pesanSubtitle": "🌍 Untuk Seluruh Siswa di Pelosok Dunia",
     "pesanIsi": "\"Halo Siswa-siswi hebat di seluruh dunia, Aplikasi ini Bapak rancang khusus agar matematika terasa lebih dekat dan bersahabat dengan kalian. Ingat, tidak ada orang yang 'bodoh' dalam matematika, yang ada hanyalah orang yang belum cukup berlatih. Selamat menjelajah, jangan takut salah, karena dari salahlah kita belajar!\"",
     "kembali": "← Kembali ke Menu",

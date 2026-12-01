@@ -188,12 +188,16 @@ const MenyederhanakanPecahanAljabarPage = () => {
           >
             {t('practice.aljabar.menyederhanakanPecahan.pageTitle')}
           </h1>
-          <p className="text-white/40 text-xs text-center font-body mt-2">Kelas 7 · Aljabar · {t('practice.breadcrumb')}</p>
+          <p className="text-white/40 text-xs text-center font-body mt-2">
+            {t('practice.aljabar.menyederhanakanPecahan.grade')} · {t('practice.aljabar.menyederhanakanPecahan.subject')} · {t('practice.aljabar.menyederhanakanPecahan.breadcrumb')}
+          </p>
           <div className="flex items-center gap-2 mt-3">
             <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white/50 font-body">
               {t('practice.aljabar.menyederhanakanPecahan.soalTotal')}
             </span>
-            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-orange-500/10 border border-orange-400/20 text-orange-400 font-body">✦ Kelas 7</span>
+            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-orange-500/10 border border-orange-400/20 text-orange-400 font-body">
+              ✦ {t('practice.aljabar.menyederhanakanPecahan.grade')}
+            </span>
           </div>
         </div>
 
@@ -230,7 +234,7 @@ const MenyederhanakanPecahanAljabarPage = () => {
             onClick={() => { playPopSound(); navigate("/tugas-latihan-mandiri/aljabar"); }}
             className="text-sm text-white/30 hover:text-orange-400 transition-colors cursor-pointer font-body"
           >
-            {t('practice.backTo')} Aljabar
+            {t('practice.aljabar.menyederhanakanPecahan.backTo')}
           </button>
         </div>
       </div>

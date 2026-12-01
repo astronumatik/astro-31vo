@@ -8,8 +8,8 @@ import { playPopSound } from "@/hooks/useAudio";
 import "katex/dist/katex.min.css";
 
 /* ─── SVG: subset diagram ─── */
-const SubsetDiagram = () => (
-  <svg viewBox="0 0 320 200" className="w-full max-w-xs mx-auto my-3" aria-label="Diagram himpunan bagian">
+const SubsetDiagram = ({ label }: { label: string }) => (
+  <svg viewBox="0 0 320 200" className="w-full max-w-xs mx-auto my-3" role="img" aria-label={label}>
     <rect x="10" y="10" width="300" height="180" rx="12" fill="none" stroke="#ffffff30" strokeWidth="1.5" />
     <text x="20" y="30" fill="#e2e8f0" fontSize="13" fontFamily="monospace" fontWeight="bold">S</text>
     <ellipse cx="160" cy="105" rx="120" ry="75" fill="rgba(96,165,250,0.12)" stroke="#60a5fa" strokeWidth="2" />
@@ -69,7 +69,7 @@ const HimpunanBagianLatihanPage = () => {
           <h1 className="font-display text-xl md:text-2xl font-bold text-primary text-glow-cyan mb-1">
             {t(`${p}.title`)}
           </h1>
-          <p className="text-white/50 text-xs font-body">Kelas 7 · {t('practice.breadcrumb')} · {t(`${p}.topic`)}</p>
+          <p className="text-white/50 text-xs font-body">{t(`${p}.grade`)} · {t('practice.breadcrumb')} · {t(`${p}.topic`)}</p>
           <div className="mt-3 flex justify-center gap-2 flex-wrap">
             {["UN", "TKA", "ANBK"].map(tag => (
               <span key={tag} className="text-xs font-bold px-3 py-1 rounded-full bg-yellow-400/15 text-yellow-300 border border-yellow-400/30">{tag}</span>
@@ -87,7 +87,7 @@ const HimpunanBagianLatihanPage = () => {
           </div>
         </div>
 
-        <SubsetDiagram />
+        <SubsetDiagram label={t(`${p}.diagramLabel`)} />
 
         <div className="space-y-5 animate-slide-up">
           <Section title={t(`${p}.sectionA`)} color="#fb923c">

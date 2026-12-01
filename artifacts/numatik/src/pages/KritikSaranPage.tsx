@@ -14,7 +14,7 @@ const KritikSaranPage = () => {
     if (!trimmedMessage) return;
 
     playPopSound();
-    const subject = encodeURIComponent("Kritik & Saran NUMATIK");
+    const subject = encodeURIComponent(t("kritikSaran.emailSubject"));
     const body = encodeURIComponent(trimmedMessage);
     window.open(`mailto:numatik.app@gmail.com?subject=${subject}&body=${body}`, "_blank");
   };

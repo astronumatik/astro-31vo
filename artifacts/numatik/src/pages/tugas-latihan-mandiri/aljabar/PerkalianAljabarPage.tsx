@@ -354,10 +354,16 @@ const PerkalianAljabarPage = () => {
           >
             {t('practice.aljabar.perkalian.pageTitle')}
           </h1>
-          <p className="text-white/40 text-xs text-center font-body mt-2">Kelas 7 · Aljabar · {t('practice.breadcrumb')}</p>
+          <p className="text-white/40 text-xs text-center font-body mt-2">
+            {t('practice.aljabar.perkalian.grade')} · {t('practice.aljabar.perkalian.subject')} · {t('practice.aljabar.perkalian.breadcrumb')}
+          </p>
           <div className="flex items-center gap-2 mt-3">
-            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white/50 font-body">8 Soal Essay</span>
-            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-fuchsia-500/10 border border-fuchsia-400/20 text-fuchsia-400 font-body">✦ Kelas 7</span>
+            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white/50 font-body">
+              {t('practice.aljabar.perkalian.essayCount')}
+            </span>
+            <span className="text-[10px] font-bold px-3 py-1 rounded-full bg-fuchsia-500/10 border border-fuchsia-400/20 text-fuchsia-400 font-body">
+              ✦ {t('practice.aljabar.perkalian.grade')}
+            </span>
           </div>
         </div>
 
@@ -394,7 +400,7 @@ const PerkalianAljabarPage = () => {
             onClick={() => { playPopSound(); navigate("/tugas-latihan-mandiri/aljabar"); }}
             className="text-sm text-white/30 hover:text-fuchsia-400 transition-colors cursor-pointer font-body"
           >
-            {t('practice.backTo')} Aljabar
+            {t('practice.aljabar.perkalian.backTo')}
           </button>
         </div>
       </div>

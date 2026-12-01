@@ -40,7 +40,7 @@ const BiografiPage = () => {
             </div>
             <div>
               <p className="text-primary font-display text-xs mb-1">{t("biografi.labelNegara")}</p>
-              <p className="text-white font-body text-sm">Indonesia</p>
+              <p className="text-white font-body text-sm">{t("biografi.country")}</p>
             </div>
             <div>
               <p className="text-primary font-display text-xs mb-1">{t("biografi.labelWebsite")}</p>

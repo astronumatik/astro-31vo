@@ -39,7 +39,319 @@
     "zh-CN": "简体中文",
     "ru": "Русский"
   },
+  "desktopAvailableText": "桌面版也可通过 www.numatik.app 访问",
+  "languageContinueText": "继续前往主菜单",
   "learningWelcome": "开始愉快地学习吧！",
+  "kritikSaran": {
+    "eyebrow": "用户之声",
+    "pageTitle": "意见与建议",
+    "intro": "你的反馈能帮助 NUMATIK 成长为更有趣、更友好、更实用的数学学习空间。",
+    "formEyebrow": "反馈框",
+    "formTitle": "分享你的想法",
+    "formDescription": "告诉我们你的使用体验、遇到的问题或希望在 NUMATIK 中看到的想法。",
+    "messageLabel": "消息或建议",
+    "placeholder": "在这里写下你的意见、建议或想法...",
+    "emailNote": "消息将在邮件应用中打开。",
+    "sendEmail": "通过邮件发送",
+    "recipientNote": "收件邮箱：",
+    "ideasTitle": "你可以分享的反馈",
+    "ideasIntro": "每一条小建议都有助于改善学习体验。",
+    "ideaExperience": "希望改善的学习体验",
+    "ideaIssue": "遇到的问题或令人困惑的部分",
+    "ideaFeature": "新功能、教材或活动的想法",
+    "thankYou": "感谢你帮助 NUMATIK 变得更好。",
+    "emailSubject": "NUMATIK 意见与建议"
+  },
+  "chatAI": {
+    "backToMenu": "← 返回菜单",
+    "robotSubtitle": "你的数学宇航员机器人 🚀",
+    "newChat": "开始新对话",
+    "welcomeHeading": "你好，NUMATIK 伙伴！",
+    "welcomeDesc": "尽管问任何数学问题，我都会用有趣的方式逐步解释！",
+    "popularTopics": "🔥 热门话题",
+    "youLabel": "你",
+    "thinking": "正在计算...",
+    "tip": "按 Enter 发送 • Shift+Enter 换行",
+    "uploadTitle": "上传图片或文件",
+    "placeholder": "问任何数学问题... 🌟",
+    "stopRecording": "停止录音",
+    "startRecording": "使用语音发送消息",
+    "listening": "正在听，请现在说话！",
+    "noVoiceSupport": "你的浏览器不支持语音输入。请尝试 Chrome！🎤",
+    "analyzeImage": "请分析这张图片：",
+    "fileAttached": "已附加文件：",
+    "attachment": "附件",
+    "noResponse": "抱歉，服务器没有响应。",
+    "errorMsg": "糟糕！😅 连接银河系统时发生错误。请再试一次，NUMATIK 伙伴！🚀",
+    "welcomeMsg": "你好，NUMATIK 伙伴！🚀 我是 NUMATIK AI，这个星系中的智能数学助手！✨\n\n我随时准备用有趣、易懂的方式帮助你学习数学。今天想问什么？😊",
+    "quickTopics": [
+      {
+        "label": "分数 🍕",
+        "prompt": "请解释如何计算分母不同的分数相加！"
+      },
+      {
+        "label": "一次方程 📐",
+        "prompt": "如何求解一元一次方程？"
+      },
+      {
+        "label": "勾股定理 📏",
+        "prompt": "解释勾股定理并举一个例题！"
+      },
+      {
+        "label": "平面图形面积 📦",
+        "prompt": "我需要记住哪些平面图形面积公式？"
+      },
+      {
+        "label": "统计 📊",
+        "prompt": "如何根据给定数据计算平均数、中位数和众数？"
+      },
+      {
+        "label": "快速乘法 ⚡",
+        "prompt": "有没有快速相乘大数的技巧？"
+      }
+    ]
+  },
+  "biografi": {
+    "pageTitle": "开发者简介",
+    "labelNama": "姓名",
+    "labelNegara": "国家",
+    "labelWebsite": "网站",
+    "labelSosmed": "关注我的社交媒体：",
+    "labelPesan": "开发者寄语",
+    "country": "印度尼西亚",
+    "pesanSubtitle": "🌍 致全世界的学生",
+    "pesanIsi": "\"大家好，世界各地的优秀学生！我专门设计了这个应用，让数学对大家来说更亲近、更友好。请记住，没有人在数学上是‘笨的’，只有还没有练习得足够多的人。祝你探索愉快，不要害怕犯错，因为正是通过犯错，我们才真正学会！\"",
+    "kembali": "← 返回菜单",
+    "kelompokA2": {
+      "badge": "最初的灵感 · 第10期 Guru Penggerak",
+      "fasilitator": "引导员",
+      "pembimbing": "指导老师（实践教师）",
+      "anggota": "成员与伙伴",
+      "paragraf1": "衷心感谢<orange>第10期 Guru Penggerak A2 小组</orange>，这个杰出的团队成为 NUMATIK 应用诞生的<amber>最初灵感</amber>。",
+      "kutipan": "\"一个充满热情的小团队孕育了这个应用，愿它能够激励成千上万的学生。\"",
+      "motto": "\"被点燃、行动起来、点燃他人\"",
+      "tag1": "🌱 最初的灵感",
+      "tag2": "🔥 行动热情",
+      "tag3": "🤝 团结协作",
+      "tag4": "🏆 Guru Penggerak",
+      "footer": "感谢第10期 Guru Penggerak A2 小组"
+    },
+    "wandri": {
+      "badge": "启发型教师 · IT 导师",
+      "paragraf1": "衷心感谢<cyan>Wandri, S.Pd., Gr. 老师</cyan>；作为同事和老师，他以高度的奉献、耐心和真诚，为我打开了<accent>信息与通信技术</accent>知识的新天地。",
+      "paragraf2": "他耐心地从零教授<cyan>编程</cyan>，并协助设计和构建了<accent>NUMATIK 应用的初始框架</accent>，奠定了至今支撑应用发展的基础。",
+      "paragraf3": "他分享的知识、见解与热情，成为 NUMATIK 应用诞生的坚定基础。",
+      "kutipan": "\"真正的老师不仅传授知识，更会点亮学生心中的热情之光。\"",
+      "tag1": "💡 灵感",
+      "tag2": "🤝 协作",
+      "tag3": "📚 ICT 知识",
+      "tag4": "🌟 奉献",
+      "footer": "衷心感谢 Wandri 老师"
+    },
+    "aldi": {
+      "alt": "理科（物理）教师 Aldi Muhammad Lukman, S.Pd.",
+      "badge": "青年教师 · 创意伙伴",
+      "role": "理科（物理）教师",
+      "paragraf1": "衷心感谢青年理科（物理）教师 Aldi Muhammad Lukman, S.Pd.，他以富有创意且出人意料的想法，帮助完善了 NUMATIK 应用。",
+      "paragraf2": "他的想法带来了新的视角，也丰富了学习体验。这次合作让我们看到，创新往往始于敢于想象不同的可能性。",
+      "footer": "感谢您，Aldi 老师"
+    }
+  },
+  "formulas": {
+    "title": "公式大全",
+    "subtitle": "初中数学 — 完整且有条理",
+    "suffixKategori": "类别",
+    "suffixRumus": "公式",
+    "searchPlaceholder": "搜索公式或类别...",
+    "allGroups": "全部",
+    "noResults": "没有与“{{query}}”匹配的公式",
+    "colName": "公式名称",
+    "colFormula": "公式",
+    "colDesc": "说明",
+    "backToMenu": "← 返回菜单",
+    "groups": {
+      "numerasi": "数与运算",
+      "aljabar-fungsi": "代数与函数",
+      "geometri": "几何与测量",
+      "statistika-peluang": "统计与概率"
+    },
+    "categories": {
+      "bilangan": "数",
+      "fpb-kpk": "最大公因数与最小公倍数",
+      "pecahan": "分数",
+      "perbandingan": "比",
+      "aljabar": "代数",
+      "plsv": "一次方程",
+      "fungsi": "关系与函数",
+      "persamaan-garis": "直线方程",
+      "aritmetika-sosial": "社会算术",
+      "sudut-garis": "直线与角",
+      "segitiga": "三角形",
+      "segiempat": "四边形",
+      "lingkaran": "圆",
+      "brsd": "直面立体图形",
+      "brsl": "曲面立体图形",
+      "kesebangunan": "相似与全等",
+      "transformasi": "几何变换",
+      "statistika": "统计",
+      "peluang": "概率",
+      "pola-bilangan": "数列",
+      "persamaan-kuadrat": "一元二次方程"
+    }
+  },
+  "materiMatematika": {
+    "title": "动画数学书",
+    "subtitle": "选择年级学习数学内容",
+    "grade7": "七年级",
+    "grade8": "八年级",
+    "grade9": "九年级",
+    "grade7desc": "七年级动画数学书",
+    "grade8desc": "八年级动画数学书",
+    "grade9desc": "九年级动画数学书",
+    "study": "学习",
+    "backToMenu": "返回菜单",
+    "kelas7Title": "动画数学书 - 七年级",
+    "kelas8Title": "动画数学书 - 八年级",
+    "kelas9Title": "动画数学书 - 九年级",
+    "topicSubtitle": "选择要学习的主题",
+    "backToAnimatedBook": "返回动画数学书",
+    "topics": {
+      "kelas7": {
+        "bilanganBulat": "整数",
+        "pecahan": "分数",
+        "aljabar": "代数",
+        "plsvPtlsv": "一元一次方程与一元一次不等式",
+        "perbandingan": "比",
+        "aritmetikaSosial": "社会算术",
+        "garisDanSudut": "直线与角",
+        "segitigaDanSegiempat": "三角形与四边形",
+        "himpunan": "集合（拓展）"
+      },
+      "kelas8": {
+        "polaBilangan": "数的规律",
+        "koordinatKartesius": "笛卡尔坐标系",
+        "relasiFungsi": "关系与函数",
+        "spldv": "二元一次方程组",
+        "persamaanGarisLurus": "直线方程",
+        "teoremaPythagoras": "勾股定理",
+        "lingkaran": "圆",
+        "garisSinggungLingkaran": "圆的切线（拓展）",
+        "bangunRuangSisiDatar": "直面立体图形"
+      },
+      "kelas9": {
+        "bilanganBerpangkat": "指数与根式",
+        "kesebangunan": "相似与全等",
+        "transformasiGeometri": "几何变换",
+        "bangunRuangSisiLengkung": "曲面立体图形",
+        "statistika": "统计",
+        "peluang": "概率",
+        "persamaanKuadrat": "一元二次方程（拓展）",
+        "fungsiKuadrat": "二次函数（拓展）"
+      }
+    }
+  },
+  "gameArena": {
+    "subtitle": "选择年级来玩数学游戏",
+    "playBtn": "开始",
+    "backToMenu": "返回菜单",
+    "kelas7Desc": "七年级数学游戏",
+    "kelas8Desc": "八年级数学游戏",
+    "kelas9Desc": "九年级数学游戏",
+    "kelas7Title": "NUMATIK 游戏竞技场 - 七年级",
+    "kelas8Title": "NUMATIK 游戏竞技场 - 八年级",
+    "kelas9Title": "NUMATIK 游戏竞技场 - 九年级",
+    "chooseTopic": "选择一个主题开始游戏",
+    "backToArena": "返回 NUMATIK 游戏竞技场",
+    "umumTitle": "游戏竞技场 — 综合",
+    "umumSubtitle": "适合所有水平的趣味游戏！",
+    "newBadge": "新",
+    "backToKelas7": "返回七年级",
+    "backToKelas8": "返回八年级",
+    "backToKelas9": "返回九年级",
+    "kelas7Label": "七年级",
+    "kelas8Label": "八年级",
+    "kelas9Label": "九年级",
+    "kelas7ArenaLabel": "七年级 · NUMATIK 游戏竞技场",
+    "kelas8ArenaLabel": "八年级 · NUMATIK 游戏竞技场",
+    "kelas9ArenaLabel": "九年级 · NUMATIK 游戏竞技场",
+    "meteorTagline": "射击正确的流星 · 收集星星！",
+    "fiveQuestions": "5道题",
+    "meteorShooting": "流星射击",
+    "comingSoonText": "即将推出...",
+    "lvl": "等级",
+    "stage": "关卡",
+    "soonBadge": "即将推出",
+    "playShort": "开始！",
+    "countdownLabel": "题目倒计时",
+    "livesLabel": "生命",
+    "quizHeader": "数学题",
+    "correctFeedback": "答对了！继续游戏！",
+    "wrongFeedback": "答错了！剩余生命：{{count}}",
+    "questionCounter": "第{{asked}}题 · 正确：{{score}}",
+    "gameOverTitle": "游戏结束！",
+    "gameOverDesc": "所有答题生命都已用完。",
+    "totalQuestions": "题目总数",
+    "correctAnswers": "答对数",
+    "wrongAnswers": "答错数",
+    "backToMenuOverlay": "返回菜单",
+    "tryAgainBtn": "再试一次（重置生命）",
+    "howToPlay": "玩法说明",
+    "backBtn": "返回",
+    "homeBtn": "主页",
+    "chooserTagline": "选择你喜欢的游戏来练习{{topic}}！",
+    "subNotFoundTitle": "未找到小主题",
+    "subNotFoundDesc": "这个小主题暂未在 NUMATIK 游戏竞技场中提供。",
+    "gameVariantBack": "← 返回",
+    "gameNotFoundTitle": "未找到游戏",
+    "gameNotFoundDesc": "此页面暂未提供。",
+    "variantNotFoundTitle": "未知游戏",
+    "variantNotFoundDesc": "变体“{{variant}}”不可用。",
+    "backToPickGame": "返回游戏选择",
+    "game_tetris": "NUMATIK 俄罗斯方块",
+    "game_tetrisDesc": "摆放彩色方块，争取最高分并升级！",
+    "game_lariMat": "数学奔跑",
+    "game_lariMatDesc": "跳跃并躲避障碍！答对题目获得额外分数！",
+    "game_flappyRocket": "飞翔火箭",
+    "game_flappyRocketDesc": "驾驶火箭穿过霓虹门！金色门 = 奖励题 + 护盾！",
+    "game_snakeMat": "数学贪吃蛇",
+    "game_snakeMatDesc": "操控蛇吃正确答案！答错会缩短，答对越多会越快！",
+    "game_galaksiTempur": "银河战斗",
+    "game_galaksiTempurDesc": "射击敌方飞船并回答出现的数学题",
+    "game_tembakTank": "坦克射击！",
+    "game_tembakTankDesc": "己方坦克对战敌方坦克！射击带有正确答案的坦克，并躲避反击！",
+    "game_keretaKoin": "数学金币火车",
+    "game_keretaKoinDesc": "切换轨道收集正确答案金币，累积连击并躲避霓虹炸弹！",
+    "game_spaceImpact": "太空冲击数学",
+    "game_spaceImpactDesc": "射击带有正确答案的敌人！收集强化道具，迎战太空敌军！",
+    "game_meteorPantul": "NUMATIK 流星弹跳",
+    "game_meteorPantulDesc": "将流星弹向带有正确答案的水晶并摧毁它们！",
+    "game_pacMath": "蜘蛛数学",
+    "game_pacMathDesc": "吃掉迷宫中的所有圆点！找到正确答案颜色的豆子可获得高分并吓退幽灵！",
+    "game_zumMath": "祖玛数学",
+    "game_zumMathDesc": "从大炮射出彩色球！连成3个以上相同颜色。正确答案颜色 = 超级奖励！",
+    "variant_meteor": "流星射击",
+    "variant_meteorDesc": "驾驶飞船射击带有正确答案的流星。",
+    "variant_galaksi": "银河战斗",
+    "variant_galaksiDesc": "射击外星敌人，并每25秒回答一次主题题目获得奖励分！",
+    "variant_flappy": "飞翔火箭",
+    "variant_flappyDesc": "驾驶火箭穿过门；每个特殊门都会出现一道题！",
+    "variant_tank": "坦克射击",
+    "variant_tankDesc": "与敌方坦克作战！回答奖励题可获得时间和积分。",
+    "variant_space": "太空冲击数学",
+    "variant_spaceDesc": "只射击标有正确答案的敌机！",
+    "variant_turtle": "乌龟跑酷数学",
+    "variant_turtleDesc": "奔跑、跳跃并躲避！回答奖励题可获得额外分数。",
+    "variant_tetris": "NUMATIK 俄罗斯方块",
+    "variant_tetrisDesc": "摆放方块避免堆满！回答奖励题可获得额外分数。",
+    "variant_snake": "数学贪吃蛇",
+    "variant_snakeDesc": "吃掉正确答案并躲开错误答案！",
+    "variant_pantul": "NUMATIK 流星弹跳",
+    "variant_pantulDesc": "弹射流星并摧毁水晶小行星！回答奖励题可获得高分。",
+    "variant_zum": "祖玛数学",
+    "variant_zumDesc": "在气泡落下前点击正确答案！主题题目每25秒出现一次。",
+    "variant_pac": "蜘蛛数学",
+    "variant_pacDesc": "吃掉全部圆点并躲避幽灵！每25秒回答主题题目可获得奖励分。"
+  },
   "nav": {
     "back": "返回",
     "next": "下一页",
@@ -47,8 +359,37 @@
     "backToHome": "启动页"
   },
   "settings": {
+    "title": "设置",
+    "subtitle": "按你的喜好自定义应用 ✨",
+    "themeSection": "显示主题",
+    "themeDesc": "选择你喜欢的主题",
+    "fontSection": "字体样式",
+    "fontDesc": "适合学习的字体",
     "musicOn": "🎵 正在播放音乐",
-    "musicOff": "🔕 音乐已关闭"
+    "musicOff": "🔕 音乐已关闭",
+    "musicSection": "背景音乐",
+    "soundSection": "音效",
+    "soundOn": "🔊 按钮音效已开启",
+    "soundOff": "🔇 音效已关闭",
+    "animationSection": "动画",
+    "animationOn": "背景与过渡动画已开启",
+    "animationOff": "动画已关闭",
+    "languageSection": "语言",
+    "languageDesc": "应用显示语言",
+    "volumeMusic": "🎚️ 音乐音量",
+    "volumeSound": "🔉 音效音量",
+    "chooseMusic": "🎵 选择音乐",
+    "soundVariant": "🎛️ 按钮音效类型",
+    "languageOptions": {
+      "id": "应用的官方语言",
+      "en": "国际通用语言",
+      "ms-MY": "马来西亚马来语",
+      "ja": "日语",
+      "zh-CN": "简体中文",
+      "ru": "俄语"
+    },
+    "footerDark": "✨ 太空模式 — 星星陪你学习",
+    "footerLight": "🌟 今天也要继续努力学习！"
   },
   "exitDialog": {
     "button": "退出",
@@ -189,6 +530,10 @@
     }
   },
   "practice": {
+    "breadcrumb": "自主练习",
+    "suffixSoal": "题",
+    "enrichmentNote": "📝 拓展说明",
+    "backToGrade7": "← 返回所有主题",
     "grade7Label": "七年级",
     "aljabar": {
       "pengertianUnsur": {
@@ -220,6 +565,1420 @@
           "itemA": "用代数式表示桌上弹珠的总数。",
           "itemB": "如果再增加2个盒子，写出新的代数式。",
           "itemC": "当n = 12时，(a)和(b)两种情况下分别有多少颗弹珠？"
+        }
+      },
+      "penjumlahanPengurangan": {
+        "pageTitle1": "代数式的加法与",
+        "pageTitle2": "减法",
+        "grade": "七年级",
+        "subject": "代数",
+        "breadcrumb": "自主练习",
+        "essayCount": "5道解答题",
+        "backTo": "← 返回代数练习",
+        "q1": {
+          "tag": "化简",
+          "instruction": "化简下列代数式！"
+        },
+        "q2": {
+          "tag": "图形周长",
+          "instruction": "用代数式表示下列各图形的周长！",
+          "shapeA": "等腰三角形",
+          "shapeB": "长方形"
+        },
+        "q3": {
+          "tag": "加法",
+          "instruction": "求下列各组的和：",
+          "and": "与"
+        },
+        "q4": {
+          "tag": "P 与 Q 的运算",
+          "introPre": "已知 ",
+          "introBetween": " 和 ",
+          "introMid": "。用 ",
+          "introAnd": " 和 ",
+          "introEnd": " 表示下列各式的值！"
+        },
+        "q5": {
+          "tag": "实际应用",
+          "sentence1": "一辆小巴可载<pass>12名乘客</pass>、1名司机和1名售票员，平均体重为<weight>k kg</weight>。",
+          "sentence2Pre": "小巴还装有重量为 ",
+          "sentence2Post": " kg 的行李。",
+          "svgLabel": "12名乘客 · 1名司机 · 1名售票员",
+          "busSign": "小巴",
+          "svgBagLabel": "行李正在装入行李舱",
+          "itemA": "用最简代数式表示小巴载荷（乘客 + 行李）的总重量！",
+          "itemB": "当 k = 55 时，小巴载荷的总重量是多少千克？"
+        }
+      },
+      "perkalian": {
+        "pageTitle": "代数式的乘法",
+        "grade": "七年级",
+        "subject": "代数",
+        "breadcrumb": "自主练习",
+        "essayCount": "8道解答题",
+        "backTo": "← 返回代数练习",
+        "q1": {
+          "instruction": "求下列各项的积！",
+          "tag": "单项式 × 单项式"
+        },
+        "q2": {
+          "instruction": "求下列代数式的积！",
+          "tag": "单项式 × 多项式"
+        },
+        "q3": {
+          "instruction": "求下列各图形的周长！",
+          "shapeA": "长方形",
+          "shapeB": "等腰梯形",
+          "tag": "图形周长"
+        },
+        "q4": {
+          "instruction": "使用分配律展开下列乘积！",
+          "tag": "二项式 × 二项式"
+        },
+        "q5": {
+          "instruction": "化简下列乘积！",
+          "tag": "化简"
+        },
+        "q6": {
+          "instruction": "用已化简的代数式表示下列长方形的面积！",
+          "itemA": "把长方形的面积写成两个二项式的乘积！",
+          "itemB": "展开并化简该乘积！",
+          "itemC": "当 x = 4 时，求这个长方形的面积，单位为 cm²！",
+          "tag": "图形面积"
+        },
+        "q7": {
+          "instruction": "利用特殊乘法公式展开！",
+          "patternWord": "公式",
+          "tag": "特殊乘法公式"
+        },
+        "q8": {
+          "introPre": "一个菜园是长方形，长为 ",
+          "introBetween": " 米，宽为 ",
+          "introEnd": " 米。",
+          "itemA": "用已化简的代数式表示菜园的面积！",
+          "itemB": "用已化简的代数式表示菜园的周长！",
+          "itemC": "当 n = 5 时，求菜园的面积和周长！",
+          "tag": "实际应用"
+        }
+      },
+      "pembagian": {
+        "pageTitle": "代数式的除法",
+        "grade": "七年级",
+        "subject": "代数",
+        "breadcrumb": "自主练习",
+        "essayCount": "8道解答题",
+        "backTo": "← 返回代数练习",
+        "q1": {
+          "instruction": "求下列各项的商！",
+          "tag": "单项式 ÷ 单项式"
+        },
+        "q2": {
+          "instruction": "求下列连续除法的结果！",
+          "tag": "连续除法"
+        },
+        "q3": {
+          "instruction": "求下列混合运算的结果！",
+          "tag": "混合运算"
+        },
+        "q4": {
+          "instruction": "求下列多项式相除的结果！",
+          "tag": "多项式 ÷ 二项式"
+        },
+        "q5": {
+          "instruction": "求下列多项式相除的结果！",
+          "tag": "进阶多项式"
+        },
+        "q6": {
+          "instruction": "已知长方形的面积用代数式表示，求它的长！",
+          "itemA": "写出求长方形长的除法算式！",
+          "itemB": "用已化简的代数式表示长方形的长！",
+          "itemC": "当 x = 3 时，求长方形的长和面积，单位为 cm！",
+          "tag": "边长"
+        },
+        "q7": {
+          "instruction": "化简下列代数分式！",
+          "hintA": "分别除以系数和指数",
+          "hintB": "分解分子",
+          "hintC": "分解平方差",
+          "hintD": "提取最大公因数",
+          "tag": "代数分式"
+        },
+        "q8": {
+          "introPre": "一个长方形菜园的面积是 ",
+          "introMid": " 平方米。如果宽是 ",
+          "introEnd": " 米，求：",
+          "itemA": "用代数式表示菜园的长！",
+          "itemB": "用已化简的代数式表示菜园的周长！",
+          "itemC": "当 n = 6 时，求菜园的面积和周长！",
+          "tag": "实际应用"
+        }
+      },
+      "substitusi": {
+        "pageTitle": "将数代入代数式",
+        "badgeSoal": "8道解答题",
+        "grade": "七年级",
+        "subject": "代数",
+        "breadcrumb": "自主练习",
+        "backTo": "← 返回代数练习",
+        "q1": {
+          "introPre": "当 ",
+          "introEnd": " 时，求下列每个代数式的值！"
+        },
+        "q2": {
+          "instruction": "求下列代数式的值！",
+          "k1": "p = -4",
+          "k2": "m = 5 且 q = -2",
+          "k3": "r = -3 且 s = 2",
+          "k4": "x = 2 且 y = -3"
+        },
+        "q3": {
+          "introPre": "已知 ",
+          "introSep": "、",
+          "introAnd": "、",
+          "introEnd": "，求下列代数式的值！"
+        },
+        "q4": {
+          "instruction": "观察下列长方形！",
+          "a": "用 x 和 y 表示上面长方形的周长和面积！",
+          "b": "当 x = 3 且 y = 4 时，求长方形的周长和面积！"
+        },
+        "q5": {
+          "introPre": "已知 ",
+          "introSep": "、",
+          "introAnd": "、",
+          "introEnd": "，求下列代数式的值！"
+        },
+        "q6": {
+          "introPre": "一个球从楼顶向上抛出。",
+          "introMid1": "秒后到达",
+          "introMid2": "米的高度。如果球的高度由公式",
+          "introMid3": "表示，求球被抛出",
+          "bold": "5秒",
+          "introEnd": "后所达到的高度！",
+          "svgLabel": "建筑物"
+        },
+        "q7": {
+          "introPre": "一艘货船装载 ",
+          "introMid1": " 吨大米和 ",
+          "introMid2": " 吨糖，总载重为 ",
+          "introEnd": " 吨。",
+          "a": "用 x 表示 W，并化简！",
+          "b": "当 x = 8 时，求 W 的值！",
+          "svgLabel": "货船"
+        },
+        "q8": {
+          "introPre": "一个数列的第",
+          "introMid": "项由公式",
+          "introEnd": "表示。",
+          "a": "求这个数列的第4项！",
+          "b": "求这个数列的第7项！",
+          "c": "如果某一项的值为128，求 n！"
+        },
+        "tag1": "单变量",
+        "tag2": "双变量",
+        "tag3": "三变量",
+        "tag4": "平面图形",
+        "tag5": "多变量",
+        "tag6": "实际应用",
+        "tag7": "应用题",
+        "tag8": "数列"
+      },
+      "pemangkatan": {
+        "pageTitle": "代数式的乘方",
+        "grade": "七年级",
+        "subject": "代数",
+        "breadcrumb": "自主练习",
+        "essayCount": "8道解答题",
+        "backTo": "← 返回代数练习",
+        "q1": {
+          "instruction": "求下列单项式的幂！",
+          "tag": "单项式的幂"
+        },
+        "q2": {
+          "instruction": "利用指数运算律化简！",
+          "tag": "指数运算律"
+        },
+        "q3": {
+          "instruction": "观察杨辉三角形的系数规律，并用它展开下列各式！",
+          "tag": "杨辉三角形"
+        },
+        "q4": {
+          "instruction": "展开下列二项式的平方！",
+          "tag": "二项式平方"
+        },
+        "q5": {
+          "instruction": "展开下列各式！",
+          "tag": "幂项"
+        },
+        "q6": {
+          "instruction": "展开下列含分数的二项式平方！",
+          "tag": "分数二项式"
+        },
+        "q7": {
+          "instruction": "用已化简的代数式表示下列正方形的面积！",
+          "shapeLabel": "正方形",
+          "itemA": "把正方形的面积写成二项式的平方！",
+          "itemB": "展开并化简平方形式！",
+          "itemC": "当 x = 5 时，求正方形的面积，单位为 cm²！",
+          "tag": "图形面积"
+        },
+        "q8": {
+          "introPre": "一个立方体水族箱的棱长为 ",
+          "introEnd": " cm。",
+          "itemA": "用代数式表示水族箱的体积（提示：使用 (a+b)³）！",
+          "itemB": "用已化简的代数式表示水族箱的表面积！",
+          "itemC": "当 k = 4 时，分别求水族箱的体积和表面积，单位为 cm³ 和 cm²！",
+          "tag": "实际应用"
+        }
+      },
+      "menyederhanakanPecahan": {
+        "pageTitle": "化简代数分式",
+        "soalTotal": "20道解答题",
+        "grade": "七年级",
+        "subject": "代数",
+        "breadcrumb": "自主练习",
+        "backTo": "← 返回代数练习",
+        "tags": {
+          "monomial": "单项式与最大公因数 (1–6)",
+          "binomial": "二项式与平方 (7–12)",
+          "duaVar1": "双变量 (13–16)",
+          "duaVar2": "双变量 (17–20)"
+        },
+        "q1": {
+          "instruction": "化简下列代数分式！"
+        },
+        "q2": {
+          "instruction": "先因式分解，再化简下列分式！"
+        },
+        "q3": {
+          "instruction": "化简下列代数分式！"
+        },
+        "q4": {
+          "instruction": "继续化简下列双变量分式！"
+        }
+      },
+      "faktorisasi": {
+        "pageTitle": "代数式因式分解",
+        "soalTotal": "8道解答题",
+        "grade": "七年级",
+        "subject": "代数",
+        "breadcrumb": "自主练习",
+        "backTo": "← 返回代数练习",
+        "tags": {
+          "gcf": "最大公因数 / 分配律",
+          "grouping": "分组分解",
+          "selisihKuadrat": "平方差",
+          "trinomial1a": "三项式 a = 1 (1–10)",
+          "trinomial1b": "三项式 a = 1 (11–20)",
+          "trinomialNa": "三项式 a ≠ 1 (1–10)",
+          "trinomialNb": "三项式 a ≠ 1 (11–20)",
+          "kontekstual": "实际应用"
+        },
+        "q1": {
+          "instruction": "使用最大公因数（GCF）分解下列代数式！"
+        },
+        "q2": {
+          "instruction": "使用分组法分解下列代数式！"
+        },
+        "q3": {
+          "instruction": "分解下列平方差！"
+        },
+        "q4": {
+          "introPre": "分解下列三项式",
+          "introMid": "，其中",
+          "introEnd": "！"
+        },
+        "q5": {
+          "introPre": "继续分解三项式",
+          "introMid": "，包括含有两个变量的形式！"
+        },
+        "q6": {
+          "introPre": "分解下列三项式",
+          "introMid": "，其中",
+          "introEnd": "！"
+        },
+        "q7": {
+          "introPre": "继续分解三项式",
+          "introMid": "，包括负系数和含两个变量的形式！"
+        },
+        "q8": {
+          "instruction": "运用因式分解的概念解决下列问题！",
+          "itemAPre": "一个长方形花园的面积表示为",
+          "itemAPost": "。求花园长度和宽度可能的代数式！",
+          "itemBPre": "一个长方形游泳池的面积为",
+          "itemBMid": "m²。如果长度为",
+          "itemBEnd": "m，用代数式表示游泳池的宽度！",
+          "itemCPre": "证明两个连续整数平方的差总是等于这两个整数的和！（提示：使用",
+          "itemCMid": "和",
+          "itemCEnd": "）"
+        }
+      }
+    },
+    "persamaanGarisLurus": {
+      "aplikasiKontekstual": {
+        "h1": "直线方程的实际应用",
+        "grade": "八年级 · 直线方程 · 全国考试 / TKA / ANBK",
+        "badgeSuffix": "练习",
+        "backTo": "直线方程",
+        "q1": {
+          "title": "网约车费用",
+          "content": "网约车费用：起步价$10，加价$10/公里。",
+          "pA": "将费用方程 T = f(x) 写成 y = mx + c。",
+          "pB": "行驶8公里的费用是多少？",
+          "pC": "费用为$65时行驶多少公里？",
+          "segTarif": "费用",
+          "extX": "x轴：距离（公里）",
+          "extY": "y轴：费用（×10）"
+        },
+        "q2": {
+          "title": "流量套餐价格",
+          "content": "流量套餐：每GB $5，加$3管理费。",
+          "pA": "将g GB的价格方程H写成 y = mx + c。",
+          "pB": "10GB的价格是多少？",
+          "pC": "$28能购买多少GB？",
+          "pD": "画出GB数量与价格关系图。",
+          "segHarga": "价格",
+          "extX": "x轴：流量（GB）",
+          "extY": "y轴：价格（×5）"
+        },
+        "q3": {
+          "title": "UN 2019 — 生产成本",
+          "content": "生产x件商品的成本为 B(x) = 5000x + 200000 元。",
+          "pA": "B(x) = 5000x + 200000 已经是 y = mx + c 形式。5000x 表示什么？",
+          "pB": "在此情境中，200000 表示什么？",
+          "pC": "生产100件商品的成本是多少？",
+          "pD": "预算￥950000最多能生产多少件？",
+          "segBiaya": "成本",
+          "extX": "x轴：商品数量（×20）",
+          "extY": "y轴：成本（×100K）"
+        },
+        "q4": {
+          "title": "定期增加储蓄",
+          "content": "Riko每月储蓄￥50，初始储蓄为￥50。",
+          "pA": "将n个月后的储蓄T写成 y = mx + c。",
+          "pB": "一年后的储蓄是多少？",
+          "pC": "储蓄何时达到￥500？",
+          "segTabungan": "储蓄"
+        },
+        "q5": {
+          "title": "物品价值下降",
+          "content": "笔记本电脑初始价值￥8000，每年下降￥1000。",
+          "pA": "将t年后的价值V写成 y = mx + c。",
+          "pB": "3年后笔记本电脑值多少钱？",
+          "pC": "何时价值降至￥2000？",
+          "pD": "价值会变成负数吗？说明模型的限制！",
+          "segNilai": "价值",
+          "extX": "x轴：年份",
+          "extY": "y轴：价值（×1K）"
+        },
+        "q6": {
+          "title": "燃油消耗",
+          "content": "摩托车油箱有60升，每升可行驶10公里。",
+          "pA": "将行驶d公里后的剩余燃油S写成 y = mx + c。",
+          "pB": "行驶250公里后剩余多少燃油？",
+          "pC": "何时油箱耗尽（S = 0）？",
+          "segBBM": "燃油"
+        },
+        "q7": {
+          "title": "人口线性图",
+          "content": "2020年村庄人口为5000人，每年增加200人。",
+          "pA": "将自2020年起第t年的人口P写成 y = mx + c。",
+          "pB": "2030年人口是多少？",
+          "pC": "人口何时达到8000人？",
+          "segPopulasi": "人口",
+          "extX": "x轴：自2020年起的年份",
+          "extY": "y轴：人口（×1000）"
+        },
+        "q8": {
+          "title": "门票价格",
+          "content": "公园门票：每人￥5，加停车费￥10。",
+          "pA": "将n人的总费用C写成 y = mx + c。",
+          "pB": "一家5口的总费用是多少？",
+          "pC": "预算为￥60时最多可容纳多少人？",
+          "segBiaya": "费用",
+          "extX": "x轴：人数",
+          "extY": "y轴：费用（×5）"
+        },
+        "q9": {
+          "title": "水流量 — 体积与时间",
+          "content": "水箱装有500升水，以每分钟25升的恒定速度流出。",
+          "pA": "将t分钟后的体积V写成 y = mx + c。",
+          "pB": "10分钟后的体积是多少？",
+          "pC": "水箱何时流空？",
+          "pD": "画出体积随时间变化的图，斜率属于哪种类型？",
+          "segVolume": "体积",
+          "extX": "x轴：时间（分钟）",
+          "extY": "y轴：体积（×50升）"
+        },
+        "q10": {
+          "title": "双费率图 — 相等点",
+          "content": "方案A：起步价$20＋$10/公里。方案B：起步价$40＋$5/公里。",
+          "pA": "将方案A和方案B的方程写成 y = mx + c。",
+          "pB": "两种费用在多少公里时相等？",
+          "pC": "超过相等点后，哪种费用更便宜？",
+          "segTarifA": "方案A",
+          "segTarifB": "方案B",
+          "ptTitikSama": "相等点"
+        },
+        "q11": {
+          "title": "TKA — 工资与奖金",
+          "content": "员工工资：每月$2000，每售出一件奖金$50。",
+          "pA": "将售出u件时的总收入G写成 y = mx + c。",
+          "pB": "售出30件的收入是多少？",
+          "pC": "需售出多少件才能收入$4500？",
+          "segGaji": "工资",
+          "extX": "x轴：售出件数（×5）",
+          "extY": "y轴：工资（×500）"
+        },
+        "q12": {
+          "title": "ANBK — 实际情境选线问题",
+          "content": "农业部门记录玉米收获面积（公顷）：2019：400，2020：450，2021：500，2022：550。",
+          "pA": "这些数据是否构成线性规律？请说明。",
+          "pB": "将直线方程（年份为x，面积为y）写成 y = mx + c。",
+          "pC": "预测2025年的收获面积。",
+          "segLuasPanen": "收获面积",
+          "extX": "x轴：自2019年的年份",
+          "extY": "y轴：收获面积（×50公顷）"
+        },
+        "q13": {
+          "title": "电话资费",
+          "content": "电话资费：前10分钟每分钟$0.5，之后每分钟$0.3。",
+          "pA": "通话10分钟的费用是多少？",
+          "pB": "通话t > 10分钟时，将费用方程B写成 y = mx + c。",
+          "pC": "通话25分钟的费用是多少？",
+          "seg010mnt": "0–10分钟",
+          "segGt10mnt": ">10分钟",
+          "extX": "x轴：分钟（×5）",
+          "extY": "y轴：费用（×1）"
+        },
+        "q14": {
+          "title": "挑战 — 现实世界数学建模",
+          "content": "商店A卖水果：$20/公斤加配送费$20。商店B无论数量均收$50。",
+          "pA": "将商店A和商店B的费用方程写成 y = mx + c。",
+          "pB": "购买多少公斤时两家商店费用相同？",
+          "pC": "购买2公斤时哪家更便宜？购买4公斤时呢？",
+          "pD": "画出两家商店的图像并总结购买策略。",
+          "segTokoA": "商店A",
+          "segTokoB": "商店B",
+          "ptSama": "相同"
+        }
+      }
+    },
+    "aritmetikaSosial": {
+      "bungaTunggal": {
+        "title": "单利",
+        "pageSubtitle": "七年级 - 自主练习 - 社会算术",
+        "instruction": "解答下列各题，并写出完整过程",
+        "backTo": "返回社会算术",
+        "q1": {
+          "stem": "Siska 在一家银行存入 $3,000,000.00，年单利为12%。存款6个月后得到多少利息？",
+          "optA": "A. $120,000.00",
+          "optB": "B. $150,000.00",
+          "optC": "C. $360,000.00",
+          "optD": "D. $180,000.00"
+        },
+        "q2": {
+          "stem": "Andi 向合作社借款 $2,000,000.00，年单利为8%。借款1年后应还多少？",
+          "optA": "A. $2,800,000.00",
+          "optB": "B. $2,008,000.00",
+          "optC": "C. $2,080,000.00",
+          "optD": "D. $2,160,000.00"
+        },
+        "q3": {
+          "stem": "Dina 存入 $4,000,000.00，几个月后存款变为 $4,320,000.00。若银行年单利为12%，存了多久？",
+          "optA": "A. 9个月",
+          "optB": "B. 10个月",
+          "optC": "C. 8个月",
+          "optD": "D. 6个月"
+        },
+        "q4": {
+          "stem": "将本金 $5,000,000.00 存入银行，8个月后变为 $5,400,000.00。银行的年单利是多少？",
+          "optA": "A. 12%",
+          "optB": "B. 14%",
+          "optC": "C. 10%",
+          "optD": "D. 15%"
+        },
+        "q5": {
+          "stem": "在年单利10%的银行存款1年后，Anton 的存款变为 $2,200,000.00。原始存款是多少？",
+          "optA": "A. $1,900,000.00",
+          "optB": "B. $2,100,000.00",
+          "optC": "C. $1,800,000.00",
+          "optD": "D. $2,000,000.00"
+        },
+        "q6": {
+          "stem": "某金融机构的月单利为1.5%。某人存入 $2,000,000.00 10个月，最终存款是多少？",
+          "optA": "A. $2,600,000.00",
+          "optB": "B. $2,150,000.00",
+          "optC": "C. $2,030,000.00",
+          "optD": "D. $2,300,000.00"
+        },
+        "q7": {
+          "stem": "Rudi 向银行借款 $6,000,000.00，年单利10%，计划分10个月还清，每月应还多少？",
+          "optA": "A. $650,000.00",
+          "optB": "B. $700,000.00",
+          "optC": "C. $600,000.00",
+          "optD": "D. $660,000.00"
+        },
+        "q8": {
+          "stem": "银行A年单利10%，银行B年单利12%。Rio 在A存 $5,000,000.00，Rian 在B存同样金额，9个月后利息相差多少？",
+          "optA": "A. $50,000.00",
+          "optB": "B. $100,000.00",
+          "optC": "C. $150,000.00",
+          "optD": "D. $75,000.00"
+        },
+        "q9": {
+          "stem": "某人借款 $10,000,000.00，年单利9%。若120天后归还，应支付多少利息？假设1年=360天。",
+          "optA": "A. $400,000.00",
+          "optB": "B. $350,000.00",
+          "optC": "C. $250,000.00",
+          "optD": "D. $300,000.00"
+        },
+        "q10": {
+          "stem": "Deni 的存款年单利为5%。需要多久才能使存款变为原本金的两倍？",
+          "optA": "A. 20年",
+          "optB": "B. 15年",
+          "optC": "C. 25年",
+          "optD": "D. 10年"
+        },
+        "q11": {
+          "stem": "某项投资采用单利，使本金在8年内翻倍。年利率是多少？",
+          "optA": "A. 12.5%",
+          "optB": "B. 18%",
+          "optC": "C. 15%",
+          "optD": "D. 12%"
+        },
+        "q12": {
+          "stem": "Ali 将 $10,000,000.00 分成两部分，分别存入年单利10%的A银行和年单利12%的B银行。1年后总利息为 $1,160,000.00，存入A银行的是多少？",
+          "optA": "A. $2,000,000.00",
+          "optB": "B. $8,000,000.00",
+          "optC": "C. $6,000,000.00",
+          "optD": "D. $4,000,000.00"
+        },
+        "q13": {
+          "stem": "Tia 存入 $2,000,000.00，年单利12%；Mia 存入 $2,500,000.00，年单利8%。多少年后两人的本息相同？",
+          "optA": "A. 10年",
+          "optB": "B. 17.5年",
+          "optC": "C. 15年",
+          "optD": "D. 12.5年"
+        },
+        "q14": {
+          "stem": "摩托车现金价为 $10,000,000.00，可分期购买：首付 $2,000,000.00，其余分10次，每月 $900,000.00。分期年单利是多少？",
+          "optA": "A. 10%",
+          "optB": "B. 15%",
+          "optC": "C. 18%",
+          "optD": "D. 12%"
+        },
+        "q15": {
+          "stem": "Arman 存入 $5,000,000.00。前6个月年单利10%，后6个月年利率提高到12%。第一年末获得多少利息？",
+          "optA": "A. $600,000.00",
+          "optB": "B. $650,000.00",
+          "optC": "C. $550,000.00",
+          "optD": "D. $500,000.00"
+        },
+        "q16": {
+          "stem": "因系统错误，定期存款按年单利12%计算，实际应为10%。若8个月利息差为 $80,000.00，存款本金是多少？",
+          "optA": "A. $8,000,000.00",
+          "optB": "B. $6,000,000.00",
+          "optC": "C. $4,000,000.00",
+          "optD": "D. $5,000,000.00"
+        },
+        "q17": {
+          "stem": "Tono 与 Tini 的资金比为2:3。Tono以15%年单利投资，Tini以10%投资。1年后两人利息共 $1,200,000.00，Tono的初始资金是多少？",
+          "optA": "A. $2,000,000.00",
+          "optB": "B. $6,000,000.00",
+          "optC": "C. $4,000,000.00",
+          "optD": "D. $3,000,000.00"
+        },
+        "q18": {
+          "stem": "Faraz 存入 $1,200,000.00，年单利15%。几个月后，本息合计为 $1,260,000.00，存了多久？",
+          "optA": "A. 3个月",
+          "optB": "B. 4个月",
+          "optC": "C. 5个月",
+          "optD": "D. 6个月"
+        },
+        "q19": {
+          "stem": "Hasan 在银行存入 $800,000.00，年单利12%。存款要达到 $872,000.00，需要存多久？",
+          "optA": "A. 9个月",
+          "optB": "B. 7个月",
+          "optC": "C. 6个月",
+          "optD": "D. 4个月"
+        },
+        "q20": {
+          "stem": "Kaliluna 存入 $600,000.00。10个月后变为 $640,000.00。该银行的年利率是多少？",
+          "optA": "A. 6%",
+          "optB": "B. 6.7%",
+          "optC": "C. 8%",
+          "optD": "D. 8.5%"
+        },
+        "q21": {
+          "stem": "Rafa 在银行存款，年单利16%。9个月后存款变为 $2,240,000.00。初始存款是多少？",
+          "optA": "A. $1,800,000.00",
+          "optB": "B. $1,900,000.00",
+          "optC": "C. $2,000,000.00",
+          "optD": "D. $2,100,000.00"
+        },
+        "q22": {
+          "stem": "Dindin先生向合作社借款 $4,800,000.00，年利率24%，计划分2年偿还。每月应还多少？",
+          "optA": "A. $296,000.00",
+          "optB": "B. $269,000.00",
+          "optC": "C. $260,000.00",
+          "optD": "D. $209,000.00"
+        }
+      }
+    },
+    "himpunan": {
+      "menyatakanHimpunan": {
+        "title": "集合的表示",
+        "grade": "七年级",
+        "topicName": "集合",
+        "backBtn": "返回集合",
+        "tipTitle": "集合的表示方法",
+        "tipM1": "列举法",
+        "tipM2": "描述法",
+        "tipM3": "文字定义",
+        "tipM3Desc": "用文字描述",
+        "tipOr": "或",
+        "tipEmpty": "表示空集",
+        "emptySetTitle": "空集",
+        "universalSetTitle": "全集",
+        "diagramUniverse": "自然数 ≤ 10}",
+        "sectionA": "列举集合",
+        "sectionB": "空集与全集",
+        "sectionC": "基数与集合的补集",
+        "q1": {
+          "badge": "表示方法",
+          "introPre": "列举集合",
+          "introMid": "中所有从",
+          "introMid2": "到",
+          "introMid3": "的整数，用",
+          "bold": "花括号表示",
+          "introEnd": "！"
+        },
+        "q2": {
+          "badge": "花括号",
+          "instrPre": "用描述法写出下列具体集合：",
+          "bold": "",
+          "instrEnd": "",
+          "textA": "是小于30的5的倍数",
+          "textB": "是50的因数",
+          "textC": "是介于6和36之间的6的倍数"
+        },
+        "q3": {
+          "badge": "记号",
+          "instrPre": "用文字或描述法表示以下集合：",
+          "bold": "描述表示",
+          "instrEnd": "："
+        },
+        "q4": {
+          "badge": "基数",
+          "instrPre": "集合",
+          "instrMid": "下列哪项陈述是",
+          "bold": "正确",
+          "instrEnd": "的？"
+        },
+        "q5": {
+          "badge": "全集",
+          "instrPre": "若",
+          "days": "星期一, 星期二, 星期三, 星期四, 星期五, 星期六, 星期日",
+          "instrMid": "且",
+          "instrEnd": "，求 n(S)！"
+        },
+        "q6": {
+          "badge": "空集",
+          "instrPre": "下列哪个是",
+          "bold": "空集",
+          "instrEnd": "？请说明。",
+          "textA": "偶数中的素数",
+          "textD": "大于100的偶数"
+        },
+        "q7": {
+          "badge": "成员",
+          "instruction": "列举下列集合的所有元素。",
+          "itemBColors": "红色, 蓝色, 黄色",
+          "itemCAnimals": "猫, 狗, 兔子"
+        },
+        "q8": {
+          "badge": "补集",
+          "instrPre": "已知",
+          "instrMid": "，",
+          "instrMid2": "且",
+          "instrMid3": "是",
+          "instrEnd": "。求补集 A。"
+        },
+        "q9": {
+          "badge": "判断",
+          "instrPre": "区分",
+          "boldA": "空集",
+          "instrMid": "与",
+          "boldB": "含有零的集合",
+          "instrEnd": "。判断下列各项：",
+          "itemAPre": "空集不含任何元素，而",
+          "itemC": "空集是任何集合的子集。",
+          "itemDPost": "不是空集。"
+        },
+        "q10": {
+          "badge": "应用",
+          "pre": "已知",
+          "diketahui": "。已知",
+          "aDef": "偶数集合",
+          "dan": "且",
+          "bDef": "3的倍数集合。",
+          "post": "求：",
+          "komplemen": "补集"
+        },
+        "q11": {
+          "badge": "补集",
+          "instruction": "已知 S = {1,2,3,4,5,6,7,8}，A = {2,4,6,8}，求 Aᶜ。"
+        },
+        "q12": {
+          "badge": "计算",
+          "diketahui": "已知",
+          "tentukan": "求",
+          "textA": "是3的倍数",
+          "textB": "是4的倍数"
+        },
+        "q13": {
+          "badge": "关系",
+          "introPre": "已知",
+          "dan": "和",
+          "instrMid": "能否用函数关系表示",
+          "instrEnd": "？请说明。"
+        },
+        "q14": {
+          "badge": "反思",
+          "instruction": "举一个生活中的空集例子和一个全集例子。"
+        },
+        "q15": {
+          "badge": "挑战",
+          "instrPre": "已知",
+          "instrMid": "求：",
+          "textBulat": "整数",
+          "textGanjilGenap": "奇数"
+        }
+      }
+    },
+    "himpunan": {
+      "title": "集合",
+      "grade": "七年级",
+      "examSummary": "共 75 题 · UN / TKA / ANBK",
+      "enrichmentNoteDesc": "集合练习涵盖元素归属、维恩图、集合运算与高阶思维应用题，参考 UN、TKA 和 ANBK 考试范围。",
+      "subtopics": {
+        "pengertianKeanggotaan": {
+          "label": "集合的定义与元素",
+          "desc": "集合定义、元素（∈）、非元素（∉）及基数 n(A)"
+        },
+        "menyatakanHimpunan": {
+          "label": "集合的表示、空集与全集",
+          "desc": "集合描述法、元素列举、空集（∅）与全集（S）"
+        },
+        "himpunanBagian": {
+          "label": "子集",
+          "desc": "子集符号 ⊂ 和 ⊄、求子集及子集数量 = 2ⁿ"
+        },
+        "operasiVennKontekstual": {
+          "label": "集合运算、维恩图与集合情境问题解决",
+          "desc": "集合运算（∩, ∪, −, ᶜ）、维恩图和情境问题解决。"
+        }
+      },
+      "operasiHimpunan": {
+        "tipTitle": "集合运算类型",
+        "diagramUnionLabel": "集合A与B并集示意图",
+        "diagramIntersectionLabel": "集合A与B交集示意图",
+        "diagramDifferenceLabel": "集合A去除B后的差集示意图",
+        "diagramComplementLabel": "集合A补集示意图",
+        "tipIrisan": "交集（∩）",
+        "tipGabungan": "并集（∪）",
+        "tipSelisih": "差集（\\）",
+        "tipKomplemen": "补集（ᶜ）",
+        "captionGabungan": "并集 A∪B",
+        "captionIrisan": "交集 A∩B",
+        "captionSelisih": "差集 A\\B",
+        "captionKomplemen": "补集 Aᶜ",
+        "sectionA": "A部分 · 交集（∩）与并集（∪）",
+        "sectionB": "B部分 · 差集（\\）与补集（ᶜ）",
+        "q1": {
+          "badge": "基础",
+          "pre": "已知",
+          "dan": "和",
+          "instruction": "求："
+        },
+        "q2": {
+          "badge": "集合描述法",
+          "pre": "已知",
+          "dan": "和",
+          "primaDef": "其中x为质数",
+          "ganjilDef": "其中x为奇数",
+          "instrPre": "求",
+          "instrDan": "和"
+        },
+        "q3": {
+          "badge": "公式",
+          "pre": "已知",
+          "instrPre": "使用公式",
+          "instrMid": "求"
+        },
+        "q4": {
+          "badge": "全国考试题型",
+          "pre": "已知",
+          "instrPre": "求",
+          "instrPost": "的值。"
+        },
+        "q5": {
+          "badge": "性质",
+          "instruction": "根据交集与并集的运算性质，判断哪些陈述正确！"
+        },
+        "q6": {
+          "badge": "差集",
+          "pre": "已知",
+          "dan": "和",
+          "instruction": "求："
+        },
+        "q7": {
+          "badge": "补集",
+          "pre": "已知",
+          "dan": "和",
+          "instruction": "求："
+        },
+        "q8": {
+          "badge": "全国计算机化评估",
+          "pre": "已知",
+          "instruction": "求："
+        },
+        "q9": {
+          "badge": "学业能力测试",
+          "pre": "已知",
+          "instrPre": "求",
+          "instrMid": "并验证",
+          "instrPost": ""
+        },
+        "q10": {
+          "badge": "德摩根定律",
+          "pre": "已知",
+          "instruction": "验证德摩根定律："
+        },
+        "title": "集合运算",
+        "grade": "七年级",
+        "topicName": "集合",
+        "backBtn": "返回集合",
+        "sectionC": "C部分 · 应用题与高阶思维",
+        "q11": {
+          "badge": "实际应用",
+          "intro": "一个班有35名学生。课外活动调查显示：17人参加童子军活动，20人参加艺术活动，8人两项都参加。",
+          "itemA": "(a) 只参加童子军活动的有多少人？",
+          "itemB": "(b) 只参加艺术活动的有多少人？",
+          "itemC": "(c) 两项活动都没参加的有多少人？",
+          "itemD": "(d) 为此情境画出维恩图！"
+        },
+        "q12": {
+          "badge": "全国考试 2021",
+          "intro": "50名居民中，30人有摩托车，28人有汽车，12人两种车都有。",
+          "question": "<a>既没有摩托车也没有汽车</a>的有多少人？"
+        },
+        "q13": {
+          "badge": "求 x",
+          "pre": "已知",
+          "dan": "和",
+          "midPre": "不属于",
+          "midPost": "的元素个数为7。",
+          "instruction": "求"
+        },
+        "q14": {
+          "badge": "综合运算",
+          "pre": "已知",
+          "instruction": "求："
+        },
+        "q15": {
+          "badge": "高阶思维",
+          "intro": "某城市调查了1000名居民的水果食用情况：",
+          "b1": "600人吃苹果",
+          "b2": "500人吃橙子",
+          "b3": "400人吃芒果",
+          "b4": "250人吃苹果和橙子",
+          "b5": "200人吃苹果和芒果",
+          "b6": "150人吃橙子和芒果",
+          "b7": "100人三种水果都吃",
+          "itemA": "(a) 至少吃一种水果的有多少人？",
+          "itemB": "(b) 一种水果都不吃的有多少人？",
+          "itemC": "(c) 只吃苹果的有多少人？"
+        }
+      },
+      "diagramVenn": {
+        "grade": "七年级",
+        "tagNationalExam": "全国考试",
+        "tagAcademicTest": "学业能力测试",
+        "tagComputerAssessment": "全国计算机化评估",
+        "diagramTwoSetsLabel": "两个集合的维恩图",
+        "diagramThreeSetsLabel": "三个集合的维恩图",
+        "diagramSurveyLabel": "调查结果的维恩图",
+        "onlyA": "仅 A",
+        "onlyB": "仅 B",
+        "onlyC": "仅 C",
+        "surveyUniversalLabel": "全集 S（40 名学生）",
+        "surveyMathLabel": "数学",
+        "surveyScienceLabel": "科学",
+        "title": "维恩图",
+        "topic": "集合",
+        "backBtn": "返回集合",
+        "tipTitle": "如何阅读维恩图",
+        "tipItem1": "矩形 = 全集（S）",
+        "tipItem2": "圆形 = 一个集合",
+        "tipIrisan": "交集 = ",
+        "tipLuar": "圆外但在 S 内 = 外部",
+        "sectionA": "A 部分 · 读取维恩图",
+        "sectionB": "B 部分 · 文字题",
+        "sectionC": "C 部分 · 综合应用",
+        "q1": {
+          "badge": "补全",
+          "pre": "根据以下数据补全维恩图：",
+          "lalu": "然后求出："
+        },
+        "q2": {
+          "badge": "读取",
+          "pre": "根据上方的维恩图，求出：",
+          "itemG": "不属于 A 或 B 的 S 中元素"
+        },
+        "q3": {
+          "badge": "全国考试题型",
+          "diketahui": "已知",
+          "post": "画出维恩图并求出"
+        },
+        "q4": {
+          "badge": "计算",
+          "pre": "根据维恩图：",
+          "tentukan": "求出：",
+          "itemBPre": "只属于 ",
+          "itemBPost": " 的元素个数",
+          "itemDPre": "既不属于 ",
+          "itemDMid": " 也不属于 ",
+          "itemDPost": " 的元素个数"
+        },
+        "q5": {
+          "badge": "求解",
+          "pre": "已知",
+          "setA": "= 小于 15 的质数组成的集合",
+          "setB": "= 小于 12 的奇数组成的集合",
+          "tentukan": "求出：",
+          "itemDPre": "S 中不属于 ",
+          "itemDPost": " 的元素个数"
+        },
+        "q6": {
+          "badge": "调查",
+          "instruction": "40 名学生中，25 人喜欢数学，20 人喜欢科学，8 人两者都喜欢。补全上方的维恩图，并求出<strong>两者都不喜欢</strong>的学生人数！"
+        },
+        "q7": {
+          "badge": "全国计算机化评估",
+          "pre": "一个有 50 人的家庭中：30 人有安卓手机，25 人有 iPhone，10 人两种手机都有。画出维恩图并求出：",
+          "subA": "只有安卓手机的人有多少？",
+          "subB": "完全没有手机的人有多少？"
+        },
+        "q8": {
+          "badge": "三个群体",
+          "data": "在 60 名比赛参与者中：30 人参加跑步，25 人参加游泳，20 人参加骑行。10 人参加跑步和游泳，8 人参加游泳和骑行，7 人参加跑步和骑行，4 人参加全部三项。",
+          "tentukan": "求出以下参与者人数：",
+          "itemA": "只参加 1 项比赛",
+          "itemB": "恰好参加 2 项比赛",
+          "itemC": "一项比赛也没参加"
+        },
+        "q9": {
+          "badge": "全国考试 2021",
+          "pre": "根据维恩图，已知",
+          "post": "求出"
+        },
+        "q10": {
+          "badge": "学业能力测试",
+          "instruction": "一项针对 100 名受访者的调查显示：60 人喜欢咖啡，50 人喜欢茶，20 人两者都喜欢。既不喜欢咖啡也不喜欢茶的受访者占百分之几？"
+        },
+        "q11": {
+          "badge": "情境题",
+          "pre": "统计了 30 名学生的考试成绩。结果：18 人数学及格，22 人印度尼西亚语及格，12 人两科都及格。画出该情境的维恩图并求出：",
+          "subA": "只有数学及格的有多少人？",
+          "subB": "两科都不及格的有多少人？"
+        },
+        "q12": {
+          "badge": "高阶思维",
+          "instruction": "80 名展览参观者中：45 人看了绘画，40 人看了雕塑，25 人两者都看了。随机选一名参观者，其<strong>只看了雕塑</strong>的概率是多少？"
+        },
+        "q13": {
+          "badge": "求集合元素",
+          "pre": "已知",
+          "dan": "和",
+          "post": "求出"
+        },
+        "q14": {
+          "badge": "全国考试 2022",
+          "pre": "7C 班有 45 名学生。调查结果：30 人喜欢运动，28 人喜欢艺术，",
+          "mid": "人两者都喜欢。如果有 5 人两者都不喜欢，求",
+          "end": "的值！"
+        },
+        "q15": {
+          "badge": "高阶思维 · 三个集合",
+          "intro": "100 名初中生中：",
+          "b1": "55 人喜欢音乐",
+          "b2": "48 人喜欢运动",
+          "b3": "42 人喜欢阅读",
+          "b4": "22 人喜欢音乐和运动",
+          "b5": "20 人喜欢运动和阅读",
+          "b6": "18 人喜欢音乐和阅读",
+          "b7": "10 人三者都喜欢",
+          "subA": "画出维恩图！",
+          "subB": "三项活动都不喜欢的学生有多少人？"
+        }
+      },
+      "pengertianKeanggotaan": {
+        "title": "集合的定义与元素",
+        "grade": "七年级",
+        "tagNationalExam": "全国考试",
+        "tagAcademicTest": "学业能力测试",
+        "tagComputerAssessment": "全国计算机化评估",
+        "topic": "集合",
+        "backBtn": "返回集合",
+        "notasiTitle": "重要符号",
+        "notasi1": "a 是集合 A 的元素",
+        "notasi2": "a 不是集合 A 的元素",
+        "notasi3": "集合 A 的元素个数",
+        "sectionA": "A 部分 · 识别集合元素",
+        "sectionB": "B 部分 · 表示元素归属",
+        "sectionC": "C 部分 · 应用与推理",
+        "q1": {
+          "badge": "定义",
+          "instruction": "下列集合中，哪些是明确的<strong>集合</strong>，哪些不是？请说明理由！",
+          "itemA": "7A 班中个子高的学生",
+          "itemB": "小于 10 的质数",
+          "itemC": "美味的食物",
+          "itemD": "字母表中的元音字母"
+        },
+        "q2": {
+          "badge": "集合元素",
+          "pre": "已知",
+          "post": "判断下列每个命题的正误！"
+        },
+        "q3": {
+          "badge": "列举元素",
+          "instruction": "用列举元素的方法表示下列集合！",
+          "itemA": "= 1 与 15 之间的偶数组成的集合",
+          "itemB": "= 24 的因数组成的集合",
+          "itemC": "= 单词“数学”（SHUXUE）的字母组成的集合"
+        },
+        "q4": {
+          "badge": "元素个数",
+          "instruction": "求下列集合的 n(A)！",
+          "itemB": "= 小于 20 的质数组成的集合",
+          "itemC": "= 拼音“JIHE”（集合）中的辅音字母组成的集合"
+        },
+        "q5": {
+          "badge": "全国考试题型",
+          "pre": "已知",
+          "midPre": "集合",
+          "midPost": "的元素为……"
+        },
+        "q6": {
+          "badge": "描述法 → 列举法",
+          "pre": "集合",
+          "mid": "列出",
+          "and": "的所有元素，并求"
+        },
+        "q7": {
+          "badge": "列举法 → 描述法",
+          "pre": "将集合",
+          "post": "改写成集合描述法！"
+        },
+        "q8": {
+          "badge": "全国计算机化评估",
+          "pre": "观察集合",
+          "mid": "（单词“PLANET”中的字母，不重复）。",
+          "post": "下列哪项陈述正确？"
+        },
+        "q9": {
+          "badge": "倍数与因数",
+          "instruction": "求出下列集合的元素，并计算所有元素的和！",
+          "itemA": "= 10 与 40 之间的 4 的倍数组成的集合",
+          "itemB": "= 24 和 36 的公因数组成的集合"
+        },
+        "q10": {
+          "badge": "学业能力测试",
+          "pre": "已知",
+          "post1": "求集合",
+          "post2": "的元素及"
+        },
+        "q11": {
+          "badge": "情境题",
+          "part1": "7B 班有 32 名学生。喜欢篮球的学生的出勤编号为 3、6、9、12、15、18、21、24、27 和 30。",
+          "part2Pre": "用集合描述法表示篮球爱好者的集合，并求出其",
+          "part2Post": "！"
+        },
+        "q12": {
+          "badge": "数集",
+          "pre": "已知集合",
+          "mid": "求",
+          "post": "中包含下列数的子集：",
+          "itemA": "奇数",
+          "itemB": "质数",
+          "itemC": "同时是 2 和 3 的倍数"
+        },
+        "q13": {
+          "badge": "全国考试 2020",
+          "instruction": "40 名学生中，25 人喜欢数学，20 人喜欢科学，10 人两者都喜欢。<strong>数学和科学都不喜欢</strong>的学生有多少人？"
+        },
+        "q14": {
+          "badge": "推理",
+          "set": "集合",
+          "has": "有",
+          "jika": "如果",
+          "berapakah": "的可能取值有哪些"
+        },
+        "q15": {
+          "badge": "高阶思维",
+          "intro": "对书店的 50 名访客进行调查，得到以下数据：",
+          "bullet1": "30 人购买了数学书",
+          "bullet2": "25 人购买了科学书",
+          "bullet3": "12 人两种书都买了",
+          "subA": "只买数学书的有多少人？",
+          "subB": "两种书都没买的有多少人？",
+          "subCPre": "如果又有 2 名访客只买了科学书，那么现在",
+          "subCSuffix": "是多少？"
+        }
+      },
+      "menyatakanHimpunan": {
+        "sectionA": "A 部分 · 集合的表示方法",
+        "sectionB": "B 部分 · 空集与全集",
+        "tipTitle": "集合的表示方法",
+        "tipM1": "1. 列举法",
+        "tipM2": "2. 描述法",
+        "tipM3": "3. 文字描述",
+        "tipM3Desc": "A = 1–5 的自然数组成的集合",
+        "tipOr": "或",
+        "tipEmpty": "= 空集（没有元素）",
+        "emptySetTitle": "空集",
+        "universalSetTitle": "全集",
+        "diagramLabel": "空集和全集示意图",
+        "q1": {
+          "badge": "三种方法",
+          "introPre": "集合",
+          "introMid": "是介于",
+          "introMid2": "和",
+          "introMid3": "之间的整数集合，请用",
+          "bold": "三种方法",
+          "introEnd": "（列举法、描述法和文字描述）表示！"
+        },
+        "q2": {
+          "badge": "列举法",
+          "instrPre": "将下列集合改写为",
+          "bold": "列举法",
+          "instrEnd": "！",
+          "textA": "是大于 10 且小于 30 的质数",
+          "textB": "是完全平方数",
+          "textC": "能被 6 整除"
+        },
+        "q3": {
+          "badge": "描述法",
+          "instrPre": "将下列集合改写为",
+          "bold": "描述法",
+          "instrEnd": "！"
+        },
+        "q4": {
+          "badge": "全国考试题型",
+          "instrPre": "集合",
+          "instrMid": "下列说法中",
+          "bold": "正确",
+          "instrEnd": "的是……"
+        },
+        "q5": {
+          "badge": "文字描述",
+          "instrPre": "用描述法表示集合",
+          "instrMid": "并求",
+          "instrEnd": "！",
+          "days": "星期一，星期二，星期三，星期四，星期五，星期六，星期日"
+        },
+        "q6": {
+          "badge": "空集",
+          "instrPre": "判断下列哪个集合是",
+          "bold": "空集",
+          "instrEnd": "！",
+          "textA": "是大于 5 的偶质数",
+          "textD": "是有 32 天的月份"
+        },
+        "q7": {
+          "badge": "全集",
+          "instruction": "为下列每个集合写出一个合适的全集示例！",
+          "itemBColors": "红色、黄色、蓝色",
+          "itemCAnimals": "狗、猫、牛、山羊"
+        },
+        "q8": {
+          "badge": "全国计算机化评估",
+          "instrPre": "已知全集",
+          "instrMid": "和集合",
+          "instrMid2": "求",
+          "instrMid3": "关于",
+          "instrEnd": "的补集！"
+        },
+        "q9": {
+          "badge": "判断正误",
+          "instrPre": "判断下列说法是",
+          "boldA": "正确",
+          "instrMid": "还是",
+          "boldB": "错误",
+          "instrEnd": "！",
+          "itemAPre": "空集是",
+          "itemC": "全集是包含当前讨论中所有集合的集合",
+          "itemDPost": "是空集"
+        },
+        "q10": {
+          "badge": "学业能力测试",
+          "pre": "已知全集",
+          "diketahui": "，其中",
+          "aDef": "为质数集合，",
+          "dan": "且",
+          "bDef": "为 3 的倍数集合。",
+          "post": "求：",
+          "komplemen": "补集"
+        },
+        "title": "集合的表示、空集与全集",
+        "grade": "七年级",
+        "tagNationalExam": "全国考试",
+        "tagAcademicTest": "学业能力测试",
+        "tagComputerAssessment": "全国计算机化评估",
+        "topicName": "集合",
+        "backBtn": "返回集合",
+        "sectionC": "C 部分 · 应用与问题解决",
+        "q11": {
+          "badge": "情境题",
+          "instruction": "在一个班级里，老师请学生说出自己的出生月份。请写出合适的全集，并根据此情境判断空集（例如，出生在第 13 个月的学生组成的集合）！"
+        },
+        "q12": {
+          "badge": "全国考试 2019",
+          "diketahui": "已知",
+          "textA": "是 12 的因数",
+          "textB": "是偶数",
+          "tentukan": "求："
+        },
+        "q13": {
+          "badge": "等势",
+          "introPre": "集合",
+          "dan": "和",
+          "instrMid": "判断",
+          "instrEnd": "是否等势，并说明理由！它们是否相等（是同一个集合）？"
+        },
+        "q14": {
+          "badge": "构造集合",
+          "instruction": "Alex 的作业是根据学校科目构造 3 个不同的集合。请用描述法写出 3 个集合，并分别写出它们的全集！"
+        },
+        "q15": {
+          "badge": "高阶思维",
+          "instrPre": "已知全集",
+          "instrMid": "求下列集合，并指出哪些是空集！",
+          "textBulat": "是整数",
+          "textGanjilGenap": "同时是奇数和偶数"
+        }
+      },
+      "himpunanBagian": {
+        "diagramLabel": "子集图",
+        "title": "子集",
+        "grade": "七年级",
+        "topic": "集合",
+        "backBtn": "返回集合",
+        "sectionA": "第A部分 · 判断子集",
+        "sectionB": "第B部分 · 集合之间的关系",
+        "sectionC": "第C部分 · 应用与推理",
+        "infoTitle": "简明定义",
+        "infoB1a": "表示",
+        "infoB1b": "的所有元素都属于",
+        "infoB2": "表示真子集。",
+        "infoB3": "表示空集是任何集合的子集。",
+        "infoB4a": "若",
+        "infoB4b": "有",
+        "infoB4c": "个元素，则子集数为",
+        "q1": {
+          "badge": "判断",
+          "instruction": "判断下列陈述是<true>正确</true>还是<false>错误</false>！"
+        },
+        "q2": {
+          "badge": "列举子集",
+          "instruction": "列举下列每个集合的全部子集。"
+        },
+        "q3": {
+          "badge": "计数",
+          "instruction": "求下列集合的子集个数：",
+          "itemB": "且",
+          "itemCDesc": "是6的因数"
+        },
+        "q4": {
+          "badge": "题库风格",
+          "pre": "已知",
+          "midPre": "有多少个恰含2个元素的子集属于",
+          "midPost": "？"
+        },
+        "q5": {
+          "badge": "幂集",
+          "pre": "已知",
+          "mid": "列举",
+          "post1": "并求",
+          "post2": "。"
+        },
+        "q6": {
+          "badge": "关系",
+          "pre": "已知",
+          "post": "判断下列关系是否成立："
+        },
+        "q7": {
+          "badge": "等价",
+          "pre": "若",
+          "and": "且",
+          "midPre": "则",
+          "midPost": "与之间有什么关系？"
+        },
+        "q8": { "badge": "符号", "pre": "填写", "or": "或", "end": "：" },
+        "q9": {
+          "badge": "子集个数",
+          "pre": "若",
+          "mid": "，除集合",
+          "end": "本身外，能形成多少个真子集？",
+          "itemA": "子集",
+          "itemB": "真子集",
+          "itemC": "空子集",
+          "itemD": "全部子集"
+        },
+        "q10": {
+          "badge": "推理",
+          "pre": "已知",
+          "midPre": "列举",
+          "midPost": "的全部",
+          "end": "。"
+        },
+        "q11": {
+          "badge": "实际应用",
+          "part1Pre": "已知",
+          "part1Post": "等于营养食物集合：{米饭,蔬菜,水果,鱼,鸡蛋}。",
+          "part2": "今天一名学生吃了米饭、蔬菜和水果。",
+          "part3Pre": "将所吃食物表示为集合",
+          "part3Post": "并证明",
+          "end": "。"
+        },
+        "q12": {
+          "badge": "能力测试",
+          "pre": "已知",
+          "post": "有多少个子集属于",
+          "end": "？"
+        },
+        "q13": {
+          "badge": "选择题",
+          "instruction": "选择所有正确陈述：",
+          "itemA": "空集是任何集合的子集。",
+          "itemB": "任何集合都是自身的子集。",
+          "itemC": "若n(A)=3，则集合A有6个子集。",
+          "itemD": "集合A的子集个数为2n(A)。"
+        },
+        "q14": {
+          "badge": "实践测试",
+          "pre": "已知",
+          "and": "且",
+          "s2Pre": "求",
+          "s2Post": "的元素个数！",
+          "s3Pre": "若",
+          "s3Post": "，求"
+        },
+        "q15": {
+          "badge": "高阶题",
+          "instruction": "下列陈述中有一项错误，请找出并说明！"
         }
       }
     },
@@ -688,16 +2447,6 @@
       }
     }
   },
-  "biografi": {
-    "aldi": {
-      "alt": "理科（物理）教师 Aldi Muhammad Lukman, S.Pd.",
-      "badge": "青年教师 · 创意伙伴",
-      "role": "理科（物理）教师",
-      "paragraf1": "衷心感谢青年理科（物理）教师 Aldi Muhammad Lukman, S.Pd.，他以富有创意且出人意料的想法，帮助完善了 NUMATIK 应用。",
-      "paragraf2": "他的想法带来了新的视角，也丰富了学习体验。这次合作让我们看到，创新往往始于敢于想象不同的可能性。",
-      "footer": "感谢您，Aldi 老师"
-    }
-  },
   "themeNames": {
     "dark": "星空",
     "sunset": "晴空",
@@ -814,6 +2563,21 @@
       "quadraticEquations": { "label": "一元二次方程（拓展）" },
       "quadraticFunctions": { "label": "二次函数（拓展）" }
     }
+  },
+  "tentang": {
+    "subtitle": "借助信息与通信技术培养主动数学素养",
+    "desc1": "<boldPrimary>NUMATIK</boldPrimary>是<boldAccent>借助信息与通信技术培养主动数学素养</boldAccent>的缩写，是一款专为弥合数字时代学习挑战而设计的数学教育应用。它秉持提供既有信息量、又有<boldAccent>意义且趣味</boldAccent>的学习体验这一理念而诞生。",
+    "desc2": "NUMATIK 于 <boldPrimary>2026</boldPrimary> 年首次发布，并完全按照<boldAccent>自主课程</boldAccent>开发。应用整合了<boldSecondary>深度学习</boldSecondary>方法，确保学生不仅记住公式，还能深刻、批判且联系实际地理解概念。",
+    "desc3": "NUMATIK 将成为世界各地小学、初中和高中学生的学习伙伴。",
+    "versionLabel": "应用版本",
+    "versionText": "Numatik v2.6",
+    "versionUpdateNote": "内容、功能和界面更新",
+    "versionBadge": "最新",
+    "desktopLabel": "桌面版",
+    "desktopTitle": "浏览器中也可使用！🌐",
+    "desktopDesc": "在笔记本电脑或台式机上打开 <link>www.numatik.app</link>，即可获得更宽广的显示和更佳的学习体验。",
+    "copyright": "第17版 · © 2026 NUMATIK. All rights reserved.",
+    "backToMenu": "← 返回菜单"
   },
   "fastCalcMenu": {
     "title": "快速计算",

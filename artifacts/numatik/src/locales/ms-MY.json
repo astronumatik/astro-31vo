@@ -39,7 +39,319 @@
     "zh-CN": "简体中文",
     "ru": "Русский"
   },
+  "desktopAvailableText": "Turut tersedia pada desktop melalui www.numatik.app",
+  "languageContinueText": "Terus ke Menu Utama",
   "learningWelcome": "Selamat belajar!",
+  "kritikSaran": {
+    "eyebrow": "SUARA PENGGUNA",
+    "pageTitle": "Kritik & Cadangan",
+    "intro": "Maklum balas anda membantu NUMATIK berkembang menjadi ruang pembelajaran matematik yang lebih menyeronokkan, mesra dan bermanfaat.",
+    "formEyebrow": "KOTAK MAKLUM BALAS",
+    "formTitle": "Ceritakan idea anda",
+    "formDescription": "Sampaikan pengalaman, masalah atau idea yang ingin anda lihat dalam NUMATIK.",
+    "messageLabel": "Mesej atau cadangan",
+    "placeholder": "Tulis kritik, cadangan atau idea anda di sini...",
+    "emailNote": "Mesej akan dibuka dalam aplikasi e-mel.",
+    "sendEmail": "Kirim melalui E-mel",
+    "recipientNote": "E-mel penerima:",
+    "ideasTitle": "Maklum balas yang boleh anda kongsi",
+    "ideasIntro": "Setiap catatan kecil membantu kami memperbaiki pengalaman pembelajaran.",
+    "ideaExperience": "Pengalaman pembelajaran yang boleh diperbaiki",
+    "ideaIssue": "Masalah atau bahagian yang mengelirukan",
+    "ideaFeature": "Idea ciri, bahan atau aktiviti baharu",
+    "thankYou": "Terima kasih kerana membantu menjadikan NUMATIK lebih baik.",
+    "emailSubject": "Kritik & Cadangan NUMATIK"
+  },
+  "chatAI": {
+    "backToMenu": "← Kembali ke Menu",
+    "robotSubtitle": "Robot Angkasawan Matematik Anda 🚀",
+    "newChat": "Mulakan perbualan baharu",
+    "welcomeHeading": "Hai, Rakan Numatik!",
+    "welcomeDesc": "Tanya apa sahaja tentang matematik — saya akan menerangkan langkah demi langkah dengan cara yang menyeronokkan!",
+    "popularTopics": "🔥 Topik Popular",
+    "youLabel": "ANDA",
+    "thinking": "Sedang mengira...",
+    "tip": "Tekan Enter untuk menghantar • Shift+Enter untuk baris baharu",
+    "uploadTitle": "Muat naik gambar atau fail",
+    "placeholder": "Tanya apa sahaja tentang matematik... 🌟",
+    "stopRecording": "Hentikan rakaman",
+    "startRecording": "Hantar mesej menggunakan suara",
+    "listening": "Sedang mendengar... sila bercakap sekarang!",
+    "noVoiceSupport": "Pelayar anda belum menyokong input suara. Cuba Chrome! 🎤",
+    "analyzeImage": "Tolong analisis gambar ini:",
+    "fileAttached": "Fail dilampirkan:",
+    "attachment": "Lampiran",
+    "noResponse": "Maaf, tiada respons daripada pelayan.",
+    "errorMsg": "Oops! 😅 Ralat sambungan berlaku. Cuba lagi ya, Rakan Numatik! 🚀",
+    "welcomeMsg": "Halo, Rakan Numatik! 🚀 Saya NUMATIK AI, pembantu matematik pintar anda di galaksi ini! ✨\n\nSaya sedia membantu anda belajar matematik dengan cara yang menyeronokkan dan mudah difahami. Apa yang ingin anda tanya hari ini? 😊",
+    "quickTopics": [
+      {
+        "label": "Pecahan 🍕",
+        "prompt": "Tolong terangkan cara menjumlahkan pecahan dengan penyebut berbeza!"
+      },
+      {
+        "label": "Persamaan Linear 📐",
+        "prompt": "Bagaimana menyelesaikan persamaan linear satu pemboleh ubah?"
+      },
+      {
+        "label": "Pythagoras 📏",
+        "prompt": "Terangkan teorem Pythagoras dan berikan contoh soalan!"
+      },
+      {
+        "label": "Luas Bentuk Dua Dimensi 📦",
+        "prompt": "Apakah formula luas bentuk dua dimensi yang perlu saya hafal?"
+      },
+      {
+        "label": "Statistik 📊",
+        "prompt": "Bagaimana mengira min, median dan mod daripada data yang diberikan?"
+      },
+      {
+        "label": "Darab Pantas ⚡",
+        "prompt": "Adakah trik khas untuk mendarab nombor besar dengan cepat?"
+      }
+    ]
+  },
+  "biografi": {
+    "pageTitle": "BIOGRAFI PEMBANGUN",
+    "labelNama": "NAMA",
+    "labelNegara": "NEGARA",
+    "labelWebsite": "LAMAN SESAWANG",
+    "labelSosmed": "Ikuti Media Sosial Saya:",
+    "labelPesan": "PESAN DARIPADA PEMBANGUN",
+    "country": "Indonesia",
+    "pesanSubtitle": "🌍 Untuk Semua Pelajar di Seluruh Dunia",
+    "pesanIsi": "\"Halo, pelajar-pelajar hebat di seluruh dunia. Aplikasi ini direka khas supaya matematik terasa lebih dekat dan mesra untuk anda. Ingat, tidak ada orang yang 'bodoh' dalam matematik; hanya ada orang yang belum berlatih dengan cukup. Selamat meneroka, jangan takut melakukan kesilapan, kerana daripada kesilapanlah kita belajar!\"",
+    "kembali": "← Kembali ke Menu",
+    "kelompokA2": {
+      "badge": "Inspirasi Pertama · Guru Penggerak Angkatan 10",
+      "fasilitator": "Fasilitator",
+      "pembimbing": "Pembimbing (Pengajar Praktik)",
+      "anggota": "Anggota & Rakan",
+      "paragraf1": "Setinggi-tinggi penghargaan kepada <orange>Kelompok A2 Guru Penggerak Angkatan 10</orange> — sebuah kelompok luar biasa yang menjadi <amber>inspirasi pertama</amber> kelahiran aplikasi NUMATIK.",
+      "kutipan": "\"Daripada sebuah kelompok kecil yang penuh semangat, lahirlah sebuah aplikasi yang berharap dapat menggerakkan ribuan pelajar.\"",
+      "motto": "\"Tergerak, Bergerak, dan Menggerakkan\"",
+      "tag1": "🌱 Inspirasi Pertama",
+      "tag2": "🔥 Semangat Bergerak",
+      "tag3": "🤝 Kebersamaan",
+      "tag4": "🏆 Guru Penggerak",
+      "footer": "TERIMA KASIH, KELOMPOK A2 GURU PENGGERAK ANGKATAN 10"
+    },
+    "wandri": {
+      "badge": "Guru Inspiratif · Mentor IT",
+      "paragraf1": "Setinggi-tinggi penghargaan saya kepada <cyan>Bapak Wandri, S.Pd., Gr.</cyan> — rakan dan guru yang dengan dedikasi, kesabaran, serta keikhlasan telah membuka cakrawala pengetahuan dalam bidang <accent>Teknologi Maklumat dan Komunikasi</accent>.",
+      "paragraf2": "Beliau sabar mengajar <cyan>pengaturcaraan</cyan> dari asas dan membantu menyusun serta membina <accent>kerangka awal aplikasi NUMATIK</accent>, asas yang menjadi tulang belakang aplikasi ini hingga kini.",
+      "paragraf3": "Ilmu, pandangan, dan semangat yang dikongsikan beliau menjadi asas kukuh lahirnya aplikasi <primary>NUMATIK</primary>.",
+      "kutipan": "\"Guru sejati bukan sahaja mengajar ilmu, tetapi menyalakan cahaya semangat dalam diri muridnya.\"",
+      "tag1": "💡 Inspirasi",
+      "tag2": "🤝 Kolaborasi",
+      "tag3": "📚 Ilmu TIK",
+      "tag4": "🌟 Dedikasi",
+      "footer": "TERIMA KASIH SEBANYAK-BANYAKNYA, CIKGU WANDRI"
+    },
+    "aldi": {
+      "alt": "Aldi Muhammad Lukman, S.Pd., guru sains (fizik)",
+      "badge": "Guru Muda · Rakan Kreatif",
+      "role": "Guru Sains (Fizik)",
+      "paragraf1": "Setinggi-tinggi penghargaan kepada Aldi Muhammad Lukman, S.Pd., guru muda sains (fizik), atas idea-idea kreatif dan tidak terduga yang turut membantu menambah baik aplikasi NUMATIK.",
+      "paragraf2": "Idea beliau membawa perspektif baharu dan memperkayakan pengalaman pembelajaran. Kerjasama ini mengingatkan kita bahawa inovasi sering bermula dengan keberanian membayangkan pelbagai kemungkinan.",
+      "footer": "TERIMA KASIH, CIKGU ALDI"
+    }
+  },
+  "formulas": {
+    "title": "KUMPULAN FORMULA",
+    "subtitle": "Matematik Menengah — Lengkap & Berstruktur",
+    "suffixKategori": "Kategori",
+    "suffixRumus": "Formula",
+    "searchPlaceholder": "Cari formula atau kategori...",
+    "allGroups": "Semua",
+    "noResults": "Tiada formula yang sepadan dengan \"{{query}}\"",
+    "colName": "Nama Formula",
+    "colFormula": "Formula",
+    "colDesc": "Penerangan",
+    "backToMenu": "← Kembali ke Menu",
+    "groups": {
+      "numerasi": "Nombor & Operasi",
+      "aljabar-fungsi": "Algebra & Fungsi",
+      "geometri": "Geometri & Pengukuran",
+      "statistika-peluang": "Statistik & Kebarangkalian"
+    },
+    "categories": {
+      "bilangan": "Nombor",
+      "fpb-kpk": "FSTB dan GSTK",
+      "pecahan": "Pecahan",
+      "perbandingan": "Nisbah",
+      "aljabar": "Algebra",
+      "plsv": "Persamaan Linear",
+      "fungsi": "Relasi dan Fungsi",
+      "persamaan-garis": "Persamaan Garis Lurus",
+      "aritmetika-sosial": "Aritmetik Sosial",
+      "sudut-garis": "Garis dan Sudut",
+      "segitiga": "Segi Tiga",
+      "segiempat": "Segi Empat",
+      "lingkaran": "Bulatan",
+      "brsd": "Bentuk Tiga Dimensi Bersisi Datar",
+      "brsl": "Bentuk Tiga Dimensi Bersisi Melengkung",
+      "kesebangunan": "Keserupaan",
+      "transformasi": "Penjelmaan Geometri",
+      "statistika": "Statistik",
+      "peluang": "Kebarangkalian",
+      "pola-bilangan": "Pola Nombor",
+      "persamaan-kuadrat": "Persamaan Kuadratik"
+    }
+  },
+  "materiMatematika": {
+    "title": "BUKU MATEMATIK ANIMASI",
+    "subtitle": "Pilih tingkatan untuk mempelajari bahan matematik",
+    "grade7": "TINGKATAN 1",
+    "grade8": "TINGKATAN 2",
+    "grade9": "TINGKATAN 3",
+    "grade7desc": "Buku Matematik Animasi Tingkatan 1",
+    "grade8desc": "Buku Matematik Animasi Tingkatan 2",
+    "grade9desc": "Buku Matematik Animasi Tingkatan 3",
+    "study": "BELAJAR",
+    "backToMenu": "Kembali ke Menu",
+    "kelas7Title": "BUKU MATEMATIK ANIMASI - TINGKATAN 1",
+    "kelas8Title": "BUKU MATEMATIK ANIMASI - TINGKATAN 2",
+    "kelas9Title": "BUKU MATEMATIK ANIMASI - TINGKATAN 3",
+    "topicSubtitle": "Pilih topik untuk mempelajari bahan",
+    "backToAnimatedBook": "Kembali ke Buku Matematik Animasi",
+    "topics": {
+      "kelas7": {
+        "bilanganBulat": "INTEGER",
+        "pecahan": "PECAHAN",
+        "aljabar": "ALGEBRA",
+        "plsvPtlsv": "PERSAMAAN DAN PERTIDAKSAMAAN LINEAR SATU PEMBOLEH UBAH",
+        "perbandingan": "NISBAH",
+        "aritmetikaSosial": "ARITMETIK SOSIAL",
+        "garisDanSudut": "GARIS DAN SUDUT",
+        "segitigaDanSegiempat": "SEGITIGA DAN SEGI EMPAT",
+        "himpunan": "SET (PENGAYAAN)"
+      },
+      "kelas8": {
+        "polaBilangan": "POLA NOMBOR",
+        "koordinatKartesius": "KOORDINAT CARTESIAN",
+        "relasiFungsi": "RELASI DAN FUNGSI",
+        "spldv": "SISTEM PERSAMAAN LINEAR DUA PEMBOLEH UBAH",
+        "persamaanGarisLurus": "PERSAMAAN GARIS LURUS",
+        "teoremaPythagoras": "TEOREM PYTHAGORAS",
+        "lingkaran": "BULATAN",
+        "garisSinggungLingkaran": "TANGEN BULATAN (PENGAYAAN)",
+        "bangunRuangSisiDatar": "BENTUK TIGA DIMENSI BERSISI DATAR"
+      },
+      "kelas9": {
+        "bilanganBerpangkat": "INDEKS DAN PUNCA",
+        "kesebangunan": "KESERUPAAN DAN KEKONGRUENAN",
+        "transformasiGeometri": "PENJELMAAN GEOMETRI",
+        "bangunRuangSisiLengkung": "BENTUK TIGA DIMENSI BERSISI MELENGKUNG",
+        "statistika": "STATISTIK",
+        "peluang": "KEBARANGKALIAN",
+        "persamaanKuadrat": "PERSAMAAN KUADRATIK (PENGAYAAN)",
+        "fungsiKuadrat": "FUNGSI KUADRATIK (PENGAYAAN)"
+      }
+    }
+  },
+  "gameArena": {
+    "subtitle": "Pilih tingkatan untuk bermain permainan matematik",
+    "playBtn": "MAIN",
+    "backToMenu": "Kembali ke Menu",
+    "kelas7Desc": "Permainan matematik Tingkatan 1",
+    "kelas8Desc": "Permainan matematik Tingkatan 2",
+    "kelas9Desc": "Permainan matematik Tingkatan 3",
+    "kelas7Title": "NUMATIK GAMEZ - TINGKATAN 1",
+    "kelas8Title": "NUMATIK GAMEZ - TINGKATAN 2",
+    "kelas9Title": "NUMATIK GAMEZ - TINGKATAN 3",
+    "chooseTopic": "Pilih topik untuk bermain",
+    "backToArena": "Kembali ke NUMATIK GAMEZ",
+    "umumTitle": "ARENA PERMAINAN — AM",
+    "umumSubtitle": "Permainan seronok untuk semua peringkat!",
+    "newBadge": "BAHARU",
+    "backToKelas7": "Kembali ke Tingkatan 1",
+    "backToKelas8": "Kembali ke Tingkatan 2",
+    "backToKelas9": "Kembali ke Tingkatan 3",
+    "kelas7Label": "Tingkatan 1",
+    "kelas8Label": "Tingkatan 2",
+    "kelas9Label": "Tingkatan 3",
+    "kelas7ArenaLabel": "Tingkatan 1 · NUMATIK GAMEZ",
+    "kelas8ArenaLabel": "Tingkatan 2 · NUMATIK GAMEZ",
+    "kelas9ArenaLabel": "Tingkatan 3 · NUMATIK GAMEZ",
+    "meteorTagline": "Tembak meteor yang betul · Kumpul bintang!",
+    "fiveQuestions": "5 SOALAN",
+    "meteorShooting": "Tembak Meteor",
+    "comingSoonText": "Sedang disediakan...",
+    "lvl": "TAHAP",
+    "stage": "Peringkat",
+    "soonBadge": "SEGERA",
+    "playShort": "MAIN!",
+    "countdownLabel": "SOALAN DALAM",
+    "livesLabel": "NYAWA",
+    "quizHeader": "SOALAN MATEMATIK",
+    "correctFeedback": "BETUL! Teruskan bermain!",
+    "wrongFeedback": "Salah! Nyawa tinggal: {{count}}",
+    "questionCounter": "Soalan {{asked}} · Betul: {{score}}",
+    "gameOverTitle": "NYAWA HABIS!",
+    "gameOverDesc": "Semua nyawa kuiz telah habis.",
+    "totalQuestions": "Jumlah Soalan",
+    "correctAnswers": "Jawapan Betul",
+    "wrongAnswers": "Jawapan Salah",
+    "backToMenuOverlay": "Kembali ke Menu",
+    "tryAgainBtn": "Cuba Lagi (Tetapkan Semula Nyawa)",
+    "howToPlay": "CARA BERMAIN",
+    "backBtn": "Kembali",
+    "homeBtn": "Laman Utama",
+    "chooserTagline": "Pilih permainan kegemaran anda untuk berlatih {{topic}}!",
+    "subNotFoundTitle": "Subtopik tidak ditemui",
+    "subNotFoundDesc": "Subtopik ini belum tersedia dalam NUMATIK GAMEZ.",
+    "gameVariantBack": "← Kembali",
+    "gameNotFoundTitle": "Permainan tidak ditemui",
+    "gameNotFoundDesc": "Halaman ini belum tersedia.",
+    "variantNotFoundTitle": "Permainan tidak dikenali",
+    "variantNotFoundDesc": "Varian \"{{variant}}\" tidak tersedia.",
+    "backToPickGame": "Kembali ke Pilihan Permainan",
+    "game_tetris": "Tetris NUMATIK",
+    "game_tetrisDesc": "Susun blok berwarna, kumpulkan skor tertinggi dan naikkan tahap!",
+    "game_lariMat": "Larian Matematik",
+    "game_lariMatDesc": "Lompat dan elak rintangan! Jawab soalan untuk mata bonus!",
+    "game_flappyRocket": "Roket Flappy",
+    "game_flappyRocketDesc": "Terbangkan roket melalui pintu neon! Pintu emas = soalan bonus + perisai!",
+    "game_snakeMat": "Ular Matematik",
+    "game_snakeMatDesc": "Halakan ular kepada jawapan betul! Salah → mengecil, betul → lebih pantas!",
+    "game_galaksiTempur": "Pertempuran Galaksi",
+    "game_galaksiTempurDesc": "Tembak kapal musuh dan jawab soalan matematik yang muncul",
+    "game_tembakTank": "Tembak Tank!",
+    "game_tembakTankDesc": "Tank anda lawan tank musuh! Tembak tank yang membawa jawapan betul dan elakkan serangan balas!",
+    "game_keretaKoin": "Kereta Syiling Matematik",
+    "game_keretaKoinDesc": "Tukar laluan untuk mengumpul syiling jawapan betul, bina kombo dan elakkan bom neon!",
+    "game_spaceImpact": "Impak Angkasa Matematik",
+    "game_spaceImpactDesc": "Tembak musuh yang membawa jawapan betul! Kumpul peningkatan kuasa dan hadapi gelombang musuh!",
+    "game_meteorPantul": "Pantulan Meteor NUMATIK",
+    "game_meteorPantulDesc": "Pantulkan meteor kepada kristal yang membawa jawapan betul untuk memusnahkannya!",
+    "game_pacMath": "Labah-labah Matematik",
+    "game_pacMathDesc": "Makan semua titik dalam labirin! Cari pelet warna jawapan betul untuk mata besar dan hantu ketakutan!",
+    "game_zumMath": "Zum Matematik",
+    "game_zumMathDesc": "Tembak bola berwarna dari meriam! Padankan 3+ bola dengan warna sama. Warna jawapan betul = BONUS besar!",
+    "variant_meteor": "Tembak Meteor",
+    "variant_meteorDesc": "Tembak meteor yang mengandungi jawapan betul daripada kapal angkasa anda.",
+    "variant_galaksi": "Pertempuran Galaksi",
+    "variant_galaksiDesc": "Tembak musuh asing dan jawab soalan topik setiap 25 saat untuk mata bonus!",
+    "variant_flappy": "Roket Flappy",
+    "variant_flappyDesc": "Terbangkan roket melalui pintu. Setiap pintu khas = satu soalan!",
+    "variant_tank": "Tembak Tank",
+    "variant_tankDesc": "Lawan tank musuh! Jawab soalan bonus untuk ganjaran masa dan mata.",
+    "variant_space": "Impak Angkasa Matematik",
+    "variant_spaceDesc": "Tembak hanya kapal musuh yang dilabel dengan jawapan BETUL!",
+    "variant_turtle": "Lari Kura-kura Matematik",
+    "variant_turtleDesc": "Lari, lompat dan elak! Jawab soalan bonus untuk mata tambahan.",
+    "variant_tetris": "Tetris NUMATIK",
+    "variant_tetrisDesc": "Susun blok supaya tidak bertimbun! Jawab soalan bonus untuk mata tambahan.",
+    "variant_snake": "Ular Matematik",
+    "variant_snakeDesc": "Makan jawapan betul dan elakkan jawapan salah!",
+    "variant_pantul": "Pantulan Meteor NUMATIK",
+    "variant_pantulDesc": "Pantulkan meteor dengan kapal anda dan musnahkan asteroid kristal! Jawab soalan bonus untuk mata besar.",
+    "variant_zum": "Zum Matematik",
+    "variant_zumDesc": "Klik gelembung jawapan betul sebelum jatuh! Soalan topik muncul setiap 25 saat.",
+    "variant_pac": "Labah-labah Matematik",
+    "variant_pacDesc": "Makan semua titik dan elakkan hantu! Jawab soalan topik setiap 25 saat untuk mata bonus."
+  },
   "nav": {
     "back": "Kembali",
     "next": "Halaman seterusnya",
@@ -47,8 +359,37 @@
     "backToHome": "Skrin Mula"
   },
   "settings": {
+    "title": "Tetapan",
+    "subtitle": "Sesuaikan aplikasi mengikut keinginan anda ✨",
+    "themeSection": "Tema Paparan",
+    "themeDesc": "Pilih tema yang anda suka",
+    "fontSection": "Gaya Fon",
+    "fontDesc": "Fon yang selesa untuk belajar",
     "musicOn": "🎵 Muzik sedang dimainkan",
-    "musicOff": "🔕 Muzik dimatikan"
+    "musicOff": "🔕 Muzik dimatikan",
+    "musicSection": "Muzik Latar",
+    "soundSection": "Kesan Bunyi",
+    "soundOn": "🔊 Bunyi butang aktif",
+    "soundOff": "🔇 Bunyi dimatikan",
+    "animationSection": "Animasi",
+    "animationOn": "Animasi latar dan peralihan aktif",
+    "animationOff": "Animasi dimatikan",
+    "languageSection": "Bahasa",
+    "languageDesc": "Bahasa paparan aplikasi",
+    "volumeMusic": "🎚️ Kelantangan Muzik",
+    "volumeSound": "🔉 Kelantangan Kesan Bunyi",
+    "chooseMusic": "🎵 Pilih Muzik",
+    "soundVariant": "🎛️ Variasi Bunyi Butang",
+    "languageOptions": {
+      "id": "Bahasa rasmi aplikasi",
+      "en": "Bahasa antarabangsa",
+      "ms-MY": "Bahasa Melayu Malaysia",
+      "ja": "Bahasa Jepun",
+      "zh-CN": "Bahasa Cina ringkas",
+      "ru": "Bahasa Rusia"
+    },
+    "footerDark": "✨ Mod Angkasa — bintang menemani pembelajaran anda",
+    "footerLight": "🌟 Teruskan semangat belajar hari ini!"
   },
   "exitDialog": {
     "button": "Keluar",
@@ -240,6 +581,10 @@
     }
   },
   "practice": {
+    "breadcrumb": "Latihan Kendiri",
+    "suffixSoal": "Soalan",
+    "enrichmentNote": "📝 Nota Pengayaan",
+    "backToGrade7": "← Kembali ke semua topik",
     "grade7Label": "Tingkatan 1",
     "aljabar": {
       "pengertianUnsur": {
@@ -271,6 +616,1425 @@
           "itemA": "Nyatakan jumlah guli di atas meja dalam bentuk ungkapan algebra!",
           "itemB": "Jika 2 kotak lagi ditambah, tulis ungkapan algebra yang baharu!",
           "itemC": "Jika n = 12, berapakah jumlah guli bagi keadaan (a) dan (b)?"
+        }
+      },
+      "penjumlahanPengurangan": {
+        "pageTitle1": "PENAMBAHAN DAN PENOLAKAN",
+        "pageTitle2": "UNGKAPAN ALGEBRA",
+        "grade": "Tingkatan 1",
+        "subject": "Algebra",
+        "breadcrumb": "Latihan Kendiri",
+        "essayCount": "5 Soalan Esei",
+        "backTo": "← Kembali ke Algebra",
+        "q1": {
+          "tag": "Penyederhanaan",
+          "instruction": "Ringkaskan ungkapan algebra berikut!"
+        },
+        "q2": {
+          "tag": "Perimeter Bentuk",
+          "instruction": "Tentukan perimeter setiap bentuk berikut dalam bentuk ungkapan algebra!",
+          "shapeA": "segi tiga sama kaki",
+          "shapeB": "segi empat tepat"
+        },
+        "q3": {
+          "tag": "Penambahan",
+          "instruction": "Cari hasil tambah:",
+          "and": "dan"
+        },
+        "q4": {
+          "tag": "Operasi P & Q",
+          "introPre": "Diberi ",
+          "introBetween": " dan ",
+          "introMid": ". Tentukan nilai berikut dalam sebutan ",
+          "introAnd": " dan ",
+          "introEnd": "!"
+        },
+        "q5": {
+          "tag": "Kontekstual",
+          "sentence1": "Sebuah bas mini boleh membawa <pass>12 penumpang</pass>, seorang pemandu dan seorang pembantu pemandu dengan berat purata <weight>k kg</weight>.",
+          "sentence2Pre": "Bas mini itu juga membawa bagasi seberat ",
+          "sentence2Post": " kg.",
+          "svgLabel": "12 penumpang · 1 pemandu · 1 pembantu",
+          "busSign": "BAS",
+          "svgBagLabel": "Beg sedang dimasukkan ke dalam ruang bagasi",
+          "itemA": "Nyatakan jumlah berat muatan bas mini (penumpang + bagasi) dalam bentuk ungkapan algebra yang ringkas!",
+          "itemB": "Jika k = 55, berapakah jumlah berat muatan bas mini dalam kg?"
+        }
+      },
+      "perkalian": {
+        "pageTitle": "PENDARABAN UNGKAPAN ALGEBRA",
+        "grade": "Tingkatan 1",
+        "subject": "Algebra",
+        "breadcrumb": "Latihan Kendiri",
+        "essayCount": "8 Soalan Esei",
+        "backTo": "← Kembali ke Algebra",
+        "q1": {
+          "instruction": "Tentukan hasil darab sebutan-sebutan berikut!",
+          "tag": "Monomial × Monomial"
+        },
+        "q2": {
+          "instruction": "Tentukan hasil darab ungkapan-ungkapan algebra berikut!",
+          "tag": "Monomial × Polinomial"
+        },
+        "q3": {
+          "instruction": "Tentukan perimeter setiap bentuk berikut!",
+          "shapeA": "segi empat tepat",
+          "shapeB": "trapezium sama kaki",
+          "tag": "Perimeter Bentuk"
+        },
+        "q4": {
+          "instruction": "Kembangkan hasil darab berikut menggunakan hukum taburan!",
+          "tag": "Binomial × Binomial"
+        },
+        "q5": {
+          "instruction": "Ringkaskan hasil darab berikut!",
+          "tag": "Permudahkan"
+        },
+        "q6": {
+          "instruction": "Tentukan luas segi empat tepat berikut dalam bentuk ungkapan algebra yang dipermudahkan!",
+          "itemA": "Tuliskan luas segi empat tepat itu sebagai hasil darab dua binomial!",
+          "itemB": "Kembangkan dan ringkaskan hasil darabnya!",
+          "itemC": "Jika x = 4, hitung luas segi empat tepat itu dalam unit cm²!",
+          "tag": "Luas Bentuk"
+        },
+        "q7": {
+          "instruction": "Gunakan pola darab khas untuk mengembangkan ungkapan!",
+          "patternWord": "pola",
+          "tag": "Pola Khas"
+        },
+        "q8": {
+          "introPre": "Sebuah kebun berbentuk segi empat tepat. Panjangnya ",
+          "introBetween": " meter dan lebarnya ",
+          "introEnd": " meter.",
+          "itemA": "Nyatakan luas kebun dalam bentuk ungkapan algebra yang dipermudahkan!",
+          "itemB": "Nyatakan perimeter kebun dalam bentuk ungkapan algebra yang dipermudahkan!",
+          "itemC": "Jika n = 5, hitung luas dan perimeter kebun itu!",
+          "tag": "Kontekstual"
+        }
+      },
+      "pembagian": {
+        "pageTitle": "PEMBAHAGIAN UNGKAPAN ALGEBRA",
+        "grade": "Tingkatan 1",
+        "subject": "Algebra",
+        "breadcrumb": "Latihan Kendiri",
+        "essayCount": "8 Soalan Esei",
+        "backTo": "← Kembali ke Algebra",
+        "q1": {
+          "instruction": "Tentukan hasil bahagi sebutan-sebutan berikut!",
+          "tag": "Monomial ÷ Monomial"
+        },
+        "q2": {
+          "instruction": "Tentukan hasil pembahagian berturut-turut berikut!",
+          "tag": "Pembahagian Berturut-turut"
+        },
+        "q3": {
+          "instruction": "Tentukan hasil operasi bercampur berikut!",
+          "tag": "Operasi Bercampur"
+        },
+        "q4": {
+          "instruction": "Tentukan hasil bahagi polinomial berikut!",
+          "tag": "Polinomial ÷ Binomial"
+        },
+        "q5": {
+          "instruction": "Tentukan hasil bahagi polinomial berikut!",
+          "tag": "Polinomial Lanjutan"
+        },
+        "q6": {
+          "instruction": "Luas sebuah segi empat tepat dinyatakan dalam bentuk ungkapan algebra. Tentukan panjangnya!",
+          "itemA": "Tuliskan operasi bahagi untuk mencari panjang segi empat tepat itu!",
+          "itemB": "Tentukan panjangnya dalam bentuk ungkapan algebra yang dipermudahkan!",
+          "itemC": "Jika x = 3, hitung panjang dan luas segi empat tepat dalam unit cm!",
+          "tag": "Panjang Sisi"
+        },
+        "q7": {
+          "instruction": "Permudahkan pecahan algebra berikut!",
+          "hintA": "bahagi pekali & indeks",
+          "hintB": "faktorkan pengangka",
+          "hintC": "faktorkan beza dua kuasa dua",
+          "hintD": "faktorkan FSTB",
+          "tag": "Pecahan Algebra"
+        },
+        "q8": {
+          "introPre": "Luas sebuah petak kebun berbentuk segi empat tepat ialah ",
+          "introMid": " meter persegi. Jika lebarnya ",
+          "introEnd": " meter, tentukan:",
+          "itemA": "Panjang petak kebun dalam bentuk ungkapan algebra!",
+          "itemB": "Perimeter petak kebun dalam bentuk ungkapan algebra yang dipermudahkan!",
+          "itemC": "Luas dan perimeter kebun jika n = 6!",
+          "tag": "Kontekstual"
+        }
+      },
+      "substitusi": {
+        "pageTitle": "PENGGANTIAN NOMBOR DALAM UNGKAPAN ALGEBRA",
+        "badgeSoal": "8 Soalan Esei",
+        "grade": "Tingkatan 1",
+        "subject": "Algebra",
+        "breadcrumb": "Latihan Kendiri",
+        "backTo": "← Kembali ke Algebra",
+        "q1": {
+          "introPre": "Tentukan nilai setiap ungkapan algebra berikut jika ",
+          "introEnd": "!"
+        },
+        "q2": {
+          "instruction": "Tentukan nilai ungkapan algebra berikut!",
+          "k1": "untuk p = -4",
+          "k2": "untuk m = 5 dan q = -2",
+          "k3": "untuk r = -3 dan s = 2",
+          "k4": "untuk x = 2 dan y = -3"
+        },
+        "q3": {
+          "introPre": "Jika ",
+          "introSep": ", ",
+          "introAnd": ", dan ",
+          "introEnd": ", hitung nilai ungkapan algebra berikut!"
+        },
+        "q4": {
+          "instruction": "Perhatikan segi empat tepat berikut!",
+          "a": "Nyatakan perimeter dan luas segi empat tepat di atas dalam sebutan x dan y!",
+          "b": "Hitung perimeter dan luas segi empat tepat itu jika x = 3 dan y = 4!"
+        },
+        "q5": {
+          "introPre": "Jika ",
+          "introSep": ", ",
+          "introAnd": ", dan ",
+          "introEnd": ", tentukan nilai ungkapan algebra berikut!"
+        },
+        "q6": {
+          "introPre": "Sebiji bola dilontarkan ke atas dari sebuah bangunan dan mencapai ketinggian ",
+          "introMid1": " meter selepas ",
+          "introMid2": " saat. Jika ketinggian bola dirumuskan dengan ",
+          "introMid3": ", tentukan ketinggian bola selepas ",
+          "bold": "5 saat",
+          "introEnd": " dilontarkan!",
+          "svgLabel": "bangunan"
+        },
+        "q7": {
+          "introPre": "Sebuah kapal kargo membawa ",
+          "introMid1": " tan beras dan ",
+          "introMid2": " tan gula, menjadikan jumlah muatan ",
+          "introEnd": " tan.",
+          "a": "Nyatakan W dalam x, kemudian permudahkan!",
+          "b": "Jika x = 8, hitung nilai W!",
+          "svgLabel": "KARGO"
+        },
+        "q8": {
+          "introPre": "Suatu pola nombor bagi sebutan ke-",
+          "introMid": " dinyatakan dengan rumus ",
+          "introEnd": ".",
+          "a": "Tentukan sebutan ke-4 dalam pola nombor itu!",
+          "b": "Tentukan sebutan ke-7 dalam pola nombor itu!",
+          "c": "Jika nilai suatu sebutan ialah 128, tentukan nilai n!"
+        },
+        "tag1": "Satu Pemboleh Ubah",
+        "tag2": "Dua Pemboleh Ubah",
+        "tag3": "Tiga Pemboleh Ubah",
+        "tag4": "Bentuk Dua Dimensi",
+        "tag5": "Pelbagai Pemboleh Ubah",
+        "tag6": "Kontekstual",
+        "tag7": "Soalan Berayat",
+        "tag8": "Pola Nombor"
+      },
+      "pemangkatan": {
+        "pageTitle": "PENGIRAAN KUASA UNGKAPAN ALGEBRA",
+        "grade": "Tingkatan 1",
+        "subject": "Algebra",
+        "breadcrumb": "Latihan Kendiri",
+        "essayCount": "8 Soalan Esei",
+        "backTo": "← Kembali ke Algebra",
+        "q1": {
+          "instruction": "Tentukan hasil kuasa bagi monomial berikut!",
+          "tag": "Kuasa Monomial"
+        },
+        "q2": {
+          "instruction": "Permudahkan dengan menggunakan hukum indeks!",
+          "tag": "Hukum Indeks"
+        },
+        "q3": {
+          "instruction": "Perhatikan pola pekali Segi Tiga Pascal, kemudian gunakannya untuk mengembangkan ungkapan berikut!",
+          "tag": "Segi Tiga Pascal"
+        },
+        "q4": {
+          "instruction": "Kembangkan kuasa dua binomial berikut!",
+          "tag": "Kuasa Dua Binomial"
+        },
+        "q5": {
+          "instruction": "Kembangkan ungkapan berikut!",
+          "tag": "Sebutan Berkuasa"
+        },
+        "q6": {
+          "instruction": "Kembangkan kuasa dua binomial berikut yang mengandungi pecahan!",
+          "tag": "Binomial Berpecahan"
+        },
+        "q7": {
+          "instruction": "Tentukan luas segi empat sama berikut dalam bentuk ungkapan algebra yang dipermudahkan!",
+          "shapeLabel": "Segi empat sama",
+          "itemA": "Tuliskan luas segi empat sama itu sebagai kuasa dua binomial!",
+          "itemB": "Kembangkan dan permudahkan bentuk kuasa duanya!",
+          "itemC": "Jika x = 5, hitung luas segi empat sama itu dalam unit cm²!",
+          "tag": "Luas Bentuk"
+        },
+        "q8": {
+          "introPre": "Sebuah akuarium berbentuk kubus mempunyai panjang tepi ",
+          "introEnd": " cm.",
+          "itemA": "Nyatakan isi padu akuarium dalam bentuk ungkapan algebra (petunjuk: gunakan (a+b)³)!",
+          "itemB": "Nyatakan luas permukaan akuarium dalam bentuk ungkapan algebra yang dipermudahkan!",
+          "itemC": "Jika k = 4, hitung isi padu dan luas permukaan akuarium dalam cm³ dan cm²!",
+          "tag": "Kontekstual"
+        }
+      },
+      "menyederhanakanPecahan": {
+        "pageTitle": "MEMUDAHKAN PECAHAN ALGEBRA",
+        "soalTotal": "20 Soalan Esei",
+        "grade": "Tingkatan 1",
+        "subject": "Algebra",
+        "breadcrumb": "Latihan Kendiri",
+        "backTo": "← Kembali ke Algebra",
+        "tags": {
+          "monomial": "Monomial & FSTB (1–6)",
+          "binomial": "Binomial & Kuasa Dua (7–12)",
+          "duaVar1": "Dua Pemboleh Ubah (13–16)",
+          "duaVar2": "Dua Pemboleh Ubah (17–20)"
+        },
+        "q1": {
+          "instruction": "Permudahkan pecahan algebra berikut!"
+        },
+        "q2": {
+          "instruction": "Permudahkan pecahan berikut dengan memfaktorkan dahulu!"
+        },
+        "q3": {
+          "instruction": "Permudahkan pecahan algebra berikut!"
+        },
+        "q4": {
+          "instruction": "Teruskan permudahkan pecahan dua pemboleh ubah berikut!"
+        }
+      },
+      "faktorisasi": {
+        "pageTitle": "PEMFAKTORAN UNGKAPAN ALGEBRA",
+        "soalTotal": "8 Soalan Esei",
+        "grade": "Tingkatan 1",
+        "subject": "Algebra",
+        "breadcrumb": "Latihan Kendiri",
+        "backTo": "← Kembali ke Algebra",
+        "tags": {
+          "gcf": "FSTB / Hukum Taburan",
+          "grouping": "Pengumpulan",
+          "selisihKuadrat": "Beza Dua Kuasa Dua",
+          "trinomial1a": "Trinomial a = 1 (1–10)",
+          "trinomial1b": "Trinomial a = 1 (11–20)",
+          "trinomialNa": "Trinomial a ≠ 1 (1–10)",
+          "trinomialNb": "Trinomial a ≠ 1 (11–20)",
+          "kontekstual": "Kontekstual"
+        },
+        "q1": {
+          "instruction": "Faktorkan ungkapan algebra berikut menggunakan faktor sepunya terbesar (FSTB)!"
+        },
+        "q2": {
+          "instruction": "Faktorkan ungkapan algebra berikut menggunakan kaedah pengumpulan!"
+        },
+        "q3": {
+          "instruction": "Faktorkan beza dua kuasa dua berikut!"
+        },
+        "q4": {
+          "introPre": "Faktorkan trinomial",
+          "introMid": "berikut, dengan",
+          "introEnd": "!"
+        },
+        "q5": {
+          "introPre": "Teruskan pemfaktoran trinomial",
+          "introMid": "berikut, termasuk yang melibatkan dua pemboleh ubah!"
+        },
+        "q6": {
+          "introPre": "Faktorkan trinomial",
+          "introMid": "berikut, dengan",
+          "introEnd": "!"
+        },
+        "q7": {
+          "introPre": "Teruskan pemfaktoran trinomial dengan",
+          "introMid": "berikut, termasuk yang mempunyai pekali negatif dan dua pemboleh ubah!"
+        },
+        "q8": {
+          "instruction": "Gunakan konsep pemfaktoran untuk menyelesaikan masalah berikut!",
+          "itemAPre": "Luas sebuah taman berbentuk segi empat tepat dinyatakan oleh",
+          "itemAPost": ". Tentukan kemungkinan ungkapan bagi panjang dan lebar taman itu!",
+          "itemBPre": "Sebuah kolam renang berbentuk segi empat tepat mempunyai luas",
+          "itemBMid": "m². Jika panjangnya",
+          "itemBEnd": "m, tentukan lebar kolam dalam bentuk ungkapan algebra!",
+          "itemCPre": "Buktikan bahawa beza kuasa dua dua integer berturutan sentiasa sama dengan hasil tambah kedua-dua integer itu! (Petunjuk: gunakan",
+          "itemCMid": "dan",
+          "itemCEnd": ")"
+        }
+      }
+    },
+    "persamaanGarisLurus": {
+      "aplikasiKontekstual": {
+        "h1": "APLIKASI PERSAMAAN GARIS DALAM SOALAN KONTEKSTUAL",
+        "grade": "Tingkatan 2 · Persamaan Garis Lurus · UN / TKA / ANBK",
+        "badgeSuffix": "Latihan",
+        "backTo": "Persamaan Garis Lurus",
+        "q1": {
+          "title": "Tambang Teksi Dalam Talian",
+          "content": "Tambang teksi dalam talian: $10 tambang awal ditambah $10 setiap km.",
+          "pA": "Tuliskan persamaan tambang T = f(x) dalam bentuk y = mx + c.",
+          "pB": "Berapakah tambang untuk perjalanan sejauh 8 km?",
+          "pC": "Berapa km perjalanan jika tambangnya $65?",
+          "segTarif": "Tambang",
+          "extX": "paksi-x: jarak (km)",
+          "extY": "paksi-y: tambang (×10)"
+        },
+        "q2": {
+          "title": "Harga Pakej Data",
+          "content": "Harga pakej data: $5 setiap GB ditambah yuran pentadbiran $3.",
+          "pA": "Tuliskan persamaan harga H untuk g GB dalam bentuk y = mx + c.",
+          "pB": "Berapakah harga untuk 10 GB?",
+          "pC": "Berapa GB yang diperoleh dengan $28?",
+          "pD": "Lukiskan graf hubungan jumlah GB dan harga.",
+          "segHarga": "Harga",
+          "extX": "paksi-x: jumlah GB",
+          "extY": "paksi-y: harga (×5)"
+        },
+        "q3": {
+          "title": "UN 2019 — Kos Pengeluaran",
+          "content": "Kos pengeluaran x barang ialah B(x) = 5000x + 200000 (dalam $).",
+          "pA": "Persamaan B(x) = 5000x + 200000 sudah dalam bentuk y = mx + c. Apakah maksud 5000x?",
+          "pB": "Apakah maksud 200000 dalam konteks ini?",
+          "pC": "Berapakah kos pengeluaran 100 barang?",
+          "pD": "Berapa barang boleh dikeluarkan dengan bajet $950000?",
+          "segBiaya": "Kos",
+          "extX": "paksi-x: jumlah barang (×20)",
+          "extY": "paksi-y: kos (×100K)"
+        },
+        "q4": {
+          "title": "Simpanan Bertambah Secara Tetap",
+          "content": "Riko menyimpan $50 sebulan. Simpanan awal $50.",
+          "pA": "Tuliskan persamaan simpanan T selepas n bulan dalam bentuk y = mx + c.",
+          "pB": "Berapa jumlah simpanan selepas 1 tahun?",
+          "pC": "Bilakah simpanan mencapai $500?",
+          "segTabungan": "Simpanan"
+        },
+        "q5": {
+          "title": "Susut Nilai Barang",
+          "content": "Nilai awal sebuah komputer riba ialah $8000. Nilainya susut $1000 setiap tahun.",
+          "pA": "Tuliskan persamaan nilai V selepas t tahun dalam bentuk y = mx + c.",
+          "pB": "Berapakah nilai komputer riba selepas 3 tahun?",
+          "pC": "Bilakah nilai komputer riba menjadi $2000?",
+          "pD": "Bolehkah nilai komputer menjadi negatif? Terangkan batas model!",
+          "segNilai": "Nilai",
+          "extX": "paksi-x: tahun",
+          "extY": "paksi-y: nilai (×1K)"
+        },
+        "q6": {
+          "title": "Isi Bahan Api",
+          "content": "Tangki motosikal mengandungi 60 liter. Penggunaan bahan api ialah 10 km seliter.",
+          "pA": "Tuliskan persamaan baki bahan api S selepas menempuh d km dalam bentuk y = mx + c.",
+          "pB": "Berapa baki bahan api selepas 250 km?",
+          "pC": "Bilakah tangki menjadi kosong (S = 0)?",
+          "segBBM": "Bahan api"
+        },
+        "q7": {
+          "title": "Graf Populasi Linear",
+          "content": "Populasi kampung pada 2020 ialah 5000 orang. Bertambah 200 orang setahun.",
+          "pA": "Tuliskan persamaan populasi P pada tahun ke-t sejak 2020 dalam bentuk y = mx + c.",
+          "pB": "Berapakah populasi pada tahun 2030?",
+          "pC": "Bilakah populasi mencapai 8000 orang?",
+          "segPopulasi": "Populasi",
+          "extX": "paksi-x: tahun sejak 2020",
+          "extY": "paksi-y: populasi (×1000)"
+        },
+        "q8": {
+          "title": "Harga Tiket Masuk",
+          "content": "Tiket masuk taman: $5 seorang ditambah $10 yuran letak kereta.",
+          "pA": "Tuliskan jumlah kos C untuk n orang dalam bentuk y = mx + c.",
+          "pB": "Berapakah jumlah kos untuk keluarga 5 orang?",
+          "pC": "Jika bajet keluarga $60, berapa orang boleh masuk?",
+          "segBiaya": "Kos",
+          "extX": "paksi-x: bilangan orang",
+          "extY": "paksi-y: kos (×5)"
+        },
+        "q9": {
+          "title": "Debit Air — Isipadu dan Masa",
+          "content": "Tangki berisi 500 liter. Air mengalir keluar pada kadar 25 liter setiap minit.",
+          "pA": "Tuliskan persamaan isipadu V selepas t minit dalam bentuk y = mx + c.",
+          "pB": "Berapakah isipadu selepas 10 minit?",
+          "pC": "Bilakah tangki menjadi kosong?",
+          "pD": "Lukiskan graf isipadu melawan masa. Apakah jenis kecerunan?",
+          "segVolume": "Isipadu",
+          "extX": "paksi-x: masa (minit)",
+          "extY": "paksi-y: isipadu (×50L)"
+        },
+        "q10": {
+          "title": "Graf Dua Tambang — Titik Persamaan",
+          "content": "Tambang A: $20 awal + $10/km. Tambang B: $40 awal + $5/km.",
+          "pA": "Tuliskan persamaan Tambang A dan Tambang B dalam bentuk y = mx + c.",
+          "pB": "Pada jarak berapa km kedua-dua tambang sama?",
+          "pC": "Jika melebihi titik persamaan, tambang yang mana lebih murah?",
+          "segTarifA": "Tambang A",
+          "segTarifB": "Tambang B",
+          "ptTitikSama": "Titik sama"
+        },
+        "q11": {
+          "title": "TKA — Gaji dan Bonus",
+          "content": "Gaji seorang pekerja: $2000 sebulan ditambah bonus $50 setiap unit dijual.",
+          "pA": "Tuliskan persamaan jumlah pendapatan G untuk u unit dalam bentuk y = mx + c.",
+          "pB": "Berapakah pendapatan jika menjual 30 unit?",
+          "pC": "Berapa unit perlu dijual supaya pendapatan menjadi $4500?",
+          "segGaji": "Gaji",
+          "extX": "paksi-x: unit dijual (×5)",
+          "extY": "paksi-y: gaji (×500)"
+        },
+        "q12": {
+          "title": "ANBK — Soalan Kontekstual Pilih Garis",
+          "content": "Jabatan pertanian mencatat luas panen jagung: 2019: 400, 2020: 450, 2021: 500, 2022: 550 hektar.",
+          "pA": "Adakah data ini membentuk pola linear? Terangkan!",
+          "pB": "Tuliskan persamaan garis (tahun sebagai x, luas sebagai y) dalam bentuk y = mx + c.",
+          "pC": "Ramalkan luas panen pada tahun 2025.",
+          "segLuasPanen": "Luas Panen",
+          "extX": "paksi-x: tahun sejak 2019",
+          "extY": "paksi-y: luas panen (×50ha)"
+        },
+        "q13": {
+          "title": "Tambang Telefon",
+          "content": "Tambang telefon: $0.50/minit untuk 10 minit pertama, kemudian $0.30/minit.",
+          "pA": "Berapakah kos panggilan selama 10 minit?",
+          "pB": "Tuliskan persamaan kos B untuk t > 10 minit dalam bentuk y = mx + c.",
+          "pC": "Berapakah kos panggilan selama 25 minit?",
+          "seg010mnt": "0–10 min",
+          "segGt10mnt": ">10 min",
+          "extX": "paksi-x: minit (×5)",
+          "extY": "paksi-y: kos (×1)"
+        },
+        "q14": {
+          "title": "Cabaran — Pemodelan Matematik Dunia Sebenar",
+          "content": "Kedai A menjual buah: $20/kg ditambah kos penghantaran $20. Kedai B: $50 tetap untuk sebarang kuantiti.",
+          "pA": "Tuliskan persamaan kos Kedai A dan Kedai B dalam bentuk y = mx + c.",
+          "pB": "Pada berapa kg pembelian kos kedua-dua kedai sama?",
+          "pC": "Jika membeli 2 kg, kedai mana lebih murah? Bagaimana jika 4 kg?",
+          "pD": "Lukiskan graf kedua-dua kedai dan buat kesimpulan strategi pembelian.",
+          "segTokoA": "Kedai A",
+          "segTokoB": "Kedai B",
+          "ptSama": "Sama"
+        }
+      }
+    },
+    "aritmetikaSosial": {
+      "bungaTunggal": {
+        "title": "BUNGA TUNGGAL",
+        "pageSubtitle": "Tingkatan 1 - TUGASAN-LATIHAN KENDIRI - Aritmetik Sosial",
+        "instruction": "Selesaikan setiap soalan berikut dengan menunjukkan langkah kerja",
+        "backTo": "Kembali ke Aritmetik Sosial",
+        "q1": {
+          "stem": "Siska menyimpan $3,000,000.00 dalam bank pada kadar bunga tunggal 12% setahun. Berapakah bunga yang diterima Siska setelah menyimpan selama 6 bulan?",
+          "optA": "A. $120,000.00",
+          "optB": "B. $150,000.00",
+          "optC": "C. $360,000.00",
+          "optD": "D. $180,000.00"
+        },
+        "q2": {
+          "stem": "Andi meminjam $2,000,000.00 daripada koperasi pada kadar bunga tunggal 8% setahun. Berapakah jumlah wang yang perlu dikembalikan Andi selepas 1 tahun?",
+          "optA": "A. $2,800,000.00",
+          "optB": "B. $2,008,000.00",
+          "optC": "C. $2,080,000.00",
+          "optD": "D. $2,160,000.00"
+        },
+        "q3": {
+          "stem": "Dina menyimpan $4,000,000.00 dan selepas beberapa bulan wangnya menjadi $4,320,000.00. Jika bank memberi bunga tunggal 12% setahun, berapa lama Dina menyimpan?",
+          "optA": "A. 9 bulan",
+          "optB": "B. 10 bulan",
+          "optC": "C. 8 bulan",
+          "optD": "D. 6 bulan"
+        },
+        "q4": {
+          "stem": "Modal $5,000,000.00 disimpan dalam bank. Selepas 8 bulan, wang itu menjadi $5,400,000.00. Berapakah kadar bunga tunggal tahunan?",
+          "optA": "A. 12%",
+          "optB": "B. 14%",
+          "optC": "C. 10%",
+          "optD": "D. 15%"
+        },
+        "q5": {
+          "stem": "Selepas 1 tahun menyimpan dalam bank pada kadar bunga tunggal 10% setahun, simpanan Anton menjadi $2,200,000.00. Berapakah simpanan awal Anton?",
+          "optA": "A. $1,900,000.00",
+          "optB": "B. $2,100,000.00",
+          "optC": "C. $1,800,000.00",
+          "optD": "D. $2,000,000.00"
+        },
+        "q6": {
+          "stem": "Institusi kewangan memberi kadar bunga tunggal 1.5% sebulan. Jika seseorang menyimpan $2,000,000.00 selama 10 bulan, berapakah jumlah akhirnya?",
+          "optA": "A. $2,600,000.00",
+          "optB": "B. $2,150,000.00",
+          "optC": "C. $2,030,000.00",
+          "optD": "D. $2,300,000.00"
+        },
+        "q7": {
+          "stem": "Pak Rudi meminjam $6,000,000.00 pada kadar bunga tunggal 10% setahun dan akan membayar ansuran selama 10 bulan. Berapakah ansuran bulanan?",
+          "optA": "A. $650,000.00",
+          "optB": "B. $700,000.00",
+          "optC": "C. $600,000.00",
+          "optD": "D. $660,000.00"
+        },
+        "q8": {
+          "stem": "Bank A memberi bunga tunggal 10% setahun dan Bank B memberi 12% setahun. Rio menyimpan $5,000,000.00 di Bank A dan Rian menyimpan jumlah sama di Bank B. Apakah beza bunga selepas 9 bulan?",
+          "optA": "A. $50,000.00",
+          "optB": "B. $100,000.00",
+          "optC": "C. $150,000.00",
+          "optD": "D. $75,000.00"
+        },
+        "q9": {
+          "stem": "Seorang meminjam $10,000,000.00 pada bunga tunggal 9% setahun. Jika pinjaman dikembalikan selepas 120 hari, berapakah bunga yang perlu dibayar? Anggap 1 tahun = 360 hari.",
+          "optA": "A. $400,000.00",
+          "optB": "B. $350,000.00",
+          "optC": "C. $250,000.00",
+          "optD": "D. $300,000.00"
+        },
+        "q10": {
+          "stem": "Deni menyimpan wang pada kadar bunga tunggal 5% setahun. Berapa lama wang Deni menjadi dua kali simpanan awal?",
+          "optA": "A. 20 tahun",
+          "optB": "B. 15 tahun",
+          "optC": "C. 25 tahun",
+          "optD": "D. 10 tahun"
+        },
+        "q11": {
+          "stem": "Pelaburan menawarkan bunga tunggal sehingga modal menjadi dua kali ganda dalam 8 tahun. Berapakah kadar bunga tahunan?",
+          "optA": "A. 12.5%",
+          "optB": "B. 18%",
+          "optC": "C. 15%",
+          "optD": "D. 12%"
+        },
+        "q12": {
+          "stem": "Pak Ali membahagikan $10,000,000.00 kepada dua bahagian: satu di Bank A pada bunga tunggal 10% setahun dan satu di Bank B pada 12% setahun. Jika jumlah bunga selepas 1 tahun ialah $1,160,000.00, berapakah wang di Bank A?",
+          "optA": "A. $2,000,000.00",
+          "optB": "B. $8,000,000.00",
+          "optC": "C. $6,000,000.00",
+          "optD": "D. $4,000,000.00"
+        },
+        "q13": {
+          "stem": "Tia menyimpan $2,000,000.00 pada bunga tunggal 12% setahun, manakala Mia menyimpan $2,500,000.00 pada bunga 8% setahun. Selepas berapa tahun jumlah simpanan mereka sama?",
+          "optA": "A. 10 tahun",
+          "optB": "B. 17.5 tahun",
+          "optC": "C. 15 tahun",
+          "optD": "D. 12.5 tahun"
+        },
+        "q14": {
+          "stem": "Harga tunai motosikal ialah $10,000,000.00. Ia boleh dibeli secara kredit dengan wang pendahuluan $2,000,000.00 dan bakinya dicicil 10 kali sebanyak $900,000.00 sebulan. Berapakah kadar bunga tunggal tahunan?",
+          "optA": "A. 10%",
+          "optB": "B. 15%",
+          "optC": "C. 18%",
+          "optD": "D. 12%"
+        },
+        "q15": {
+          "stem": "Arman menyimpan $5,000,000.00. Untuk 6 bulan pertama kadar bunga tunggal ialah 10% setahun. Dalam 6 bulan berikutnya, kadar meningkat kepada 12% setahun. Berapakah jumlah bunga pada akhir tahun pertama?",
+          "optA": "A. $600,000.00",
+          "optB": "B. $650,000.00",
+          "optC": "C. $550,000.00",
+          "optD": "D. $500,000.00"
+        },
+        "q16": {
+          "stem": "Akibat kesilapan sistem, bunga deposito dikira pada 12% setahun, sedangkan kadar sebenar ialah 10%. Untuk tempoh 8 bulan, beza bunga ialah $80,000.00. Berapakah nilai deposit?",
+          "optA": "A. $8,000,000.00",
+          "optB": "B. $6,000,000.00",
+          "optC": "C. $4,000,000.00",
+          "optD": "D. $5,000,000.00"
+        },
+        "q17": {
+          "stem": "Perbandingan wang Tono dan Tini ialah 2:3. Tono melabur pada bunga tunggal 15% setahun dan Tini pada 10% setahun. Jika jumlah bunga selepas 1 tahun ialah $1,200,000.00, berapakah wang awal Tono?",
+          "optA": "A. $2,000,000.00",
+          "optB": "B. $6,000,000.00",
+          "optC": "C. $4,000,000.00",
+          "optD": "D. $3,000,000.00"
+        },
+        "q18": {
+          "stem": "Faraz menyimpan $1,200,000.00 pada kadar bunga tunggal 15% setahun. Selepas beberapa bulan, seluruh simpanan menjadi $1,260,000.00. Berapa lama Faraz menyimpan?",
+          "optA": "A. 3 bulan",
+          "optB": "B. 4 bulan",
+          "optC": "C. 5 bulan",
+          "optD": "D. 6 bulan"
+        },
+        "q19": {
+          "stem": "Hasan menyimpan $800,000.00 pada bunga tunggal 12% setahun. Untuk menjadikan jumlahnya $872,000.00, berapa lama Hasan menyimpan?",
+          "optA": "A. 9 bulan",
+          "optB": "B. 7 bulan",
+          "optC": "C. 6 bulan",
+          "optD": "D. 4 bulan"
+        },
+        "q20": {
+          "stem": "Kaliluna menyimpan $600,000.00. Selepas 10 bulan jumlahnya menjadi $640,000.00. Berapakah kadar bunga tahunan?",
+          "optA": "A. 6%",
+          "optB": "B. 6.7%",
+          "optC": "C. 8%",
+          "optD": "D. 8.5%"
+        },
+        "q21": {
+          "stem": "Rafa menyimpan pada bunga tunggal 16% setahun. Selepas 9 bulan wangnya menjadi $2,240,000.00. Berapakah simpanan awal Rafa?",
+          "optA": "A. $1,800,000.00",
+          "optB": "B. $1,900,000.00",
+          "optC": "C. $2,000,000.00",
+          "optD": "D. $2,100,000.00"
+        },
+        "q22": {
+          "stem": "Pak Dindin meminjam $4,800,000.00 daripada koperasi pada bunga 24% setahun dan bercadang membayar dalam 2 tahun. Berapakah ansuran bulanan?",
+          "optA": "A. $296,000.00",
+          "optB": "B. $269,000.00",
+          "optC": "C. $260,000.00",
+          "optD": "D. $209,000.00"
+        }
+      }
+    },
+    "himpunan": {
+      "menyatakanHimpunan": {
+        "title": "MENYATAKAN HIMPUNAN",
+        "grade": "Tingkatan 1",
+        "topicName": "Himpunan",
+        "backBtn": "Kembali ke Himpunan",
+        "tipTitle": "Cara menyatakan himpunan",
+        "tipM1": "Penerangan dengan kurungan",
+        "tipM2": "Notasi pembina himpunan",
+        "tipM3": "Definisi perkataan",
+        "tipM3Desc": "Penerangan dalam ayat",
+        "tipOr": "atau",
+        "tipEmpty": "menyatakan himpunan kosong",
+        "emptySetTitle": "Himpunan Kosong",
+        "universalSetTitle": "Himpunan Semesta",
+        "diagramUniverse": "bilangan asli ≤ 10}",
+        "sectionA": "Menulis Himpunan",
+        "sectionB": "Himpunan Kosong dan Semesta",
+        "sectionC": "Kardinaliti dan Himpunan Pelengkap",
+        "q1": {
+          "badge": "PENYATAAN",
+          "introPre": "Nyatakan dengan menyenaraikan anggota bagi",
+          "introMid": "mengandungi semua bilangan bulat dari",
+          "introMid2": "hingga",
+          "introMid3": ".",
+          "bold": "dalam kurungan",
+          "introEnd": "!"
+        },
+        "q2": {
+          "badge": "KURUNGAN",
+          "instrPre": "Tuliskan dalam bentuk notasi pembina himpunan bagi",
+          "bold": "konkrit",
+          "instrEnd": ":",
+          "textA": "merupakan gandaan 5 kurang daripada 30",
+          "textB": "merupakan faktor bagi 50",
+          "textC": "merupakan gandaan 6 antara 6 dan 36"
+        },
+        "q3": {
+          "badge": "NOTASI",
+          "instrPre": "Tulis dengan perkataan atau notasi pembina himpunan bagi",
+          "bold": "pendekatan deskriptif",
+          "instrEnd": ":"
+        },
+        "q4": {
+          "badge": "KARDINALITI",
+          "instrPre": "Himpunan",
+          "instrMid": "Pernyataan berikut yang",
+          "bold": "benar",
+          "instrEnd": "ialah …"
+        },
+        "q5": {
+          "badge": "HIMPUNAN SEMESTA",
+          "instrPre": "Jika",
+          "days": "Isnin, Selasa, Rabu, Khamis, Jumaat, Sabtu, Ahad",
+          "instrMid": "dan",
+          "instrEnd": ", tentukan n(S)!"
+        },
+        "q6": {
+          "badge": "HIMPUNAN KOSONG",
+          "instrPre": "Himpunan manakah yang merupakan",
+          "bold": "himpunan kosong",
+          "instrEnd": "? Jelaskan jawapan anda.",
+          "textA": "nombor perdana genap",
+          "textD": "nombor genap lebih daripada 100"
+        },
+        "q7": {
+          "badge": "AHLI HIMpunan",
+          "instruction": "Senaraikan semua anggota bagi setiap himpunan berikut:",
+          "itemBColors": "merah, biru, kuning",
+          "itemCAnimals": "kucing, anjing, arnab"
+        },
+        "q8": {
+          "badge": "PELENGKAP",
+          "instrPre": "Diberi",
+          "instrMid": ",",
+          "instrMid2": "dan",
+          "instrMid3": "ialah",
+          "instrEnd": ". Nyatakan nilai A."
+        },
+        "q9": {
+          "badge": "BENAR/Salah",
+          "instrPre": "Diberi perbezaan antara",
+          "boldA": "himpunan kosong",
+          "instrMid": "dan",
+          "boldB": "himpunan yang mengandungi sifar",
+          "instrEnd": ". Tentukan benar atau salah:",
+          "itemAPre": "Himpunan kosong tidak mengandungi sebarang anggota, sementara",
+          "itemC": "Himpunan kosong ialah subset bagi setiap himpunan.",
+          "itemDPost": "bukan himpunan kosong."
+        },
+        "q10": {
+          "badge": "APLIKASI",
+          "pre": "Diberi",
+          "diketahui": ". Diketahui",
+          "aDef": "himpunan nombor genap",
+          "dan": "dan",
+          "bDef": "himpunan gandaan 3.",
+          "post": "Nyatakan:",
+          "komplemen": "pelengkap"
+        },
+        "q11": {
+          "badge": "KOMPLEMEN",
+          "instruction": "Diberi S = {1,2,3,4,5,6,7,8} dan A = {2,4,6,8}. Tentukan Aᶜ."
+        },
+        "q12": {
+          "badge": "KOMPUTASI",
+          "diketahui": "Diberi",
+          "tentukan": "Tentukan",
+          "textA": "merupakan gandaan 3",
+          "textB": "merupakan gandaan 4"
+        },
+        "q13": {
+          "badge": "HUBUNGAN",
+          "introPre": "Diberi",
+          "dan": "dan",
+          "instrMid": "Adakah",
+          "instrEnd": "boleh diwakili oleh hubungan fungsi? Jelaskan."
+        },
+        "q14": {
+          "badge": "REFLEKSI",
+          "instruction": "Berikan satu contoh himpunan kosong dalam kehidupan seharian dan satu contoh himpunan semesta."
+        },
+        "q15": {
+          "badge": "CABARAN",
+          "instrPre": "Diberi",
+          "instrMid": "Tentukan anggota bagi:",
+          "textBulat": "bulat",
+          "textGanjilGenap": "ganjil"
+        }
+      }
+    },
+    "himpunan": {
+      "title": "HIMPUNAN",
+      "grade": "Tingkatan 1",
+      "examSummary": "Jumlah 75 soalan · UN / TKA / ANBK",
+      "enrichmentNoteDesc": "Soalan himpunan merangkumi keahlian, rajah Venn, operasi set dan soalan berayat aras tinggi berdasarkan format UN, TKA dan ANBK.",
+      "subtopics": {
+        "pengertianKeanggotaan": {
+          "label": "DEFINISI DAN KEAHLIAN SET",
+          "desc": "Takrif set, unsur (∈), bukan unsur (∉) dan kardinaliti n(A)"
+        },
+        "menyatakanHimpunan": {
+          "label": "MENYATAKAN SET, SET KOSONG DAN SET SEMESTA",
+          "desc": "Notasi pembina set, menyenaraikan unsur, set kosong (∅) dan set semesta (S)"
+        },
+        "himpunanBagian": {
+          "label": "HIMPUNAN BAHAGIAN",
+          "desc": "Notasi ⊂ dan ⊄, menentukan himpunan bahagian dan bilangannya = 2ⁿ"
+        },
+        "operasiVennKontekstual": {
+          "label": "OPERASI SET, RAJAH VENN DAN PENYELESAIAN MASALAH KONTEKSTUAL BERKAITAN SET",
+          "desc": "Operasi set (∩, ∪, −, ᶜ), rajah Venn dan penyelesaian masalah kontekstual."
+        }
+      },
+      "operasiHimpunan": {
+        "tipTitle": "Jenis Operasi Set",
+        "diagramUnionLabel": "Rajah kesatuan A dan B",
+        "diagramIntersectionLabel": "Rajah persilangan A dan B",
+        "diagramDifferenceLabel": "Rajah beza A dengan B",
+        "diagramComplementLabel": "Rajah pelengkap A",
+        "tipIrisan": "Persilangan (∩)",
+        "tipGabungan": "Kesatuan (∪)",
+        "tipSelisih": "Beza (\\)",
+        "tipKomplemen": "Pelengkap (ᶜ)",
+        "captionGabungan": "Kesatuan A∪B",
+        "captionIrisan": "Persilangan A∩B",
+        "captionSelisih": "Beza A\\B",
+        "captionKomplemen": "Pelengkap Aᶜ",
+        "sectionA": "Bahagian A · Persilangan (∩) dan Kesatuan (∪)",
+        "sectionB": "Bahagian B · Beza (\\) dan Pelengkap (ᶜ)",
+        "q1": {
+          "badge": "Asas",
+          "pre": "Diberi",
+          "dan": "dan",
+          "instruction": "Tentukan:"
+        },
+        "q2": {
+          "badge": "Notasi Pembina Set",
+          "pre": "Diberi",
+          "dan": "dan",
+          "primaDef": "dengan x ialah nombor perdana",
+          "ganjilDef": "dengan x ialah nombor ganjil",
+          "instrPre": "Tentukan",
+          "instrDan": "dan"
+        },
+        "q3": {
+          "badge": "Formula",
+          "pre": "Diberi",
+          "instrPre": "Gunakan formula",
+          "instrMid": "untuk mencari"
+        },
+        "q4": {
+          "badge": "Gaya Peperiksaan Kebangsaan",
+          "pre": "Diberi",
+          "instrPre": "Nilai ",
+          "instrPost": " ialah …"
+        },
+        "q5": {
+          "badge": "Sifat",
+          "instruction": "Tentukan pernyataan yang benar berdasarkan sifat operasi persilangan dan kesatuan!"
+        },
+        "q6": {
+          "badge": "Beza",
+          "pre": "Diberi",
+          "dan": "dan",
+          "instruction": "Tentukan:"
+        },
+        "q7": {
+          "badge": "Pelengkap",
+          "pre": "Diberi",
+          "dan": "dan",
+          "instruction": "Tentukan:"
+        },
+        "q8": {
+          "badge": "Pentaksiran Nasional Berasaskan Komputer",
+          "pre": "Diberi",
+          "instruction": "Tentukan:"
+        },
+        "q9": {
+          "badge": "Ujian Kompetensi Akademik",
+          "pre": "Diberi",
+          "instrPre": "Tentukan",
+          "instrMid": "dan sahkan bahawa",
+          "instrPost": ""
+        },
+        "q10": {
+          "badge": "Hukum De Morgan",
+          "pre": "Diberi",
+          "instruction": "Sahkan Hukum De Morgan:"
+        },
+        "title": "OPERASI SET",
+        "grade": "Tingkatan 1",
+        "topicName": "Set",
+        "backBtn": "Kembali ke Set",
+        "sectionC": "Bahagian C · Soalan Berayat dan Kemahiran Berfikir Aras Tinggi",
+        "q11": {
+          "badge": "Kontekstual",
+          "intro": "Dalam sebuah kelas terdapat 35 murid. Tinjauan aktiviti kokurikulum mendapati 17 menyertai Pengakap, 20 menyertai Seni dan 8 menyertai kedua-duanya.",
+          "itemA": "(a) Berapa orang yang menyertai Pengakap sahaja?",
+          "itemB": "(b) Berapa orang yang menyertai Seni sahaja?",
+          "itemC": "(c) Berapa orang yang tidak menyertai kedua-duanya?",
+          "itemD": "(d) Lukiskan rajah Venn bagi situasi ini!"
+        },
+        "q12": {
+          "badge": "Peperiksaan Kebangsaan 2021",
+          "intro": "Daripada 50 orang penduduk, 30 memiliki motosikal, 28 memiliki kereta dan 12 memiliki kedua-duanya.",
+          "question": "Berapa orang yang <a>tidak memiliki motosikal mahupun kereta</a>?"
+        },
+        "q13": {
+          "badge": "Mencari x",
+          "pre": "Diberi",
+          "dan": "dan",
+          "midPre": "bilangan unsur yang tidak berada dalam",
+          "midPost": "ialah 7.",
+          "instruction": "Tentukan"
+        },
+        "q14": {
+          "badge": "Gabungan Operasi",
+          "pre": "Diberi",
+          "instruction": "Tentukan:"
+        },
+        "q15": {
+          "badge": "Kemahiran Berfikir Aras Tinggi",
+          "intro": "Di sebuah bandar, 1000 penduduk ditinjau tentang pengambilan buah-buahan:",
+          "b1": "600 makan epal",
+          "b2": "500 makan oren",
+          "b3": "400 makan mangga",
+          "b4": "250 makan epal dan oren",
+          "b5": "200 makan epal dan mangga",
+          "b6": "150 makan oren dan mangga",
+          "b7": "100 makan ketiga-tiganya",
+          "itemA": "(a) Berapa orang makan sekurang-kurangnya satu jenis buah?",
+          "itemB": "(b) Berapa orang tidak makan sebarang buah?",
+          "itemC": "(c) Berapa orang hanya makan epal?"
+        }
+      },
+      "diagramVenn": {
+        "grade": "Tingkatan 1",
+        "tagNationalExam": "Peperiksaan Kebangsaan",
+        "tagAcademicTest": "Ujian Kompetensi Akademik",
+        "tagComputerAssessment": "Pentaksiran Nasional Berasaskan Komputer",
+        "diagramTwoSetsLabel": "Rajah Venn dua set",
+        "diagramThreeSetsLabel": "Rajah Venn tiga set",
+        "diagramSurveyLabel": "Rajah Venn hasil tinjauan",
+        "onlyA": "A sahaja",
+        "onlyB": "B sahaja",
+        "onlyC": "C sahaja",
+        "surveyUniversalLabel": "S (40 orang murid)",
+        "surveyMathLabel": "Mat.",
+        "surveyScienceLabel": "Sains",
+        "title": "RAJAH VENN",
+        "topic": "Himpunan",
+        "backBtn": "Kembali ke Himpunan",
+        "tipTitle": "Cara Membaca Rajah Venn",
+        "tipItem1": "Segi empat = set semesta (S)",
+        "tipItem2": "Bulatan = satu set",
+        "tipIrisan": "Persilangan = ",
+        "tipLuar": "Di luar bulatan tetapi dalam S = di luar",
+        "sectionA": "Bahagian A · Membaca Rajah Venn",
+        "sectionB": "Bahagian B · Soalan Berayat",
+        "sectionC": "Bahagian C · Aplikasi Kompleks",
+        "q1": {
+          "badge": "Melengkapkan",
+          "pre": "Lengkapkan rajah Venn berdasarkan data berikut:",
+          "lalu": "Kemudian tentukan:"
+        },
+        "q2": {
+          "badge": "Membaca",
+          "pre": "Berdasarkan rajah Venn di atas, tentukan:",
+          "itemG": "unsur S yang bukan dalam A atau B"
+        },
+        "q3": {
+          "badge": "Gaya Peperiksaan Kebangsaan",
+          "diketahui": "Diberi",
+          "post": "Lukis rajah Venn dan tentukan"
+        },
+        "q4": {
+          "badge": "Mengira",
+          "pre": "Berdasarkan rajah Venn:",
+          "tentukan": "Tentukan:",
+          "itemBPre": "Bilangan unsur yang hanya terdapat dalam ",
+          "itemBPost": "",
+          "itemDPre": "Bilangan unsur yang tidak terdapat dalam ",
+          "itemDMid": " mahupun ",
+          "itemDPost": ""
+        },
+        "q5": {
+          "badge": "Menentukan",
+          "pre": "Diberi",
+          "setA": "= set nombor perdana kurang daripada 15",
+          "setB": "= set nombor ganjil kurang daripada 12",
+          "tentukan": "Tentukan:",
+          "itemDPre": "bilangan unsur S yang bukan dalam ",
+          "itemDPost": ""
+        },
+        "q6": {
+          "badge": "Tinjauan",
+          "instruction": "Daripada 40 orang murid, 25 orang suka Matematik, 20 orang suka Sains dan 8 orang suka kedua-duanya. Lengkapkan rajah Venn di atas dan tentukan bilangan murid yang <strong>tidak menyukai Matematik mahupun Sains</strong>!"
+        },
+        "q7": {
+          "badge": "Pentaksiran Nasional Berasaskan Komputer",
+          "pre": "Dalam sebuah keluarga yang mempunyai 50 orang: 30 orang memiliki telefon Android, 25 orang memiliki iPhone dan 10 orang memiliki kedua-duanya. Lukis rajah Venn dan tentukan:",
+          "subA": "Berapakah orang yang hanya memiliki Android?",
+          "subB": "Berapakah orang yang langsung tidak memiliki telefon?"
+        },
+        "q8": {
+          "badge": "Tiga Kumpulan",
+          "data": "Daripada 60 peserta pertandingan: 30 menyertai acara larian, 25 acara renang dan 20 acara berbasikal. 10 menyertai larian dan renang, 8 menyertai renang dan berbasikal, 7 menyertai larian dan berbasikal, manakala 4 menyertai ketiga-tiganya.",
+          "tentukan": "Tentukan bilangan peserta yang: ",
+          "itemA": "menyertai 1 acara sahaja",
+          "itemB": "menyertai tepat 2 acara",
+          "itemC": "tidak menyertai sebarang acara"
+        },
+        "q9": {
+          "badge": "Peperiksaan Kebangsaan 2021",
+          "pre": "Berdasarkan rajah Venn, diketahui",
+          "post": "Tentukan"
+        },
+        "q10": {
+          "badge": "Ujian Kompetensi Akademik",
+          "instruction": "Daripada tinjauan terhadap 100 responden: 60 orang suka kopi, 50 orang suka teh dan 20 orang suka kedua-duanya. Berapakah peratus responden yang tidak suka kopi mahupun teh?"
+        },
+        "q11": {
+          "badge": "Kontekstual",
+          "pre": "Keputusan peperiksaan 30 orang murid telah diperiksa. Hasilnya: 18 lulus Matematik, 22 lulus Bahasa Melayu dan 12 lulus kedua-duanya. Lukis rajah Venn bagi situasi ini dan tentukan:",
+          "subA": "Berapakah yang hanya lulus Matematik?",
+          "subB": "Berapakah yang tidak lulus kedua-duanya?"
+        },
+        "q12": {
+          "badge": "Kemahiran Berfikir Aras Tinggi",
+          "instruction": "Daripada 80 pengunjung pameran: 45 melihat lukisan, 40 melihat arca dan 25 melihat kedua-duanya. Seorang pengunjung dipilih secara rawak. Berapakah peratus kebarangkalian pengunjung itu <strong>hanya melihat arca</strong>?"
+        },
+        "q13": {
+          "badge": "Mencari Unsur",
+          "pre": "Diberi",
+          "dan": "dan",
+          "post": "Tentukan"
+        },
+        "q14": {
+          "badge": "Peperiksaan Kebangsaan 2022",
+          "pre": "Terdapat 45 orang murid dalam kelas 7C. Hasil tinjauan: 30 suka bersukan, 28 suka seni dan",
+          "mid": "orang suka kedua-duanya. Jika 5 orang murid tidak suka kedua-duanya, tentukan nilai",
+          "end": "!"
+        },
+        "q15": {
+          "badge": "Kemahiran Berfikir Aras Tinggi · 3 Set",
+          "intro": "Daripada 100 orang murid sekolah menengah:",
+          "b1": "55 suka muzik",
+          "b2": "48 suka bersukan",
+          "b3": "42 suka membaca",
+          "b4": "22 suka muzik dan bersukan",
+          "b5": "20 suka bersukan dan membaca",
+          "b6": "18 suka muzik dan membaca",
+          "b7": "10 suka ketiga-tiganya",
+          "subA": "Lukis rajah Venn!",
+          "subB": "Berapakah orang murid yang tidak suka mana-mana daripada tiga aktiviti itu?"
+        }
+      },
+      "pengertianKeanggotaan": {
+        "title": "DEFINISI DAN KEAHLIAN SET",
+        "grade": "Tingkatan 1",
+        "tagNationalExam": "Peperiksaan Kebangsaan",
+        "tagAcademicTest": "Ujian Kompetensi Akademik",
+        "tagComputerAssessment": "Pentaksiran Nasional Berasaskan Komputer",
+        "topic": "Set",
+        "backBtn": "Kembali ke Set",
+        "notasiTitle": "Notasi Penting",
+        "notasi1": "a ialah unsur dalam set A",
+        "notasi2": "a bukan unsur dalam set A",
+        "notasi3": "bilangan unsur dalam set A",
+        "sectionA": "Bahagian A · Mengenal Pasti Unsur Set",
+        "sectionB": "Bahagian B · Menyatakan Keahlian",
+        "sectionC": "Bahagian C · Aplikasi dan Penaakulan",
+        "q1": {
+          "badge": "Definisi",
+          "instruction": "Antara kumpulan berikut, yang manakah merupakan <strong>set</strong> dan yang manakah bukan? Jelaskan alasan anda!",
+          "itemA": "Kumpulan murid yang tinggi dalam kelas 7A",
+          "itemB": "Kumpulan nombor perdana kurang daripada 10",
+          "itemC": "Kumpulan makanan yang lazat",
+          "itemD": "Kumpulan huruf vokal dalam abjad"
+        },
+        "q2": {
+          "badge": "Keahlian Set",
+          "pre": "Diberi",
+          "post": "Tentukan sama ada setiap pernyataan berikut benar atau salah!"
+        },
+        "q3": {
+          "badge": "Menyenaraikan Unsur",
+          "instruction": "Nyatakan setiap set berikut dengan menyenaraikan unsur-unsurnya!",
+          "itemA": "= set nombor genap antara 1 dan 15",
+          "itemB": "= set faktor bagi 24",
+          "itemC": "= set huruf dalam perkataan “MATEMATIK”"
+        },
+        "q4": {
+          "badge": "Bilangan Unsur",
+          "instruction": "Tentukan n(A) bagi setiap set berikut!",
+          "itemB": "= set nombor perdana kurang daripada 20",
+          "itemC": "= set huruf konsonan dalam perkataan “HIMPUNAN”"
+        },
+        "q5": {
+          "badge": "Gaya Peperiksaan Kebangsaan",
+          "pre": "Diberi",
+          "midPre": "Unsur-unsur set",
+          "midPost": "ialah …"
+        },
+        "q6": {
+          "badge": "Huraian → Senarai",
+          "pre": "Set",
+          "mid": "Senaraikan semua unsur",
+          "and": "dan tentukan"
+        },
+        "q7": {
+          "badge": "Senarai → Notasi",
+          "pre": "Tukarkan set",
+          "post": "kepada notasi pembina set!"
+        },
+        "q8": {
+          "badge": "Pentaksiran Nasional Berasaskan Komputer",
+          "pre": "Perhatikan set",
+          "mid": "(huruf dalam perkataan “PLANET” tanpa pengulangan).",
+          "post": "Pernyataan yang manakah BENAR?"
+        },
+        "q9": {
+          "badge": "Gandaan dan Faktor",
+          "instruction": "Tentukan unsur setiap set dan hitung jumlah semua unsurnya!",
+          "itemA": "= set gandaan 4 antara 10 dan 40",
+          "itemB": "= set faktor sepunya bagi 24 dan 36"
+        },
+        "q10": {
+          "badge": "Ujian Kompetensi Akademik",
+          "pre": "Diberi",
+          "post1": "Tentukan unsur set",
+          "post2": "dan nilai"
+        },
+        "q11": {
+          "badge": "Kontekstual",
+          "part1": "Kelas 7B mempunyai 32 orang murid. Murid yang meminati bola keranjang mempunyai nombor kehadiran 3, 6, 9, 12, 15, 18, 21, 24, 27 dan 30.",
+          "part2Pre": "Nyatakan set peminat bola keranjang dengan notasi pembina set dan tentukan",
+          "part2Post": "-nya!"
+        },
+        "q12": {
+          "badge": "Nombor",
+          "pre": "Diberi set",
+          "mid": "Tentukan subset bagi",
+          "post": "yang mengandungi nombor:",
+          "itemA": "Nombor ganjil",
+          "itemB": "Nombor perdana",
+          "itemC": "Gandaan 2 dan juga gandaan 3"
+        },
+        "q13": {
+          "badge": "Peperiksaan Kebangsaan 2020",
+          "instruction": "Daripada 40 orang murid, 25 orang suka Matematik, 20 orang suka Sains dan 10 orang suka kedua-duanya. Berapakah bilangan murid yang <strong>tidak menyukai Matematik mahupun Sains</strong>?"
+        },
+        "q14": {
+          "badge": "Penaakulan",
+          "set": "Set",
+          "has": "mempunyai",
+          "jika": "Jika",
+          "berapakah": "apakah nilai yang mungkin bagi"
+        },
+        "q15": {
+          "badge": "Kemahiran Berfikir Aras Tinggi",
+          "intro": "Dalam tinjauan terhadap 50 pengunjung kedai buku, data berikut diperoleh:",
+          "bullet1": "30 orang membeli buku Matematik",
+          "bullet2": "25 orang membeli buku Sains",
+          "bullet3": "12 orang membeli kedua-duanya",
+          "subA": "Berapakah orang yang hanya membeli buku Matematik?",
+          "subB": "Berapakah orang yang tidak membeli kedua-duanya?",
+          "subCPre": "Jika dua pengunjung tambahan hanya membeli buku Sains, berapakah nilai",
+          "subCSuffix": "sekarang?"
+        }
+      },
+      "menyatakanHimpunan": {
+        "sectionA": "Bahagian A · Cara Menyatakan Set",
+        "sectionB": "Bahagian B · Set Kosong dan Set Semesta",
+        "tipTitle": "Cara Menyatakan Set",
+        "tipM1": "1. Kaedah Senarai",
+        "tipM2": "2. Notasi Pembina Set",
+        "tipM3": "3. Huraian dengan Kata-kata",
+        "tipM3Desc": "A = set nombor asli 1–5",
+        "tipOr": "atau",
+        "tipEmpty": "= Set kosong (tiada unsur)",
+        "emptySetTitle": "Set Kosong",
+        "universalSetTitle": "Set Semesta",
+        "diagramLabel": "Rajah set kosong dan set semesta",
+        "q1": {
+          "badge": "3 Cara",
+          "introPre": "Nyatakan set",
+          "introMid": "= nombor bulat antara",
+          "introMid2": "dan",
+          "introMid3": "dengan",
+          "bold": "tiga cara",
+          "introEnd": "(senarai, notasi pembina set dan huraian dengan kata-kata)!"
+        },
+        "q2": {
+          "badge": "Senarai",
+          "instrPre": "Tukarkan set berikut kepada bentuk",
+          "bold": "senarai unsur",
+          "instrEnd": "!",
+          "textA": "ialah nombor perdana antara 10 hingga 30",
+          "textB": "ialah kuasa dua sempurna",
+          "textC": "habis dibahagi 6"
+        },
+        "q3": {
+          "badge": "Notasi Pembina Set",
+          "instrPre": "Tukarkan set berikut kepada",
+          "bold": "notasi pembina set",
+          "instrEnd": "!"
+        },
+        "q4": {
+          "badge": "Gaya Peperiksaan Kebangsaan",
+          "instrPre": "Set",
+          "instrMid": "Pernyataan berikut yang",
+          "bold": "benar",
+          "instrEnd": "ialah …"
+        },
+        "q5": {
+          "badge": "Huraian dengan Kata-kata",
+          "instrPre": "Nyatakan set",
+          "instrMid": "dengan notasi pembina set dan tentukan",
+          "instrEnd": "!",
+          "days": "Isnin, Selasa, Rabu, Khamis, Jumaat, Sabtu, Ahad"
+        },
+        "q6": {
+          "badge": "Set Kosong",
+          "instrPre": "Tentukan yang manakah merupakan",
+          "bold": "set kosong",
+          "instrEnd": "!",
+          "textA": "ialah nombor perdana genap yang lebih besar daripada 5",
+          "textD": "ialah bulan yang mempunyai 32 hari"
+        },
+        "q7": {
+          "badge": "Set Semesta",
+          "instruction": "Tuliskan satu contoh set semesta yang sesuai bagi setiap set berikut!",
+          "itemBColors": "merah, kuning, biru",
+          "itemCAnimals": "anjing, kucing, lembu, kambing"
+        },
+        "q8": {
+          "badge": "Pentaksiran Nasional Berasaskan Komputer",
+          "instrPre": "Diberi set semesta",
+          "instrMid": "dan set",
+          "instrMid2": "Tentukan pelengkap",
+          "instrMid3": "terhadap",
+          "instrEnd": "!"
+        },
+        "q9": {
+          "badge": "Benar/Salah",
+          "instrPre": "Tentukan sama ada pernyataan berikut",
+          "boldA": "BENAR",
+          "instrMid": "atau",
+          "boldB": "SALAH",
+          "instrEnd": "!",
+          "itemAPre": "Set kosong ialah",
+          "itemC": "Set semesta ialah set yang mengandungi semua set yang sedang dibincangkan",
+          "itemDPost": "ialah set kosong"
+        },
+        "q10": {
+          "badge": "Ujian Kompetensi Akademik",
+          "pre": "Diberi set semesta",
+          "diketahui": ", dengan",
+          "aDef": "= set nombor perdana,",
+          "dan": "dan",
+          "bDef": "= set gandaan 3.",
+          "post": "Tentukan:",
+          "komplemen": "pelengkap"
+        },
+        "title": "MENYATAKAN SET, SET KOSONG DAN SET SEMESTA",
+        "grade": "Tingkatan 1",
+        "tagNationalExam": "Peperiksaan Kebangsaan",
+        "tagAcademicTest": "Ujian Kompetensi Akademik",
+        "tagComputerAssessment": "Pentaksiran Nasional Berasaskan Komputer",
+        "topicName": "Set",
+        "backBtn": "Kembali ke Set",
+        "sectionC": "Bahagian C · Aplikasi dan Penyelesaian Masalah",
+        "q11": {
+          "badge": "Kontekstual",
+          "instruction": "Dalam sebuah kelas, guru meminta murid menyebut bulan kelahiran mereka. Nyatakan set semesta yang sesuai dan tentukan set kosong dalam konteks ini (contohnya, set murid yang lahir pada bulan ke-13)!"
+        },
+        "q12": {
+          "badge": "Peperiksaan Kebangsaan 2019",
+          "diketahui": "Diberi",
+          "textA": "ialah faktor bagi 12",
+          "textB": "ialah nombor genap",
+          "tentukan": "Tentukan:"
+        },
+        "q13": {
+          "badge": "Setara",
+          "introPre": "Set",
+          "dan": "dan",
+          "instrMid": "Adakah",
+          "instrEnd": "setara? Jelaskan alasan anda! Adakah kedua-duanya sama (set yang sama)?"
+        },
+        "q14": {
+          "badge": "Membina Set",
+          "instruction": "Alex ditugaskan untuk membina 3 set yang berbeza berdasarkan mata pelajaran di sekolah. Bina 3 contoh set menggunakan notasi pembina set dan nyatakan set semesta bagi setiap satunya!"
+        },
+        "q15": {
+          "badge": "Kemahiran Berfikir Aras Tinggi",
+          "instrPre": "Diberi set semesta",
+          "instrMid": "Tentukan set-set berikut dan nyatakan yang manakah set kosong!",
+          "textBulat": "ialah nombor bulat",
+          "textGanjilGenap": "ialah nombor ganjil dan genap serentak"
+        }
+      },
+      "himpunanBagian": {
+        "diagramLabel": "Diagram himpunan bahagian",
+        "title": "HIMPUNAN BAHAGIAN",
+        "grade": "Tingkatan 1",
+        "topic": "Himpunan",
+        "backBtn": "Kembali ke Himpunan",
+        "sectionA": "Bahagian A · Menentukan Himpunan Bahagian",
+        "sectionB": "Bahagian B · Hubungan Antara Himpunan",
+        "sectionC": "Bahagian C · Aplikasi dan Penalaran",
+        "infoTitle": "Definisi Ringkas",
+        "infoB1a": "bermakna semua anggota",
+        "infoB1b": "juga menjadi anggota",
+        "infoB2": "bermakna himpunan bahagian ketat.",
+        "infoB3": "bermakna himpunan kosong ialah subset bagi mana-mana",
+        "infoB4a": "Jika",
+        "infoB4b": "mempunyai",
+        "infoB4c": "anggota, banyak himpunan bahagian ialah",
+        "q1": {
+          "badge": "Benar/Salah",
+          "instruction": "Tentukan sama ada pernyataan berikut <true>BENAR</true> atau <false>SALAH</false>!"
+        },
+        "q2": {
+          "badge": "Menyenaraikan Subset",
+          "instruction": "Senaraikan semua himpunan bahagian bagi setiap himpunan berikut!"
+        },
+        "q3": {
+          "badge": "Mengira",
+          "instruction": "Tentukan bilangan himpunan bahagian bagi:",
+          "itemB": "dengan",
+          "itemCDesc": "faktor daripada 6"
+        },
+        "q4": {
+          "badge": "UN Style",
+          "pre": "Diberi",
+          "midPre": "Himpunan bahagian daripada",
+          "midPost": "yang mempunyai tepat 2 anggota ialah ..."
+        },
+        "q5": {
+          "badge": "Kuasa Himpunan",
+          "pre": "Diberi",
+          "mid": "Senaraikan",
+          "post1": "dan tentukan",
+          "post2": "."
+        },
+        "q6": {
+          "badge": "Relasi",
+          "pre": "Diberi",
+          "post": "Tentukan sama ada"
+        },
+        "q7": {
+          "badge": "Kesetaraan",
+          "pre": "Jika",
+          "and": "dan",
+          "midPre": "Bagaimanakah hubungan",
+          "midPost": "?"
+        },
+        "q8": {
+          "badge": "Simbol",
+          "pre": "Isikan",
+          "or": "atau",
+          "end": ":"
+        },
+        "q9": {
+          "badge": "Banyak Subset",
+          "pre": "Jika",
+          "mid": ", berapakah bilangan himpunan bahagian sebenar (bukan",
+          "end": "itu sendiri) yang boleh dibentuk?",
+          "itemA": "himpunan bahagian",
+          "itemB": "himpunan bahagian ketat",
+          "itemC": "himpunan bahagian kosong",
+          "itemD": "himpunan bahagian penuh"
+        },
+        "q10": {
+          "badge": "Penalaran",
+          "pre": "Diberi",
+          "midPre": "Senaraikan semua",
+          "midPost": "dan",
+          "end": "."
+        },
+        "q11": {
+          "badge": "Kontekstual",
+          "part1Pre": "Diketahui",
+          "part1Post": "= himpunan makanan berkhasiat = {nasi, sayur, buah, ikan, telur}.",
+          "part2": "Seorang kanak-kanak makan nasi, sayur dan buah hari ini.",
+          "part3Pre": "Nyatakan makanan yang dimakan sebagai himpunan",
+          "part3Post": "dan tunjukkan bahawa",
+          "end": "."
+        },
+        "q12": {
+          "badge": "TKA",
+          "pre": "Diberi",
+          "post": "Ada berapa himpunan bahagian bagi",
+          "end": "?"
+        },
+        "q13": {
+          "badge": "Pilihan Ganda",
+          "instruction": "Pilih semua pernyataan yang benar:",
+          "itemA": "Himpunan kosong ialah subset bagi mana-mana himpunan.",
+          "itemB": "Setiap himpunan ialah subset bagi dirinya sendiri.",
+          "itemC": "Jika n(A)=3, maka A boleh mempunyai 6 subset.",
+          "itemD": "Bilangan subset bagi A ialah 2n(A)."
+        },
+        "q14": {
+          "badge": "ANBK",
+          "pre": "Diberi",
+          "and": "dan",
+          "s2Pre": "Nyatakan bilangan unsur bagi",
+          "s2Post": "!",
+          "s3Pre": "Jika",
+          "s3Post": ", nyatakan"
+        },
+        "q15": {
+          "badge": "HOTS",
+          "instruction": "Salah satu pernyataan berikut adalah salah. Periksa dan nyatakan perbezaannya!"
         }
       }
     },
@@ -754,16 +2518,6 @@
       }
     }
   },
-  "biografi": {
-    "aldi": {
-      "alt": "Aldi Muhammad Lukman, S.Pd., guru sains (fizik)",
-      "badge": "Guru Muda · Rakan Kreatif",
-      "role": "Guru Sains (Fizik)",
-      "paragraf1": "Setinggi-tinggi penghargaan kepada Aldi Muhammad Lukman, S.Pd., guru muda sains (fizik), atas idea-idea kreatif dan tidak terduga yang turut membantu menambah baik aplikasi NUMATIK.",
-      "paragraf2": "Idea beliau membawa perspektif baharu dan memperkayakan pengalaman pembelajaran. Kerjasama ini mengingatkan kita bahawa inovasi sering bermula dengan keberanian membayangkan pelbagai kemungkinan.",
-      "footer": "TERIMA KASIH, CIKGU ALDI"
-    }
-  },
   "themeNames": {
     "dark": "Ruang Angkasa",
     "sunset": "Langit Cerah",
@@ -886,6 +2640,21 @@
       "quadraticEquations": { "label": "PERSAMAAN KUADRATIK (PENGAYAAN)" },
       "quadraticFunctions": { "label": "FUNGSI KUADRATIK (PENGAYAAN)" }
     }
+  },
+  "tentang": {
+    "subtitle": "Numerasi Aktif melalui Teknologi Maklumat dan Komunikasi",
+    "desc1": "<boldPrimary>NUMATIK</boldPrimary> merupakan singkatan bagi <boldAccent>Numerasi Aktif melalui Teknologi Maklumat dan Komunikasi</boldAccent> — aplikasi pendidikan matematik yang direka untuk mengatasi cabaran pembelajaran di era digital. Aplikasi ini lahir daripada semangat menghadirkan pembelajaran yang bukan sahaja informatif, tetapi juga <boldAccent>bermakna dan menyeronokkan</boldAccent>.",
+    "desc2": "Dilancarkan pada tahun <boldPrimary>2026</boldPrimary>, NUMATIK dibangunkan selaras dengan <boldAccent>Kurikulum Merdeka</boldAccent>. Aplikasi ini menggabungkan pendekatan <boldSecondary>Pembelajaran Mendalam</boldSecondary> supaya pelajar tidak sekadar menghafal formula, tetapi memahami konsep secara mendalam, kritis dan kontekstual.",
+    "desc3": "NUMATIK disediakan sebagai sahabat pembelajaran bagi murid sekolah rendah, menengah dan prauniversiti di seluruh dunia.",
+    "versionLabel": "Versi Aplikasi",
+    "versionText": "Numatik v2.6",
+    "versionUpdateNote": "Kemas kini kandungan, ciri dan antara muka",
+    "versionBadge": "TERKINI",
+    "desktopLabel": "Versi Desktop",
+    "desktopTitle": "Turut Tersedia dalam Pelayar! 🌐",
+    "desktopDesc": "Buka <link>www.numatik.app</link> pada komputer riba atau PC untuk paparan lebih luas dan pengalaman pembelajaran yang lebih optimum.",
+    "copyright": "Edisi Ketujuhbelas · © 2026 NUMATIK. All rights reserved.",
+    "backToMenu": "← Kembali ke Menu"
   },
   "fastCalcMenu": {
     "title": "PENGIRAAN PANTAS",

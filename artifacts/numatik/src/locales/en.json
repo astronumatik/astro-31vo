@@ -469,9 +469,36 @@
     "noVoiceSupport": "Your browser doesn't support voice input. Try Chrome! 🎤",
     "analyzeImage": "Please analyze this image:",
     "fileAttached": "File attached:",
+    "attachment": "Attachment",
     "noResponse": "Sorry, no response from server.",
     "errorMsg": "Oops! 😅 A connection error occurred. Please try again, NUMATIK Friend! 🚀",
-    "welcomeMsg": "Hello, NUMATIK Friend! 🚀 I'm NUMATIK AI, your smart math assistant in this galaxy! ✨\n\nI'm ready to help you learn math in a fun and easy way. What would you like to ask today? 😊"
+    "welcomeMsg": "Hello, NUMATIK Friend! 🚀 I'm NUMATIK AI, your smart math assistant in this galaxy! ✨\n\nI'm ready to help you learn math in a fun and easy way. What would you like to ask today? 😊",
+    "quickTopics": [
+      {
+        "label": "Fractions 🍕",
+        "prompt": "Please explain how to add fractions with different denominators!"
+      },
+      {
+        "label": "Linear Equations 📐",
+        "prompt": "How do I solve a linear equation with one variable?"
+      },
+      {
+        "label": "Pythagoras 📏",
+        "prompt": "Explain the Pythagorean theorem and show an example problem!"
+      },
+      {
+        "label": "Plane Shape Areas 📦",
+        "prompt": "Which plane shape area formulas do I need to memorize?"
+      },
+      {
+        "label": "Statistics 📊",
+        "prompt": "How do I calculate mean, median, and mode from the given data?"
+      },
+      {
+        "label": "Fast Multiplication ⚡",
+        "prompt": "Are there special tricks for quickly multiplying large numbers?"
+      }
+    ]
   },
   "practice": {
     "title": "SELF-PRACTICE TASKS",
@@ -1155,6 +1182,11 @@
       "penjumlahanPengurangan": {
         "pageTitle1": "ADDITION AND SUBTRACTION",
         "pageTitle2": "OF ALGEBRAIC EXPRESSIONS",
+        "grade": "Grade 7",
+        "subject": "Algebra",
+        "breadcrumb": "Self-Practice Tasks",
+        "essayCount": "5 Essay Questions",
+        "backTo": "← Back to Algebra",
         "q1": {
           "tag": "Simplify",
           "instruction": "Simplify the following algebraic expressions!"
@@ -1184,6 +1216,7 @@
           "sentence2Pre": "The minibus also carries baggage weighing ",
           "sentence2Post": " kg.",
           "svgLabel": "12 passengers · 1 driver · 1 conductor",
+          "busSign": "BUS",
           "svgBagLabel": "A bag is being loaded into the luggage compartment",
           "itemA": "Express the total weight of the minibus load (passengers + baggage) in simplified algebraic form!",
           "itemB": "If k = 55, what is the total weight of the minibus load in kg?"
@@ -1191,6 +1224,11 @@
       },
       "perkalian": {
         "pageTitle": "MULTIPLICATION OF ALGEBRAIC EXPRESSIONS",
+        "grade": "Grade 7",
+        "subject": "Algebra",
+        "breadcrumb": "Self-Practice Tasks",
+        "essayCount": "8 Essay Questions",
+        "backTo": "← Back to Algebra",
         "q1": {
           "instruction": "Determine the result of multiplying the following terms!",
           "tag": "Monomial × Monomial"
@@ -1237,6 +1275,11 @@
       },
       "pembagian": {
         "pageTitle": "DIVISION OF ALGEBRAIC EXPRESSIONS",
+        "grade": "Grade 7",
+        "subject": "Algebra",
+        "breadcrumb": "Self-Practice Tasks",
+        "essayCount": "8 Essay Questions",
+        "backTo": "← Back to Algebra",
         "q1": {
           "instruction": "Determine the result of dividing the following terms!",
           "tag": "Monomial ÷ Monomial"
@@ -1254,6 +1297,7 @@
           "tag": "Polynomial ÷ Binomial"
         },
         "q5": {
+          "instruction": "Determine the result of dividing the following polynomials!",
           "tag": "Advanced Polynomials"
         },
         "q6": {
@@ -1283,6 +1327,11 @@
       },
       "pemangkatan": {
         "pageTitle": "POWERS OF ALGEBRAIC EXPRESSIONS",
+        "grade": "Grade 7",
+        "subject": "Algebra",
+        "breadcrumb": "Self-Practice Tasks",
+        "essayCount": "8 Essay Questions",
+        "backTo": "← Back to Algebra",
         "q1": {
           "instruction": "Determine the result of raising the following monomials to a power!",
           "tag": "Monomial Powers"
@@ -1326,6 +1375,10 @@
       },
       "substitusi": {
         "pageTitle": "SUBSTITUTION IN ALGEBRAIC EXPRESSIONS",
+        "grade": "Grade 7",
+        "subject": "Algebra",
+        "breadcrumb": "Self-Practice Tasks",
+        "backTo": "← Back to Algebra",
         "badgeSoal": "8 Essay Questions",
         "q1": {
           "introPre": "Find the value of each algebraic expression below if ",
@@ -1392,6 +1445,10 @@
       },
       "faktorisasi": {
         "pageTitle": "ALGEBRAIC FACTORIZATION",
+        "grade": "Grade 7",
+        "subject": "Algebra",
+        "breadcrumb": "Self-Practice Tasks",
+        "backTo": "← Back to Algebra",
         "soalTotal": "8 Essay Problems",
         "tags": {
           "gcf": "GCF / Distributive",
@@ -1444,6 +1501,10 @@
       },
       "menyederhanakanPecahan": {
         "pageTitle": "SIMPLIFYING ALGEBRAIC FRACTIONS",
+        "grade": "Grade 7",
+        "subject": "Algebra",
+        "breadcrumb": "Self-Practice Tasks",
+        "backTo": "← Back to Algebra",
         "soalTotal": "20 Essay Problems",
         "tags": {
           "monomial": "Monomial & GCF  (1–6)",
@@ -2260,16 +2321,16 @@
         "pageSubtitle": "Grade 7 · Social Arithmetic · Self-Practice",
         "instruction": "Solve the following problems showing your complete working",
         "backTo": "Back to Social Arithmetic",
-        "q1": "A bag seller bought a backpack for Rp150,000.00. He then sold it to a customer for Rp180,000.00. Calculate the profit in rupiah. Also express the profit as a percentage.",
-        "q2": "An electronics store owner sold a second-hand smartwatch for Rp900,000.00. From the sale, he claims to have made a 20% profit. What was the original cost price when he purchased the smartwatch?",
-        "q3": "Mrs. Darni bought 30 kg of chicken eggs directly from a farm at a total price of Rp750,000.00. She then sold them retail at her stall for Rp28,000.00 per kilogram. Analyse whether Mrs. Darni made a profit or a loss. Express the profit or loss in rupiah and as a percentage.",
-        "q4": "Mr. Anton bought 20 plain t-shirts for Rp600,000.00. He then sold them retail. 10 shirts sold at Rp45,000.00 each, 8 shirts sold during a promotion at Rp35,000.00 each, and the rest he kept for personal use. Determine whether Mr. Anton made a profit or a loss, and express it in rupiah and as a percentage!",
-        "q5": "A café bought 50 cups of premium pudding for a total cost of Rp750,000.00. 20 cups were bulk-purchased by an event committee at a 10% profit margin (based on the cost price per cup), while the remainder was displayed and sold retail at Rp18,000.00 per cup. Calculate the total profit earned by the café in rupiah and as a percentage!",
-        "q6": "Kak Rina bought a folding table for Rp350,000.00 when she first started college. After graduating and having to move cities, she was forced to sell the second-hand folding table for Rp245,000.00. How much depreciation (loss) in rupiah did Kak Rina experience? Also express the loss as a percentage!",
-        "q7": "Pak Rendi was forced to sell his smartphone because he urgently needed funds. He sold the phone for Rp1,600,000.00. From the sale, Pak Rendi had to absorb a loss of 20% of his original cost. What was the original purchase price of the phone?",
-        "q8": "Deni bought a second-hand mountain bike at a flea market for Rp450,000.00. Because its condition was not ideal, Deni took it to a repair shop and spent Rp150,000.00 replacing the worn chain and tyres. After the bike was back in good shape, Deni sold it to a classmate and managed to make a 25% profit. What was the selling price of the bicycle in rupiah?",
-        "q9": "Mrs. Tari bought 100 kg of mangoes from a farmer for a total price of Rp1,500,000.00. After sorting, 10 kg of mangoes were found to be rotten and completely unsellable. If Mrs. Tari still wants to make a total profit of 20% on her original cost, what price per kilogram must she set for the remaining good-quality mangoes?",
-        "q10": "Pak Johan wants to buy an electric motorcycle. The cash price is Rp20,000,000.00. However, the dealer offers a credit option with the following terms: a Down Payment (DP) of Rp5,000,000.00 and monthly instalments of Rp700,000.00 for 3 years. What is the percentage of total additional cost that Pak Johan must bear if he chooses the credit option compared to buying it in cash?"
+        "q1": "A bag seller bought a backpack for $150,000.00. He then sold it to a customer for $180,000.00. Calculate the profit in rupiah. Also express the profit as a percentage.",
+        "q2": "An electronics store owner sold a second-hand smartwatch for $900,000.00. From the sale, he claims to have made a 20% profit. What was the original cost price when he purchased the smartwatch?",
+        "q3": "Mrs. Darni bought 30 kg of chicken eggs directly from a farm at a total price of $750,000.00. She then sold them retail at her stall for $28,000.00 per kilogram. Analyse whether Mrs. Darni made a profit or a loss. Express the profit or loss in rupiah and as a percentage.",
+        "q4": "Mr. Anton bought 20 plain t-shirts for $600,000.00. He then sold them retail. 10 shirts sold at $45,000.00 each, 8 shirts sold during a promotion at $35,000.00 each, and the rest he kept for personal use. Determine whether Mr. Anton made a profit or a loss, and express it in rupiah and as a percentage!",
+        "q5": "A café bought 50 cups of premium pudding for a total cost of $750,000.00. 20 cups were bulk-purchased by an event committee at a 10% profit margin (based on the cost price per cup), while the remainder was displayed and sold retail at $18,000.00 per cup. Calculate the total profit earned by the café in rupiah and as a percentage!",
+        "q6": "Kak Rina bought a folding table for $350,000.00 when she first started college. After graduating and having to move cities, she was forced to sell the second-hand folding table for $245,000.00. How much depreciation (loss) in rupiah did Kak Rina experience? Also express the loss as a percentage!",
+        "q7": "Pak Rendi was forced to sell his smartphone because he urgently needed funds. He sold the phone for $1,600,000.00. From the sale, Pak Rendi had to absorb a loss of 20% of his original cost. What was the original purchase price of the phone?",
+        "q8": "Deni bought a second-hand mountain bike at a flea market for $450,000.00. Because its condition was not ideal, Deni took it to a repair shop and spent $150,000.00 replacing the worn chain and tyres. After the bike was back in good shape, Deni sold it to a classmate and managed to make a 25% profit. What was the selling price of the bicycle in rupiah?",
+        "q9": "Mrs. Tari bought 100 kg of mangoes from a farmer for a total price of $1,500,000.00. After sorting, 10 kg of mangoes were found to be rotten and completely unsellable. If Mrs. Tari still wants to make a total profit of 20% on her original cost, what price per kilogram must she set for the remaining good-quality mangoes?",
+        "q10": "Pak Johan wants to buy an electric motorcycle. The cash price is $20,000,000.00. However, the dealer offers a credit option with the following terms: a Down Payment (DP) of $5,000,000.00 and monthly instalments of $700,000.00 for 3 years. What is the percentage of total additional cost that Pak Johan must bear if he chooses the credit option compared to buying it in cash?"
       },
       "ppn": {
         "title": "VALUE ADDED TAX (VAT)",
@@ -3537,6 +3598,8 @@
     },
     "himpunan": {
       "title": "SETS",
+      "grade": "Grade 7",
+      "examSummary": "75 questions total · UN / TKA / ANBK",
       "enrichmentNoteDesc": "Problems on sets covering membership, Venn diagrams, set operations, and HOTS word problems aligned with UN, TKA, and ANBK.",
       "subtopics": {
         "pengertianKeanggotaan": {
@@ -3558,6 +3621,10 @@
       },
       "pengertianKeanggotaan": {
         "title": "DEFINITION AND MEMBERSHIP OF SETS",
+        "grade": "Grade 7",
+        "tagNationalExam": "National Exam",
+        "tagAcademicTest": "Academic Competency Test",
+        "tagComputerAssessment": "National Computer-Based Assessment",
         "topic": "Sets",
         "backBtn": "Back to Sets",
         "notasiTitle": "Key Notation",
@@ -3585,18 +3652,17 @@
           "instruction": "Express each set by listing its members!",
           "itemA": "= the set of even numbers between 1 and 15",
           "itemB": "= the set of factors of 24",
-          "itemC": "= the set of letters in the word “MATEMATIKA”"
+          "itemC": "= the set of letters in the word “MATHEMATICS”"
         },
         "q4": {
           "badge": "Cardinality",
           "instruction": "Find n(A) for each of the following sets!",
           "itemB": "= the set of prime numbers less than 20",
-          "itemC": "= the set of consonants in the word “HIMPUNAN”"
+          "itemC": "= the set of consonants in the word “COLLECTION”"
         },
         "q5": {
-          "badge": "UN Style",
+          "badge": "National Exam Style",
           "pre": "Given",
-          "textDesc": "is a natural number that is a multiple of 3 less than 20",
           "midPre": "The members of set",
           "midPost": "are …"
         },
@@ -3614,7 +3680,7 @@
         "q8": {
           "badge": "ANBK",
           "pre": "Consider the set",
-          "mid": "(letters in the word “PELAJAR” without repetition).",
+          "mid": "(letters in the word “PLANET” without repetition).",
           "post": "Which statement is CORRECT?"
         },
         "q9": {
@@ -3624,7 +3690,7 @@
           "itemB": "= the set of common factors of 24 and 36"
         },
         "q10": {
-          "badge": "TKA",
+          "badge": "Academic Competency Test",
           "pre": "Given",
           "post1": "Find the members of set",
           "post2": "and the value of"
@@ -3645,7 +3711,7 @@
           "itemC": "Multiples of both 2 and 3"
         },
         "q13": {
-          "badge": "UN 2020",
+          "badge": "National Exam 2020",
           "instruction": "Of 40 students, 25 like mathematics, 20 like science, and 10 like both. How many students <strong>like neither</strong>?"
         },
         "q14": {
@@ -3656,7 +3722,7 @@
           "berapakah": "what are the possible values of"
         },
         "q15": {
-          "badge": "HOTS",
+          "badge": "Higher-Order Thinking",
           "intro": "In a survey of 50 visitors to a bookstore, the following data was collected:",
           "bullet1": "30 people bought mathematics books",
           "bullet2": "25 people bought science books",
@@ -3668,6 +3734,11 @@
         }
       },
       "himpunanBagian": {
+        "diagramLabel": "Subset diagram",
+        "title": "SUBSETS",
+        "grade": "Grade 7",
+        "topic": "Sets",
+        "backBtn": "Back to Sets",
         "sectionA": "Part A · Identifying Subsets",
         "sectionB": "Part B · Relations Between Sets",
         "q1": {
@@ -3703,7 +3774,7 @@
           "post": "Determine whether"
         },
         "q7": {
-          "badge": "ANBK",
+          "badge": "National Computer-Based Assessment",
           "pre": "Given",
           "and": "and",
           "midPre": "What can you conclude about the relationship between",
@@ -3716,7 +3787,7 @@
           "end": "!"
         },
         "q9": {
-          "badge": "TKA",
+          "badge": "Academic Competency Test",
           "pre": "If",
           "mid": ", how many subsets of",
           "end": "have:",
@@ -3754,7 +3825,7 @@
           "end": "!"
         },
         "q12": {
-          "badge": "UN 2020",
+          "badge": "National Exam 2020",
           "pre": "Set",
           "post": "Find the number of subsets of",
           "end": "that have more than 2 members!"
@@ -3764,9 +3835,7 @@
           "instruction": "Consider the following statements. Determine which one is TRUE!",
           "itemA": "Every set is a subset of itself",
           "itemB": "The empty set is not a subset of every set",
-          "itemCPre": "If",
-          "itemCMid": ", the number of subsets of",
-          "itemCEnd": "is 6",
+          "itemC": "If n(A)=3, then A has 6 subsets",
           "itemD": "The empty set has no subsets"
         },
         "q14": {
@@ -3784,6 +3853,19 @@
         }
       },
       "diagramVenn": {
+        "grade": "Grade 7",
+        "tagNationalExam": "National Exam",
+        "tagAcademicTest": "Academic Competency Test",
+        "tagComputerAssessment": "National Computer-Based Assessment",
+        "diagramTwoSetsLabel": "Venn diagram of two sets",
+        "diagramThreeSetsLabel": "Venn diagram of three sets",
+        "diagramSurveyLabel": "Venn diagram of the survey results",
+        "onlyA": "Only A",
+        "onlyB": "Only B",
+        "onlyC": "Only C",
+        "surveyUniversalLabel": "S (40 students)",
+        "surveyMathLabel": "Math",
+        "surveyScienceLabel": "Science",
         "title": "VENN DIAGRAM",
         "topic": "Sets",
         "backBtn": "Back to Sets",
@@ -3806,7 +3888,7 @@
           "itemG": "members of S not in A or B"
         },
         "q3": {
-          "badge": "UN Style",
+          "badge": "National Exam Style",
           "diketahui": "Given",
           "post": "Draw the Venn diagram and find"
         },
@@ -3826,14 +3908,15 @@
           "setA": "= set of prime numbers less than 15",
           "setB": "= set of odd numbers less than 12",
           "tentukan": "Find:",
-          "itemD": "members of S not in"
+          "itemDPre": "members of S not in",
+          "itemDPost": ""
         },
         "q6": {
           "badge": "Survey",
           "instruction": "Out of 40 students, 25 like Math, 20 like Science, and 8 like both. Complete the Venn diagram above and find how many students <strong>don't like either</strong>!"
         },
         "q7": {
-          "badge": "ANBK",
+          "badge": "National Computer-Based Assessment",
           "pre": "In a family of 50 people: 30 have an Android phone, 25 have an iPhone, and 10 have both. Draw the Venn diagram and find:",
           "subA": "How many people only have Android?",
           "subB": "How many people have no phone at all?"
@@ -3847,12 +3930,12 @@
           "itemC": "joined none of the competitions"
         },
         "q9": {
-          "badge": "UN 2021",
+          "badge": "National Exam 2021",
           "pre": "From a Venn diagram, given",
           "post": "Find"
         },
         "q10": {
-          "badge": "TKA",
+          "badge": "Academic Competency Test",
           "instruction": "From a survey of 100 respondents: 60 like coffee, 50 like tea, and 20 like both. What percentage of respondents like neither coffee nor tea?"
         },
         "q11": {
@@ -3862,7 +3945,7 @@
           "subB": "How many failed both?"
         },
         "q12": {
-          "badge": "HOTS",
+          "badge": "Higher-Order Thinking",
           "instruction": "Of 80 exhibition visitors: 45 viewed paintings, 40 viewed sculptures, and 25 viewed both. A visitor is chosen at random. What percentage chance is there that the visitor <strong>only viewed sculptures</strong>?"
         },
         "q13": {
@@ -3872,13 +3955,13 @@
           "post": "Find"
         },
         "q14": {
-          "badge": "UN 2022",
+          "badge": "National Exam 2022",
           "pre": "There are 45 students in class 7C. After a survey: 30 like sports, 28 like arts, and",
           "mid": "students like both. If 5 students like neither, find the value of",
           "end": "!"
         },
         "q15": {
-          "badge": "HOTS 3 Sets",
+          "badge": "Higher-Order Thinking · 3 Sets",
           "intro": "From 100 junior high students:",
           "b1": "55 like music",
           "b2": "48 like sports",
@@ -3893,13 +3976,14 @@
       },
       "operasiHimpunan": {
         "tipTitle": "Types of Set Operations",
+        "diagramUnionLabel": "Diagram of the union of A and B",
+        "diagramIntersectionLabel": "Diagram of the intersection of A and B",
+        "diagramDifferenceLabel": "Diagram of A excluding B",
+        "diagramComplementLabel": "Diagram of the complement of A",
         "tipIrisan": "Intersection (∩)",
         "tipGabungan": "Union (∪)",
         "tipSelisih": "Difference (\\)",
         "tipKomplemen": "Complement (ᶜ)",
-        "tipIrisanText": "and",
-        "tipGabunganText": "or",
-        "tipSelisihText": "and",
         "captionGabungan": "Union A∪B",
         "captionIrisan": "Intersection A∩B",
         "captionSelisih": "Difference A\\B",
@@ -3916,8 +4000,8 @@
           "badge": "Set-Builder Notation",
           "pre": "Given",
           "dan": "and",
-          "primaDef": "prime number",
-          "ganjilDef": "odd number",
+          "primaDef": "where x is prime",
+          "ganjilDef": "where x is odd",
           "instrPre": "Determine",
           "instrDan": "and"
         },
@@ -3928,6 +4012,7 @@
           "instrMid": "to find"
         },
         "q4": {
+          "badge": "National Exam Style",
           "pre": "Given",
           "instrPre": "The value of ",
           "instrPost": " is …"
@@ -3949,10 +4034,12 @@
           "instruction": "Determine:"
         },
         "q8": {
+          "badge": "National Computer-Based Assessment",
           "pre": "Given",
           "instruction": "Determine:"
         },
         "q9": {
+          "badge": "Academic Competency Test",
           "pre": "Given",
           "instrPre": "Determine",
           "instrMid": "and verify that",
@@ -3964,6 +4051,7 @@
           "instruction": "Verify De Morgan's Law:"
         },
         "title": "SET OPERATIONS",
+        "grade": "Grade 7",
         "topicName": "Sets",
         "backBtn": "Back to Sets",
         "sectionC": "Part C · Word Problems & HOTS",
@@ -3976,6 +4064,7 @@
           "itemD": "(d) Draw a Venn diagram for this situation!"
         },
         "q12": {
+          "badge": "National Exam 2021",
           "intro": "From 50 residents, 30 own a motorcycle, 28 own a car, 12 own both.",
           "question": "How many people <a>do not own a motorcycle or a car</a>?"
         },
@@ -3993,6 +4082,7 @@
           "instruction": "Determine:"
         },
         "q15": {
+          "badge": "Higher-Order Thinking",
           "intro": "In a city, 1000 residents were surveyed about fruit consumption:",
           "b1": "600 eat apples",
           "b2": "500 eat oranges",
@@ -4016,10 +4106,13 @@
         "tipM3Desc": "A = the set of natural numbers 1–5",
         "tipOr": "or",
         "tipEmpty": "= Empty set (no members)",
+        "emptySetTitle": "Empty Set",
+        "universalSetTitle": "Universal Set",
+        "diagramLabel": "Diagram of the empty set and universal set",
         "q1": {
           "badge": "3 Ways",
-          "introPre": "Express set",
-          "introMid": "= integers between",
+          "introPre": "Write the set",
+          "introMid": "as the set of integers between",
           "introMid2": "and",
           "introMid3": "in",
           "bold": "three ways",
@@ -4041,7 +4134,7 @@
           "instrEnd": "!"
         },
         "q4": {
-          "badge": "Exam Style",
+          "badge": "National Exam Style",
           "instrPre": "Set",
           "instrMid": "Which of the following statements is",
           "bold": "true",
@@ -4059,7 +4152,7 @@
           "instrPre": "Identify which of the following is an",
           "bold": "empty set",
           "instrEnd": "!",
-          "textA": "even prime number greater than 5",
+          "textA": "is an even prime number greater than 5",
           "textD": "is a month with 32 days"
         },
         "q7": {
@@ -4069,7 +4162,7 @@
           "itemCAnimals": "dog, cat, cow, goat"
         },
         "q8": {
-          "badge": "ANBK",
+          "badge": "National Computer-Based Assessment",
           "instrPre": "Given the universal set",
           "instrMid": "and the set",
           "instrMid2": "Find the complement of",
@@ -4088,7 +4181,7 @@
           "itemDPost": "is an empty set"
         },
         "q10": {
-          "badge": "TKA",
+          "badge": "Academic Competency Test",
           "pre": "Given the universal set",
           "diketahui": ", let",
           "aDef": "= the set of prime numbers,",
@@ -4099,6 +4192,9 @@
         },
         "title": "EXPRESSING SETS, EMPTY SET & UNIVERSAL SET",
         "grade": "Grade 7",
+        "tagNationalExam": "National Exam",
+        "tagAcademicTest": "Academic Competency Test",
+        "tagComputerAssessment": "National Computer-Based Assessment",
         "topicName": "Sets",
         "backBtn": "Back to Sets",
         "sectionC": "Part C · Application & Problem Solving",
@@ -4107,7 +4203,7 @@
           "instruction": "In a class, the teacher asks students to name their birth months. State an appropriate universal set and identify the empty set from this context (example: the set of students born in the 13th month)!"
         },
         "q12": {
-          "badge": "Exam 2019",
+          "badge": "National Exam 2019",
           "diketahui": "Given",
           "textA": "is a factor of 12",
           "textB": "is even",
@@ -4122,14 +4218,14 @@
         },
         "q14": {
           "badge": "Create Sets",
-          "instruction": "Budi is given a task to create 3 different sets from school subject topics. Create 3 example sets using set-builder notation, and state the universal set for each!"
+          "instruction": "Alex is given a task to create 3 different sets from school subject topics. Create 3 example sets using set-builder notation, and state the universal set for each!"
         },
         "q15": {
-          "badge": "HOTS",
+          "badge": "Higher-Order Thinking",
           "instrPre": "Given the universal set",
           "instrMid": "Find the following sets and identify which are empty sets!",
           "textBulat": "is an integer",
-          "textGanjilGenap": "both odd and even simultaneously"
+          "textGanjilGenap": "is both odd and even simultaneously"
         }
       }
     },
@@ -5690,6 +5786,7 @@
           "pB": "What is the volume after 10 minutes?",
           "pC": "When will the tank be empty?",
           "pD": "Draw the volume vs time graph. What type of gradient is it?",
+          "segVolume": "Volume",
           "extX": "x-axis: time (min)",
           "extY": "y-axis: volume (×50L)"
         },
@@ -6486,6 +6583,14 @@
     "volumeSound": "🔉 Sound Effect Volume",
     "chooseMusic": "🎵 Choose Music",
     "soundVariant": "🎛️ Button Sound Variants",
+    "languageOptions": {
+      "id": "Indonesian",
+      "en": "International language",
+      "ms-MY": "Malaysian Malay",
+      "ja": "Japanese",
+      "zh-CN": "Simplified Chinese",
+      "ru": "Russian"
+    },
     "footerDark": "✨ Space Mode — stars accompany your learning",
     "footerLight": "🌟 Keep up the learning spirit today!"
   },
@@ -6603,12 +6708,13 @@
     "desc2": "First launched in <boldPrimary>2026</boldPrimary>, Numatik was developed fully aligned with the <boldAccent>Merdeka Curriculum</boldAccent>. The app integrates a <boldSecondary>Deep Learning</boldSecondary> approach to ensure students don't merely memorize formulas, but understand concepts deeply, critically, and contextually.",
     "desc3": "Numatik is designed to be a learning companion for elementary, junior high, and senior high school students around the world.",
     "versionLabel": "App Version",
+    "versionText": "Numatik v2.6",
     "versionUpdateNote": "Content, feature, and interface updates",
     "versionBadge": "LATEST",
     "desktopLabel": "Desktop Version",
     "desktopTitle": "Also Available in Browser! 🌐",
     "desktopDesc": "Open <link>www.numatik.app</link> on your laptop or PC for a wider display and a better learning experience.",
-    "copyright": "Thirteenth Edition · © 2026 NUMATIK. All rights reserved.",
+    "copyright": "Seventeenth Edition · © 2026 NUMATIK. All rights reserved.",
     "backToMenu": "← Back to Menu"
   },
   "kritikSaran": {
@@ -6628,7 +6734,8 @@
     "ideaExperience": "Ways to improve the learning experience",
     "ideaIssue": "Problems or confusing parts",
     "ideaFeature": "Ideas for new features, lessons, or activities",
-    "thankYou": "Thank you for helping make NUMATIK better."
+    "thankYou": "Thank you for helping make NUMATIK better.",
+    "emailSubject": "NUMATIK Feedback & Suggestions"
   },
   "biografi": {
     "pageTitle": "DEVELOPER BIOGRAPHY",
@@ -6637,6 +6744,7 @@
     "labelWebsite": "WEBSITE",
     "labelSosmed": "Follow Me on Social Media:",
     "labelPesan": "MESSAGE FROM THE DEVELOPER",
+    "country": "Indonesia",
     "pesanSubtitle": "🌍 To All Students Around the World",
     "pesanIsi": "\"Hello, amazing students around the world! I designed this app especially to make mathematics feel more approachable and friendly for all of you. Remember — no one is ever 'bad' at math; there are only those who haven't practiced enough yet. Happy exploring, and don't be afraid to make mistakes — because mistakes are how we truly learn!\"",
     "kembali": "← Back to Menu",

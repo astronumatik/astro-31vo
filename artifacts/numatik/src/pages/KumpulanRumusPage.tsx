@@ -595,7 +595,8 @@ const KumpulanRumusPage = () => {
   const filteredData = rumusData.filter(category => {
     if (!searchQuery) return true;
     const query = searchQuery.toLowerCase();
-    if (category.title.toLowerCase().includes(query)) return true;
+    const localizedCategoryTitle = t(`formulas.categories.${category.id}`).toLowerCase();
+    if (localizedCategoryTitle.includes(query) || category.title.toLowerCase().includes(query)) return true;
     return category.rumus.some(r =>
       r.name.toLowerCase().includes(query) ||
       (r.description && r.description.toLowerCase().includes(query))

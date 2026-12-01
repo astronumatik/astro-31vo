@@ -228,8 +228,11 @@ export const SMA_TOPICS: SmaTopic[] = [
     slug: "integral-fungsi",
     subtopics: [
       { title: "Konsep Integral Tak Tentu dan Sifat-Sifatnya", slug: "konsep-integral-tak-tentu" },
-      { title: "Integral Tentu", slug: "integral-tentu" },
-      { title: "Penerapan Integral (Luas Daerah di Bawah Kurva)", slug: "penerapan-integral" },
+      { title: "Teknik Pengintegralan: Integral Substitusi", slug: "integral-substitusi" },
+      { title: "Teknik Pengintegralan: Integral Parsial", slug: "integral-parsial" },
+      { title: "Integral Tertentu Fungsi Aljabar", slug: "integral-tentu-fungsi-aljabar" },
+      { title: "Penerapan Integral: Luas Daerah", slug: "penerapan-integral-luas-daerah" },
+      { title: "Penerapan Integral: Volume Benda Putar", slug: "penerapan-integral-volume-benda-putar" },
     ],
   },
   {
